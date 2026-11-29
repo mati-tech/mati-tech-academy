@@ -59,6 +59,9 @@ def ensure_admin() -> None:
 
 @asynccontextmanager
 async def lifespan(app):
+    if config.ON_RENDER and not db.is_pg:
+        print("WARNING: running on Render with SQLite. The database and uploads are wiped on every deploy. "
+              "Set DATABASE_URL to a Render PostgreSQL database.")
     db.migrate()
     ensure_admin()
     yield

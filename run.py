@@ -10,7 +10,7 @@ import uvicorn
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("--host", default=os.getenv("HOST", "127.0.0.1"))
+    p.add_argument("--host", default=os.getenv("HOST", "0.0.0.0" if os.getenv("PORT") else "127.0.0.1"))
     p.add_argument("--port", type=int, default=int(os.getenv("PORT", "8000")))
     p.add_argument("--demo", action="store_true", help="load demo content on start")
     p.add_argument("--reload", action="store_true")
