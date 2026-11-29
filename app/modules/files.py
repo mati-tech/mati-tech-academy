@@ -4,8 +4,9 @@ from __future__ import annotations
 import mimetypes
 import secrets
 from pathlib import Path
+from urllib.parse import quote
 
-from starlette.responses import FileResponse
+from starlette.responses import FileResponse, Response
 
 from .. import config
 from ..db import now
@@ -36,11 +37,16 @@ def upload(ctx: Ctx):
             forbidden("Enroll in this course to upload homework.")
     else:
         bad("Unknown upload type.")
-    stored = secrets.token_hex(16) + ext
-    (config.UPLOAD_DIR / stored).write_bytes(up.data)
     mime = up.content_type if up.content_type != "application/octet-stream" else (mimetypes.guess_type(name)[0] or up.content_type)
+    extra = {}
+    if config.FILE_STORAGE == "db":
+        stored = ""
+        extra["content"] = up.data
+    else:
+        stored = secrets.token_hex(16) + ext
+        (config.UPLOAD_DIR / stored).write_bytes(up.data)
     fid = ctx.db.insert("files", owner_id=ctx.uid, course_id=course_id, scope=scope, name=name, stored_name=stored,
-                        mime=mime, size=len(up.data), created_at=now())
+                        mime=mime, size=len(up.data), created_at=now(), **extra)
     return {"id": fid, "name": name, "mime": mime, "size": len(up.data)}
 
 
@@ -55,10 +61,15 @@ def download(ctx: Ctx):
             "SELECT 1 AS x FROM lessons l JOIN courses c ON c.id = l.course_id "
             "WHERE l.course_id = ? AND l.is_preview = 1 AND c.status = 'published'", f["course_id"]):
         forbidden("Enroll in this course to download its files.")
-    path = config.UPLOAD_DIR / f["stored_name"]
-    if not path.exists():
-        not_found("This file")
     inline = f["mime"] in INLINE
-    return FileResponse(path, media_type=f["mime"] if inline else "application/octet-stream", filename=f["name"],
-                        content_disposition_type="inline" if inline else "attachment",
-                        headers={"X-Content-Type-Options": "nosniff", "Cache-Control": "private, max-age=3600"})
+    media = f["mime"] if inline else "application/octet-stream"
+    headers = {"X-Content-Type-Options": "nosniff", "Cache-Control": "private, max-age=3600"}
+    if f.get("content") is not None:
+        quoted = quote(f["name"])
+        headers["Content-Disposition"] = f"{'inline' if inline else 'attachment'}; filename*=utf-8''{quoted}"
+        return Response(bytes(f["content"]), media_type=media, headers=headers)
+    path = config.UPLOAD_DIR / f["stored_name"]
+    if not f["stored_name"] or not path.exists():
+        not_found("This file")
+    return FileResponse(path, media_type=media, filename=f["name"],
+                        content_disposition_type="inline" if inline else "attachment", headers=headers)

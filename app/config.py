@@ -31,6 +31,11 @@ UPLOAD_DIR = Path(os.getenv("UPLOAD_DIR", DATA_DIR / "uploads"))
 UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
 MAX_UPLOAD_MB = int(os.getenv("MAX_UPLOAD_MB", "20"))
 
+# Where uploaded files live: "db" (inside the database — survives redeploys on hosts
+# like Render whose disk is wiped) or "disk" (UPLOAD_DIR). Default: db on PostgreSQL.
+FILE_STORAGE = os.getenv("FILE_STORAGE", "db" if DATABASE_URL.startswith(("postgres://", "postgresql://")) else "disk")
+ON_RENDER = bool(os.getenv("RENDER"))
+
 ALLOW_SIGNUP = os.getenv("ALLOW_SIGNUP", "true").lower() in ("1", "true", "yes")
 COOKIE_SECURE = os.getenv("COOKIE_SECURE", "false").lower() in ("1", "true", "yes")
 SESSION_DAYS = int(os.getenv("SESSION_DAYS", "14"))

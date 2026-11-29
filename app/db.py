@@ -21,8 +21,11 @@ from . import config
 SCHEMA = Path(__file__).with_name("schema.sql")
 
 # Add new migrations to the END of this list; never edit an old one.
-# Each entry is SQL text ({pk} is replaced per database).
-MIGRATIONS: list[str] = [SCHEMA.read_text(encoding="utf-8")]
+# Each entry is SQL text ({pk} and {blob} are replaced per database).
+MIGRATIONS: list[str] = [
+    SCHEMA.read_text(encoding="utf-8"),
+    "ALTER TABLE files ADD COLUMN content {blob}",   # 2: file bytes stored in the database
+]
 
 
 def now() -> str:
@@ -137,13 +140,14 @@ class Database:
 
     def migrate(self) -> None:
         pk = "BIGSERIAL PRIMARY KEY" if self.is_pg else "INTEGER PRIMARY KEY AUTOINCREMENT"
+        blob = "BYTEA" if self.is_pg else "BLOB"
         with self._lock, self.connect() as c:
             c.run("CREATE TABLE IF NOT EXISTS schema_version (version INTEGER NOT NULL)")
             current = c.value("SELECT MAX(version) AS v FROM schema_version") or 0
             for i, sql in enumerate(MIGRATIONS, start=1):
                 if i <= current:
                     continue
-                clean = re.sub(r"--[^\n]*", "", sql.replace("{pk}", pk))
+                clean = re.sub(r"--[^\n]*", "", sql.replace("{pk}", pk).replace("{blob}", blob))
                 for stmt in [s.strip() for s in clean.split(";")]:
                     if stmt:
                         c.run(stmt)

@@ -1,0 +1,32 @@
+# Render Blueprint: New → Blueprint → pick this repo. Creates the web service and its PostgreSQL database.
+services:
+  - type: web
+    name: mati-tech-academy
+    runtime: python
+    plan: free                       # free sleeps after 15 min idle; use starter to stay awake
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run.py
+    healthCheckPath: /api/meta
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: mati-tech-academy-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: FILE_STORAGE
+        value: db                    # uploads are kept in PostgreSQL, so redeploys don't delete them
+      - key: ALLOW_SIGNUP
+        value: "true"
+      - key: ADMIN_EMAIL
+        value: admin@mati-tech.info
+      - key: ADMIN_PASSWORD
+        sync: false                  # Render asks you for it once, when you create the Blueprint
+
+databases:
+  - name: mati-tech-academy-db
+    databaseName: academy
+    user: academy
+    plan: free                       # free Postgres expires after 30 days; upgrade before then to keep data
