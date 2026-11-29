@@ -1,0 +1,231 @@
+"""End-to-end API check using only the standard library.
+
+    python run.py --demo --port 8765      (in one terminal, on a fresh data folder)
+    python tests/smoke_test.py http://127.0.0.1:8765 <admin-password>
+
+Walks through the teacher and student journeys and fails loudly on the first problem.
+"""
+import http.cookiejar
+import json
+import sys
+import urllib.error
+import urllib.request
+import uuid
+
+BASE = sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8765"
+ADMIN_PW = sys.argv[2] if len(sys.argv) > 2 else ""
+
+
+class Client:
+    def __init__(self):
+        self.jar = http.cookiejar.CookieJar()
+        self.op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(self.jar))
+
+    def call(self, method, path, body=None, expect=200, raw=None, ctype=None):
+        data = raw if raw is not None else (json.dumps(body).encode() if body is not None else None)
+        req = urllib.request.Request(BASE + path, data=data, method=method)
+        req.add_header("X-Requested-With", "mt")
+        if data is not None:
+            req.add_header("Content-Type", ctype or "application/json")
+        try:
+            with self.op.open(req) as r:
+                status, payload = r.status, r.read()
+        except urllib.error.HTTPError as e:
+            status, payload = e.code, e.read()
+        if status != expect:
+            raise AssertionError(f"{method} {path} -> {status} (expected {expect}): {payload[:300]!r}")
+        try:
+            return json.loads(payload) if payload else None
+        except ValueError:
+            return payload
+
+    def upload(self, path, fields, filename, content, expect=200):
+        b = uuid.uuid4().hex
+        parts = []
+        for k, v in fields.items():
+            parts.append(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+        parts.append(f'--{b}\r\nContent-Disposition: form-data; name="file"; filename="{filename}"\r\n'
+                     f'Content-Type: text/plain\r\n\r\n'.encode() + content + b"\r\n")
+        parts.append(f"--{b}--\r\n".encode())
+        return self.call("POST", path, raw=b"".join(parts), ctype=f"multipart/form-data; boundary={b}", expect=expect)
+
+
+def ok(msg):
+    print("  ok ", msg)
+
+
+def main():
+    anon, teacher, student, admin = Client(), Client(), Client(), Client()
+
+    meta = anon.call("GET", "/api/meta")
+    assert any(t["type"] == "quiz" for t in meta["block_types"])
+    ok(f"meta: {len(meta['block_types'])} block types")
+
+    cat = anon.call("GET", "/api/courses")["courses"]
+    assert any(c["title"] == "Python from zero" for c in cat), "demo course missing from catalog"
+    assert all(c["status"] == "published" for c in cat)
+    py = next(c for c in cat if c["title"] == "Python from zero")
+    ok(f"catalog lists {len(cat)} published courses")
+
+    detail = anon.call("GET", f"/api/courses/{py['id']}")
+    first = detail["sections"][0]["lessons"][0]
+    assert first["is_preview"] == 1
+    anon.call("GET", f"/api/lessons/{first['id']}")
+    locked = detail["sections"][1]["lessons"][0]
+    anon.call("GET", f"/api/lessons/{locked['id']}", expect=403)
+    ok("preview lesson open to visitors, others locked")
+
+    anon.call("POST", "/api/auth/login", {"email": "x@y.z", "password": "nope"}, expect=401)
+    anon.call("POST", "/api/courses", {"title": "x"}, expect=401)
+    req = urllib.request.Request(BASE + "/api/auth/logout", data=b"{}", method="POST")
+    try:
+        urllib.request.urlopen(req)
+        raise AssertionError("request without header must fail")
+    except urllib.error.HTTPError as e:
+        assert e.code == 403
+    ok("auth and header checks")
+
+    # ---- teacher builds a course ----------------------------------------------
+    teacher.call("POST", "/api/auth/login", {"email": "teacher@demo.local", "password": "demo-teacher-1"})
+    cid = teacher.call("POST", "/api/courses", {"title": "SQL for beginners", "summary": "Tables and queries"})["id"]
+    course = teacher.call("GET", f"/api/courses/{cid}")
+    assert course["my_role"] == "owner" and course["status"] == "draft"
+    sec = course["sections"][0]
+    sec2 = teacher.call("POST", f"/api/courses/{cid}/sections", {"title": "Queries"})
+    lid = teacher.call("POST", f"/api/sections/{sec2['id']}/lessons", {"title": "SELECT"})["id"]
+    lesson = teacher.call("GET", f"/api/lessons/{lid}")
+    text_block = lesson["blocks"][0]
+    teacher.call("PATCH", f"/api/blocks/{text_block['id']}", {"data": {"md": "## SELECT\nReads rows."}})
+    code = teacher.call("POST", f"/api/lessons/{lid}/blocks", {"type": "code", "data": {"language": "sql", "code": "SELECT 1;"}})
+    callout = teacher.call("POST", f"/api/lessons/{lid}/blocks", {"type": "callout", "after_id": text_block["id"]})
+    order = [b["id"] for b in teacher.call("GET", f"/api/lessons/{lid}")["blocks"]]
+    assert order == [text_block["id"], callout["id"], code["id"]], order
+    teacher.call("PUT", f"/api/lessons/{lid}/blocks/order", {"ids": [code["id"], text_block["id"], callout["id"]]})
+    teacher.call("POST", f"/api/lessons/{lid}/blocks", {"type": "nope"}, expect=400)
+    teacher.call("PATCH", f"/api/blocks/{code['id']}", {"data": {"language": "x" * 99}}, expect=422)
+    ok("sections, lessons, blocks: add, edit, insert-after, reorder, validation")
+
+    qb = teacher.call("POST", f"/api/lessons/{lid}/blocks", {"type": "quiz"})
+    qid = qb["data"]["quiz_id"]
+    quiz = teacher.call("POST", f"/api/quizzes/{qid}/questions", {"type": "single", "prompt": "SELECT reads?",
+                                                                 "options": ["rows", "files"], "answer": 0})
+    q1 = quiz["questions"][0]["id"]
+    quiz = teacher.call("POST", f"/api/quizzes/{qid}/questions", {"type": "short", "prompt": "Keyword to filter rows?",
+                                                                 "answer": ["WHERE"], "points": 2})
+    teacher.call("PATCH", f"/api/questions/{q1}", {"type": "multiple", "options": ["rows", "files", "columns"], "answer": [0, 2]})
+    teacher.call("PATCH", f"/api/questions/{q1}", {"options": ["only one"]}, expect=400)
+    teacher.call("PATCH", f"/api/quizzes/{qid}", {"pass_percent": 60, "max_attempts": 2, "title": "SQL check"})
+    ab = teacher.call("POST", f"/api/lessons/{lid}/blocks", {"type": "assignment"})
+    aid = ab["data"]["assignment_id"]
+    teacher.call("PATCH", f"/api/assignments/{aid}", {"title": "Write 3 queries", "max_points": 20,
+                                                      "due_at": "2030-01-01T18:00:00Z"})
+    ok("quiz with questions and homework created from blocks")
+
+    dup = teacher.call("POST", f"/api/lessons/{lid}/duplicate")["id"]
+    dup_blocks = teacher.call("GET", f"/api/lessons/{dup}")["blocks"]
+    dq = next(b for b in dup_blocks if b["type"] == "quiz")
+    assert dq["data"]["quiz_id"] != qid and dq["quiz"]["questions"] == 2
+    teacher.call("DELETE", f"/api/lessons/{dup}")
+    teacher.call("GET", f"/api/quizzes/{dq['data']['quiz_id']}", expect=404)
+    ok("duplicate lesson deep-copies quiz; delete cleans it up")
+
+    outline = teacher.call("GET", f"/api/courses/{cid}")
+    teacher.call("PUT", f"/api/courses/{cid}/outline", {"sections": [
+        {"id": sec2["id"], "lessons": [lid] + [l["id"] for l in sec["lessons"]]}, {"id": sec["id"], "lessons": []}]})
+    outline = teacher.call("GET", f"/api/courses/{cid}")
+    assert outline["sections"][0]["id"] == sec2["id"] and len(outline["sections"][0]["lessons"]) == 2
+    ok("outline reorder moves lessons across sections")
+
+    f = teacher.upload("/api/files", {"scope": "course", "course_id": cid}, "notes.txt", b"hello")
+    fb = teacher.call("POST", f"/api/lessons/{lid}/blocks", {"type": "file"})
+    teacher.call("PATCH", f"/api/blocks/{fb['id']}", {"data": {"file_id": f["id"], "label": "Notes"}})
+    teacher.upload("/api/files", {"scope": "course", "course_id": cid}, "x.exe", b"MZ", expect=400)
+    ok("file upload and file block")
+
+    for l in [lid] + [l["id"] for l in sec["lessons"]]:
+        teacher.call("PATCH", f"/api/lessons/{l}", {"status": "published"})
+    teacher.call("PATCH", f"/api/courses/{cid}", {"status": "published"})
+    teacher.call("POST", f"/api/courses/{cid}/announcements", {"title": "Start", "body": "Welcome"})
+    ok("published course and lessons, posted announcement")
+
+    # ---- student learns --------------------------------------------------------
+    email = f"s{uuid.uuid4().hex[:6]}@test.local"
+    student.call("POST", "/api/auth/register", {"name": "Test Student", "email": email, "password": "short"}, expect=422)
+    student.call("POST", "/api/auth/register", {"name": "Test Student", "email": email, "password": "long-enough-1"})
+    student.call("POST", "/api/courses", {"title": "nope"}, expect=403)
+    student.call("GET", f"/api/lessons/{lid}", expect=403)
+    student.call("POST", f"/api/courses/{cid}/enroll")
+    les = student.call("GET", f"/api/lessons/{lid}")
+    assert les["can_edit"] is False
+    student.call("PATCH", f"/api/blocks/{code['id']}", {"data": {"code": "hack"}}, expect=403)
+    student.call("GET", f"/api/files/{f['id']}")
+    ok("student registers, enrolls, opens lesson, can't edit, downloads material")
+
+    qinfo = student.call("GET", f"/api/quizzes/{qid}")
+    assert "questions" not in qinfo
+    att = student.call("POST", f"/api/quizzes/{qid}/attempts")
+    assert all("answer" not in q for q in att["questions"])
+    res = student.call("POST", f"/api/attempts/{att['id']}/submit", {"answers": {str(q1): [2, 0], str(quiz["questions"][1]["id"]): "  where "}})
+    assert res["score"] == 3 and res["passed"], res
+    att2 = student.call("POST", f"/api/quizzes/{qid}/attempts")
+    student.call("POST", f"/api/attempts/{att2['id']}/submit", {"answers": {}})
+    student.call("POST", f"/api/quizzes/{qid}/attempts", expect=400)
+    ok("quiz: no answers leaked, auto-graded 3/3, attempt limit enforced")
+
+    sf = student.upload("/api/files", {"scope": "submission", "course_id": cid}, "hw.sql", b"SELECT * FROM t;")
+    student.call("PUT", f"/api/assignments/{aid}/submission", {}, expect=400)
+    student.call("PUT", f"/api/assignments/{aid}/submission", {"text": "SELECT 1;", "link": "ftp://x"}, expect=400)
+    sub = student.call("PUT", f"/api/assignments/{aid}/submission", {"text": "SELECT 1;", "file_ids": [sf["id"]]})
+    assert sub["my_submission"]["status"] == "submitted"
+    anon2 = Client()
+    anon2.call("POST", "/api/auth/register", {"name": "Other", "email": f"o{uuid.uuid4().hex[:6]}@t.local", "password": "long-enough-1"})
+    anon2.call("GET", f"/api/files/{sf['id']}", expect=403)
+    student.call("POST", f"/api/lessons/{lid}/complete")
+    student.call("POST", f"/api/lessons/{lid}/comments", {"body": "Is SELECT case-sensitive?"})
+    dash = student.call("GET", "/api/dashboard")
+    mine = next(c for c in dash["courses"] if c["id"] == cid)
+    assert mine["progress"]["done"] == 1 and dash["announcements"]
+    ok("homework handed in with file (private), lesson completed, question asked, dashboard")
+
+    # ---- teacher grades ----------------------------------------------------------
+    q = teacher.call("GET", "/api/teach/queue")["queue"]
+    item = next(x for x in q if x["assignment_id"] == aid)
+    teacher.call("GET", f"/api/files/{sf['id']}")
+    teacher.call("POST", f"/api/submissions/{item['id']}/grade", {"grade": 99, "feedback": "x"}, expect=400)
+    teacher.call("POST", f"/api/submissions/{item['id']}/grade", {"status": "returned", "feedback": "Add a WHERE clause."})
+    student.call("PUT", f"/api/assignments/{aid}/submission", {"text": "SELECT 1 WHERE 1=1;"})
+    teacher.call("POST", f"/api/submissions/{item['id']}/grade", {"grade": 18, "feedback": "Good."})
+    student.call("PUT", f"/api/assignments/{aid}/submission", {"text": "again"}, expect=400)
+    gb = teacher.call("GET", f"/api/courses/{cid}/gradebook")
+    row = gb["rows"][0]
+    assert row["assignments"][0]["grade"] == 18 and row["quizzes"][0]["passed"]
+    mg = student.call("GET", f"/api/courses/{cid}/my-grades")
+    assert mg["row"]["assignments"][0]["grade"] == 18
+    student.call("GET", f"/api/courses/{cid}/gradebook", expect=403)
+    ok("grading: return for revision, regrade, gradebook and my grades")
+
+    # ---- admin manages the team ----------------------------------------------------
+    if ADMIN_PW:
+        admin.call("POST", "/api/auth/login", {"email": "admin@mati-tech.info", "password": ADMIN_PW})
+        new = admin.call("POST", "/api/users", {"name": "Hired Teacher", "email": f"t{uuid.uuid4().hex[:5]}@t.local",
+                                                "password": "teacher-pass-1", "role": "teacher"})["user"]
+        teacher.call("POST", f"/api/courses/{cid}/staff", {"email": new["email"], "role": "assistant"})
+        t2 = Client()
+        t2.call("POST", "/api/auth/login", {"email": new["email"], "password": "teacher-pass-1"})
+        t2.call("GET", f"/api/courses/{cid}/gradebook")
+        t2.call("PATCH", f"/api/blocks/{code['id']}", {"data": {"code": "x"}}, expect=403)
+        admin.call("PATCH", f"/api/users/{new['id']}", {"is_active": False})
+        t2.call("GET", "/api/teach/queue", expect=401)
+        subjects = admin.call("GET", "/api/subjects")["subjects"]
+        s = admin.call("POST", "/api/subjects", {"name": "Robotics", "color": "#1AA3A3"})
+        admin.call("DELETE", f"/api/subjects/{s['id']}")
+        ok(f"admin: hired a teacher, assistant can grade but not edit, deactivated; {len(subjects)} subjects")
+
+    teacher.call("DELETE", f"/api/courses/{cid}")
+    teacher.call("GET", f"/api/courses/{cid}", expect=404)
+    ok("course deleted")
+    print("\nAll checks passed.")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,7 @@
+starlette>=0.40
+uvicorn[standard]>=0.30
+pydantic>=2.5
+python-multipart>=0.0.9
+PyJWT>=2.8
+# Only needed when DATABASE_URL points at PostgreSQL:
+psycopg[binary]>=3.1
