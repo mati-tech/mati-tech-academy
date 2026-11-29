@@ -86,7 +86,7 @@ Adding, ordering, duplicating and deleting already work for every type.
 The repo has a `render.yaml` Blueprint that creates the web service and a PostgreSQL database together.
 
 1. On Render: **New → Blueprint**, pick this repo.
-2. Render asks for `ADMIN_PASSWORD`. Choose a strong one; you log in with `admin@mati-tech.info` and it.
+2. On first start the app creates `admin@mati-tech.info` with a random password and prints it in the service's **Logs**. Log in and change it on your Profile page.
 3. Wait for the deploy, then open the `.onrender.com` address.
 4. To use your domain: service **Settings → Custom Domains → education.mati-tech.info**, then add the CNAME record Render shows at your domain registrar.
 
@@ -104,6 +104,10 @@ Things to know about the free plan:
 **Other hosts:** `docker build -t academy . && docker run -p 8000:8000 -v academy-data:/data --env-file .env academy`. On a VPS with a real disk you can use `FILE_STORAGE=disk`.
 
 ## Test
+
+Every push runs `.github/workflows/tests.yml` on GitHub: the full API test against SQLite and against PostgreSQL, plus a syntax check of the front end. Render deploys only after these checks pass (`autoDeployTrigger: checksPass`).
+
+To run it yourself:
 
 ```bash
 python run.py --demo --port 8765        # on a fresh data folder

@@ -1,0 +1,70 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    name: API tests (${{ matrix.db }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        db: [sqlite, postgres]
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: academy
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      ADMIN_PASSWORD: ci-admin-pass-1
+      DATA_DIR: ${{ github.workspace }}/ci-data
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check Python compiles
+        run: python -m compileall -q app run.py tests
+
+      - name: Check front-end JavaScript syntax
+        run: |
+          for f in $(find web/js -name '*.js'); do
+            cp "$f" /tmp/check.mjs
+            node --check /tmp/check.mjs || { echo "Syntax error in $f"; exit 1; }
+          done
+
+      - name: Use PostgreSQL
+        if: matrix.db == 'postgres'
+        run: |
+          echo "DATABASE_URL=postgresql://postgres:postgres@localhost:5432/academy" >> "$GITHUB_ENV"
+          echo "FILE_STORAGE=db" >> "$GITHUB_ENV"
+
+      - name: Start the server with demo data
+        run: |
+          python run.py --demo --port 8765 > server.log 2>&1 &
+          for i in $(seq 1 30); do
+            curl -sf http://127.0.0.1:8765/api/meta > /dev/null && exit 0
+            sleep 1
+          done
+          echo "Server did not start"; cat server.log; exit 1
+
+      - name: Run the end-to-end API test
+        run: python tests/smoke_test.py http://127.0.0.1:8765 "$ADMIN_PASSWORD"
+
+      - name: Server log
+        if: always()
+        run: cat server.log || true

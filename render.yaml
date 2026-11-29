@@ -4,6 +4,8 @@ services:
     name: mati-tech-academy
     runtime: python
     plan: free                       # free sleeps after 15 min idle; use starter to stay awake
+    region: frankfurt                # closest Render region to Moscow
+    autoDeployTrigger: checksPass    # deploy only after the GitHub tests pass
     buildCommand: pip install -r requirements.txt
     startCommand: python run.py
     healthCheckPath: /api/meta
@@ -22,11 +24,10 @@ services:
         value: "true"
       - key: ADMIN_EMAIL
         value: admin@mati-tech.info
-      - key: ADMIN_PASSWORD
-        sync: false                  # Render asks you for it once, when you create the Blueprint
 
 databases:
   - name: mati-tech-academy-db
     databaseName: academy
     user: academy
     plan: free                       # free Postgres expires after 30 days; upgrade before then to keep data
+    region: frankfurt
