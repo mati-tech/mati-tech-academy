@@ -113,28 +113,52 @@ class Database:
         raw.execute("PRAGMA journal_mode = WAL")
         return raw
 
-    @contextmanager
-    def connect(self) -> Iterator[Conn]:
-        raw = None
-        if self.is_pg:
+    def _pooled_pg(self):
+        """A pooled PostgreSQL connection that still works. Serverless databases such as
+        Neon close idle connections, so check each one before handing it out."""
+        while True:
             try:
                 raw = self._pool.get_nowait()
             except queue.Empty:
-                raw = None
-        raw = raw or self._open()
+                return self._open()
+            try:
+                if not raw.closed:
+                    raw.execute("SELECT 1")
+                    raw.rollback()
+                    return raw
+            except Exception:
+                pass
+            try:
+                raw.close()
+            except Exception:
+                pass
+
+    @contextmanager
+    def connect(self) -> Iterator[Conn]:
+        raw = self._pooled_pg() if self.is_pg else self._open()
         conn = Conn(raw, self.is_pg)
+        healthy = True
         try:
             yield conn
             raw.commit()
         except BaseException:
-            raw.rollback()
+            try:
+                raw.rollback()
+            except Exception:
+                healthy = False
             raise
         finally:
             if self.is_pg:
-                try:
-                    self._pool.put_nowait(raw)
-                except queue.Full:
-                    raw.close()
+                if healthy and not raw.closed:
+                    try:
+                        self._pool.put_nowait(raw)
+                    except queue.Full:
+                        raw.close()
+                else:
+                    try:
+                        raw.close()
+                    except Exception:
+                        pass
             else:
                 raw.close()
 

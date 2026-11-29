@@ -65,6 +65,15 @@ jobs:
       - name: Run the end-to-end API test
         run: python tests/smoke_test.py http://127.0.0.1:8765 "$ADMIN_PASSWORD"
 
+      - name: Reconnects after the database drops idle connections (like Neon does)
+        if: matrix.db == 'postgres'
+        env:
+          PGPASSWORD: postgres
+        run: |
+          psql -h localhost -U postgres -d academy -c "SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname = 'academy' AND pid <> pg_backend_pid();"
+          for i in 1 2 3; do curl -sf http://127.0.0.1:8765/api/courses > /dev/null || { echo "request $i failed after reconnect"; exit 1; }; done
+          echo "OK: server recovered"
+
       - name: Server log
         if: always()
         run: cat server.log || true
