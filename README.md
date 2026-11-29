@@ -1,0 +1,111 @@
+# mati-tech Academy
+
+The Academy's own learning platform. Teachers build courses from blocks; students learn, take quizzes, hand in homework and get feedback.
+
+Every course is a metro line and every lesson a station. Students see how far along the line they are; each subject gets its own line color.
+
+## Start it (2 minutes)
+
+```bash
+pip install -r requirements.txt
+python run.py --demo
+```
+
+Open http://localhost:8000. The first start creates an admin account and prints its password in the terminal (or set `ADMIN_EMAIL` / `ADMIN_PASSWORD` in `.env`).
+
+`--demo` adds sample courses plus two accounts so you can try both sides:
+
+| Account | Password | What to try |
+| --- | --- | --- |
+| teacher@demo.local | demo-teacher-1 | Teach → Python from zero → edit a lesson |
+| student@demo.local | demo-student-1 | My learning → continue the course, take the quiz |
+
+Turn the demo accounts off on the Team page before you go live.
+
+## Who can do what
+
+| Role | Can |
+| --- | --- |
+| Admin (you) | Everything. Add people, make someone a teacher, manage subjects |
+| Teacher | Create courses; edit lessons, quizzes and homework; grade |
+| Assistant (per course) | Grade homework and answer questions, but not change lessons |
+| Student | Enroll, learn, take quizzes, hand in homework, ask questions |
+
+To hire a teacher: **Team → Add a person → Teacher**. Then, in the course, **Teachers → Add a teacher** with their email.
+
+## How teaching works
+
+1. **Teach → New course.** It starts as a draft with one section and one lesson.
+2. **Lessons tab:** add sections and lessons, reorder them, move lessons between sections, duplicate or delete them. Click a lesson to edit it.
+3. **Lesson editor:** click *Add a block* anywhere to insert text, a callout, code, a video, an image, a file, a link, flashcards, a quiz, homework or a divider. Move blocks up and down, delete them. Changes save by themselves.
+4. **Quiz block → Edit questions:** one correct answer, several correct answers, true/false or short text. Set the pass mark, number of attempts, a time limit and whether to show the answers.
+5. **Homework block:** write the instructions, set a due date and points, and choose whether students write an answer, attach files or add a link.
+6. Publish each lesson (toggle), then **Publish course**. Mark a lesson as *Free preview* so visitors can try it before enrolling.
+7. **Teach** shows the homework waiting for you. Grade it, or *Ask to revise* to send it back.
+8. **Gradebook** shows every student's quiz scores and homework grades. **Announcements** appear on students' dashboards.
+
+## Architecture
+
+```
+run.py                 start the server
+app/
+  main.py              app setup, security headers, first admin
+  config.py            settings from environment / .env
+  db.py                SQLite or PostgreSQL with the same SQL; migrations list
+  schema.sql           all tables
+  http.py              Router + Ctx: the tiny framework every module uses
+  perm.py              course roles: admin, owner, teacher, assistant, student
+  blocks.py            BLOCK REGISTRY: lesson block types and their data models
+  seed.py              demo content
+  modules/             one file per feature
+    auth.py            sign up, log in, profile, team management
+    courses.py         subjects, courses, outline, teaching team, enrollment
+    lessons.py         lessons, blocks, completion, lesson questions
+    assessments.py     quizzes, attempts, homework, submissions, grading
+    progress.py        dashboards, gradebook, announcements
+    files.py           uploads (course materials and private homework files)
+web/                   the front end; plain JavaScript modules, no build step
+  js/app.js            shell and router
+  js/blocks/           block renderers and editors (registry.js), quiz runner, homework
+  js/pages/            one file per screen
+tests/smoke_test.py    end-to-end API check (standard library only)
+```
+
+**Add a new lesson block type** (for example "poll" or "code exercise"):
+1. In `app/blocks.py`, add a Pydantic model and a `register(BlockType(...))` line.
+2. In `web/js/blocks/registry.js`, add `render` (what students see) and `edit` (the teacher's form).
+
+Adding, ordering, duplicating and deleting already work for every type.
+
+**Add a new feature:** create `app/modules/yourfeature.py` with `r = Router()` and handlers, add it to `app/modules/__init__.py`, then add a page in `web/js/pages/` and a route in `web/js/app.js`.
+
+**Change the database:** append a new SQL string to `MIGRATIONS` in `app/db.py`. Never edit an old one; it runs once per database.
+
+## Deploy
+
+**Docker (any VPS, Render, Railway):**
+```bash
+docker build -t academy .
+docker run -p 8000:8000 -v academy-data:/data --env-file .env academy
+```
+
+**For real use:**
+- Use PostgreSQL: `DATABASE_URL=postgresql://user:pass@host:5432/academy`
+- Set a long random `SECRET_KEY` and `COOKIE_SECURE=true` behind HTTPS
+- Keep the `/data` folder (uploads) on a persistent disk and back it up
+- Point `education.mati-tech.info` at the server through Nginx or Caddy
+
+**Render:** create a Web Service from this folder with Docker, add a PostgreSQL database, set the environment variables above, and attach a disk at `/data` for uploads.
+
+## Test
+
+```bash
+python run.py --demo --port 8765        # on a fresh data folder
+python tests/smoke_test.py http://127.0.0.1:8765 <admin-password>
+```
+
+It walks through building a course, enrolling, taking a quiz, handing in homework, grading, and team permissions.
+
+## Not built yet
+
+Email notifications, payments, certificates, live-class scheduling and a code runner inside lessons. Each fits as a new module or block type.
