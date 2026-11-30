@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: debugging",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What's the bug?\n\n```python\ndef total(prices):\n    result = 0\n    for p in prices:\n        result += p\n        return result\n```", "options": ["result should start at 1", "return is inside the loop, so it returns after the first price", "prices must be a dictionary", "+= doesn't work with numbers"], "correct": 1,
+     "explanation": "The return is indented inside the loop. Move it back one level, after the loop."},
+    {"type": "single", "prompt": "What does print(f\"{count=}\") show when count is 3?", "options": ["3", "count=3", "{count=}", "count"], "correct": 1,
+     "explanation": "The = inside an f-string prints the expression and its value."},
+    {"type": "single", "prompt": "In the VS Code debugger, which key runs the current line and pauses on the next one?", "options": ["F5", "F10", "F11", "Shift + F5"], "correct": 1,
+     "explanation": "F10 is Step Over. F11 steps into functions, F5 continues, Shift + F5 stops."},
+    {"type": "single", "prompt": "A program skips the first item of a list. Which bug is most likely?", "options": ["A string used as a number", "An off-by-one error, such as range(1, len(items))", "A missing import", "A wrong file mode"], "correct": 1,
+     "explanation": "Starting at index 1 instead of 0 skips the first item."},
+    {"type": "single", "prompt": "a = input() and b = input(); the user types 5 and 5; print(a + b) shows 55. Why?", "options": ["Python can't add", "input() returns strings, so + joins them", "The keyboard is broken", "a and b are lists"], "correct": 1,
+     "explanation": "Convert with int() before adding."},
+    {"type": "truefalse", "prompt": "A breakpoint pauses the program before the marked line runs.", "correct": true,
+     "explanation": "The program stops just before that line, so you can inspect the values first."},
+    {"type": "single", "prompt": "What's the first step in debugging?", "options": ["Rewrite the program", "Reproduce the problem with a specific input", "Add try/except everywhere", "Ask someone else"], "correct": 1,
+     "explanation": "You need a reliable way to trigger the bug so you can test each fix."}
+  ]
+}

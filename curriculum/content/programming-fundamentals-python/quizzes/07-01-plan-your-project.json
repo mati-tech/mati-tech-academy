@@ -1,0 +1,16 @@
+{
+  "title": "Check yourself: planning a project",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What's the main purpose of writing a spec before coding?", "options": ["To make the code run faster", "To decide what the program will do and how, before spending time building it", "Python requires it", "To replace testing"], "correct": 1,
+     "explanation": "A spec clarifies features, data and functions so you don't have to rewrite later."},
+    {"type": "single", "prompt": "Which feature is a 'nice to have' for a first version of a contact book?", "options": ["Add a contact", "Save contacts to a file", "Search contacts", "Import contacts from a phone backup"], "correct": 3,
+     "explanation": "The first version needs the core features. Importing from backups can come later."},
+    {"type": "single", "prompt": "Why separate calculation functions from input and printing?", "options": ["It uses less memory", "Calculation functions can then be tested with asserts", "Printing is slow", "Input can't be inside functions"], "correct": 1,
+     "explanation": "Functions that take values and return results are easy to test automatically."},
+    {"type": "single", "prompt": "Which structure best fits a list of expenses, each with an amount, category and note?", "options": ["A single string", "A list of dictionaries", "A set of numbers", "A tuple of strings"], "correct": 1,
+     "explanation": "Each record is a dictionary with named fields; the list keeps them in order."},
+    {"type": "truefalse", "prompt": "It's better to finish a small project than to start an ambitious one you can't complete.", "correct": true,
+     "explanation": "A working small project can always grow. An unfinished one can't be used or shown."}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Course review: Python fundamentals",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why build the calculation functions and their tests before the menu?", "options": ["Menus are optional", "You can check the core logic works before adding input and output", "Python runs functions first", "Tests only work without menus"], "correct": 1,
+     "explanation": "Logic tested early means later problems are in the new code, not in the core."},
+    {"type": "single", "prompt": "What does input() return?", "options": ["Always an int", "Always a str", "Whatever type the user types", "A list"], "correct": 1,
+     "explanation": "input() always returns a string; convert it with int() or float()."},
+    {"type": "single", "prompt": "Which numbers does range(3, 8, 2) produce?", "options": ["3, 5, 7", "3, 5, 7, 9", "3, 4, 5, 6, 7", "2, 4, 6, 8"], "correct": 0,
+     "explanation": "Start at 3, step 2, stop before 8."},
+    {"type": "single", "prompt": "What does this print?\n\n```python\ndef f(x):\n    return x * 3\n\nprint(f(2) + f(1))\n```", "options": ["6", "9", "3", "None"], "correct": 1,
+     "explanation": "f(2) is 6 and f(1) is 3, so 9."},
+    {"type": "single", "prompt": "Which structure would you use to count how many times each word appears?", "options": ["A list", "A tuple", "A dictionary", "A string"], "correct": 2,
+     "explanation": "Word → count is a key-value mapping."},
+    {"type": "single", "prompt": "In f\"{amount:>10.2f}\", what does >10.2f mean?", "options": ["Multiply by 10", "Right-align in 10 characters with 2 decimals", "Show 10 decimals", "Only show values above 10"], "correct": 1,
+     "explanation": "> aligns right, 10 is the width, .2f means 2 decimal places."},
+    {"type": "single", "prompt": "Amounts loaded from a CSV file come back as \"350.0\". What must load_expenses do?", "options": ["Nothing", "Convert them with float()", "Wrap them in a list", "Write them again"], "correct": 1,
+     "explanation": "Everything read from a file is text. Convert numbers when loading."},
+    {"type": "single", "prompt": "Why does tracker.py call main() under if __name__ == \"__main__\":?", "options": ["To make it faster", "So importing tracker in the tests doesn't start the menu", "Python requires it", "To hide main()"], "correct": 1,
+     "explanation": "The menu should run only when the file is run directly, not when it's imported."},
+    {"type": "single", "prompt": "Where is the best place to catch a ValueError raised by add_expense for a negative amount typed by the user?", "options": ["Inside add_expense, silently", "Where the program talks to the user, so it can ask again", "Nowhere; let it crash", "In the CSV file"], "correct": 1,
+     "explanation": "Logic functions raise; the input/output part catches and explains."},
+    {"type": "truefalse", "prompt": "Running the program after every few changes makes bugs easier to find.", "correct": true,
+     "explanation": "If it breaks, the cause is in the last few lines you changed."}
+  ]
+}

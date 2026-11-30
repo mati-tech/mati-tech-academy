@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: lists",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "colors = [\"red\", \"green\", \"blue\"]. What is colors[1]?", "options": ["\"red\"", "\"green\"", "\"blue\"", "IndexError"], "correct": 1,
+     "explanation": "Indexes start at 0, so index 1 is the second item."},
+    {"type": "single", "prompt": "What is [10, 20, 30, 40][-1]?", "options": ["10", "30", "40", "IndexError"], "correct": 2,
+     "explanation": "-1 is the last item."},
+    {"type": "single", "prompt": "What is [1, 2, 3, 4, 5][1:4]?", "options": ["[1, 2, 3, 4]", "[2, 3, 4]", "[2, 3, 4, 5]", "[1, 4]"], "correct": 1,
+     "explanation": "A slice starts at index 1 and stops before index 4."},
+    {"type": "single", "prompt": "What does this print?\n\n```python\nitems = [\"a\", \"b\"]\nitems.append(\"c\")\nprint(len(items))\n```", "options": ["2", "3", "\"c\"", "None"], "correct": 1,
+     "explanation": "append adds one item, so the list now has 3."},
+    {"type": "single", "prompt": "A list has 5 items. Which index causes an IndexError?", "options": ["0", "4", "-1", "5"], "correct": 3,
+     "explanation": "The valid indexes are 0 to 4 (and -1 to -5)."},
+    {"type": "single", "prompt": "What is wrong with nums = nums.sort()?", "options": ["Nothing", "sort() returns None, so nums becomes None", "sort() can't sort numbers", "You must import sort"], "correct": 1,
+     "explanation": "list.sort() sorts in place and returns None. Use nums.sort() alone, or nums = sorted(nums)."},
+    {"type": "truefalse", "prompt": "Lists are mutable: you can change their items after creating them.", "correct": true,
+     "explanation": "You can append, remove and replace items in a list."}
+  ]
+}
