@@ -26,6 +26,7 @@ MIGRATIONS: list[str] = [
     SCHEMA.read_text(encoding="utf-8"),
     "ALTER TABLE files ADD COLUMN content {blob}",   # 2: file bytes stored in the database
     (Path(__file__).with_name("migrations") / "003_catalog.sql").read_text(encoding="utf-8"),  # 3: divisions, course metadata
+    (Path(__file__).with_name("migrations") / "004_content.sql").read_text(encoding="utf-8"),  # 4: content import marker
 ]
 
 

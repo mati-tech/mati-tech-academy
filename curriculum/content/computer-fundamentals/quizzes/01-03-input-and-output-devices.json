@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: input and output",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "multiple", "prompt": "Which of these are input devices?", "options": ["Microphone", "Printer", "Keyboard", "Speakers", "Webcam"], "correct": [0, 2, 4],
+     "explanation": "Microphones, keyboards and webcams send data into the computer. Printers and speakers are output devices."},
+    {"type": "single", "prompt": "Why is a touch screen both an input and an output device?", "options": ["It is connected by USB", "It shows images and senses touches", "It stores files", "It has a driver"], "correct": 1,
+     "explanation": "It displays images (output) and detects your finger (input)."},
+    {"type": "single", "prompt": "Which connection would you normally use for wireless headphones?", "options": ["HDMI", "Ethernet", "Bluetooth", "DisplayPort"], "correct": 2,
+     "explanation": "Bluetooth is the short-range wireless connection used by headphones, keyboards and mice."},
+    {"type": "single", "prompt": "A new printer is plugged in but the computer can't use it. What is one of the first things to check?", "options": ["The amount of RAM", "The printer's driver", "The CPU speed", "The screen resolution"], "correct": 1,
+     "explanation": "The driver is the software that lets the operating system talk to the printer."},
+    {"type": "truefalse", "prompt": "It is safe to plug in any USB stick you find, as long as you don't open the files on it.", "correct": false,
+     "explanation": "A USB device can carry harmful software or pretend to be a keyboard and type commands. Don't plug in unknown devices."},
+    {"type": "single", "prompt": "Which port is usually used to connect a monitor or TV?", "options": ["HDMI", "3.5 mm audio jack", "Ethernet", "Bluetooth"], "correct": 0,
+     "explanation": "HDMI (and DisplayPort) carry video to monitors and TVs."}
+  ]
+}

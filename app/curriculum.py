@@ -1,8 +1,10 @@
 """Curriculum catalogue: data schema, validation and an idempotent import (blueprint §18–19).
 
-The catalogue lives in /curriculum as JSON, separate from UI code:
+The catalogue lives in /curriculum as files, separate from UI code:
     curriculum/divisions.json        the 50 divisions and their topic clusters
     curriculum/courses/<slug>.json   course outline records
+    curriculum/content/<slug>/       authored lessons, quizzes and tasks (see app/content.py)
+    curriculum/skills.json           skill definitions
 
 Commands:
     python -m app.curriculum validate        check every file, change nothing
@@ -14,8 +16,10 @@ Update policy (safe by default):
 - Nothing is ever deleted.
 - A record the import created stays "managed". When a teacher or admin edits it in the app,
   it becomes unmanaged and the import skips it (unless --force).
-- Outline modules and lessons are only (re)built while a course is still "planned" or "outline"
-  and has no enrolled students, so authored content is never replaced.
+- Lessons are only (re)built while a course is still "planned" or "outline", has no enrolled
+  students and hasn't been edited in the app since the last import, so a teacher's work is never
+  replaced. A course with a content folder gets its full lessons; otherwise its outline.
+- Imported lessons are always unpublished drafts.
 """
 from __future__ import annotations
 
@@ -28,6 +32,8 @@ from typing import Literal, Optional
 
 from pydantic import BaseModel, Field, ValidationError, field_validator
 
+from . import content as content_mod
+from .content import CourseContent
 from .db import Conn, db, dumps, now
 
 ROOT = Path(__file__).resolve().parent.parent / "curriculum"
@@ -139,6 +145,12 @@ def _hash(obj) -> str:
 
 def load(root: Path = ROOT) -> tuple[list[DivisionRecord], list[CourseRecord]]:
     """Read and validate the whole catalogue. Raises CatalogError listing every problem."""
+    divisions, courses, _, _ = load_all(root)
+    return divisions, courses
+
+
+def load_all(root: Path = ROOT) -> tuple[list[DivisionRecord], list[CourseRecord], dict[str, CourseContent], list[str]]:
+    """Like load(), plus authored content per course slug and a list of warnings."""
     problems: list[str] = []
     divisions: list[DivisionRecord] = []
     courses: list[CourseRecord] = []
@@ -208,9 +220,27 @@ def load(root: Path = ROOT) -> tuple[list[DivisionRecord], list[CourseRecord]]:
         if not state.get(slug):
             visit(slug, [])
 
+    # Authored content
+    warnings: list[str] = []
+    contents: dict[str, CourseContent] = {}
+    skills, skill_problems = content_mod.load_skills(root)
+    problems += skill_problems
+    by_slug = {c.slug: c for c in courses}
+    content_root = root / "content"
+    for folder in sorted(p for p in content_root.iterdir() if p.is_dir()) if content_root.exists() else []:
+        rec = by_slug.get(folder.name)
+        if not rec:
+            problems.append(f"content/{folder.name}: no course outline curriculum/courses/{folder.name}.json")
+            continue
+        cc, errs = content_mod.load_course_content(folder, len(rec.modules), skills, div_slugs)
+        problems += errs
+        if cc:
+            contents[rec.slug] = cc
+            warnings += cc.warnings
+
     if problems:
         raise CatalogError("\n".join(problems))
-    return divisions, courses
+    return divisions, courses, contents, warnings
 
 
 # ---- import ---------------------------------------------------------------------------
@@ -235,10 +265,71 @@ def _build_outline(c: Conn, course_id: int, modules: list[ModuleOutline]) -> Non
                 c.insert("blocks", lesson_id=lid, type="text", data=dumps({"md": md}), position=0)
 
 
+def _clear_lessons(c: Conn, course_id: int) -> None:
+    for sec in c.all("SELECT id FROM sections WHERE course_id = ?", course_id):
+        c.run("DELETE FROM sections WHERE id = ?", sec["id"])          # lessons and blocks cascade
+    for q in c.all("SELECT id FROM quizzes WHERE course_id = ?", course_id):
+        c.run("DELETE FROM quizzes WHERE id = ?", q["id"])             # questions and attempts cascade
+    for a in c.all("SELECT id FROM assignments WHERE course_id = ?", course_id):
+        c.run("DELETE FROM assignments WHERE id = ?", a["id"])
+
+
+def _assignment(c: Conn, course_id: int, p: content_mod.Practice) -> int:
+    allow = p.front.allows()
+    return c.insert("assignments", course_id=course_id, title=p.front.title, instructions=p.body,
+                    max_points=p.front.points, allow_text=int("text" in allow), allow_files=int("file" in allow),
+                    allow_link=int("link" in allow))
+
+
+def _build_content(c: Conn, course_id: int, modules: list[ModuleOutline], cc: CourseContent) -> None:
+    _clear_lessons(c, course_id)
+    t = now()
+    sections = [c.insert("sections", course_id=course_id, title=m.title, position=mi) for mi, m in enumerate(modules)]
+    counts = [0] * len(sections)
+    last_lid = None
+
+    def add_lesson(section_index: int, title: str, minutes: int, preview: bool) -> int:
+        lid = c.insert("lessons", course_id=course_id, section_id=sections[section_index], title=title,
+                       position=counts[section_index], status="draft", is_preview=int(preview), minutes=minutes, updated_at=t)
+        counts[section_index] += 1
+        return lid
+
+    for lesson in cc.lessons:
+        lid = last_lid = add_lesson(lesson.front.module - 1, lesson.front.title, lesson.front.minutes, lesson.front.preview)
+        blocks = content_mod.lesson_blocks(lesson)
+        if lesson.quiz:
+            qz = lesson.quiz
+            qid = c.insert("quizzes", course_id=course_id, title=qz.title, pass_percent=qz.pass_mark,
+                           max_attempts=qz.max_attempts, show_answers=1)
+            for qi, q in enumerate(qz.questions):
+                c.insert("questions", quiz_id=qid, type=q.type, prompt=q.prompt, options=dumps(q.options),
+                         answer=dumps(q.correct), explanation=q.explanation, points=q.points, position=qi)
+            blocks.append(("quiz", {"quiz_id": qid}))
+        if lesson.practice:
+            blocks.append(("assignment", {"assignment_id": _assignment(c, course_id, lesson.practice)}))
+        for bi, (btype, data) in enumerate(blocks):
+            c.insert("blocks", lesson_id=lid, type=btype, data=dumps(data), position=bi)
+
+    if cc.capstone and sections:
+        p = cc.capstone
+        lid = add_lesson(len(sections) - 1, p.front.title, p.front.minutes, False)
+        intro = "**Your final project.** Use what you learned in this course. Read the brief, do the work, and hand it in below."
+        c.insert("blocks", lesson_id=lid, type="text", data=dumps({"md": intro}), position=0)
+        c.insert("blocks", lesson_id=lid, type="assignment", data=dumps({"assignment_id": _assignment(c, course_id, p)}), position=1)
+    return last_lid
+
+
 def import_catalog(force: bool = False, root: Path = ROOT, verbose: bool = True) -> dict:
-    divisions, courses = load(root)
+    divisions, courses, contents, _warnings = load_all(root)
     stats = {"divisions_added": 0, "divisions_updated": 0, "divisions_kept": 0,
-             "courses_added": 0, "courses_updated": 0, "courses_kept": 0, "unchanged": 0}
+             "courses_added": 0, "courses_updated": 0, "courses_kept": 0, "lessons_kept": 0, "unchanged": 0}
+
+    def build(c: Conn, cid: int, rec: CourseRecord) -> None:
+        if rec.slug in contents:
+            _build_content(c, cid, rec.modules, contents[rec.slug])
+        else:
+            _clear_lessons(c, cid)
+            _build_outline(c, cid, rec.modules)
     with db.connect() as c:
         div_ids: dict[str, int] = {}
         for d in divisions:
@@ -262,6 +353,7 @@ def import_catalog(force: bool = False, root: Path = ROOT, verbose: bool = True)
 
         for rec in courses:
             payload = rec.model_dump()
+            payload["content"] = contents[rec.slug].digest if rec.slug in contents else None
             h = _hash(payload)
             dmin, dmax = rec.duration_hours or (None, None)
             fields = dict(title=rec.title, summary=rec.summary, description=rec.description or rec.notes, level=rec.level,
@@ -269,25 +361,30 @@ def import_catalog(force: bool = False, root: Path = ROOT, verbose: bool = True)
                           duration_min_hours=dmin, duration_max_hours=dmax, outcomes=dumps(rec.outcomes), audience=rec.audience,
                           tools=dumps(rec.tools), sources=dumps([s.model_dump() for s in rec.sources]),
                           prerequisite_slugs=dumps(rec.prerequisites), source_hash=h)
-            row = c.one("SELECT id, managed, source_hash, status FROM courses WHERE slug = ?", rec.slug)
+            row = c.one("SELECT id, managed, source_hash, status, updated_at, imported_at FROM courses WHERE slug = ?", rec.slug)
             t = now()
             if not row:
-                cid = c.insert("courses", slug=rec.slug, managed=1, created_at=t, updated_at=t, **fields)
+                cid = c.insert("courses", slug=rec.slug, managed=1, created_at=t, updated_at=t, imported_at=t, **fields)
                 _set_tags(c, cid, rec.tags)
-                _build_outline(c, cid, rec.modules)
+                build(c, cid, rec)
                 stats["courses_added"] += 1
                 continue
-            if row["source_hash"] == h:
+            if row["source_hash"] == h and not force:
                 stats["unchanged"] += 1
                 continue
             if not (row["managed"] or force):
                 stats["courses_kept"] += 1
                 continue
-            c.update("courses", row["id"], managed=1, updated_at=t, **fields)
-            _set_tags(c, row["id"], rec.tags)
             enrolled = c.value("SELECT COUNT(*) AS n FROM enrollments WHERE course_id = ?", row["id"])
-            if row["status"] in ("planned", "outline") and not enrolled:
-                _build_outline(c, row["id"], rec.modules)
+            edited = bool(row["imported_at"]) and (row["updated_at"] or "") > row["imported_at"]
+            rebuild = row["status"] in ("planned", "outline") and not enrolled and (force or not edited)
+            extra = {"imported_at": t} if rebuild else {}
+            c.update("courses", row["id"], managed=1, updated_at=t if rebuild else row["updated_at"], **extra, **fields)
+            _set_tags(c, row["id"], rec.tags)
+            if rebuild:
+                build(c, row["id"], rec)
+            else:
+                stats["lessons_kept"] += 1
             stats["courses_updated"] += 1
     if verbose:
         print("Catalogue import:", ", ".join(f"{k.replace('_', ' ')} {v}" for k, v in stats.items()))
@@ -298,9 +395,16 @@ def main(argv: list[str]) -> int:
     cmd = argv[1] if len(argv) > 1 else "validate"
     try:
         if cmd == "validate":
-            divisions, courses = load()
+            divisions, courses, contents, warnings = load_all()
             topics = sum(len(g.topics) for d in divisions for g in d.topic_groups)
             print(f"OK: {len(divisions)} divisions, {topics} topics, {len(courses)} course records")
+            for slug, cc in contents.items():
+                quizzes = sum(1 for l in cc.lessons if l.quiz)
+                tasks = sum(1 for l in cc.lessons if l.practice)
+                print(f"  {slug}: {len(cc.lessons)} lessons, {quizzes} quizzes, {tasks} practice tasks"
+                      f"{', capstone' if cc.capstone else ''}")
+            for w in warnings:
+                print("  warning:", w)
             return 0
         if cmd == "import":
             db.migrate()

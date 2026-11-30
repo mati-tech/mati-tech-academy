@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: operating systems",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a process?", "options": ["A file on the disk", "A program that is currently running", "A device driver", "A folder"], "correct": 1,
+     "explanation": "A process is a running instance of a program, with its own memory."},
+    {"type": "single", "prompt": "How can several programs seem to run at the same time on one CPU core?", "options": ["They share one memory area", "The OS switches between them very quickly", "Each program has its own keyboard", "The disk runs them"], "correct": 1,
+     "explanation": "The scheduler gives each process tiny slices of CPU time and switches between them."},
+    {"type": "single", "prompt": "Which part of the OS controls the hardware directly?", "options": ["The desktop", "The kernel", "The file manager", "The browser"], "correct": 1,
+     "explanation": "The kernel is the core that talks to the hardware."},
+    {"type": "multiple", "prompt": "Which of these are jobs of an operating system?", "options": ["Managing memory", "Writing your essays", "Running device drivers", "Organising files", "Scheduling processes"], "correct": [0, 2, 3, 4],
+     "explanation": "The OS manages memory, drivers, files and processes. Writing essays is your job, with an app."},
+    {"type": "truefalse", "prompt": "When RAM is full, the OS can move less-used data to storage, which makes the computer slower.", "correct": true,
+     "explanation": "That's virtual memory. Storage is much slower than RAM, so heavy use of it slows everything down."},
+    {"type": "single", "prompt": "On Windows, which shortcut opens Task Manager directly?", "options": ["Ctrl + C", "Ctrl + Shift + Esc", "Alt + F4", "Windows + D"], "correct": 1,
+     "explanation": "Ctrl + Shift + Esc opens Task Manager, where you can see and end processes."}
+  ]
+}

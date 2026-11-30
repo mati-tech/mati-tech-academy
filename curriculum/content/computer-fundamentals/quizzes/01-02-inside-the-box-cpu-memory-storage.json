@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: CPU, memory, storage",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which part carries out the instructions of a program?", "options": ["SSD", "CPU", "RAM", "Motherboard"], "correct": 1,
+     "explanation": "The CPU executes instructions. RAM and the SSD hold data; the motherboard connects the parts."},
+    {"type": "single", "prompt": "Your laptop battery dies while you are writing. Why is your unsaved text lost?", "options": ["The CPU deleted it", "It was only in RAM, which is volatile", "The SSD was full", "The motherboard was reset"], "correct": 1,
+     "explanation": "Unsaved work lives in RAM, which loses its contents without power. Saving writes it to storage."},
+    {"type": "multiple", "prompt": "Which of these keep their data when the power is off?", "options": ["SSD", "RAM", "HDD", "CPU registers"], "correct": [0, 2],
+     "explanation": "SSDs and HDDs are non-volatile storage. RAM and the CPU's internal registers are volatile."},
+    {"type": "truefalse", "prompt": "Adding more RAM makes the CPU think faster.", "correct": false,
+     "explanation": "More RAM lets you keep more programs and data open at once (a bigger desk). It doesn't make the CPU itself faster."},
+    {"type": "single", "prompt": "What does 3 GHz mean for a processor core?", "options": ["3 billion cycles per second", "3 gigabytes of memory", "3 cores", "3 programs at once"], "correct": 0,
+     "explanation": "One gigahertz is one billion cycles per second."},
+    {"type": "single", "prompt": "Why do computers have much more storage than RAM?", "options": ["Storage is faster", "Storage is cheaper per byte", "RAM is non-volatile", "The CPU can't use RAM"], "correct": 1,
+     "explanation": "Storage is slower but far cheaper per byte, so computers can afford much more of it."}
+  ]
+}

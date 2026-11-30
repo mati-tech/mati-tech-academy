@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: files and folders",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which path is written in Windows style?", "options": ["/home/anna/notes.txt", "C:\\Users\\Anna\\notes.txt", "/Users/anna/notes.txt", "anna:notes.txt"], "correct": 1,
+     "explanation": "Windows paths start with a drive letter and use backslashes."},
+    {"type": "single", "prompt": "What kind of file is report.xlsx?", "options": ["A picture", "A spreadsheet", "A program", "A video"], "correct": 1,
+     "explanation": ".xlsx is the Excel spreadsheet format."},
+    {"type": "single", "prompt": "You receive invoice.pdf.exe. What is it really?", "options": ["A PDF document", "A Windows program", "A picture", "A compressed folder"], "correct": 1,
+     "explanation": "Only the last extension counts. .exe is a program, and disguising it as a PDF is a common trick."},
+    {"type": "single", "prompt": "Which file name is the best choice?", "options": ["final FINAL (2).docx", "2026-11-30-meeting-notes.docx", "notes?.docx", "Doc1.docx"], "correct": 1,
+     "explanation": "It is descriptive, sorts by date and uses no special characters."},
+    {"type": "truefalse", "prompt": "On Linux, Notes.txt and notes.txt can be two different files in the same folder.", "correct": true,
+     "explanation": "Linux file systems are usually case-sensitive. Windows treats the two names as the same."},
+    {"type": "multiple", "prompt": "Which characters are not allowed in Windows file names?", "options": ["?", "-", "*", "_", ":"], "correct": [0, 2, 4],
+     "explanation": "Windows forbids < > : \" / \\ | ? *. Hyphens and underscores are fine."}
+  ]
+}

@@ -32,8 +32,16 @@
  "prerequisites": [],
  "sources": [
   {
-   "title": "GCFGlobal: Computer Basics",
-   "url": "https://edu.gcfglobal.org/en/computerbasics/"
+   "title": "CS50x 2026, Lecture 0 notes",
+   "url": "https://cs50.harvard.edu/x/notes/0/"
+  },
+  {
+   "title": "MDN: How does the Internet work?",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work"
+  },
+  {
+   "title": "NIST SP 800-63B-4: Authentication guidelines",
+   "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
   }
  ],
  "modules": [

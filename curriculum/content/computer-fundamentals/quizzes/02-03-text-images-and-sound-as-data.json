@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: media as data",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why was Unicode created?", "options": ["To make files smaller", "To give every character in every language its own number", "To replace binary", "To store colours"], "correct": 1,
+     "explanation": "ASCII only covers 128 characters. Unicode gives a unique number to every character in every writing system."},
+    {"type": "single", "prompt": "In ASCII, A is 65. What is the code for D?", "options": ["66", "67", "68", "100"], "correct": 2,
+     "explanation": "Capital letters are numbered in order: A 65, B 66, C 67, D 68."},
+    {"type": "single", "prompt": "Which RGB values make white?", "options": ["(0, 0, 0)", "(255, 255, 255)", "(255, 0, 0)", "(128, 128, 128)"], "correct": 1,
+     "explanation": "All three colours at their maximum make white; all at zero make black."},
+    {"type": "single", "prompt": "An uncompressed image is 200 × 100 pixels with 3 bytes per pixel. How big is it?", "options": ["300 bytes", "20,000 bytes", "60,000 bytes", "600,000 bytes"], "correct": 2,
+     "explanation": "200 × 100 = 20,000 pixels, × 3 bytes = 60,000 bytes."},
+    {"type": "multiple", "prompt": "Which of these use lossy compression?", "options": ["JPEG photo", "ZIP archive", "MP3 song", "PNG image"], "correct": [0, 2],
+     "explanation": "JPEG and MP3 discard details to save space. ZIP and PNG are lossless."},
+    {"type": "truefalse", "prompt": "A higher sample rate makes a sound file larger.", "correct": true,
+     "explanation": "More measurements per second means more numbers to store."},
+    {"type": "short", "prompt": "What is the name for one dot in a digital image?", "correct": ["pixel", "a pixel"],
+     "explanation": "Images are grids of pixels, each with its own colour."}
+  ]
+}

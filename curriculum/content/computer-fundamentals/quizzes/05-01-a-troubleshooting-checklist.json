@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: troubleshooting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Websites don't load on your laptop, but they load on your phone over the same Wi-Fi. Where is the problem most likely?", "options": ["The ISP", "The router", "The laptop", "The websites"], "correct": 2,
+     "explanation": "The same network works for another device, so the fault is most likely on the laptop."},
+    {"type": "single", "prompt": "Why change only one thing at a time?", "options": ["It's faster", "So you know which change fixed it, and don't create new problems", "Computers can only handle one change", "It's required by the OS"], "correct": 1,
+     "explanation": "One change per test tells you exactly what worked."},
+    {"type": "single", "prompt": "What is the best way to search for an error?", "options": ["Search 'computer broken'", "Search the exact error message in quotation marks, with the app or system name", "Search only the first word", "Don't search, reinstall everything"], "correct": 1,
+     "explanation": "The exact message, quoted, finds people who had the same problem."},
+    {"type": "multiple", "prompt": "Which are 'simple things' to check first?", "options": ["Is it plugged in and switched on?", "Is airplane mode off?", "Replace the motherboard", "Is there free storage space?"], "correct": [0, 1, 3],
+     "explanation": "Check power, connections, settings and space before anything drastic."},
+    {"type": "truefalse", "prompt": "Before resetting a device or reinstalling the operating system, you should back up important files.", "correct": true,
+     "explanation": "Big fixes can erase data. Back up first."},
+    {"type": "single", "prompt": "What is half-splitting?", "options": ["Cutting the cable in half", "Testing which half of the system holds the fault, repeatedly", "Restarting twice", "Using half the RAM"], "correct": 1,
+     "explanation": "Each test rules out half the possibilities, so you find the fault quickly."}
+  ]
+}

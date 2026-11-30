@@ -70,7 +70,11 @@ curriculum/
   divisions.json            the 50 schools and their topics (built by tools/blueprint_to_divisions.py)
   division_summaries.json   one-line summary per school
   courses/<slug>.json       one course record: outcomes, audience, tools, prerequisites, sources, modules and lesson titles
+  skills.json               every skill, defined once
+  content/<slug>/           the full course: lessons (Markdown), quizzes (JSON), homework, capstone
 ```
+
+**Writing lessons:** `docs/CONTENT_FORMAT.md` is the exact format, with ready-to-paste prompts for AI models (DeepSeek, ChatGPT, Claude). `curriculum/content/computer-fundamentals/` is the finished example: 15 lessons, 15 quizzes, 7 homework tasks and a capstone. Imported lessons are always drafts; review them in the app, then use **Publish course** (it offers to publish the lessons too).
 
 ```bash
 python -m app.curriculum validate          # check every file; lists all problems at once
@@ -82,10 +86,10 @@ The import is safe to run any number of times:
 - It matches schools and courses by slug and skips anything whose file hasn't changed.
 - It can only create courses as **Planned** or **Outline**. Publishing is always a person's decision.
 - Once a teacher edits a course or school in the app, the import leaves it alone unless you pass `--force`.
-- Lesson outlines are rebuilt only while a course is Planned/Outline and has no students.
+- Lessons are rebuilt only while a course is Planned/Outline, has no students and hasn't been edited in the app since the last import. Any edit by a teacher (lessons, blocks, quizzes, homework) protects the course.
 - It never deletes anything.
 
-Course files contain outlines (lesson titles and objectives), not lesson content. Teachers write the lessons in the lesson editor.
+A course without a `content/` folder is imported as an outline (lesson titles and objectives only).
 
 Set `CATALOG_AUTO_IMPORT=false` to stop the import from running on start.
 
@@ -103,6 +107,7 @@ app/
   blocks.py            BLOCK REGISTRY: lesson block types and their data models
   seed.py              demo content
   curriculum.py        curriculum schema, validation and the idempotent import
+  content.py           lesson/quiz/homework files → lesson blocks
   migrations/          SQL migrations from 003 on
   modules/             one file per feature
     auth.py            sign up, log in, profile, team management

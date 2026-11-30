@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: the command line",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command shows the folder you are currently in?", "options": ["ls", "pwd", "cd", "mkdir"], "correct": 1,
+     "explanation": "pwd prints the working (current) directory."},
+    {"type": "single", "prompt": "Which command moves you up one folder?", "options": ["cd ..", "cd ~", "ls ..", "up"], "correct": 0,
+     "explanation": ".. means the parent folder, so cd .. moves up one level."},
+    {"type": "single", "prompt": "What does mkdir projects do?", "options": ["Opens the projects folder", "Deletes the projects folder", "Creates a folder called projects", "Lists the projects folder"], "correct": 2,
+     "explanation": "mkdir makes a new directory."},
+    {"type": "single", "prompt": "What does echo \"hi\" > note.txt do?", "options": ["Prints hi on the screen only", "Writes hi into the file note.txt", "Deletes note.txt", "Opens note.txt in an editor"], "correct": 1,
+     "explanation": "The > sends the output of echo into the file instead of the screen."},
+    {"type": "truefalse", "prompt": "Files deleted from the command line usually go to the Recycle Bin or Trash first.", "correct": false,
+     "explanation": "Command-line deletes usually skip the Bin, so the files are gone at once."},
+    {"type": "single", "prompt": "Which key completes a partly typed folder name?", "options": ["Enter", "Tab", "Esc", "Shift"], "correct": 1,
+     "explanation": "Tab completion saves typing and avoids spelling mistakes."},
+    {"type": "short", "prompt": "Which command lists the files in the current folder (in PowerShell, macOS or Linux)?", "correct": ["ls"],
+     "explanation": "ls lists the contents of the current directory. In the old Windows cmd, the equivalent is dir."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: bits, bytes and units",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How many bits are in one byte?", "options": ["2", "8", "10", "1,024"], "correct": 1,
+     "explanation": "A byte is a group of 8 bits."},
+    {"type": "single", "prompt": "How many different values can one byte store?", "options": ["8", "128", "255", "256"], "correct": 3,
+     "explanation": "8 bits give 2⁸ = 256 patterns, so the values 0 to 255."},
+    {"type": "single", "prompt": "How many megabytes are in 4 GB?", "options": ["40", "400", "4,000", "4,096"], "correct": 2,
+     "explanation": "1 GB = 1,000 MB, so 4 GB = 4,000 MB. (4,096 would be MiB in 4 GiB.)"},
+    {"type": "single", "prompt": "Your internet speed is 80 Mbps. Roughly how many megabytes per second can you download?", "options": ["80 MB/s", "10 MB/s", "640 MB/s", "8 MB/s"], "correct": 1,
+     "explanation": "Mbps is megabits. Divide by 8: 80 ÷ 8 = 10 MB per second."},
+    {"type": "truefalse", "prompt": "A new 1 TB drive that Windows shows as about 931 GB is missing some space.", "correct": false,
+     "explanation": "Nothing is missing. Windows counts in units of 1,024 (GiB) but labels them GB, so the same bytes look like a smaller number."},
+    {"type": "short", "prompt": "How many bytes are in 1 KiB? Answer with a number.", "correct": ["1024", "1,024"],
+     "explanation": "A kibibyte is 2¹⁰ = 1,024 bytes."}
+  ]
+}

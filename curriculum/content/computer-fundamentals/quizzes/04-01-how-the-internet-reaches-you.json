@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: how the internet works",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does DNS do?", "options": ["Encrypts web pages", "Translates domain names into IP addresses", "Speeds up your Wi-Fi", "Stores your passwords"], "correct": 1,
+     "explanation": "DNS works like a phone book, turning names such as wikipedia.org into IP addresses."},
+    {"type": "single", "prompt": "Which device forwards data between your home network and the internet?", "options": ["Monitor", "Router", "Keyboard", "SSD"], "correct": 1,
+     "explanation": "The router connects your network to other networks and forwards data."},
+    {"type": "single", "prompt": "What is an ISP?", "options": ["A type of cable", "The company that provides your internet access", "A web browser", "A file format"], "correct": 1,
+     "explanation": "An internet service provider connects you to the internet."},
+    {"type": "truefalse", "prompt": "A padlock icon in the browser proves the website is honest and safe to give your bank details to.", "correct": false,
+     "explanation": "The padlock means the connection is encrypted. Scam sites can use HTTPS too, so check the address."},
+    {"type": "single", "prompt": "How does data usually travel across the internet?", "options": ["As one large file", "In small packets addressed to the destination", "Only through satellites", "Through DNS servers"], "correct": 1,
+     "explanation": "Data is split into packets; routers forward each one towards its IP address."},
+    {"type": "single", "prompt": "In the web, which program is the client?", "options": ["The web server", "Your browser", "The DNS root server", "The router"], "correct": 1,
+     "explanation": "Your browser requests pages; the web server provides them."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: computers around us",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "multiple", "prompt": "Which four things does every computer do?", "options": ["Input", "Processing", "Printing", "Storage", "Output"], "correct": [0, 1, 3, 4],
+     "explanation": "Every computer takes input, processes it, stores data and produces output. Printing is just one possible kind of output."},
+    {"type": "single", "prompt": "A computer inside a washing machine that only controls the wash cycle is best described as…", "options": ["A server", "An embedded computer", "A desktop", "A client"], "correct": 1,
+     "explanation": "It is built into another device and does one dedicated job, which makes it an embedded computer."},
+    {"type": "single", "prompt": "When you open a website, which computer is the server?", "options": ["Your laptop", "Your browser", "The computer that sends you the page", "Your Wi-Fi router"], "correct": 2,
+     "explanation": "The server provides the page; your browser is the client that requests it."},
+    {"type": "truefalse", "prompt": "A device without a screen or keyboard cannot be a computer.", "correct": false,
+     "explanation": "Servers and embedded computers often have no screen or keyboard. What matters is that they run programs to process data."},
+    {"type": "single", "prompt": "Which kind of computer is designed to be powerful and easy to upgrade, but stays in one place?", "options": ["Smartwatch", "Desktop", "Laptop", "Embedded computer"], "correct": 1,
+     "explanation": "Desktops stay on a desk and are usually the easiest to upgrade."},
+    {"type": "short", "prompt": "What is the name for a list of instructions a computer follows?", "correct": ["program", "a program", "computer program", "software"],
+     "explanation": "A program is the list of instructions; the computer is the machine that carries them out."}
+  ]
+}
