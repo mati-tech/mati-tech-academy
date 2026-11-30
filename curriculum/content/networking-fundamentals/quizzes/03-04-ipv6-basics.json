@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: IPv6",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How many bits does an IPv6 address have?", "options": ["32", "48", "64", "128"], "correct": 3,
+     "explanation": "IPv6 addresses are 128 bits."},
+    {"type": "single", "prompt": "What is the shortest correct form of 2001:0db8:0000:0000:0000:0000:0000:0001?", "options": ["2001:db8::1", "2001:db8:0:0::1", "2001:db8::0001", "2001::db8::1"], "correct": 0,
+     "explanation": "Drop leading zeros and replace the run of zero groups with :: once."},
+    {"type": "single", "prompt": "Why can :: appear only once in an address?", "options": ["It's too long otherwise", "You couldn't tell how many zero groups each :: stands for", "Routers can't read it", "It's reserved for loopback"], "correct": 1,
+     "explanation": "With two, the number of zeros each one replaces would be ambiguous."},
+    {"type": "single", "prompt": "Which prefix are link-local addresses in?", "options": ["2000::/3", "fe80::/10", "ff00::/8", "fd00::/8"], "correct": 1,
+     "explanation": "Link-local addresses start with fe80 and work only on the local link."},
+    {"type": "single", "prompt": "What is the standard prefix length for an IPv6 LAN subnet?", "options": ["/24", "/48", "/64", "/128"], "correct": 2,
+     "explanation": "LAN subnets are /64, leaving 64 bits for the interface ID."},
+    {"type": "single", "prompt": "Which is the IPv6 loopback address?", "options": ["::", "::1", "fe80::1", "127.0.0.1"], "correct": 1,
+     "explanation": "::1 is loopback, like 127.0.0.1 in IPv4."},
+    {"type": "truefalse", "prompt": "IPv6 uses broadcast addresses just like IPv4.", "correct": false,
+     "explanation": "IPv6 has no broadcast; it uses multicast instead."}
+  ]
+}

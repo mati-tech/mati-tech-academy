@@ -173,5 +173,40 @@
   "school": "web-engineering",
   "description": "Publishes a static site with GitHub Pages and updates it with Git.",
   "evidence": "Shares the public link of a deployed site and pushes an update to it."
+ },
+ {
+  "slug": "network-models",
+  "name": "Network models and protocols",
+  "school": "networking-telecommunications",
+  "description": "Explains networks, devices and media, the OSI and TCP/IP models, encapsulation, and the difference between TCP and UDP.",
+  "evidence": "Places common protocols in the right layer and explains which transport an application should use."
+ },
+ {
+  "slug": "ip-addressing-subnetting",
+  "name": "IP addressing and subnetting",
+  "school": "networking-telecommunications",
+  "description": "Reads MAC, IPv4 and IPv6 addresses, calculates IPv4 subnets with CIDR, and explains ARP.",
+  "evidence": "Plans a subnet scheme for a small organisation and checks each host's address, mask and gateway."
+ },
+ {
+  "slug": "network-services",
+  "name": "Core network services",
+  "school": "networking-telecommunications",
+  "description": "Explains how DNS, DHCP and NAT work and how to check them.",
+  "evidence": "Traces a DNS lookup and explains the DHCP exchange and NAT translation for a home network."
+ },
+ {
+  "slug": "switching-routing",
+  "name": "Switching and routing basics",
+  "school": "networking-telecommunications",
+  "description": "Explains how switches forward frames, why VLANs exist, and how routers use routing tables.",
+  "evidence": "Reads a routing table and predicts the path a packet takes."
+ },
+ {
+  "slug": "network-troubleshooting",
+  "name": "Network troubleshooting",
+  "school": "networking-telecommunications",
+  "description": "Uses ipconfig/ip, ping, traceroute, nslookup and packet captures to find network faults layer by layer.",
+  "evidence": "Finds and fixes the faults in a simulated network and explains each one."
  }
 ]

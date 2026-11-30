@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: network models",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "At which OSI layer do routers forward packets using IP addresses?", "options": ["Layer 1", "Layer 2", "Layer 3", "Layer 7"], "correct": 2,
+     "explanation": "Routing by IP address is the network layer, layer 3."},
+    {"type": "single", "prompt": "Which OSI layer do switches mainly work at?", "options": ["Physical", "Data link", "Transport", "Application"], "correct": 1,
+     "explanation": "Switches forward frames by MAC address at layer 2."},
+    {"type": "single", "prompt": "Which protocols belong to the transport layer?", "options": ["HTTP and DNS", "TCP and UDP", "Ethernet and Wi-Fi", "IP and ICMP"], "correct": 1,
+     "explanation": "TCP and UDP deliver data between programs using ports."},
+    {"type": "single", "prompt": "How many layers does the TCP/IP model have?", "options": ["Four", "Five", "Seven", "Nine"], "correct": 0,
+     "explanation": "Link, internet, transport and application."},
+    {"type": "single", "prompt": "You can ping 8.8.8.8 but not google.com. Where is the problem most likely?", "options": ["The cable (layer 1)", "Wi-Fi (layer 2)", "IP routing (layer 3)", "Name resolution with DNS (application layer)"], "correct": 3,
+     "explanation": "Reaching an IP address proves layers 1–3 work; turning names into addresses is DNS."},
+    {"type": "single", "prompt": "Which is a layer 1 (physical) problem?", "options": ["A wrong DNS server", "A damaged cable", "A firewall blocking port 443", "A wrong web address"], "correct": 1,
+     "explanation": "The physical layer is cables, connectors and signals."},
+    {"type": "short", "prompt": "What is the name of OSI layer 7?", "correct": ["application", "application layer"],
+     "explanation": "Layer 7 is the application layer, where protocols like HTTP and DNS work."}
+  ]
+}

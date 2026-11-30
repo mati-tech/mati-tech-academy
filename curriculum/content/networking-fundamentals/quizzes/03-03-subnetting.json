@@ -1,0 +1,22 @@
+{
+  "title": "Check yourself: subnetting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How many usable hosts does a /27 subnet have?", "options": ["32", "30", "62", "14"], "correct": 1,
+     "explanation": "5 host bits: 2⁵ − 2 = 30."},
+    {"type": "single", "prompt": "What is the subnet mask for /28?", "options": ["255.255.255.224", "255.255.255.240", "255.255.255.248", "255.255.255.192"], "correct": 1,
+     "explanation": "28 ones: the last octet is 11110000 = 240."},
+    {"type": "single", "prompt": "Which subnet does 192.168.1.100/26 belong to?", "options": ["192.168.1.0/26", "192.168.1.64/26", "192.168.1.96/26", "192.168.1.128/26"], "correct": 1,
+     "explanation": "Block size 64: subnets at 0, 64, 128, 192. 100 falls in the 64 block."},
+    {"type": "single", "prompt": "What is the broadcast address of 192.168.1.64/26?", "options": ["192.168.1.255", "192.168.1.127", "192.168.1.128", "192.168.1.65"], "correct": 1,
+     "explanation": "The next subnet starts at .128, so the broadcast is .127."},
+    {"type": "single", "prompt": "A point-to-point link between two routers needs exactly 2 addresses. Which prefix wastes the fewest addresses?", "options": ["/24", "/28", "/29", "/30"], "correct": 3,
+     "explanation": "/30 gives exactly 2 usable hosts."},
+    {"type": "single", "prompt": "How many /26 subnets fit in one /24?", "options": ["2", "4", "8", "26"], "correct": 1,
+     "explanation": "2 borrowed bits: 2² = 4 subnets."},
+    {"type": "single", "prompt": "A department needs 50 hosts. What is the smallest subnet that fits?", "options": ["/27", "/26", "/25", "/24"], "correct": 1,
+     "explanation": "/27 gives only 30 hosts; /26 gives 62."},
+    {"type": "short", "prompt": "What is the network address of 10.0.0.200/25? (Write the full address.)", "correct": ["10.0.0.128"],
+     "explanation": "Block size 128: blocks at 0 and 128. 200 is in the 128 block."}
+  ]
+}

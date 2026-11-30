@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: encapsulation",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the data unit at the network layer called?", "options": ["Frame", "Packet", "Segment", "Bit"], "correct": 1,
+     "explanation": "Network layer: packet. Data link: frame. Transport: segment."},
+    {"type": "single", "prompt": "Which header contains source and destination port numbers?", "options": ["Ethernet", "IP", "TCP or UDP", "HTTP"], "correct": 2,
+     "explanation": "Ports belong to the transport layer."},
+    {"type": "single", "prompt": "Your laptop sends a packet to a web server on the internet. What is the destination MAC address of the first frame?", "options": ["The web server's MAC address", "Your router's MAC address", "The DNS server's MAC address", "There is no MAC address"], "correct": 1,
+     "explanation": "MAC addresses only reach the next hop on the local network, here your router."},
+    {"type": "single", "prompt": "As a packet crosses several routers, what normally stays the same from end to end?", "options": ["The MAC addresses", "The source and destination IP addresses", "The Ethernet trailer", "The frame"], "correct": 1,
+     "explanation": "Each router builds a new frame, but IP addresses stay the same (unless NAT changes them)."},
+    {"type": "single", "prompt": "What is de-encapsulation?", "options": ["Encrypting data", "Removing headers layer by layer on the receiving side", "Adding more headers", "Compressing a file"], "correct": 1,
+     "explanation": "Each layer reads and removes its header as data goes up the stack."},
+    {"type": "truefalse", "prompt": "A layer normally reads and changes the payload it receives from the layer above.", "correct": false,
+     "explanation": "Each layer treats the payload as opaque data and only handles its own header."}
+  ]
+}

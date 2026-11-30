@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: what is a network?",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a computer network?", "options": ["A single powerful computer", "Two or more connected devices that exchange data", "A website", "A type of cable"], "correct": 1,
+     "explanation": "A network is any group of connected devices that can exchange data."},
+    {"type": "multiple", "prompt": "Which of these are hosts?", "options": ["Laptop", "Network printer", "Copper cable", "Web server"], "correct": [0, 1, 3],
+     "explanation": "Hosts send and receive data for their own use. A cable is media."},
+    {"type": "single", "prompt": "What is a protocol?", "options": ["A network cable", "An agreed set of rules for communicating", "A brand of router", "A password"], "correct": 1,
+     "explanation": "Protocols define how data is formatted, sent and confirmed."},
+    {"type": "single", "prompt": "Why are network protocols published as open standards?", "options": ["To make them secret", "So devices from different manufacturers can work together", "Because they are free cables", "To slow networks down"], "correct": 1,
+     "explanation": "Shared standards let any vendor's equipment communicate."},
+    {"type": "single", "prompt": "Which organisation publishes the internet's protocols as RFCs?", "options": ["IEEE", "IETF", "W3C", "ISO only"], "correct": 1,
+     "explanation": "The Internet Engineering Task Force publishes RFCs. IEEE standardises Ethernet and Wi-Fi."},
+    {"type": "truefalse", "prompt": "Wi-Fi is a kind of network media that uses radio signals.", "correct": true,
+     "explanation": "Media can be copper, fibre or radio."}
+  ]
+}
