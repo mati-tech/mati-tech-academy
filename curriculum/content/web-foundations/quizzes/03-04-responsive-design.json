@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: responsive design",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What happens on a phone if a page has no viewport meta tag?", "options": ["Nothing changes", "The phone shows the page as if on a wide desktop screen, zoomed out with tiny text", "The page doesn't load", "The page becomes dark"], "correct": 1,
+     "explanation": "Without it, mobile browsers lay the page out at a desktop width and shrink it."},
+    {"type": "single", "prompt": "In mobile-first CSS, which media query do you usually write?", "options": ["@media (max-width: …)", "@media (min-width: …)", "@media print", "@media phone"], "correct": 1,
+     "explanation": "Start with small-screen styles, then add min-width rules for larger screens."},
+    {"type": "single", "prompt": "Which rule keeps images from overflowing their container?", "options": ["img { width: 1000px; }", "img { max-width: 100%; height: auto; }", "img { overflow: visible; }", "img { display: inline; }"], "correct": 1,
+     "explanation": "max-width: 100% caps the image at its container's width; height: auto keeps proportions."},
+    {"type": "single", "prompt": "What is a breakpoint?", "options": ["A JavaScript error", "The width at which the layout changes", "A broken image", "A debugger stop"], "correct": 1,
+     "explanation": "Breakpoints are the widths where media queries switch the layout."},
+    {"type": "single", "prompt": "Your page scrolls sideways on a phone. What's a likely cause?", "options": ["Too many headings", "An element with a fixed width wider than the screen", "Using rem units", "The viewport meta tag"], "correct": 1,
+     "explanation": "Fixed widths, wide images and tables are common causes of horizontal scrolling."},
+    {"type": "truefalse", "prompt": "Breakpoints should be chosen where your content starts to look wrong, rather than by device model.", "correct": true,
+     "explanation": "Devices change constantly; your content tells you where the layout needs to adapt."}
+  ]
+}

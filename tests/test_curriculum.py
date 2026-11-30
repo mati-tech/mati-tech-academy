@@ -130,6 +130,8 @@ def test_real_content_is_valid():
     assert len(cf.lessons) == 15 and all(l.quiz for l in cf.lessons) and cf.capstone
     py = contents["programming-fundamentals-python"]
     assert len(py.lessons) == 21 and all(l.quiz for l in py.lessons) and py.capstone
+    web = contents["web-foundations"]
+    assert len(web.lessons) == 15 and all(l.quiz for l in web.lessons) and web.capstone
 
 
 def test_content_validation_errors(tmp_path):

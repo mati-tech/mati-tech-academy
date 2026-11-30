@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: publishing",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What must the home page of your site be called for GitHub Pages to show it at the site's address?", "options": ["home.html", "index.html", "main.html", "start.html"], "correct": 1,
+     "explanation": "Web servers serve index.html when a folder's address is visited."},
+    {"type": "single", "prompt": "Your username is olga-dev. Which repository name gives the address https://olga-dev.github.io?", "options": ["portfolio", "olga-dev.github.io", "github-pages", "olga-dev-site"], "correct": 1,
+     "explanation": "A repository named username.github.io is your user site."},
+    {"type": "single", "prompt": "On a project site at /portfolio/, why does href=\"/style.css\" break?", "options": ["CSS isn't allowed on project sites", "It points to the root of the domain, not the /portfolio/ folder", "The file must be called styles.css", "It needs https"], "correct": 1,
+     "explanation": "A leading / starts at the domain's root. Use a relative path like style.css."},
+    {"type": "single", "prompt": "Where do you turn on GitHub Pages for a repository?", "options": ["Code → Download", "Settings → Pages", "Issues → New", "Profile → Settings"], "correct": 1,
+     "explanation": "Settings → Pages → Build and deployment → Deploy from a branch."},
+    {"type": "single", "prompt": "Your live site shows a missing image, but it works on your computer. What's a likely cause?", "options": ["GitHub doesn't host images", "The file name's capital letters don't match the path", "Images need JavaScript", "The site isn't using HTTPS"], "correct": 1,
+     "explanation": "Web servers are usually case-sensitive; check the Network panel for a 404."},
+    {"type": "truefalse", "prompt": "Files in a public GitHub repository can be seen by anyone.", "correct": true,
+     "explanation": "Never put private documents, passwords or keys in a public repository."}
+  ]
+}

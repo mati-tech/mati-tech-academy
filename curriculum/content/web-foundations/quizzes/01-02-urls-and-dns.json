@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: URLs and DNS",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In https://example.com/search?q=cats#top, which part is the query?", "options": ["https", "/search", "q=cats", "top"], "correct": 2,
+     "explanation": "The query string comes after ? and holds key=value pairs."},
+    {"type": "single", "prompt": "Which part of a URL is never sent to the server?", "options": ["The path", "The query", "The fragment after #", "The domain"], "correct": 2,
+     "explanation": "The fragment only tells the browser where to scroll inside the page."},
+    {"type": "single", "prompt": "The page https://a.example/blog/post.html contains <img src=\"img/cat.jpg\">. Which URL does the browser request?", "options": ["https://a.example/img/cat.jpg", "https://a.example/blog/img/cat.jpg", "https://img/cat.jpg", "https://a.example/blog/post.html/img/cat.jpg"], "correct": 1,
+     "explanation": "A relative URL is resolved from the folder of the current page, /blog/."},
+    {"type": "single", "prompt": "What does DNS do?", "options": ["Encrypts the connection", "Turns domain names into IP addresses", "Stores web pages", "Speeds up images"], "correct": 1,
+     "explanation": "DNS is the directory that maps names to IP addresses."},
+    {"type": "single", "prompt": "Which DNS record points a name to another name, such as www.example.com to example.com?", "options": ["A", "AAAA", "CNAME", "MX"], "correct": 2,
+     "explanation": "A CNAME record is an alias for another name."},
+    {"type": "truefalse", "prompt": "On most web servers, About.html and about.html are the same file.", "correct": false,
+     "explanation": "Many servers run Linux, where file names are case-sensitive. Use lowercase names."},
+    {"type": "short", "prompt": "Which name always means 'this computer'?", "correct": ["localhost", "127.0.0.1"],
+     "explanation": "localhost (127.0.0.1) refers to your own machine."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: forms and accessibility",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How do you connect a label to an input with id=\"city\"?", "options": ["<label name=\"city\">", "<label for=\"city\">", "<label id=\"city\">", "<label href=\"#city\">"], "correct": 1,
+     "explanation": "The label's for attribute must match the input's id."},
+    {"type": "single", "prompt": "Why isn't placeholder text a replacement for a label?", "options": ["It's not allowed in HTML", "It disappears when you type and isn't reliably read by screen readers", "It's always red", "It makes the form slower"], "correct": 1,
+     "explanation": "Once the user starts typing, the placeholder is gone, and so is the question."},
+    {"type": "single", "prompt": "Which input type shows a keyboard with an @ key on phones and checks the format?", "options": ["text", "email", "tel", "url"], "correct": 1,
+     "explanation": "type=\"email\" gives the right keyboard and basic validation."},
+    {"type": "single", "prompt": "Three radio buttons should allow only one choice. What must they share?", "options": ["The same id", "The same name", "The same label", "The same value"], "correct": 1,
+     "explanation": "Radio buttons with the same name form a group; ids must stay unique."},
+    {"type": "single", "prompt": "Which element gives a group of radio buttons its question?", "options": ["<label>", "<legend> inside a <fieldset>", "<caption>", "<title>"], "correct": 1,
+     "explanation": "<fieldset> groups the options and <legend> is the group's caption."},
+    {"type": "truefalse", "prompt": "If a form uses required and type=\"email\", the server doesn't need to check the data.", "correct": false,
+     "explanation": "Browser validation can be bypassed. Always validate on the server too."},
+    {"type": "single", "prompt": "Which link text is the most accessible?", "options": ["Click here", "Read more", "Download the spring timetable (PDF)", "Here"], "correct": 2,
+     "explanation": "Link text should make sense on its own, without the surrounding sentence."}
+  ]
+}

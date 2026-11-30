@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Flexbox and Grid",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "With display: flex and the default flex-direction, which property centres items horizontally?", "options": ["align-items: center", "justify-content: center", "text-align: center", "margin: center"], "correct": 1,
+     "explanation": "With flex-direction: row, the main axis is horizontal, and justify-content aligns along it."},
+    {"type": "single", "prompt": "Which property adds space between flex or grid items?", "options": ["padding", "gap", "spacing", "margin-between"], "correct": 1,
+     "explanation": "gap sets the space between items."},
+    {"type": "single", "prompt": "What does grid-template-columns: 2fr 1fr do?", "options": ["Two columns of 2px and 1px", "Two columns, the first twice as wide as the second", "Three equal columns", "Two rows"], "correct": 1,
+     "explanation": "fr shares the free space: 2 parts and 1 part."},
+    {"type": "single", "prompt": "Which line makes as many columns as fit, each at least 200px wide?", "options": ["grid-template-columns: 200px auto", "grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))", "flex-wrap: 200px", "columns: 200px"], "correct": 1,
+     "explanation": "repeat(auto-fit, minmax(200px, 1fr)) adapts the number of columns to the width."},
+    {"type": "single", "prompt": "A navigation bar with a logo on the left and links on the right. Best choice?", "options": ["Grid with named areas", "Flexbox with justify-content: space-between", "A table", "position: absolute"], "correct": 1,
+     "explanation": "One line of items is Flexbox's job."},
+    {"type": "single", "prompt": "In a flex container, what does flex: 1 on one item do?", "options": ["Makes it 1px wide", "Makes it take up the free space", "Hides it", "Moves it first"], "correct": 1,
+     "explanation": "flex: 1 lets the item grow to share the available space."},
+    {"type": "truefalse", "prompt": "display: flex affects the layout of the container's direct children.", "correct": true,
+     "explanation": "Only direct children become flex items."}
+  ]
+}

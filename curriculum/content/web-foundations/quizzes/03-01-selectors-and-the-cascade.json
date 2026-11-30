@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: selectors and the cascade",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which selector matches <p class=\"note\">?", "options": ["#note", ".note", "note", "p#note"], "correct": 1,
+     "explanation": "A dot selects by class; # selects by id."},
+    {"type": "single", "prompt": "Which selector is the most specific?", "options": ["nav a", ".menu a", "#top a", "a"], "correct": 2,
+     "explanation": "#top a scores 1-0-1. An ID beats any number of classes."},
+    {"type": "single", "prompt": "What colour is the paragraph?\n\n```css\np { color: blue; }\np { color: red; }\n```", "options": ["Blue", "Red", "Purple", "Black"], "correct": 1,
+     "explanation": "Same specificity, so the later rule wins."},
+    {"type": "single", "prompt": "What colour is <p class=\"intro\">?\n\n```css\n.intro { color: green; }\np { color: blue; }\n```", "options": ["Green", "Blue", "Black", "It depends on the browser"], "correct": 0,
+     "explanation": ".intro (0-1-0) is more specific than p (0-0-1), so order doesn't matter here."},
+    {"type": "multiple", "prompt": "Which properties are inherited by child elements?", "options": ["color", "font-family", "border", "margin"], "correct": [0, 1],
+     "explanation": "Text properties inherit; box properties like border and margin don't."},
+    {"type": "single", "prompt": "What does ul > li select?", "options": ["Every li on the page", "li elements that are direct children of a ul", "ul elements inside an li", "The first li only"], "correct": 1,
+     "explanation": "> is the child combinator: only direct children."},
+    {"type": "truefalse", "prompt": "Using !important on most rules is a good way to make sure your styles always work.", "correct": false,
+     "explanation": "It makes styles very hard to override later. Fix specificity instead."}
+  ]
+}

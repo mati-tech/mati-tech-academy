@@ -1,0 +1,26 @@
+{
+  "title": "Course review: Web Foundations",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you do before writing any code for a website?", "options": ["Choose the colours", "Decide the audience, sections and real content", "Install a framework", "Buy a domain"], "correct": 1,
+     "explanation": "Real content and a clear plan make the design and code much easier."},
+    {"type": "single", "prompt": "What does a skip link do?", "options": ["Skips loading images", "Lets keyboard users jump past the navigation to the main content", "Hides the footer", "Skips JavaScript errors"], "correct": 1,
+     "explanation": "It's the first focusable element and links to the main content."},
+    {"type": "single", "prompt": "With :root { --accent: teal; }, how do you use the value?", "options": ["color: --accent;", "color: var(--accent);", "color: $accent;", "color: accent();"], "correct": 1,
+     "explanation": "Custom properties are read with var()."},
+    {"type": "single", "prompt": "Which HTTP status code means the requested file wasn't found?", "options": ["200", "301", "404", "500"], "correct": 2,
+     "explanation": "404 Not Found is a client error: check the path."},
+    {"type": "single", "prompt": "Which selector is more specific: .menu a or #nav a?", "options": [".menu a", "#nav a", "They're equal", "It depends on the order"], "correct": 1,
+     "explanation": "An ID beats any number of classes."},
+    {"type": "single", "prompt": "Which CSS makes a grid with as many columns as fit, each at least 15rem wide?", "options": ["grid-template-columns: 15rem;", "grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));", "display: flex; flex: 15rem;", "columns: auto;"], "correct": 1,
+     "explanation": "auto-fit with minmax adapts the number of columns to the width."},
+    {"type": "single", "prompt": "Why use textContent rather than innerHTML for data from an API?", "options": ["It's shorter", "It never runs the text as HTML, preventing XSS", "innerHTML doesn't work with lists", "textContent is faster to download"], "correct": 1,
+     "explanation": "Text from other sources must never be interpreted as HTML."},
+    {"type": "single", "prompt": "Which tool in Chrome DevTools audits accessibility, performance and SEO?", "options": ["Console", "Network", "Lighthouse", "Sources"], "correct": 2,
+     "explanation": "Lighthouse runs these audits and lists what to fix."},
+    {"type": "truefalse", "prompt": "It's safe to put an API key or password in your front-end JavaScript, because visitors can't see the code.", "correct": false,
+     "explanation": "Anyone can read front-end code in the browser. Secrets belong on a server."},
+    {"type": "single", "prompt": "Your page scrolls sideways at 360px wide. What do you check first?", "options": ["The page title", "Elements with fixed widths, wide images or long words", "The favicon", "The meta description"], "correct": 1,
+     "explanation": "Something is wider than the screen; fixed widths and wide content are the usual causes."}
+  ]
+}

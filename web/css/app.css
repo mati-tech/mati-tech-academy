@@ -718,3 +718,7 @@ a.topic-chip:hover { border-color: var(--ink); }
 .question legend { float: left; margin-bottom: 12px; }
 .question legend + * { clear: both; }
 .q-prompt pre { margin: 10px 0 0; }
+
+/* Long URLs and identifiers in inline code wrap instead of widening the page */
+.prose :not(pre) > code { overflow-wrap: anywhere; }
+.prose a { overflow-wrap: anywhere; }
