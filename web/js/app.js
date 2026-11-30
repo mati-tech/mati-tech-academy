@@ -3,6 +3,7 @@ import { api } from "./api.js";
 import { h, icon, mount, toast } from "./ui.js";
 import * as auth from "./pages/auth.js";
 import * as catalog from "./pages/catalog.js";
+import * as explore from "./pages/explore.js";
 import * as learn from "./pages/learn.js";
 import * as student from "./pages/student.js";
 import * as teach from "./pages/teach.js";
@@ -23,7 +24,9 @@ export const app = {
 // [pattern, page function, access]   access: null | "user" | "teacher" | "admin"
 const ROUTES = [
   [/^\/?$/, (r, p) => (app.me ? student.dashboard(r, p, app) : catalog.home(r, p, app)), null],
-  [/^\/catalog$/, catalog.catalog, null],
+  [/^\/catalog$/, explore.catalog, null],
+  [/^\/divisions$/, explore.divisions, null],
+  [/^\/division\/([a-z0-9-]+)$/, explore.division, null],
   [/^\/course\/(\d+)$/, catalog.course, null],
   [/^\/learn\/(\d+)\/(\d+)$/, learn.player, null],
   [/^\/grades\/(\d+)$/, student.grades, "user"],
@@ -44,7 +47,7 @@ function header() {
   const link = (href, label, match) =>
     h("a", { href, class: "nav-link", "aria-current": match.test(here) ? "page" : null }, label);
   const nav = h("nav", { class: "nav", "aria-label": "Main" },
-    link("#/catalog", "Catalog", /^\/(catalog|course)/),
+    link("#/catalog", "Explore", /^\/(catalog|course|division)/),
     app.me ? link("#/", "My learning", /^\/(learn|grades)?\/?$|^\/learn/) : null,
     app.isTeacher() ? link("#/teach", "Teach", /^\/teach/) : null,
     app.isAdmin() ? link("#/admin/team", "Team", /^\/admin\/team/) : null,

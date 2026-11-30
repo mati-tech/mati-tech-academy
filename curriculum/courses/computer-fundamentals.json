@@ -1,0 +1,178 @@
+{
+ "schema": 1,
+ "slug": "computer-fundamentals",
+ "title": "Computer Fundamentals",
+ "division": "digital-computer-foundations",
+ "level": "orientation",
+ "summary": "Understand what is inside a computer, how the operating system manages it, and how to work with files, the internet and basic troubleshooting.",
+ "audience": "Complete beginners, and anyone who wants a solid base before learning to program.",
+ "outcomes": [
+  "Name the main hardware components and explain what each one does",
+  "Explain what an operating system does for programs and users",
+  "Organize files and folders and recognise common file formats",
+  "Explain how data is represented in binary",
+  "Use a browser, search and email safely",
+  "Follow a basic troubleshooting checklist"
+ ],
+ "tools": [
+  "Windows, macOS or Linux",
+  "A web browser"
+ ],
+ "tags": [
+  "computer literacy",
+  "hardware",
+  "operating systems",
+  "binary",
+  "internet safety"
+ ],
+ "duration_hours": [
+  8,
+  12
+ ],
+ "prerequisites": [],
+ "sources": [
+  {
+   "title": "GCFGlobal: Computer Basics",
+   "url": "https://edu.gcfglobal.org/en/computerbasics/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "What a computer is",
+   "description": "Types of computers and the parts inside them.",
+   "lessons": [
+    {
+     "title": "Computers around us",
+     "objectives": [
+      "Tell desktops, laptops, servers and embedded computers apart"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Inside the box: CPU, memory, storage",
+     "objectives": [
+      "Explain the role of CPU, RAM and storage"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Input and output devices",
+     "objectives": [
+      "Connect a device to its role"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Data and binary",
+   "description": "How everything becomes ones and zeros.",
+   "lessons": [
+    {
+     "title": "Bits, bytes and units",
+     "objectives": [
+      "Convert between bits, bytes, KB, MB and GB"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Counting in binary",
+     "objectives": [
+      "Convert small numbers between decimal and binary"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Text, images and sound as data",
+     "objectives": [
+      "Explain how media is stored digitally"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Operating systems and files",
+   "description": "Working with Windows, macOS or Linux.",
+   "lessons": [
+    {
+     "title": "What an operating system does",
+     "objectives": [
+      "Describe processes, memory and drivers at a high level"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Files, folders and formats",
+     "objectives": [
+      "Create a clear folder structure; recognise common formats"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Installing, updating and removing software",
+     "objectives": [
+      "Install and update software safely"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "The internet and staying safe",
+   "description": "Using the web well.",
+   "lessons": [
+    {
+     "title": "How the internet reaches you",
+     "objectives": [
+      "Explain browsers, websites and DNS in plain words"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Search, email and the cloud",
+     "objectives": [
+      "Search effectively; use email and cloud storage"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Passwords, privacy and scams",
+     "objectives": [
+      "Create strong passwords; spot phishing"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Troubleshooting and wrap-up",
+   "description": "Fixing common problems yourself.",
+   "lessons": [
+    {
+     "title": "A troubleshooting checklist",
+     "objectives": [
+      "Apply a step-by-step approach to a problem"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "First steps with the command line",
+     "objectives": [
+      "Run basic commands to navigate folders"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Show the course outcomes in a short practical quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

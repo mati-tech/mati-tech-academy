@@ -36,6 +36,8 @@ MAX_UPLOAD_MB = int(os.getenv("MAX_UPLOAD_MB", "20"))
 FILE_STORAGE = os.getenv("FILE_STORAGE", "db" if DATABASE_URL.startswith(("postgres://", "postgresql://")) else "disk")
 ON_RENDER = bool(os.getenv("RENDER"))
 
+# Load /curriculum into the database on start (idempotent; skips anything edited in the app).
+CATALOG_AUTO_IMPORT = os.getenv("CATALOG_AUTO_IMPORT", "true").lower() in ("1", "true", "yes")
 ALLOW_SIGNUP = os.getenv("ALLOW_SIGNUP", "true").lower() in ("1", "true", "yes")
 COOKIE_SECURE = os.getenv("COOKIE_SECURE", "false").lower() in ("1", "true", "yes")
 SESSION_DAYS = int(os.getenv("SESSION_DAYS", "14"))

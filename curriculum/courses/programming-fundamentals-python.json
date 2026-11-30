@@ -1,0 +1,234 @@
+{
+ "schema": 1,
+ "slug": "programming-fundamentals-python",
+ "title": "Programming Fundamentals with Python",
+ "division": "programming-languages",
+ "level": "beginner",
+ "summary": "Learn to think like a programmer and write real Python programs: variables, decisions, loops, functions, data structures, files and debugging.",
+ "audience": "Beginners with basic computer skills and no programming experience.",
+ "outcomes": [
+  "Write, run and debug Python programs from the terminal",
+  "Use variables, types, conditions and loops to solve problems",
+  "Break a problem into functions",
+  "Store and process data with lists and dictionaries",
+  "Read and write files and handle errors",
+  "Publish a small project on GitHub"
+ ],
+ "tools": [
+  "Python 3",
+  "VS Code",
+  "Git and GitHub"
+ ],
+ "tags": [
+  "python",
+  "programming",
+  "algorithms",
+  "debugging"
+ ],
+ "duration_hours": [
+  30,
+  45
+ ],
+ "prerequisites": [
+  "computer-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "The Python Tutorial",
+   "url": "https://docs.python.org/3/tutorial/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Getting started",
+   "description": "Set up Python and write the first program.",
+   "lessons": [
+    {
+     "title": "Install Python and VS Code",
+     "objectives": [
+      "Run Python from the terminal and the editor"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Your first program",
+     "objectives": [
+      "Use print and comments; run a script"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "How programs run",
+     "objectives": [
+      "Explain source code, interpreter and errors"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Data and decisions",
+   "description": "Variables, types and conditions.",
+   "lessons": [
+    {
+     "title": "Variables and types",
+     "objectives": [
+      "Use strings, integers, floats and booleans"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Input and conversion",
+     "objectives": [
+      "Read input and convert types safely"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Making decisions with if",
+     "objectives": [
+      "Write conditions with and, or, not"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Repetition",
+   "description": "Loops and patterns.",
+   "lessons": [
+    {
+     "title": "while loops",
+     "objectives": [
+      "Repeat until a condition changes"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "for loops and range",
+     "objectives": [
+      "Iterate a known number of times"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Loop patterns",
+     "objectives": [
+      "Count, sum, search and find the maximum"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Functions",
+   "description": "Organising code.",
+   "lessons": [
+    {
+     "title": "Defining functions",
+     "objectives": [
+      "Write functions with parameters and return values"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Scope and modules",
+     "objectives": [
+      "Explain local and global scope; import modules"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Testing your functions",
+     "objectives": [
+      "Check functions with simple asserts"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Data structures",
+   "description": "Working with collections.",
+   "lessons": [
+    {
+     "title": "Lists",
+     "objectives": [
+      "Create, index, slice and modify lists"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Dictionaries",
+     "objectives": [
+      "Store and look up key-value data"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Tuples, sets and choosing a structure",
+     "objectives": [
+      "Pick the right structure for a task"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Files, errors and debugging",
+   "description": "Making programs robust.",
+   "lessons": [
+    {
+     "title": "Reading and writing files",
+     "objectives": [
+      "Work with text and CSV files"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Exceptions",
+     "objectives": [
+      "Handle errors with try and except"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Debugging techniques",
+     "objectives": [
+      "Use print debugging and the debugger"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Final project",
+   "description": "Build and publish a small program.",
+   "lessons": [
+    {
+     "title": "Plan your project",
+     "objectives": [
+      "Write a short specification"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Build it",
+     "objectives": [
+      "Implement the project step by step"
+     ],
+     "minutes": 120
+    },
+    {
+     "title": "Publish on GitHub",
+     "objectives": [
+      "Push the project with a README"
+     ],
+     "minutes": 40
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

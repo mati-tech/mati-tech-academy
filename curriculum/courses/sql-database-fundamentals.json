@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "slug": "sql-database-fundamentals",
+ "title": "SQL and Database Fundamentals",
+ "division": "database-systems",
+ "level": "beginner",
+ "summary": "Design relational databases and query them with SQL: tables, keys, joins, aggregation, normalization, indexes and transactions, using PostgreSQL.",
+ "audience": "Beginners and developers who need to store and query data.",
+ "outcomes": [
+  "Explain the relational model, tables, keys and constraints",
+  "Write SELECT queries with filters, sorting, joins and aggregation",
+  "Insert, update and delete data safely",
+  "Design a normalized schema from requirements",
+  "Explain indexes and transactions",
+  "Build and document a small database project"
+ ],
+ "tools": [
+  "PostgreSQL",
+  "psql or a GUI client"
+ ],
+ "tags": [
+  "sql",
+  "postgresql",
+  "databases",
+  "data modeling"
+ ],
+ "duration_hours": [
+  20,
+  30
+ ],
+ "prerequisites": [
+  "computer-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "PostgreSQL Documentation: Tutorial",
+   "url": "https://www.postgresql.org/docs/current/tutorial.html"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Relational basics",
+   "description": "Tables and keys.",
+   "lessons": [
+    {
+     "title": "Why databases?",
+     "objectives": [
+      "Compare databases with spreadsheets and files"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Tables, rows and columns",
+     "objectives": [
+      "Read a table definition"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Keys and constraints",
+     "objectives": [
+      "Use primary keys, foreign keys and constraints"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Querying with SQL",
+   "description": "Asking questions of data.",
+   "lessons": [
+    {
+     "title": "SELECT, WHERE and ORDER BY",
+     "objectives": [
+      "Filter and sort rows"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Joins",
+     "objectives": [
+      "Combine tables with inner and outer joins"
+     ],
+     "minutes": 40
+    },
+    {
+     "title": "Aggregation",
+     "objectives": [
+      "Group and summarize with GROUP BY and HAVING"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Changing data",
+   "description": "Writing safely.",
+   "lessons": [
+    {
+     "title": "INSERT, UPDATE and DELETE",
+     "objectives": [
+      "Modify data with care"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Transactions",
+     "objectives": [
+      "Group changes with BEGIN, COMMIT and ROLLBACK"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Design",
+   "description": "From requirements to schema.",
+   "lessons": [
+    {
+     "title": "Entity-relationship diagrams",
+     "objectives": [
+      "Model entities and relationships"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Normalization",
+     "objectives": [
+      "Remove redundancy up to third normal form"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Indexes and performance basics",
+     "objectives": [
+      "Explain when an index helps"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Project",
+   "description": "A database of your own.",
+   "lessons": [
+    {
+     "title": "Design and build a database",
+     "objectives": [
+      "Create a schema, load data and write queries"
+     ],
+     "minutes": 120
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

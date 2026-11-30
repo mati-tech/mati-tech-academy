@@ -1,0 +1,199 @@
+{
+ "schema": 1,
+ "slug": "networking-fundamentals",
+ "title": "Networking Fundamentals",
+ "division": "networking-telecommunications",
+ "level": "beginner",
+ "summary": "Build an understanding of how computer networks work: models, addressing, core protocols, switching and routing, and basic troubleshooting.",
+ "audience": "Beginners heading toward IT support, system administration, cloud or security.",
+ "outcomes": [
+  "Explain the OSI and TCP/IP models and where common protocols fit",
+  "Describe Ethernet, switching and MAC addresses",
+  "Calculate IPv4 subnets and explain IPv6 basics",
+  "Explain DNS, DHCP and NAT",
+  "Describe how routers forward packets",
+  "Use ping, traceroute and other tools to troubleshoot"
+ ],
+ "tools": [
+  "Command line (ping, traceroute, nslookup)",
+  "Wireshark",
+  "A network simulator"
+ ],
+ "tags": [
+  "networking",
+  "tcp/ip",
+  "subnetting",
+  "dns",
+  "routing"
+ ],
+ "duration_hours": [
+  25,
+  40
+ ],
+ "prerequisites": [
+  "computer-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "RFC 1122: Requirements for Internet Hosts",
+   "url": "https://www.rfc-editor.org/rfc/rfc1122"
+  },
+  {
+   "title": "Wireshark User's Guide",
+   "url": "https://www.wireshark.org/docs/wsug_html_chunked/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Introduction to networks",
+   "description": "What networks are and why they are designed the way they are.",
+   "lessons": [
+    {
+     "title": "What is a computer network?",
+     "objectives": [
+      "Define a network; describe common uses"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Network types and topologies",
+     "objectives": [
+      "Compare LAN, WAN and common topologies"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Devices and media",
+     "objectives": [
+      "Explain switches, routers, access points and cabling"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Models and protocols",
+   "description": "Layers and encapsulation.",
+   "lessons": [
+    {
+     "title": "The OSI and TCP/IP models",
+     "objectives": [
+      "Place protocols in the right layer"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Encapsulation",
+     "objectives": [
+      "Follow data down and up the stack"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "TCP and UDP",
+     "objectives": [
+      "Compare reliable and connectionless transport"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Addressing",
+   "description": "Finding hosts on a network.",
+   "lessons": [
+    {
+     "title": "MAC addresses and ARP",
+     "objectives": [
+      "Explain how hosts find each other on a LAN"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "IPv4 addressing",
+     "objectives": [
+      "Read addresses and masks"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Subnetting",
+     "objectives": [
+      "Divide a network with CIDR"
+     ],
+     "minutes": 45
+    },
+    {
+     "title": "IPv6 basics",
+     "objectives": [
+      "Read and shorten IPv6 addresses"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Core services",
+   "description": "What makes networks usable.",
+   "lessons": [
+    {
+     "title": "DNS",
+     "objectives": [
+      "Trace how a name is resolved"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "DHCP",
+     "objectives": [
+      "Explain automatic address assignment"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "NAT",
+     "objectives": [
+      "Explain how private networks reach the internet"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Switching, routing and troubleshooting",
+   "description": "Moving packets and fixing problems.",
+   "lessons": [
+    {
+     "title": "Switching and VLANs",
+     "objectives": [
+      "Explain how switches forward frames and why VLANs exist"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Routing basics",
+     "objectives": [
+      "Read a routing table; compare static and dynamic routing"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Troubleshooting toolkit",
+     "objectives": [
+      "Use ping, traceroute and packet captures"
+     ],
+     "minutes": 40
+    },
+    {
+     "title": "Lab: build and troubleshoot a small network",
+     "objectives": [
+      "Configure and fix a simulated network"
+     ],
+     "minutes": 60
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

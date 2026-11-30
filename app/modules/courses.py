@@ -6,7 +6,8 @@ from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
-from ..db import now
+from ..curriculum import ENROLLABLE, PUBLIC_STATUSES, Level, Status, slugify
+from ..db import dumps, loads, now
 from ..http import Ctx, Router, bad, forbidden, not_found
 from ..perm import STAFF, course_role, get_course, require_editor, require_staff
 
@@ -65,24 +66,61 @@ def delete_subject(ctx: Ctx):
 
 class CourseIn(BaseModel):
     title: Optional[str] = Field(None, min_length=1, max_length=150)
+    slug: Optional[str] = Field(None, pattern=r"^[a-z0-9]+(?:-[a-z0-9]+)*$", max_length=80)
     summary: Optional[str] = Field(None, max_length=300)
     description: Optional[str] = Field(None, max_length=20_000)
-    level: Optional[Literal["beginner", "intermediate", "advanced"]] = None
-    status: Optional[Literal["draft", "published", "archived"]] = None
+    level: Optional[Level] = None
+    status: Optional[Status] = None
     subject_id: Optional[int] = None
+    division_id: Optional[int] = None
+    language: Optional[str] = Field(None, min_length=2, max_length=10)
+    duration_min_hours: Optional[int] = Field(None, ge=0, le=2000)
+    duration_max_hours: Optional[int] = Field(None, ge=0, le=2000)
+    audience: Optional[str] = Field(None, max_length=500)
+    outcomes: Optional[list[str]] = Field(None, max_length=20)
+    tools: Optional[list[str]] = Field(None, max_length=30)
+    tags: Optional[list[str]] = Field(None, max_length=20)
+
+
+JSON_LISTS = ("outcomes", "tools")
+
+
+def unique_slug(ctx: Ctx, base: str, exclude_id: int = 0) -> str:
+    slug, n = base, 2
+    while ctx.db.one("SELECT id FROM courses WHERE slug = ? AND id != ?", slug, exclude_id):
+        slug, n = f"{base}-{n}", n + 1
+    return slug
+
+
+def set_tags(ctx: Ctx, course_id: int, tags: list[str]) -> None:
+    ctx.db.run("DELETE FROM course_tags WHERE course_id = ?", course_id)
+    for t in sorted({t.strip().lower()[:60] for t in tags if t.strip()}):
+        ctx.db.run("INSERT INTO course_tags (course_id, tag) VALUES (?, ?)", course_id, t)
 
 
 def _course_card(ctx: Ctx, c: dict) -> dict:
     c = dict(c)
+    for k in ("outcomes", "tools", "sources", "prerequisite_slugs"):
+        if k in c:
+            c[k] = loads(c[k], [])
     subj = ctx.db.one("SELECT id, name, color FROM subjects WHERE id = ?", c["subject_id"]) if c["subject_id"] else None
     c["subject"] = subj
-    c["lessons"] = ctx.db.value("SELECT COUNT(*) AS n FROM lessons WHERE course_id = ? AND status = 'published'", c["id"])
-    c["minutes"] = ctx.db.value("SELECT COALESCE(SUM(minutes), 0) AS n FROM lessons WHERE course_id = ? AND status = 'published'", c["id"])
+    c["division"] = ctx.db.one("SELECT id, slug, number, name FROM divisions WHERE id = ?", c["division_id"]) if c.get("division_id") else None
+    c["tags"] = [x["tag"] for x in ctx.db.all("SELECT tag FROM course_tags WHERE course_id = ? ORDER BY tag", c["id"])]
+    c["outline_only"] = c["status"] in ("planned", "outline")
+    c["enrollable"] = c["status"] in ENROLLABLE
+    # Outline courses count their planned lessons; open courses count published ones.
+    lesson_filter = "" if c["outline_only"] else " AND status = 'published'"
+    c["lessons"] = ctx.db.value(f"SELECT COUNT(*) AS n FROM lessons WHERE course_id = ?{lesson_filter}", c["id"])
+    c["minutes"] = ctx.db.value(f"SELECT COALESCE(SUM(minutes), 0) AS n FROM lessons WHERE course_id = ?{lesson_filter}", c["id"])
     c["students"] = ctx.db.value("SELECT COUNT(*) AS n FROM enrollments WHERE course_id = ?", c["id"])
     c["teachers"] = ctx.db.all(
         "SELECT u.id, u.name, s.role FROM course_staff s JOIN users u ON u.id = s.user_id "
         "WHERE s.course_id = ? ORDER BY CASE s.role WHEN 'owner' THEN 0 WHEN 'teacher' THEN 1 ELSE 2 END, u.name", c["id"])
     return c
+
+
+course_card = _course_card
 
 
 def progress_for(ctx: Ctx, course_id: int, user_id: int) -> dict:
@@ -136,8 +174,8 @@ def create_course(ctx: Ctx):
     t = now()
     cid = ctx.db.insert("courses", title=data["title"].strip(), summary=data.get("summary") or "",
                         description=data.get("description") or "", level=data.get("level") or "beginner",
-                        subject_id=data.get("subject_id"), status="draft", created_by=ctx.uid,
-                        created_at=t, updated_at=t)
+                        subject_id=data.get("subject_id"), division_id=data.get("division_id"), status="draft",
+                        slug=unique_slug(ctx, slugify(data["title"])), created_by=ctx.uid, created_at=t, updated_at=t)
     ctx.db.run("INSERT INTO course_staff (course_id, user_id, role) VALUES (?, ?, 'owner')", cid, ctx.uid)
     sec = ctx.db.insert("sections", course_id=cid, title="Getting started", position=0)
     ctx.db.insert("lessons", course_id=cid, section_id=sec, title="Welcome", position=0, updated_at=t)
@@ -150,10 +188,14 @@ def course_detail(ctx: Ctx):
     c = get_course(ctx, cid)
     role = course_role(ctx, cid)
     staff = role in STAFF
-    if c["status"] != "published" and not staff:
+    visible = c["status"] in PUBLIC_STATUSES or staff or (c["status"] == "retired" and role == "student")
+    if not visible:
         not_found("This course")
     card = _course_card(ctx, c)
     card["my_role"] = role
+    prereq = card.get("prerequisite_slugs") or []
+    card["prerequisites"] = [ctx.db.one("SELECT id, slug, title, status FROM courses WHERE slug = ?", s) or {"slug": s, "title": s}
+                             for s in prereq]
     done_ids = set()
     if ctx.user:
         done_ids = {r["lesson_id"] for r in ctx.db.all(
@@ -163,7 +205,7 @@ def course_detail(ctx: Ctx):
     for s in sections:
         lessons = ctx.db.all("SELECT id, title, status, is_preview, minutes, position FROM lessons "
                              "WHERE section_id = ? ORDER BY position, id", s["id"])
-        if not staff:
+        if not staff and not card["outline_only"]:
             lessons = [l for l in lessons if l["status"] == "published"]
         for l in lessons:
             l["done"] = l["id"] in done_ids
@@ -185,7 +227,23 @@ def edit_course(ctx: Ctx):
     data = ctx.fields(CourseIn)
     if "title" in data and not data["title"]:
         bad("The course needs a title.")
+    if "slug" in data:
+        if not data["slug"]:
+            data.pop("slug")
+        elif ctx.db.one("SELECT id FROM courses WHERE slug = ? AND id != ?", data["slug"], cid):
+            bad("Another course already uses this web address (slug).")
+    if data.get("division_id") and not ctx.db.one("SELECT id FROM divisions WHERE id = ?", data["division_id"]):
+        bad("That school doesn't exist.")
+    lo, hi = data.get("duration_min_hours"), data.get("duration_max_hours")
+    if lo is not None and hi is not None and hi < lo:
+        bad("The longest estimate must be at least the shortest.")
+    if "tags" in data:
+        set_tags(ctx, cid, data.pop("tags") or [])
+    for k in JSON_LISTS:
+        if k in data:
+            data[k] = dumps([x.strip() for x in (data[k] or []) if x and x.strip()])
     data["updated_at"] = now()
+    data["managed"] = 0   # edited in the app: the catalogue import won't overwrite it
     ctx.db.update("courses", cid, **data)
     return course_detail(ctx)
 
@@ -205,8 +263,8 @@ def delete_course(ctx: Ctx):
 def enroll(ctx: Ctx):
     cid = ctx.params["id"]
     c = get_course(ctx, cid)
-    if c["status"] != "published":
-        bad("This course isn't open for enrollment yet.")
+    if c["status"] not in ENROLLABLE:
+        bad("This course isn't open for enrollment yet. It's in the catalogue so you can see what's coming.")
     if not ctx.db.one("SELECT 1 AS x FROM enrollments WHERE course_id = ? AND user_id = ?", cid, ctx.uid):
         ctx.db.run("INSERT INTO enrollments (course_id, user_id, enrolled_at) VALUES (?, ?, ?)", cid, ctx.uid, now())
     return {"ok": True}

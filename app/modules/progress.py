@@ -23,7 +23,7 @@ def _next_lesson(ctx: Ctx, course_id: int, user_id: int) -> dict | None:
 def dashboard(ctx: Ctx):
     courses = ctx.db.all(
         "SELECT c.id, c.title, c.subject_id FROM courses c JOIN enrollments e ON e.course_id = c.id "
-        "WHERE e.user_id = ? AND c.status = 'published' ORDER BY e.enrolled_at DESC", ctx.uid)
+        "WHERE e.user_id = ? AND c.status IN ('published', 'retired') ORDER BY e.enrolled_at DESC", ctx.uid)
     ids = [c["id"] for c in courses]
     for c in courses:
         c["subject"] = ctx.db.one("SELECT name, color FROM subjects WHERE id = ?", c["subject_id"]) if c["subject_id"] else None
