@@ -1,0 +1,181 @@
+{
+ "schema": 1,
+ "slug": "web-foundations",
+ "title": "Web Foundations: HTML, CSS and JavaScript",
+ "division": "web-engineering",
+ "level": "beginner",
+ "summary": "Build and publish accessible, responsive web pages with HTML, CSS and JavaScript, and understand how the web works underneath.",
+ "audience": "Beginners who want to build websites; some programming basics help.",
+ "outcomes": [
+  "Explain how browsers, servers, HTTP and DNS work together",
+  "Structure pages with semantic, accessible HTML",
+  "Lay out responsive pages with Flexbox and Grid",
+  "Add interactivity with JavaScript and the DOM",
+  "Fetch data from an API",
+  "Publish a site online"
+ ],
+ "tools": [
+  "A modern browser and its developer tools",
+  "VS Code",
+  "Git"
+ ],
+ "tags": [
+  "html",
+  "css",
+  "javascript",
+  "accessibility",
+  "responsive design"
+ ],
+ "duration_hours": [
+  30,
+  45
+ ],
+ "prerequisites": [
+  "computer-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "MDN Web Docs: Learn web development",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+  }
+ ],
+ "modules": [
+  {
+   "title": "How the web works",
+   "description": "From typing a URL to seeing a page.",
+   "lessons": [
+    {
+     "title": "Clients, servers and HTTP",
+     "objectives": [
+      "Describe a request and a response"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "URLs and DNS",
+     "objectives": [
+      "Explain how a domain name becomes an address"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Browser developer tools",
+     "objectives": [
+      "Inspect elements and network requests"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "HTML",
+   "description": "Structure and meaning.",
+   "lessons": [
+    {
+     "title": "Document structure",
+     "objectives": [
+      "Write a valid HTML page"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Semantic elements",
+     "objectives": [
+      "Choose the right element for the content"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Forms and accessibility",
+     "objectives": [
+      "Build labelled, accessible forms"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "CSS",
+   "description": "Style and layout.",
+   "lessons": [
+    {
+     "title": "Selectors and the cascade",
+     "objectives": [
+      "Explain specificity and inheritance"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "The box model and typography",
+     "objectives": [
+      "Control spacing and text"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Flexbox and Grid",
+     "objectives": [
+      "Build common layouts"
+     ],
+     "minutes": 40
+    },
+    {
+     "title": "Responsive design",
+     "objectives": [
+      "Adapt layouts with media queries"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "JavaScript",
+   "description": "Behaviour in the browser.",
+   "lessons": [
+    {
+     "title": "JavaScript basics",
+     "objectives": [
+      "Use variables, functions and conditions"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "The DOM and events",
+     "objectives": [
+      "Change the page in response to the user"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Fetch and async",
+     "objectives": [
+      "Load data from an API with fetch and await"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Final project",
+   "description": "A personal site.",
+   "lessons": [
+    {
+     "title": "Design and build",
+     "objectives": [
+      "Build a responsive, accessible portfolio page"
+     ],
+     "minutes": 120
+    },
+    {
+     "title": "Publish",
+     "objectives": [
+      "Deploy the site to a static host"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

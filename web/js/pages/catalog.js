@@ -3,19 +3,27 @@ import { renderMarkdown } from "../markdown.js";
 import { lineColor, strip } from "../metro.js";
 import { emptyState, h, icon, mount, plural, toast } from "../ui.js";
 
-const LEVEL = { beginner: "Beginner", intermediate: "Intermediate", advanced: "Advanced" };
+export const LEVEL = { orientation: "Orientation", beginner: "Beginner", intermediate: "Intermediate", advanced: "Advanced", professional: "Professional", expert: "Expert / research" };
+export const STATUS = { planned: "Planned", outline: "In preparation", draft: "Draft", review: "In review", published: "Open", retired: "Retired" };
+
+export const hoursText = (c) => (c.duration_min_hours != null && c.duration_max_hours != null
+  ? (c.duration_min_hours === c.duration_max_hours ? `about ${c.duration_max_hours} h` : `${c.duration_min_hours}–${c.duration_max_hours} h`)
+  : c.minutes ? `about ${Math.max(1, Math.round(c.minutes / 60))} h` : "");
 
 export function courseCard(c, opts = {}) {
   const color = lineColor(c);
   const teachers = (c.teachers || []).filter((t) => t.role !== "assistant").map((t) => t.name).join(", ");
-  return h("a", { class: "course-card", href: opts.href || `#/course/${c.id}`, style: { "--line": color } },
-    h("span", { class: "cc-subject" }, c.subject ? c.subject.name : "General"),
+  const notOpen = c.status && c.status !== "published";
+  return h("a", { class: `course-card ${notOpen ? "is-coming" : ""}`, href: opts.href || `#/course/${c.id}`, style: { "--line": color } },
+    h("span", { class: "cc-top" },
+      h("span", { class: "cc-subject" }, c.division ? c.division.name : c.subject ? c.subject.name : "General"),
+      notOpen ? h("span", { class: `status-badge status-${c.status}` }, STATUS[c.status] || c.status) : null),
     h("h3", { class: "cc-title" }, c.title),
     c.summary ? h("p", { class: "cc-summary" }, c.summary) : null,
     strip(c.lessons || 0, opts.done || 0, color, `${plural(c.lessons || 0, "lesson")}`),
     h("p", { class: "cc-meta" },
-      `${LEVEL[c.level] || c.level}, ${plural(c.lessons || 0, "lesson")}`,
-      c.minutes ? `, about ${Math.max(1, Math.round(c.minutes / 60))} h` : "",
+      `${LEVEL[c.level] || c.level}, ${plural(c.lessons || 0, notOpen ? "planned lesson" : "lesson")}`,
+      hoursText(c) ? `, ${hoursText(c)}` : "",
       teachers ? h("span", { class: "cc-teachers" }, `with ${teachers}`) : null));
 }
 
@@ -68,7 +76,7 @@ export async function home(root, _p, app) {
           h("p", { class: "lead" }, "Short lessons, quizzes that check you got it, and homework your teacher reviews. Pick a line and start today."),
           h("div", { class: "hero-a-actions" },
             app.meta.allow_signup ? h("a", { href: "#/register", class: "btn btn-primary btn-lg" }, "Start learning for free") : null,
-            h("a", { href: "#/catalog", class: "btn btn-quiet btn-lg" }, "See all courses"))),
+            h("a", { href: "#/divisions", class: "btn btn-quiet btn-lg" }, "Explore 50 schools"))),
         h("div", { class: "hero-a-map" }, subjects.length ? metroMap(subjects, courses) : null))),
     h("section", { class: "page section-a" },
       h("h2", null, "How a course works"),
@@ -82,22 +90,6 @@ export async function home(root, _p, app) {
       courses.length
         ? h("div", { class: "card-grid" }, courses.slice(0, 6).map((c) => courseCard(c)))
         : emptyState("Courses are on the way", "The first courses open soon.")));
-}
-
-export async function catalog(root, _p, app, query) {
-  const subject = query.get("subject");
-  const [{ subjects }, { courses }] = await Promise.all([
-    api.get("/api/subjects"), api.get(`/api/courses${subject ? `?subject=${encodeURIComponent(subject)}` : ""}`)]);
-  const chip = (label, value, color) => h("a", {
-    class: "chip", href: value ? `#/catalog?subject=${value}` : "#/catalog",
-    "aria-current": String(value || "") === String(subject || "") ? "true" : null,
-    style: color ? { "--line": color } : null }, color ? h("span", { class: "chip-dot", "aria-hidden": "true" }) : null, label);
-  mount(root, h("div", { class: "page" },
-    h("h1", null, "Courses"),
-    h("nav", { class: "chips", "aria-label": "Subjects" }, chip("All subjects", null), ...subjects.map((s) => chip(s.name, s.id, s.color))),
-    courses.length
-      ? h("div", { class: "card-grid" }, courses.map((c) => courseCard(c)))
-      : emptyState("No courses here yet", "Try another subject, or check back soon.")));
 }
 
 export async function course(root, [id], app) {
@@ -117,8 +109,12 @@ export async function course(root, [id], app) {
     } catch (e) { toast(e.message, "error"); }
   };
 
+  const outlineOnly = c.outline_only;
   const action = staff
     ? h("a", { class: "btn btn-primary btn-lg", href: `#/teach/course/${id}` }, "Edit this course")
+    : !c.enrollable && !enrolled
+      ? h("p", { class: "notice" }, icon("clock", 18),
+          c.status === "retired" ? "This course is no longer open for new students." : "This course is being prepared. The plan is below; enrolment opens when the lessons are published.")
     : enrolled
       ? (firstOpen ? h("a", { class: "btn btn-primary btn-lg", href: `#/learn/${id}/${firstOpen.id}` }, c.progress && c.progress.done ? "Continue learning" : "Start the course") : null)
       : h("button", { type: "button", class: "btn btn-primary btn-lg", onclick: enroll }, app.me ? "Enroll for free" : "Sign up to enroll");
@@ -127,7 +123,7 @@ export async function course(root, [id], app) {
     c.sections.filter((s) => s.lessons.length).map((s) => h("li", { class: "syl-section" },
       h("h3", null, s.title),
       h("ol", null, s.lessons.map((l) => {
-        const open = enrolled || staff || l.is_preview;
+        const open = !outlineOnly && (enrolled || staff || l.is_preview) || (staff && outlineOnly);
         const label = h("span", { class: "syl-title" }, l.title);
         return h("li", { class: `syl-stop ${l.done ? "is-done" : ""}` },
           h("span", { class: "stop-dot", "aria-hidden": "true" }),
@@ -142,24 +138,45 @@ export async function course(root, [id], app) {
   mount(root,
     h("section", { class: "course-hero", style: { "--line": color } },
       h("div", { class: "page" },
-        h("a", { class: "back", href: "#/catalog" }, icon("left", 16), "All courses"),
-        h("p", { class: "course-subject" }, c.subject ? c.subject.name : "General"),
+        h("a", { class: "back", href: "#/catalog" }, icon("left", 16), "Explore"),
+        h("p", { class: "course-subject" },
+          c.division ? h("a", { href: `#/division/${c.division.slug}` }, c.division.name) : c.subject ? c.subject.name : "General",
+          c.status !== "published" ? h("span", { class: `status-badge status-${c.status}` }, STATUS[c.status] || c.status) : null),
         h("h1", null, c.title),
         c.summary ? h("p", { class: "lead" }, c.summary) : null,
-        h("p", { class: "course-facts" },
-          `${LEVEL[c.level]}, ${plural(c.lessons, "lesson")}, ${plural(c.students, "student")}`,
-          c.status !== "published" ? h("span", { class: "pill pill-warn" }, "Draft, only the teaching team can see it") : null),
+        h("ul", { class: "fact-list" },
+          h("li", null, h("span", null, "Level"), h("strong", null, LEVEL[c.level] || c.level)),
+          h("li", null, h("span", null, outlineOnly ? "Planned lessons" : "Lessons"), h("strong", null, String(c.lessons))),
+          hoursText(c) ? h("li", null, h("span", null, "Estimated time"), h("strong", null, hoursText(c))) : null,
+          h("li", null, h("span", null, "Language"), h("strong", null, (c.language || "en").toUpperCase())),
+          c.enrollable ? h("li", null, h("span", null, "Students"), h("strong", null, String(c.students))) : null),
+        staff && ["draft", "review"].includes(c.status) ? h("p", { class: "pill pill-warn" }, "Only the teaching team can see this course") : null,
         enrolled && c.progress ? h("div", { class: "course-progress" }, strip(c.progress.total, c.progress.done, color),
           h("span", null, `${c.progress.done} of ${c.progress.total} lessons done`),
           h("a", { href: `#/grades/${id}` }, "My grades")) : null,
         h("div", { class: "course-actions" }, action))),
     h("div", { class: "page course-body" },
       h("div", null,
+        c.outcomes && c.outcomes.length ? h("section", { class: "course-about" }, h("h2", null, "What you'll be able to do"),
+          h("ul", { class: "outcomes" }, c.outcomes.map((o) => h("li", null, icon("check", 16), h("span", null, o))))) : null,
         c.description ? h("section", { class: "course-about" }, h("h2", null, "About this course"),
           h("div", { class: "prose", html: renderMarkdown(c.description) })) : null,
-        h("section", null, h("h2", null, "What's inside"), allLessons.length ? syllabus : h("p", { class: "muted" }, "Lessons are coming soon."))),
+        h("section", null, h("h2", null, outlineOnly ? "Course plan" : "What's inside"),
+          outlineOnly ? h("p", { class: "muted outline-note" }, "Lesson titles from the course plan. They open once the course is published.") : null,
+          allLessons.length ? syllabus : h("p", { class: "muted" }, "Lessons are coming soon."))),
       h("aside", { class: "course-side" },
-        h("h2", null, "Teachers"),
+        c.audience ? h("section", { class: "side-block" }, h("h2", null, "Who it's for"), h("p", null, c.audience)) : null,
+        c.prerequisites && c.prerequisites.length ? h("section", { class: "side-block" }, h("h2", null, "Before you start"),
+          h("ul", { class: "plain-list" }, c.prerequisites.map((p) => h("li", null,
+            p.id ? h("a", { href: `#/course/${p.id}` }, p.title) : p.title,
+            p.status && p.status !== "published" ? h("span", { class: "muted small" }, ` (${(STATUS[p.status] || p.status).toLowerCase()})`) : null)))) : null,
+        c.tools && c.tools.length ? h("section", { class: "side-block" }, h("h2", null, "Tools"),
+          h("ul", { class: "plain-list" }, c.tools.map((t) => h("li", null, t)))) : null,
+        c.tags && c.tags.length ? h("section", { class: "side-block" }, h("h2", null, "Topics"),
+          h("ul", { class: "topic-chips" }, c.tags.map((t) => h("li", null, h("a", { class: "topic-chip", href: `#/catalog?q=${encodeURIComponent(t)}` }, t))))) : null,
+        c.sources && c.sources.length ? h("section", { class: "side-block" }, h("h2", null, "References"),
+          h("ul", { class: "plain-list" }, c.sources.map((r) => h("li", null, h("a", { href: r.url, target: "_blank", rel: "noopener" }, r.title))))) : null,
+        c.teachers.length ? h("h2", null, "Teachers") : null,
         h("ul", { class: "people" }, c.teachers.map((t) => h("li", null,
           h("span", { class: "avatar", "aria-hidden": "true" }, t.name.charAt(0).toUpperCase()),
           h("span", null, h("strong", null, t.name), h("small", null, t.role === "assistant" ? "Assistant" : "Teacher"))))),

@@ -5,6 +5,7 @@ import secrets
 from contextlib import asynccontextmanager
 
 from starlette.applications import Starlette
+from starlette.concurrency import run_in_threadpool
 from starlette.middleware import Middleware
 from starlette.middleware.gzip import GZipMiddleware
 from starlette.responses import FileResponse, JSONResponse
@@ -64,6 +65,12 @@ async def lifespan(app):
               "Set DATABASE_URL to a Render PostgreSQL database.")
     db.migrate()
     ensure_admin()
+    if config.CATALOG_AUTO_IMPORT:
+        from .curriculum import CatalogError, import_catalog
+        try:
+            await run_in_threadpool(import_catalog)
+        except CatalogError as e:
+            print("WARNING: curriculum catalogue not imported:\n" + str(e))
     yield
 
 

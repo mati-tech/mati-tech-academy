@@ -1,0 +1,186 @@
+{
+ "schema": 1,
+ "slug": "introduction-to-cybersecurity",
+ "title": "Introduction to Cybersecurity",
+ "division": "cybersecurity",
+ "level": "beginner",
+ "summary": "Learn the foundations of defending systems and data: core principles, common threats, network and application security basics, and how to respond to incidents.",
+ "audience": "Beginners interested in security, and developers and IT staff who want safer habits.",
+ "outcomes": [
+  "Explain confidentiality, integrity and availability",
+  "Describe common attacks and how they are prevented",
+  "Explain authentication, MFA and password storage",
+  "Recognise the OWASP Top 10 risk categories",
+  "Describe the stages of incident response",
+  "Apply basic hardening to a personal device"
+ ],
+ "tools": [
+  "A virtual machine for labs",
+  "A web browser"
+ ],
+ "tags": [
+  "cybersecurity",
+  "owasp",
+  "authentication",
+  "incident response",
+  "defense"
+ ],
+ "duration_hours": [
+  20,
+  30
+ ],
+ "prerequisites": [
+  "computer-fundamentals",
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "NIST Cybersecurity Framework",
+   "url": "https://www.nist.gov/cyberframework"
+  },
+  {
+   "title": "OWASP Top 10",
+   "url": "https://owasp.org/www-project-top-ten/"
+  }
+ ],
+ "notes": "All practical work happens in sandbox labs on systems the learner owns.",
+ "modules": [
+  {
+   "title": "Security foundations",
+   "description": "Principles and vocabulary.",
+   "lessons": [
+    {
+     "title": "Why security matters",
+     "objectives": [
+      "Describe assets, threats and risk"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "The CIA triad",
+     "objectives": [
+      "Classify incidents by what they affect"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Threat modeling basics",
+     "objectives": [
+      "List threats for a simple system"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "People and passwords",
+   "description": "The most common entry point.",
+   "lessons": [
+    {
+     "title": "Phishing and social engineering",
+     "objectives": [
+      "Recognise and report phishing"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Authentication and MFA",
+     "objectives": [
+      "Explain factors and why MFA helps"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "How passwords should be stored",
+     "objectives": [
+      "Explain hashing and salting"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Network and system defense",
+   "description": "Protecting machines and networks.",
+   "lessons": [
+    {
+     "title": "Firewalls and segmentation",
+     "objectives": [
+      "Explain how traffic is filtered"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Updates and hardening",
+     "objectives": [
+      "Apply a hardening checklist"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Logging and monitoring",
+     "objectives": [
+      "Explain why logs matter"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Application security",
+   "description": "Safer software.",
+   "lessons": [
+    {
+     "title": "The OWASP Top 10",
+     "objectives": [
+      "Name the main risk categories"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Injection and XSS",
+     "objectives": [
+      "Explain the cause and the fix"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Secure development habits",
+     "objectives": [
+      "Apply input validation and least privilege"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Incidents and careers",
+   "description": "When things go wrong.",
+   "lessons": [
+    {
+     "title": "Incident response",
+     "objectives": [
+      "Describe the response stages"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Lab: secure a virtual machine",
+     "objectives": [
+      "Harden a sandbox VM and verify it"
+     ],
+     "minutes": 60
+    },
+    {
+     "title": "Paths in cybersecurity",
+     "objectives": [
+      "Compare defensive and offensive career paths"
+     ],
+     "minutes": 20
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

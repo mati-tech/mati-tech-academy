@@ -1,0 +1,2345 @@
+{
+ "schema": 1,
+ "divisions": [
+  {
+   "slug": "digital-computer-foundations",
+   "number": 1,
+   "name": "Digital & Computer Foundations",
+   "summary": "How computers work and how to use them confidently: hardware, operating systems, files, the internet and staying safe online.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Computer literacy",
+      "History and evolution of computing",
+      "Computer types",
+      "Desktops",
+      "Laptops",
+      "Workstations",
+      "Servers",
+      "Mainframes",
+      "Supercomputers",
+      "Embedded/mobile computers",
+      "Hardware/software",
+      "OS concepts",
+      "Files",
+      "Folders and formats",
+      "Storage",
+      "Data and information",
+      "Analog/digital",
+      "Binary",
+      "Peripherals",
+      "Input/output",
+      "Installation and updates",
+      "Basic troubleshooting",
+      "Maintenance",
+      "Productivity tools",
+      "Command-line introduction",
+      "Internet",
+      "Browser",
+      "Search",
+      "Email",
+      "Cloud basics",
+      "Collaboration",
+      "Digital citizenship",
+      "Privacy",
+      "Safety",
+      "Accessibility and terminology"
+     ]
+    }
+   ],
+   "topic_count": 35
+  },
+  {
+   "slug": "mathematics-logic-physics",
+   "number": 2,
+   "name": "Mathematics, Logic & Physics",
+   "summary": "The mathematics, logic and physics behind computing, from algebra and probability to circuits and signals.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Arithmetic",
+      "Algebra",
+      "Geometry",
+      "Trigonometry",
+      "Linear algebra",
+      "Vectors and matrices",
+      "Calculus",
+      "Multivariable calculus",
+      "Differential equations",
+      "Discrete mathematics",
+      "Logic",
+      "Predicate/propositional logic",
+      "Set theory",
+      "Relations",
+      "Functions",
+      "Graph theory",
+      "Combinatorics",
+      "Probability",
+      "Statistics",
+      "Bayesian statistics",
+      "Numerical methods",
+      "Optimization",
+      "Mathematical modeling",
+      "Boolean algebra",
+      "Number theory",
+      "Modular arithmetic",
+      "Cryptographic mathematics",
+      "Game theory",
+      "Information theory",
+      "Proofs",
+      "Computational physics",
+      "Electrical fundamentals",
+      "Circuits",
+      "AC/DC",
+      "Semiconductor fundamentals",
+      "Digital/analog electronics",
+      "Signals",
+      "Sensors",
+      "Actuators",
+      "PCB and laboratory instrumentation"
+     ]
+    }
+   ],
+   "topic_count": 40
+  },
+  {
+   "slug": "computer-science",
+   "number": 3,
+   "name": "Computer Science",
+   "summary": "The theory of computation: what can be computed, how efficiently, and how we reason about it formally.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Computational thinking",
+      "Abstraction",
+      "Decomposition",
+      "Formal methods",
+      "Theoretical CS",
+      "Automata",
+      "Finite automata",
+      "Regular languages",
+      "Grammars",
+      "Context-free languages",
+      "Pushdown automata",
+      "Turing machines",
+      "Computability",
+      "Decidability",
+      "Complexity",
+      "P/NP and related classes",
+      "Randomized computation",
+      "Lambda calculus",
+      "Type theory",
+      "Formal logic",
+      "Algorithmic lower bounds",
+      "Quantum computation theory"
+     ]
+    }
+   ],
+   "topic_count": 22
+  },
+  {
+   "slug": "programming-languages",
+   "number": 4,
+   "name": "Programming & Languages",
+   "summary": "Writing programs: core concepts, programming paradigms, more than 30 languages and how languages work inside.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Pseudocode",
+      "Flowcharts",
+      "Programming fundamentals",
+      "Variables",
+      "Types",
+      "Expressions",
+      "Control flow",
+      "Loops",
+      "Functions",
+      "Recursion",
+      "Scope",
+      "Closures",
+      "Modules",
+      "Packages",
+      "Exceptions",
+      "I/O",
+      "Debugging",
+      "Memory basics",
+      "Coding style",
+      "Documentation",
+      "Paradigms: procedural",
+      "Object-oriented",
+      "Functional",
+      "Declarative",
+      "Event-driven",
+      "Reactive",
+      "Concurrent",
+      "Parallel",
+      "Logic",
+      "Metaprogramming"
+     ]
+    },
+    {
+     "label": "Languages",
+     "topics": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "C",
+      "C++",
+      "Rust",
+      "Go",
+      "Java",
+      "C#",
+      "Kotlin",
+      "Swift",
+      "PHP",
+      "Ruby",
+      "Dart",
+      "R",
+      "MATLAB",
+      "Julia",
+      "Lua",
+      "Bash",
+      "PowerShell",
+      "SQL",
+      "Assembly",
+      "Haskell",
+      "Lisp/Scheme",
+      "Clojure",
+      "Elixir",
+      "F#",
+      "OCaml",
+      "Solidity",
+      "VHDL",
+      "Verilog",
+      "Fortran",
+      "COBOL"
+     ]
+    },
+    {
+     "label": "Language internals",
+     "topics": [
+      "Compilers",
+      "Interpreters",
+      "Lexers",
+      "Parsers",
+      "ASTs",
+      "Runtime",
+      "Garbage collection",
+      "Memory management",
+      "Type systems",
+      "Generics",
+      "Reflection",
+      "FFI",
+      "JIT",
+      "Language design"
+     ]
+    }
+   ],
+   "topic_count": 77
+  },
+  {
+   "slug": "software-engineering",
+   "number": 5,
+   "name": "Software Engineering",
+   "summary": "Building software that lasts: requirements, design, architecture, clean code, quality and delivery.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "SDLC",
+      "Requirements elicitation/analysis/specification",
+      "Functional/non-functional requirements",
+      "Design",
+      "Architecture",
+      "SOLID",
+      "DRY",
+      "KISS",
+      "YAGNI",
+      "Separation of concerns",
+      "Clean code",
+      "Clean architecture",
+      "DDD",
+      "Object-oriented and functional design",
+      "Design patterns",
+      "MVC/MVP/MVVM",
+      "Layered",
+      "Hexagonal",
+      "Event-driven",
+      "Modular monolith",
+      "Microservices",
+      "UML and modeling",
+      "Refactoring",
+      "Technical debt",
+      "Code review",
+      "Quality",
+      "Reliability",
+      "Scalability",
+      "Performance",
+      "Documentation",
+      "Estimation",
+      "Project management",
+      "Configuration management",
+      "Release management",
+      "Legacy systems and modernization"
+     ]
+    }
+   ],
+   "topic_count": 35
+  },
+  {
+   "slug": "web-engineering",
+   "number": 6,
+   "name": "Web Engineering",
+   "summary": "How the web works and how to build it: protocols, HTML, CSS, JavaScript, frontend frameworks and backends.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Web history/architecture",
+      "Client-server",
+      "HTTP versions",
+      "HTTPS",
+      "TCP/IP",
+      "DNS",
+      "URLs/URIs",
+      "Browsers and rendering",
+      "Standards",
+      "Cookies",
+      "Sessions and cache",
+      "CDN",
+      "WebSockets",
+      "SSE",
+      "WebRTC",
+      "REST",
+      "GraphQL",
+      "GRPC",
+      "APIs",
+      "HTML",
+      "Semantic HTML",
+      "Forms and accessibility",
+      "CSS",
+      "Selectors",
+      "Variables",
+      "Flexbox",
+      "Grid",
+      "Responsive design",
+      "Animations",
+      "Sass and utility CSS",
+      "JavaScript/TypeScript",
+      "ES modules",
+      "DOM",
+      "Browser APIs",
+      "Async",
+      "Promises",
+      "Fetch",
+      "Storage",
+      "Workers and service workers",
+      "PWAs"
+     ]
+    },
+    {
+     "label": "Frontend frameworks",
+     "topics": [
+      "React",
+      "Next.js",
+      "Vue/Nuxt",
+      "Angular",
+      "Svelte/SvelteKit",
+      "Solid",
+      "Astro",
+      "Qwik"
+     ]
+    },
+    {
+     "label": "Frontend architecture",
+     "topics": [
+      "Components",
+      "State",
+      "Routing",
+      "SSR",
+      "SSG",
+      "Hydration",
+      "Streaming",
+      "Server/client components",
+      "Testing",
+      "Performance",
+      "Accessibility",
+      "Localization",
+      "SEO",
+      "Security and deployment"
+     ]
+    },
+    {
+     "label": "Backend",
+     "topics": [
+      "Server/runtime",
+      "Routing",
+      "Middleware",
+      "Validation",
+      "Auth",
+      "Business logic",
+      "Error handling",
+      "Logging",
+      "API design",
+      "Versioning",
+      "Gateways",
+      "Background jobs",
+      "Queues",
+      "Events",
+      "Caching",
+      "Real-time",
+      "Distributed systems and scaling"
+     ]
+    },
+    {
+     "label": "Ecosystems",
+     "topics": [
+      "Node/Express/Nest/Fastify",
+      "Python/Django/Flask/FastAPI",
+      "Java/Spring",
+      "C#/.NET/ASP.NET",
+      "PHP/Laravel/Symfony",
+      "Ruby/Rails",
+      "Go",
+      "Rust frameworks"
+     ]
+    }
+   ],
+   "topic_count": 87
+  },
+  {
+   "slug": "mobile-engineering",
+   "number": 7,
+   "name": "Mobile Engineering",
+   "summary": "Apps for phones and tablets: native Android and iOS, cross-platform frameworks, devices and store release.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Android",
+      "Kotlin and Java",
+      "Android Studio/SDK",
+      "Jetpack/Compose",
+      "Lifecycle",
+      "Navigation",
+      "Storage",
+      "Networking",
+      "Services",
+      "Notifications",
+      "Permissions",
+      "Security",
+      "Testing and store release. iOS",
+      "Swift",
+      "SwiftUI",
+      "UIKit",
+      "Xcode",
+      "Lifecycle",
+      "Persistence",
+      "Core Data",
+      "Networking",
+      "Concurrency",
+      "Notifications",
+      "Security",
+      "Tests and App Store release"
+     ]
+    },
+    {
+     "label": "Cross-platform",
+     "topics": [
+      "Flutter/Dart",
+      "React Native/Expo",
+      "Kotlin Multiplatform",
+      "Ionic/Capacitor",
+      "Native bridges",
+      "Mobile CI/CD",
+      "Performance",
+      "Security",
+      "Testing and distribution"
+     ]
+    },
+    {
+     "label": null,
+     "topics": [
+      "Offline-first",
+      "Sync",
+      "Location",
+      "Bluetooth",
+      "NFC",
+      "Camera",
+      "Biometrics",
+      "Wearables",
+      "Accessibility",
+      "Analytics and monetization"
+     ]
+    }
+   ],
+   "topic_count": 44
+  },
+  {
+   "slug": "desktop-engineering",
+   "number": 8,
+   "name": "Desktop Engineering",
+   "summary": "Desktop applications for Windows, macOS and Linux, from native toolkits to cross-platform frameworks.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Windows",
+      "MacOS and Linux desktop development",
+      "Electron",
+      "Tauri",
+      "Qt",
+      "GTK",
+      "NET WPF/WinUI/Windows Forms",
+      "JavaFX",
+      "Native APIs",
+      "Architecture",
+      "UX",
+      "Packaging",
+      "Installers",
+      "Updates",
+      "Security",
+      "Tests",
+      "Cross-platform development"
+     ]
+    }
+   ],
+   "topic_count": 17
+  },
+  {
+   "slug": "game-engineering",
+   "number": 9,
+   "name": "Game Engineering",
+   "summary": "Designing and building games: mechanics, engines, graphics, physics, multiplayer and publishing.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Game design",
+      "Mechanics",
+      "Math and physics",
+      "2D/3D",
+      "Unity",
+      "Unreal",
+      "Godot",
+      "C#/C++",
+      "Scripting",
+      "Game AI",
+      "Animation",
+      "Rendering",
+      "Shaders",
+      "Level design",
+      "Physics",
+      "Multiplayer",
+      "Networking and servers",
+      "Optimization",
+      "QA",
+      "Production",
+      "VR/AR games",
+      "Publishing",
+      "Monetization and audio"
+     ]
+    }
+   ],
+   "topic_count": 23
+  },
+  {
+   "slug": "computer-hardware-architecture",
+   "number": 10,
+   "name": "Computer Hardware & Architecture",
+   "summary": "How computers are built: processors, instruction sets, memory, buses, GPUs and hardware design.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Computer organization",
+      "CPU/ISA",
+      "X86/x64",
+      "ARM",
+      "RISC-V",
+      "Assembly",
+      "Registers",
+      "ALU",
+      "Control units",
+      "Pipelines",
+      "Superscalar",
+      "Out-of-order execution",
+      "Branch prediction",
+      "Cache and coherence",
+      "Memory hierarchy",
+      "RAM",
+      "Virtual memory and MMU",
+      "Interrupts",
+      "DMA",
+      "Buses",
+      "GPU architecture",
+      "Accelerators",
+      "SoC",
+      "FPGA",
+      "ASIC",
+      "Simulation and hardware design"
+     ]
+    }
+   ],
+   "topic_count": 26
+  },
+  {
+   "slug": "operating-systems",
+   "number": 11,
+   "name": "Operating Systems",
+   "summary": "How operating systems work and how to run them: processes, memory, files, and Linux, Windows and macOS in depth.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "OS principles",
+      "Kernel/user space",
+      "System calls",
+      "Processes",
+      "Threads",
+      "Scheduling",
+      "Context switching",
+      "Synchronization",
+      "Mutexes",
+      "Semaphores",
+      "Race conditions",
+      "Deadlocks",
+      "Memory",
+      "Paging and virtual memory",
+      "Filesystems",
+      "I/O",
+      "Drivers",
+      "Interrupts",
+      "Kernel architecture and security"
+     ]
+    },
+    {
+     "label": "Linux",
+     "topics": [
+      "Distributions",
+      "Boot",
+      "Kernel",
+      "Shell/Bash",
+      "Filesystem hierarchy",
+      "Permissions",
+      "Users/groups",
+      "Processes",
+      "Systemd",
+      "Packages",
+      "Network",
+      "Storage",
+      "Logs",
+      "SSH",
+      "Troubleshooting",
+      "Administration",
+      "Performance",
+      "Security and kernel development"
+     ]
+    },
+    {
+     "label": "Windows",
+     "topics": [
+      "Architecture",
+      "Administration",
+      "Internals",
+      "Registry",
+      "PowerShell",
+      "Services",
+      "Active Directory",
+      "Group Policy",
+      "Server",
+      "Networking",
+      "Security",
+      "Deployment",
+      "Troubleshooting and performance. macOS",
+      "Unix/BSD",
+      "ChromeOS",
+      "Android/iOS internals",
+      "RTOS",
+      "QNX",
+      "Zephyr"
+     ]
+    }
+   ],
+   "topic_count": 56
+  },
+  {
+   "slug": "networking-telecommunications",
+   "number": 12,
+   "name": "Networking & Telecommunications",
+   "summary": "How networks connect the world: models, protocols, routing and switching, design, wireless and telecom.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Network fundamentals",
+      "LAN/WAN/MAN/PAN",
+      "Topologies",
+      "Devices",
+      "Cabling/fiber",
+      "OSI/TCP-IP",
+      "Ethernet",
+      "IPv4/IPv6",
+      "Subnetting",
+      "CIDR",
+      "MAC",
+      "ARP",
+      "ICMP",
+      "TCP/UDP",
+      "DNS",
+      "DHCP",
+      "NAT/PAT",
+      "HTTP/S",
+      "FTP/SFTP",
+      "SSH",
+      "SMTP/IMAP/POP",
+      "SNMP",
+      "NTP",
+      "LDAP",
+      "TLS",
+      "QUIC"
+     ]
+    },
+    {
+     "label": null,
+     "topics": [
+      "Switching/routing",
+      "VLAN",
+      "Trunking",
+      "STP",
+      "Aggregation",
+      "Static/dynamic routes",
+      "OSPF",
+      "BGP",
+      "Routing tables",
+      "Segmentation and troubleshooting"
+     ]
+    },
+    {
+     "label": null,
+     "topics": [
+      "Design",
+      "WAN",
+      "SD-WAN",
+      "SDN",
+      "MPLS",
+      "VPN/IPsec/WireGuard",
+      "Automation",
+      "Monitoring",
+      "QoS",
+      "Multicast",
+      "Load balancing",
+      "HA and network security"
+     ]
+    },
+    {
+     "label": "Wireless",
+     "topics": [
+      "Wi-Fi generations including Wi-Fi 7",
+      "Wireless security/site surveys",
+      "Bluetooth/BLE",
+      "Zigbee",
+      "Thread",
+      "LoRaWAN",
+      "RFID",
+      "NFC",
+      "4G/5G",
+      "Radio",
+      "Antennas",
+      "Satellite",
+      "VoIP/SIP and IoT connectivity"
+     ]
+    }
+   ],
+   "topic_count": 61
+  },
+  {
+   "slug": "database-systems",
+   "number": 13,
+   "name": "Database Systems",
+   "summary": "Storing and querying data: relational design, SQL, NoSQL, internals, distribution and administration.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Relational model",
+      "SQL",
+      "Design and ERD",
+      "Normalization",
+      "Denormalization",
+      "Keys/constraints",
+      "Indexes",
+      "Query optimization",
+      "Transactions/ACID/isolation",
+      "Locking/deadlocks",
+      "Procedures/views/triggers",
+      "Backups and recovery",
+      "Replication",
+      "Security"
+     ]
+    },
+    {
+     "label": null,
+     "topics": [
+      "PostgreSQL",
+      "MySQL",
+      "MariaDB",
+      "SQLite",
+      "SQL Server",
+      "Oracle",
+      "CockroachDB",
+      "DB2"
+     ]
+    },
+    {
+     "label": "NoSQL",
+     "topics": [
+      "Documents (MongoDB/CouchDB)",
+      "Key-value (Redis/DynamoDB)",
+      "Wide-column (Cassandra/HBase)",
+      "Graph (Neo4j)",
+      "Time-series (InfluxDB)",
+      "Vector databases"
+     ]
+    },
+    {
+     "label": null,
+     "topics": [
+      "Internals",
+      "Storage engines",
+      "Query planners",
+      "Distributed databases",
+      "Sharding",
+      "Partitioning",
+      "Consistency",
+      "CAP",
+      "Migrations",
+      "Observability",
+      "Tuning",
+      "Administration",
+      "HA and DR"
+     ]
+    }
+   ],
+   "topic_count": 41
+  },
+  {
+   "slug": "data-engineering",
+   "number": 14,
+   "name": "Data Engineering",
+   "summary": "Moving and shaping data at scale: pipelines, ETL, streaming, warehouses, lakes and data platforms.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Data pipelines",
+      "Ingestion",
+      "ETL/ELT",
+      "Batch/stream processing",
+      "Transformations",
+      "Data cleaning",
+      "Validation and quality",
+      "Modeling",
+      "Warehouse/lake/lakehouse/mart",
+      "Orchestration (Airflow, Dagster, Prefect)",
+      "Spark",
+      "Flink",
+      "Kafka",
+      "RabbitMQ",
+      "Debezium",
+      "CDC",
+      "Integration",
+      "Data APIs",
+      "Governance",
+      "Metadata",
+      "Lineage",
+      "Catalogs",
+      "Observability",
+      "Platform architecture",
+      "Cloud data engineering"
+     ]
+    }
+   ],
+   "topic_count": 25
+  },
+  {
+   "slug": "cloud-computing",
+   "number": 15,
+   "name": "Cloud Computing",
+   "summary": "Running systems in the cloud: core concepts and the main providers, including AWS, Azure and Google Cloud.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Cloud concepts",
+      "IaaS/PaaS/SaaS/FaaS",
+      "Public/private/hybrid/multi-cloud",
+      "Networking",
+      "Storage",
+      "Databases",
+      "Security",
+      "IAM",
+      "Governance",
+      "Migration",
+      "Resiliency",
+      "Monitoring",
+      "Backup/DR",
+      "Cost and architecture"
+     ]
+    },
+    {
+     "label": "AWS",
+     "topics": [
+      "IAM",
+      "EC2",
+      "S3",
+      "EBS",
+      "VPC",
+      "Route 53",
+      "CloudFront",
+      "RDS",
+      "DynamoDB",
+      "Lambda",
+      "ECS/EKS",
+      "CloudWatch",
+      "SQS/SNS",
+      "API Gateway"
+     ]
+    },
+    {
+     "label": "Azure",
+     "topics": [
+      "Entra ID",
+      "VMs",
+      "Networking",
+      "Storage",
+      "SQL/Cosmos",
+      "Functions",
+      "App Service",
+      "AKS",
+      "DevOps",
+      "Monitor"
+     ]
+    },
+    {
+     "label": "Google Cloud",
+     "topics": [
+      "IAM",
+      "Compute",
+      "Storage",
+      "VPC",
+      "Cloud SQL",
+      "BigQuery",
+      "Cloud Run",
+      "GKE",
+      "Functions",
+      "Pub/Sub",
+      "Monitoring"
+     ]
+    },
+    {
+     "label": "Other",
+     "topics": [
+      "Oracle",
+      "IBM",
+      "DigitalOcean",
+      "Hetzner",
+      "Cloudflare",
+      "OpenStack and other providers"
+     ]
+    }
+   ],
+   "topic_count": 55
+  },
+  {
+   "slug": "devops-sre-platform-engineering",
+   "number": 16,
+   "name": "DevOps, SRE & Platform Engineering",
+   "summary": "Shipping and operating software reliably: CI/CD, infrastructure as code, observability, SRE and platforms.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "DevOps culture",
+      "Delivery",
+      "CI/CD",
+      "Git/GitHub/GitLab/Jenkins",
+      "Builds and artifacts",
+      "IaC (Terraform/OpenTofu/Pulumi)",
+      "Configuration tools (Ansible/Chef/Puppet/Salt)",
+      "Environment management",
+      "Releases",
+      "Blue-green/canary/rollback",
+      "SRE",
+      "SLIs/SLOs/SLAs/error budgets",
+      "Incidents",
+      "Observability (metrics/logs/traces/OpenTelemetry, Prometheus/Grafana/ELK/OpenSearch/Datadog/New Relic)",
+      "On-call",
+      "Platform engineering",
+      "Internal developer platforms",
+      "Self-service",
+      "Developer experience",
+      "Production operations"
+     ]
+    }
+   ],
+   "topic_count": 20
+  },
+  {
+   "slug": "virtualization-containers",
+   "number": 17,
+   "name": "Virtualization & Containers",
+   "summary": "Virtual machines, containers and Kubernetes: packaging, running and orchestrating workloads.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Hypervisors",
+      "VMware",
+      "Hyper-V",
+      "KVM",
+      "VirtualBox",
+      "Proxmox",
+      "VMs",
+      "Virtual networking/storage"
+     ]
+    },
+    {
+     "label": null,
+     "topics": [
+      "Containers",
+      "Docker",
+      "Images",
+      "Compose",
+      "Registries",
+      "Security",
+      "Network and storage"
+     ]
+    },
+    {
+     "label": null,
+     "topics": [
+      "Kubernetes",
+      "Architecture",
+      "Pods",
+      "Deployments",
+      "Services",
+      "Ingress",
+      "ConfigMaps",
+      "Secrets",
+      "Helm",
+      "Operators",
+      "Kustomize",
+      "Administration",
+      "Security",
+      "Monitoring",
+      "Troubleshooting",
+      "Service meshes (Istio/Linkerd)",
+      "Cloud-native"
+     ]
+    }
+   ],
+   "topic_count": 32
+  },
+  {
+   "slug": "cybersecurity",
+   "number": 18,
+   "name": "Cybersecurity",
+   "summary": "Protecting systems and data: defensive security, secure development, authorized testing, forensics and governance.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Security principles",
+      "CIA",
+      "Architecture",
+      "Threat/vulnerability/risk",
+      "Threat modeling",
+      "Controls",
+      "Policy and awareness"
+     ]
+    },
+    {
+     "label": "Network security",
+     "topics": [
+      "Firewalls",
+      "IDS/IPS",
+      "Segmentation",
+      "Zero Trust",
+      "VPN",
+      "DNS/TLS security",
+      "NAC",
+      "DDoS",
+      "Detection and monitoring"
+     ]
+    },
+    {
+     "label": "App security",
+     "topics": [
+      "Secure coding",
+      "OWASP",
+      "Injection",
+      "XSS",
+      "CSRF",
+      "SSRF",
+      "Auth/access-control issues",
+      "IDOR",
+      "Session security",
+      "API/GraphQL security",
+      "OAuth/OIDC/SAML/JWT",
+      "Secrets",
+      "SDLC",
+      "DevSecOps",
+      "SAST/DAST/IAST",
+      "SCA",
+      "SBOM",
+      "Code review",
+      "Mobile and web testing"
+     ]
+    },
+    {
+     "label": "Authorized penetration testing",
+     "topics": [
+      "Scope/rules",
+      "Recon",
+      "OSINT",
+      "Discovery",
+      "Enumeration",
+      "Assessment",
+      "Lab-based exploitation",
+      "Web/API/network/wireless/cloud/AD assessments",
+      "Reporting",
+      "Remediation and retesting",
+      "Red/purple teams and CTFs"
+     ]
+    },
+    {
+     "label": "Forensics/IR",
+     "topics": [
+      "Evidence",
+      "Chain of custody",
+      "Disk/memory/filesystem/OS/mobile/network/cloud forensics",
+      "Logs",
+      "Triage",
+      "Containment",
+      "Eradication",
+      "Recovery",
+      "Reporting"
+     ]
+    },
+    {
+     "label": "SOC",
+     "topics": [
+      "SIEM",
+      "Splunk",
+      "Sentinel",
+      "Elastic",
+      "Triage",
+      "Detection engineering",
+      "Hunting",
+      "Threat intelligence",
+      "IOC/TTP",
+      "MITRE ATT&CK",
+      "EDR/XDR/SOAR",
+      "Log correlation and escalation"
+     ]
+    },
+    {
+     "label": "Malware/reverse engineering",
+     "topics": [
+      "Static/dynamic",
+      "Sandbox",
+      "Assembly",
+      "Binaries (ELF/PE/Mach-O)",
+      "Debugging",
+      "Ghidra",
+      "IDA concepts",
+      "Radare2",
+      "Memory",
+      "YARA",
+      "Malware classes and research"
+     ]
+    },
+    {
+     "label": "Cryptography",
+     "topics": [
+      "Symmetric/AES",
+      "Asymmetric/RSA/ECC",
+      "DH",
+      "Signatures",
+      "Hashes/SHA/HMAC",
+      "Password hashing/Argon2/PBKDF",
+      "PKI",
+      "TLS",
+      "Keys",
+      "Protocol risks",
+      "Post-quantum and hardware security"
+     ]
+    },
+    {
+     "label": "IAM",
+     "topics": [
+      "Lifecycle",
+      "Authentication/authorization",
+      "MFA",
+      "SSO",
+      "Federation",
+      "OAuth/OIDC/SAML/LDAP/AD/Entra",
+      "Governance",
+      "PAM",
+      "RBAC/ABAC",
+      "Zero Trust and audit"
+     ]
+    },
+    {
+     "label": "Governance",
+     "topics": [
+      "ISO 27001/2",
+      "NIST",
+      "CIS",
+      "SOC 2",
+      "PCI DSS",
+      "GDPR",
+      "Audits",
+      "Privacy",
+      "Continuity",
+      "Vendor risk",
+      "CISO and maturity"
+     ]
+    }
+   ],
+   "topic_count": 110,
+   "safety_note": "All offensive security exercises must be authorized and confined to owned systems, sandbox labs or explicit permission. Do not create real-world exploit instructions that facilitate unauthorized access."
+  },
+  {
+   "slug": "artificial-intelligence",
+   "number": 19,
+   "name": "Artificial Intelligence",
+   "summary": "Foundations of artificial intelligence and how to engineer reliable AI applications and agents.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "AI foundations/history",
+      "Search and heuristics",
+      "Knowledge representation",
+      "Symbolic AI",
+      "Expert systems",
+      "Planning",
+      "Agents",
+      "Multi-agent systems",
+      "Ethics",
+      "Safety and evaluation"
+     ]
+    },
+    {
+     "label": null,
+     "topics": [
+      "AI application engineering",
+      "APIs",
+      "Prompting",
+      "Structured output",
+      "Tool/function calling",
+      "Multimodal applications",
+      "AI workflows",
+      "Agent systems",
+      "Memory",
+      "Orchestration",
+      "Guardrails",
+      "Evaluation",
+      "Observability",
+      "Security",
+      "Cost",
+      "Latency and deployment"
+     ]
+    }
+   ],
+   "topic_count": 26
+  },
+  {
+   "slug": "machine-learning-deep-learning",
+   "number": 20,
+   "name": "Machine Learning & Deep Learning",
+   "summary": "Machine learning from first principles to deep learning, with the tools used in practice.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "ML math",
+      "Data preprocessing",
+      "Features",
+      "Supervised",
+      "Unsupervised",
+      "Semi/self-supervised learning",
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality reduction",
+      "Trees",
+      "Forests",
+      "Boosting (XGBoost/LightGBM/CatBoost)",
+      "SVM",
+      "KNN",
+      "Naive Bayes",
+      "Validation",
+      "Overfit",
+      "Metrics",
+      "Tuning",
+      "Interpretability",
+      "Scikit-learn and pipelines"
+     ]
+    },
+    {
+     "label": "Deep learning",
+     "topics": [
+      "Neural nets",
+      "Activation/loss",
+      "Backprop",
+      "Optimization",
+      "CNN",
+      "RNN/LSTM/GRU",
+      "Transformers",
+      "Attention",
+      "Embeddings",
+      "Autoencoders",
+      "VAEs",
+      "GANs",
+      "Diffusion",
+      "Transfer learning",
+      "Regularization",
+      "PyTorch/TensorFlow/JAX",
+      "GPUs and deployment"
+     ]
+    }
+   ],
+   "topic_count": 39
+  },
+  {
+   "slug": "data-science-analytics",
+   "number": 21,
+   "name": "Data Science & Analytics",
+   "summary": "Turning data into decisions: statistics, analysis, business intelligence, big data and visualization.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Data science methodology",
+      "Python/R",
+      "Acquisition",
+      "Cleaning/wrangling",
+      "EDA",
+      "Statistics",
+      "Visualization",
+      "Statistical/predictive/prescriptive analysis",
+      "Feature engineering",
+      "Model interpretation",
+      "Ethics and projects"
+     ]
+    },
+    {
+     "label": "Statistics",
+     "topics": [
+      "Sampling",
+      "Inference",
+      "Hypothesis tests",
+      "Confidence intervals",
+      "Regression",
+      "Correlation",
+      "Causal inference",
+      "Experimental design",
+      "A/B tests",
+      "Bayesian methods",
+      "Time-series",
+      "Forecasting",
+      "Survival and multivariate analysis"
+     ]
+    },
+    {
+     "label": "BI",
+     "topics": [
+      "Reporting",
+      "KPI",
+      "SQL",
+      "Dimensional modeling",
+      "Star/snowflake",
+      "OLAP",
+      "Power BI",
+      "Tableau",
+      "Looker",
+      "Excel",
+      "Dashboards and governance"
+     ]
+    },
+    {
+     "label": "Big data",
+     "topics": [
+      "Hadoop/HDFS/MapReduce",
+      "Spark",
+      "Kafka",
+      "Flink",
+      "Distributed processing",
+      "Storage",
+      "Lake/lakehouse",
+      "Governance and security"
+     ]
+    },
+    {
+     "label": "Visualization",
+     "topics": [
+      "Storytelling",
+      "Chart design",
+      "Interactive",
+      "Scientific",
+      "Geospatial",
+      "Plotly",
+      "Matplotlib",
+      "D3",
+      "Vega and accessibility"
+     ]
+    }
+   ],
+   "topic_count": 52
+  },
+  {
+   "slug": "robotics-embedded-systems",
+   "number": 22,
+   "name": "Robotics & Embedded Systems",
+   "summary": "Robots and embedded devices: mechanics, control, perception, ROS, microcontrollers and firmware.",
+   "topic_groups": [
+    {
+     "label": "Robotics",
+     "topics": [
+      "Mechanics",
+      "Kinematics",
+      "Dynamics",
+      "Control",
+      "Motion",
+      "Planning",
+      "Localization",
+      "Navigation",
+      "SLAM",
+      "Sensors",
+      "Actuators",
+      "Perception",
+      "ROS/ROS 2",
+      "Simulation",
+      "Industrial/mobile/manipulator robots",
+      "HRI and safety"
+     ]
+    },
+    {
+     "label": "Embedded",
+     "topics": [
+      "Architecture",
+      "Microcontrollers/processors",
+      "ARM/RISC-V",
+      "Embedded C/C++/Rust",
+      "Firmware",
+      "Bootloaders",
+      "GPIO",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "ADC/DAC/PWM",
+      "Interrupts",
+      "RTOS/FreeRTOS/Zephyr",
+      "Embedded Linux",
+      "Drivers",
+      "Debugging",
+      "Testing and security"
+     ]
+    }
+   ],
+   "topic_count": 34
+  },
+  {
+   "slug": "iot-edge-computing",
+   "number": 23,
+   "name": "IoT & Edge Computing",
+   "summary": "Connected devices and edge computing: sensors, boards, protocols, cloud management and security.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "IoT architectures/devices/sensors/actuators",
+      "Arduino",
+      "ESP32",
+      "Raspberry Pi",
+      "Embedded Linux",
+      "MQTT",
+      "CoAP",
+      "HTTP",
+      "Gateways",
+      "Device/cloud management",
+      "Data pipelines",
+      "Security",
+      "Monitoring",
+      "Smart home/city",
+      "Industrial IoT",
+      "Prototyping",
+      "Edge computing and Edge AI"
+     ]
+    }
+   ],
+   "topic_count": 17
+  },
+  {
+   "slug": "computer-vision",
+   "number": 24,
+   "name": "Computer Vision",
+   "summary": "Teaching computers to see: image processing, detection, segmentation, 3D vision and deployment.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Image representation/processing/filtering",
+      "Features",
+      "Classification",
+      "Detection",
+      "Segmentation",
+      "Tracking",
+      "Optical flow",
+      "OCR",
+      "3D/stereo/depth",
+      "Vision transformers",
+      "OpenCV",
+      "Deep learning",
+      "Deployment",
+      "Industrial",
+      "Medical (non-clinical educational context)",
+      "Robotics and research applications"
+     ]
+    }
+   ],
+   "topic_count": 16
+  },
+  {
+   "slug": "ar-vr-spatial-computing",
+   "number": 25,
+   "name": "AR, VR & Spatial Computing",
+   "summary": "Augmented, virtual and mixed reality: 3D graphics, tracking, interaction and immersive app development.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "XR",
+      "3D math/graphics",
+      "Spatial interfaces",
+      "Tracking",
+      "Motion/hand tracking",
+      "Spatial interaction",
+      "Hardware",
+      "Unity/Unreal XR",
+      "OpenXR/WebXR",
+      "UX",
+      "Performance",
+      "Accessibility",
+      "Immersive apps"
+     ]
+    }
+   ],
+   "topic_count": 13
+  },
+  {
+   "slug": "blockchain-distributed-ledgers",
+   "number": 26,
+   "name": "Blockchain & Distributed Ledgers",
+   "summary": "How blockchains and distributed ledgers work, from consensus and wallets to smart contracts and auditing.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Distributed ledger architecture",
+      "Hashes",
+      "Consensus",
+      "PoW/PoS",
+      "Nodes",
+      "Wallets and keys",
+      "Transactions",
+      "Bitcoin/Ethereum concepts",
+      "Smart contracts",
+      "Solidity/EVM",
+      "Testing and security",
+      "Tokenization",
+      "DeFi architecture",
+      "NFTs as technical concepts",
+      "Layer 1/2",
+      "Rollups",
+      "Scaling",
+      "Governance",
+      "Privacy",
+      "DApps",
+      "Auditing"
+     ]
+    }
+   ],
+   "topic_count": 21
+  },
+  {
+   "slug": "quantum-computing",
+   "number": 27,
+   "name": "Quantum Computing",
+   "summary": "Quantum computing concepts, circuits and algorithms, with simulators and real toolkits.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Quantum mechanics concepts",
+      "Qubits",
+      "Superposition/entanglement",
+      "Measurement",
+      "Gates/circuits",
+      "Algorithms",
+      "Error correction",
+      "Hardware",
+      "Simulators",
+      "Cryptography",
+      "Quantum information/complexity",
+      "Quantum ML",
+      "Qiskit/Cirq and research"
+     ]
+    }
+   ],
+   "topic_count": 13
+  },
+  {
+   "slug": "hpc-scientific-computing",
+   "number": 28,
+   "name": "HPC & Scientific Computing",
+   "summary": "High-performance and scientific computing: parallel programming, GPUs, clusters and numerical methods.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "HPC",
+      "Parallel/distributed/cluster/supercomputing",
+      "GPUs/CUDA/OpenCL",
+      "MPI/OpenMP",
+      "Parallel algorithms",
+      "HPC architecture/network/storage",
+      "Numerical and scientific computing",
+      "Profiling",
+      "Optimization",
+      "Scheduling (Slurm)",
+      "Cloud HPC and applications"
+     ]
+    }
+   ],
+   "topic_count": 11
+  },
+  {
+   "slug": "graphics-rendering",
+   "number": 29,
+   "name": "Graphics & Rendering",
+   "summary": "Computer graphics and rendering: the math, the pipelines, shaders and modern graphics APIs.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Computer graphics",
+      "Mathematics",
+      "2D/3D",
+      "Rasterization",
+      "Ray/path tracing",
+      "Shaders (GLSL/HLSL)",
+      "WebGL/WebGPU",
+      "OpenGL/Vulkan/DirectX/Metal",
+      "Rendering pipelines",
+      "GPU architecture",
+      "Optimization",
+      "Procedural graphics",
+      "Animation and engines"
+     ]
+    }
+   ],
+   "topic_count": 13
+  },
+  {
+   "slug": "it-support-it-administration",
+   "number": 30,
+   "name": "IT Support & IT Administration",
+   "summary": "Supporting users and running IT: help desk, troubleshooting and day-to-day system administration.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Help desk/service desk",
+      "Ticketing",
+      "Incident handling",
+      "User support",
+      "Hardware/software/OS/network/printer troubleshooting",
+      "Remote support",
+      "Desktop/mobile support",
+      "Documentation",
+      "Knowledge base",
+      "Inventory",
+      "Onboarding/offboarding",
+      "Escalation"
+     ]
+    },
+    {
+     "label": "System administration",
+     "topics": [
+      "Linux/Windows/macOS",
+      "Identity/users/groups",
+      "Storage",
+      "Backup",
+      "Monitoring",
+      "Patching",
+      "Configuration",
+      "Automation/scripts",
+      "Maintenance and security"
+     ]
+    }
+   ],
+   "topic_count": 21
+  },
+  {
+   "slug": "enterprise-it-itsm",
+   "number": 31,
+   "name": "Enterprise IT & ITSM",
+   "summary": "Running IT in large organizations: enterprise infrastructure, governance and IT service management.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Enterprise infrastructure/systems/networking/storage/virtualization/cloud/security/identity",
+      "IT governance",
+      "Asset and vendor management",
+      "Transformation and modernization"
+     ]
+    },
+    {
+     "label": "ITSM/ITIL",
+     "topics": [
+      "Service lifecycle",
+      "Incident",
+      "Problem",
+      "Change",
+      "Release",
+      "Configuration",
+      "Request",
+      "Knowledge",
+      "Service catalog",
+      "SLA and metrics"
+     ]
+    }
+   ],
+   "topic_count": 14
+  },
+  {
+   "slug": "storage-data-centers",
+   "number": 32,
+   "name": "Storage & Data Centers",
+   "summary": "Storage systems, backup and disaster recovery, and how data centers are designed and run.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "DAS/NAS/SAN/object/block/file storage",
+      "RAID",
+      "Virtualization",
+      "Distributed storage (Ceph)",
+      "Performance/capacity",
+      "Backup",
+      "Incremental/differential/immutable",
+      "Recovery testing",
+      "Disaster recovery and business continuity"
+     ]
+    },
+    {
+     "label": "Data centers",
+     "topics": [
+      "Servers",
+      "Racks",
+      "Networking",
+      "Power/UPS",
+      "Cooling",
+      "Environmental monitoring",
+      "Remote management",
+      "HA",
+      "Design",
+      "Automation and sustainability"
+     ]
+    }
+   ],
+   "topic_count": 19
+  },
+  {
+   "slug": "software-delivery-engineering-tools",
+   "number": 33,
+   "name": "Software Delivery & Engineering Tools",
+   "summary": "The developer's toolbox: editors, Git workflows, APIs and integration, and release engineering.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "IDE/editor",
+      "VS Code",
+      "JetBrains",
+      "Visual Studio",
+      "Vim/Neovim",
+      "Debugging/profiling",
+      "Formatting/linting/static analysis",
+      "Git workflows",
+      "Branching",
+      "Merge/rebase",
+      "PRs/reviews",
+      "Issue tracking (Jira/Linear)",
+      "Documentation",
+      "Developer productivity"
+     ]
+    },
+    {
+     "label": "API/integration",
+     "topics": [
+      "REST/GraphQL/gRPC",
+      "Webhooks",
+      "Gateways",
+      "Auth",
+      "Versioning",
+      "Testing",
+      "OpenAPI/Swagger",
+      "Postman/Insomnia",
+      "Third-party and enterprise integration",
+      "Middleware/iPaaS and API management"
+     ]
+    },
+    {
+     "label": "Release",
+     "topics": [
+      "Build/deploy",
+      "Packaging",
+      "Versioning",
+      "Feature flags",
+      "Rollback",
+      "Staging/production and operational readiness"
+     ]
+    }
+   ],
+   "topic_count": 30
+  },
+  {
+   "slug": "performance-reliability-engineering",
+   "number": 34,
+   "name": "Performance & Reliability Engineering",
+   "summary": "Making systems fast and dependable: profiling, load testing, capacity, resilience and recovery.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Performance metrics",
+      "Profiling",
+      "Benchmarking",
+      "Load/stress",
+      "Capacity",
+      "Latency/throughput",
+      "CPU/memory",
+      "Database/network/frontend/cloud/GPU optimization",
+      "Scaling and performance monitoring"
+     ]
+    },
+    {
+     "label": "Reliability",
+     "topics": [
+      "Fault tolerance",
+      "Resilience",
+      "Availability",
+      "Redundancy",
+      "Failover",
+      "Disaster recovery",
+      "Chaos engineering",
+      "Fault injection",
+      "Distributed reliability",
+      "Recovery and operational readiness"
+     ]
+    }
+   ],
+   "topic_count": 19
+  },
+  {
+   "slug": "technology-product-management",
+   "number": 35,
+   "name": "Technology Product Management",
+   "summary": "Deciding what to build: product discovery, strategy, metrics, experiments and launches.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Discovery",
+      "Strategy",
+      "Vision",
+      "Roadmaps",
+      "Requirements",
+      "Prioritization",
+      "Lifecycle",
+      "Product-market fit",
+      "Research",
+      "Competition",
+      "Metrics",
+      "Analytics",
+      "Experiments/A-B",
+      "Feature planning",
+      "Launch",
+      "Product operations",
+      "Technical and AI product management"
+     ]
+    }
+   ],
+   "topic_count": 17
+  },
+  {
+   "slug": "project-program-management",
+   "number": 36,
+   "name": "Project & Program Management",
+   "summary": "Delivering technology projects: planning, risk, stakeholders and Agile, Scrum, Kanban and Waterfall.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Project lifecycle",
+      "Planning",
+      "Scope",
+      "Schedules",
+      "Budgets",
+      "Risks",
+      "Stakeholders",
+      "Resources",
+      "Reporting",
+      "Documentation",
+      "Agile/Scrum/Kanban/Lean/Waterfall/hybrid",
+      "Sprint planning/review/retrospective",
+      "Backlog",
+      "Programs",
+      "Portfolio",
+      "PMO and tooling"
+     ]
+    }
+   ],
+   "topic_count": 16
+  },
+  {
+   "slug": "technology-entrepreneurship",
+   "number": 37,
+   "name": "Technology Entrepreneurship",
+   "summary": "Starting and growing a technology business: validation, business models, MVPs, funding and growth.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Startup foundations",
+      "Validation",
+      "Research",
+      "Business models (SaaS/subscriptions/marketplaces/platforms)",
+      "Finance/accounting basics",
+      "Pricing",
+      "Monetization",
+      "MVP",
+      "Lean startup",
+      "Fundraising",
+      "Pitching",
+      "Venture capital",
+      "Bootstrapping",
+      "Growth",
+      "Scaling",
+      "Operations and commercialization"
+     ]
+    }
+   ],
+   "topic_count": 16
+  },
+  {
+   "slug": "it-consulting",
+   "number": 38,
+   "name": "IT Consulting",
+   "summary": "Advising clients on technology: discovery, assessments, solution design, proposals and delivery.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Discovery",
+      "Client needs",
+      "Methodologies",
+      "Assessments",
+      "Audits",
+      "Infrastructure/architecture",
+      "Digital transformation",
+      "Solution design",
+      "Proposals",
+      "Documentation",
+      "Presentations",
+      "Client management",
+      "Delivery",
+      "IT/cloud/security/data/AI consulting"
+     ]
+    }
+   ],
+   "topic_count": 14
+  },
+  {
+   "slug": "enterprise-architecture",
+   "number": 39,
+   "name": "Enterprise Architecture",
+   "summary": "Aligning technology with the business: architecture frameworks, modeling, governance and roadmaps.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Business/data/application/technology/security architecture",
+      "Frameworks (TOGAF, ArchiMate, Zachman concepts)",
+      "Modeling",
+      "Governance",
+      "Principles",
+      "Roadmaps",
+      "Documentation",
+      "Reviews",
+      "Solution architecture",
+      "Integration and modernization"
+     ]
+    }
+   ],
+   "topic_count": 10
+  },
+  {
+   "slug": "fintech",
+   "number": 40,
+   "name": "FinTech",
+   "summary": "Technology in finance: banking systems, payments, open banking, trading technology and regulation tech.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Financial technology",
+      "Banking architecture",
+      "Digital banking",
+      "Payment systems/gateways/processing",
+      "Cards",
+      "APIs",
+      "Open banking",
+      "Data",
+      "Trading systems",
+      "Algorithmic trading technology",
+      "Security",
+      "Blockchain",
+      "Regtech",
+      "Risk technology",
+      "Analytics and infrastructure"
+     ]
+    }
+   ],
+   "topic_count": 15
+  },
+  {
+   "slug": "healthtech",
+   "number": 41,
+   "name": "HealthTech",
+   "summary": "Technology in healthcare: health records, interoperability, imaging, privacy and telemedicine (educational context).",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Healthcare IT",
+      "EHR",
+      "Interoperability (HL7/FHIR)",
+      "Medical data",
+      "Imaging/PACS/DICOM",
+      "Analytics and AI",
+      "Clinical software",
+      "Device software",
+      "Privacy/security",
+      "Telemedicine",
+      "Health regulation fundamentals"
+     ]
+    },
+    {
+     "label": null,
+     "topics": [
+      "Clearly label educational content",
+      "Do not present nonvalidated software as clinical advice or diagnosis"
+     ]
+    }
+   ],
+   "topic_count": 13
+  },
+  {
+   "slug": "edtech",
+   "number": 42,
+   "name": "EdTech",
+   "summary": "Technology for learning: learning platforms, assessment, learning analytics and instructional design.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "LMS architecture",
+      "Learning platforms",
+      "Educational software",
+      "Virtual classrooms",
+      "Learning analytics",
+      "Assessment",
+      "Educational AI/adaptive learning",
+      "Personalization",
+      "Credentials",
+      "Accessibility",
+      "Instructional technology/design",
+      "Learning experience design",
+      "Platform engineering and educational data"
+     ]
+    }
+   ],
+   "topic_count": 13
+  },
+  {
+   "slug": "legaltech-govtech",
+   "number": 43,
+   "name": "LegalTech & GovTech",
+   "summary": "Technology for law and government: legal information systems, digital identity and public services.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Legal information systems",
+      "Document automation",
+      "Legal AI",
+      "Digital identity",
+      "E-government",
+      "Government data/service platforms",
+      "Public-sector security/cloud/governance",
+      "Civic tech",
+      "Digital service design"
+     ]
+    }
+   ],
+   "topic_count": 9
+  },
+  {
+   "slug": "industrial-manufacturing-technology",
+   "number": 44,
+   "name": "Industrial & Manufacturing Technology",
+   "summary": "Technology in factories and industry: OT, SCADA and PLCs, Industry 4.0, digital twins and OT security.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Industrial IT/OT",
+      "Industry 4.0",
+      "OT security",
+      "SCADA",
+      "PLC",
+      "ICS",
+      "Industrial networking",
+      "MES/ERP",
+      "IIoT",
+      "Digital twins",
+      "Smart factories",
+      "Predictive maintenance",
+      "Industrial data/AI",
+      "Manufacturing cybersecurity"
+     ]
+    }
+   ],
+   "topic_count": 14
+  },
+  {
+   "slug": "gis-geospatial-technology",
+   "number": 45,
+   "name": "GIS & Geospatial Technology",
+   "summary": "Working with maps and location: GIS, spatial data, remote sensing, web mapping and geospatial AI.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "GIS",
+      "Spatial data and databases",
+      "Coordinate systems/projections",
+      "GPS",
+      "Remote sensing/satellite data",
+      "QGIS/ArcGIS",
+      "Spatial analysis/statistics",
+      "Web GIS",
+      "APIs",
+      "Map development",
+      "Geospatial AI",
+      "Location intelligence and pipelines"
+     ]
+    }
+   ],
+   "topic_count": 12
+  },
+  {
+   "slug": "aerospace-space-computing",
+   "number": 46,
+   "name": "Aerospace & Space Computing",
+   "summary": "Software for aerospace and space: satellites, flight software, telemetry and mission computing.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Aerospace/space systems",
+      "Satellite software and communications",
+      "Space networks/data",
+      "Flight software",
+      "Embedded systems",
+      "Navigation",
+      "Telemetry",
+      "Remote sensing",
+      "Security",
+      "Mission computing",
+      "Robotics and analysis"
+     ]
+    }
+   ],
+   "topic_count": 11
+  },
+  {
+   "slug": "automotive-mobility-technology",
+   "number": 47,
+   "name": "Automotive & Mobility Technology",
+   "summary": "Software in vehicles and mobility: vehicle networks, embedded systems, EVs, ADAS and autonomy.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Vehicle software/electronics",
+      "Embedded",
+      "Vehicle networking (CAN/LIN/Automotive Ethernet)",
+      "AUTOSAR concepts",
+      "Security",
+      "EVs and battery-management software",
+      "Autonomous vehicles",
+      "ADAS",
+      "Sensor fusion",
+      "Mobility/transport software and smart mobility"
+     ]
+    }
+   ],
+   "topic_count": 10
+  },
+  {
+   "slug": "energy-environmental-computing",
+   "number": 48,
+   "name": "Energy & Environmental Computing",
+   "summary": "Computing for energy and the environment: smart grids, energy data, sustainability and green computing.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Energy software",
+      "Smart grids",
+      "Energy data/management",
+      "Renewable systems",
+      "IoT monitoring",
+      "Grid security",
+      "Climate/environmental data",
+      "Sustainability analytics",
+      "Green computing and data-center efficiency"
+     ]
+    }
+   ],
+   "topic_count": 9
+  },
+  {
+   "slug": "scientific-research-innovation",
+   "number": 49,
+   "name": "Scientific Research & Innovation",
+   "summary": "Doing research with computers: scientific computing, reproducibility, research methods and academic writing.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Scientific computing",
+      "Computational mathematics",
+      "Numerical computation",
+      "Simulation/modeling",
+      "Research programming",
+      "HPC",
+      "Scientific data",
+      "Reproducibility",
+      "Research methodology/ethics",
+      "Academic writing",
+      "Literature reviews",
+      "Citation management",
+      "Peer review",
+      "Experimental design",
+      "Research software engineering"
+     ]
+    },
+    {
+     "label": "Research domains",
+     "topics": [
+      "Algorithms",
+      "Languages",
+      "Systems",
+      "OS",
+      "Networking",
+      "Distributed computing",
+      "Databases",
+      "Security",
+      "AI/ML",
+      "Robotics",
+      "Vision",
+      "HCI",
+      "Graphics",
+      "Biology",
+      "Quantum",
+      "Architecture",
+      "Software engineering",
+      "Data and computational social science"
+     ]
+    }
+   ],
+   "topic_count": 33
+  },
+  {
+   "slug": "professional-skills-ethics-leadership",
+   "number": 50,
+   "name": "Professional Skills, Ethics & Leadership",
+   "summary": "The skills around the code: communication, careers, ethics, law and licensing, and technical leadership.",
+   "topic_groups": [
+    {
+     "label": null,
+     "topics": [
+      "Technical writing/documentation",
+      "Business writing",
+      "Presentations/public speaking",
+      "Reports",
+      "Collaboration",
+      "Remote/cross-cultural communication",
+      "Career planning",
+      "Skills assessment",
+      "Portfolio/GitHub",
+      "CV/resume",
+      "Professional profile",
+      "Technical/system-design/behavioral interviews",
+      "Job search",
+      "Networking",
+      "Freelancing/contracting",
+      "Mentorship",
+      "Computer/professional ethics",
+      "Privacy/digital rights",
+      "IP/copyright/open-source licensing",
+      "Software licensing",
+      "Data protection/GDPR concepts",
+      "Accessibility",
+      "Algorithmic bias",
+      "AI governance/responsibility",
+      "Sustainability",
+      "Technical leadership",
+      "Engineering management",
+      "Hiring",
+      "Conflict resolution",
+      "Delegation",
+      "Engineering culture",
+      "Strategy",
+      "Metrics and CTO foundations"
+     ]
+    }
+   ],
+   "topic_count": 33
+  }
+ ]
+}

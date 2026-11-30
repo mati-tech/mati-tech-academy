@@ -65,6 +65,10 @@ def can_view_lesson(ctx: Ctx, lesson: dict) -> bool:
     if role in STAFF:
         return True
     course = ctx.db.one("SELECT status FROM courses WHERE id = ?", lesson["course_id"])
-    if not course or course["status"] != "published" or lesson["status"] != "published":
+    if not course or lesson["status"] != "published":
+        return False
+    if course["status"] == "retired":          # retired: enrolled students keep access, nobody new
+        return role == "student"
+    if course["status"] != "published":
         return False
     return role == "student" or bool(lesson["is_preview"])

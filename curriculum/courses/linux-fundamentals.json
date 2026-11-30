@@ -1,0 +1,192 @@
+{
+ "schema": 1,
+ "slug": "linux-fundamentals",
+ "title": "Linux Fundamentals",
+ "division": "operating-systems",
+ "level": "beginner",
+ "summary": "Work confidently on the Linux command line: navigate the filesystem, manage files, users, permissions, processes and packages, and write simple shell scripts.",
+ "audience": "Beginners who want to use Linux for development, servers, cloud or security.",
+ "outcomes": [
+  "Navigate and manage files from the shell",
+  "Explain the Linux filesystem hierarchy",
+  "Set users, groups and permissions",
+  "Inspect and control processes and services",
+  "Install software with a package manager",
+  "Write simple Bash scripts"
+ ],
+ "tools": [
+  "A Linux distribution (Ubuntu or similar) or WSL",
+  "Bash",
+  "SSH"
+ ],
+ "tags": [
+  "linux",
+  "bash",
+  "command line",
+  "permissions",
+  "system administration"
+ ],
+ "duration_hours": [
+  20,
+  30
+ ],
+ "prerequisites": [
+  "computer-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "GNU Bash Reference Manual",
+   "url": "https://www.gnu.org/software/bash/manual/bash.html"
+  },
+  {
+   "title": "Linux man pages (man7.org)",
+   "url": "https://man7.org/linux/man-pages/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Getting started",
+   "description": "Access a Linux system.",
+   "lessons": [
+    {
+     "title": "What Linux is and where it runs",
+     "objectives": [
+      "Explain distributions and the kernel"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Your first shell session",
+     "objectives": [
+      "Run commands and read their output"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Getting help",
+     "objectives": [
+      "Use man, --help and tldr"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Files and the filesystem",
+   "description": "Moving around and managing files.",
+   "lessons": [
+    {
+     "title": "The filesystem hierarchy",
+     "objectives": [
+      "Know what lives in /etc, /home, /var and /usr"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Working with files",
+     "objectives": [
+      "Copy, move, remove and find files"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Viewing and editing text",
+     "objectives": [
+      "Use less, grep and a terminal editor"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Users and permissions",
+   "description": "Who can do what.",
+   "lessons": [
+    {
+     "title": "Users and groups",
+     "objectives": [
+      "Inspect and create users"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Permissions and ownership",
+     "objectives": [
+      "Read and change permissions with chmod and chown"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "sudo and root",
+     "objectives": [
+      "Run administrative commands safely"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Processes and software",
+   "description": "Running programs.",
+   "lessons": [
+    {
+     "title": "Processes",
+     "objectives": [
+      "Inspect and stop processes"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Services with systemd",
+     "objectives": [
+      "Start, stop and check services"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Packages",
+     "objectives": [
+      "Install and update software with apt"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Shell scripting and remote access",
+   "description": "Automating work.",
+   "lessons": [
+    {
+     "title": "Pipes and redirection",
+     "objectives": [
+      "Combine commands"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Bash scripts",
+     "objectives": [
+      "Write scripts with variables, conditions and loops"
+     ],
+     "minutes": 40
+    },
+    {
+     "title": "SSH",
+     "objectives": [
+      "Connect to a remote machine with keys"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Lab: automate a daily task",
+     "objectives": [
+      "Write and schedule a useful script"
+     ],
+     "minutes": 60
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

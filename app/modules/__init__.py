@@ -2,6 +2,6 @@
 
 To add a feature: create a module with `r = Router()`, write handlers, and add it here.
 """
-from . import assessments, auth, courses, files, lessons, progress
+from . import assessments, auth, catalog, courses, files, lessons, progress
 
-ALL = [auth, courses, lessons, assessments, progress, files]
+ALL = [auth, catalog, courses, lessons, assessments, progress, files]

@@ -7,6 +7,7 @@ import {
   confirmDelete, debounce, dialog, emptyState, field, fmtDate, h, icon, iconButton, mount, plural, saveIndicator, timeAgo, toast,
 } from "../ui.js";
 
+const STATUS_LABEL = { planned: "Planned", outline: "In preparation", draft: "Draft", review: "In review", published: "Open", retired: "Retired" };
 const ROLE = { admin: "Admin", owner: "Owner", teacher: "Teacher", assistant: "Assistant" };
 
 export async function dashboard(root, _p, app) {
@@ -31,7 +32,7 @@ export async function dashboard(root, _p, app) {
     h("h3", { class: "cc-title" }, c.title),
     strip(c.lessons, 0, lineColor(c), plural(c.lessons, "published lesson")),
     h("p", { class: "cc-meta" },
-      h("span", { class: `pill ${c.status === "published" ? "pill-ok" : "pill-warn"}` }, c.status === "published" ? "Published" : c.status === "archived" ? "Archived" : "Draft"),
+      h("span", { class: `pill ${c.status === "published" ? "pill-ok" : "pill-warn"}` }, STATUS_LABEL[c.status] || c.status),
       `${plural(c.students, "student")}, ${plural(c.lessons, "lesson")}`,
       c.to_grade ? h("span", { class: "pill pill-info" }, `${c.to_grade} to grade`) : null),
     h("p", { class: "cc-teachers" }, `Your role: ${ROLE[c.my_role] || c.my_role}`)));
@@ -82,7 +83,7 @@ export async function courseEditor(root, [id, tab = "outline"], app) {
       h("div", null,
         h("h1", null, c.title),
         h("p", { class: "muted" },
-          h("span", { class: `pill ${c.status === "published" ? "pill-ok" : "pill-warn"}` }, c.status === "published" ? "Published" : "Draft"),
+          h("span", { class: `pill ${c.status === "published" ? "pill-ok" : "pill-warn"}` }, STATUS_LABEL[c.status] || c.status),
           ` ${plural(c.students, "student")}, ${plural(c.lessons, "published lesson")}`)),
       h("div", { class: "head-actions" },
         h("a", { class: "btn btn-quiet", href: `#/course/${id}` }, icon("eye", 16), "View as student"),
@@ -200,8 +201,19 @@ async function outline(body, c, { app, canEdit, reload }) {
 }
 
 // ---- Details --------------------------------------------------------------------
+const STATUS_HELP = {
+  planned: "Planned: listed in the catalogue with its summary; no lessons visible.",
+  outline: "In preparation: listed with the lesson plan; students can't enrol yet.",
+  draft: "Draft: hidden from students while you write.",
+  review: "In review: hidden from students; ready for a second pair of eyes.",
+  published: "Open: students can find it and enrol.",
+  retired: "Retired: hidden from the catalogue; enrolled students keep access.",
+};
+const LEVELS = { orientation: "Orientation", beginner: "Beginner", intermediate: "Intermediate", advanced: "Advanced", professional: "Professional", expert: "Expert / research" };
+const splitList = (v, sep) => v.split(sep).map((x) => x.trim()).filter(Boolean);
+
 async function details(body, c, { app, canEdit }) {
-  const { subjects } = await api.get("/api/subjects");
+  const [{ subjects }, { divisions }] = await Promise.all([api.get("/api/subjects"), api.get("/api/divisions")]);
   const status = saveIndicator();
   const pending = {};
   const flush = debounce(async () => {
@@ -213,6 +225,7 @@ async function details(body, c, { app, canEdit }) {
   }, 700);
   const save = (k, v) => { pending[k] = v; flush(); };
   const dis = !canEdit;
+  const statusHelp = h("p", { class: "hint status-help" }, STATUS_HELP[c.status] || "");
 
   mount(body, h("div", { class: "form-cols" },
     h("div", { class: "stack" },
@@ -222,11 +235,32 @@ async function details(body, c, { app, canEdit }) {
         "Shown on the course card in the catalog."),
       h("div", { class: "field" }, h("span", { class: "label" }, "Full description"),
         dis ? h("div", { class: "prose", html: renderMarkdown(c.description) }) : mdEditor(c.description, (v) => save("description", v), { rows: 8 })),
+      field("Status", h("select", { disabled: dis, value: c.status, onchange: (e) => { save("status", e.target.value); statusHelp.textContent = STATUS_HELP[e.target.value]; } },
+        ...Object.keys(STATUS_HELP).map((k) => h("option", { value: k }, { planned: "Planned", outline: "In preparation", draft: "Draft", review: "In review", published: "Open", retired: "Retired" }[k]))),
+        null),
+      statusHelp,
       h("div", { class: "row" },
-        field("Subject", h("select", { disabled: dis, value: c.subject_id ? String(c.subject_id) : "", onchange: (e) => save("subject_id", e.target.value ? +e.target.value : null) },
-          h("option", { value: "" }, "No subject"), ...subjects.map((s) => h("option", { value: String(s.id) }, s.name)))),
+        field("School", h("select", { disabled: dis, value: c.division_id ? String(c.division_id) : "", onchange: (e) => save("division_id", e.target.value ? +e.target.value : null) },
+          h("option", { value: "" }, "No school"), ...divisions.map((d) => h("option", { value: String(d.id) }, `${String(d.number).padStart(2, "0")}  ${d.name}`)))),
+        field("Subject (colour line)", h("select", { disabled: dis, value: c.subject_id ? String(c.subject_id) : "", onchange: (e) => save("subject_id", e.target.value ? +e.target.value : null) },
+          h("option", { value: "" }, "No subject"), ...subjects.map((s) => h("option", { value: String(s.id) }, s.name))))),
+      h("div", { class: "row row-4" },
         field("Level", h("select", { disabled: dis, value: c.level, onchange: (e) => save("level", e.target.value) },
-          h("option", { value: "beginner" }, "Beginner"), h("option", { value: "intermediate" }, "Intermediate"), h("option", { value: "advanced" }, "Advanced"))))),
+          ...Object.entries(LEVELS).map(([k, v]) => h("option", { value: k }, v)))),
+        field("Language", h("input", { type: "text", value: c.language || "en", maxlength: 10, disabled: dis, oninput: (e) => e.target.value.trim().length >= 2 && save("language", e.target.value.trim()) })),
+        field("Hours, from", h("input", { type: "number", min: 0, max: 2000, value: c.duration_min_hours ?? "", disabled: dis, oninput: (e) => save("duration_min_hours", e.target.value === "" ? null : +e.target.value) })),
+        field("Hours, to", h("input", { type: "number", min: 0, max: 2000, value: c.duration_max_hours ?? "", disabled: dis, oninput: (e) => save("duration_max_hours", e.target.value === "" ? null : +e.target.value) }))),
+      field("What students will be able to do (one per line)", h("textarea", { rows: 5, disabled: dis, value: (c.outcomes || []).join("\n"),
+        placeholder: "Explain the OSI model\nCalculate IPv4 subnets", oninput: (e) => save("outcomes", splitList(e.target.value, "\n")) }),
+        "Start each line with a verb you could test: explain, build, calculate, compare."),
+      field("Who it's for", h("input", { type: "text", value: c.audience || "", maxlength: 500, disabled: dis, oninput: (e) => save("audience", e.target.value) })),
+      h("div", { class: "row" },
+        field("Tools (comma-separated)", h("input", { type: "text", value: (c.tools || []).join(", "), disabled: dis, oninput: (e) => save("tools", splitList(e.target.value, ",")) })),
+        field("Topics for search (comma-separated)", h("input", { type: "text", value: (c.tags || []).join(", "), disabled: dis, oninput: (e) => save("tags", splitList(e.target.value, ",")) }))),
+      field("Web address (slug)", h("input", { type: "text", value: c.slug || "", maxlength: 80, pattern: "[a-z0-9]+(-[a-z0-9]+)*", disabled: dis,
+        onchange: (e) => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(e.target.value) ? save("slug", e.target.value) : toast("Use lowercase letters, numbers and hyphens.", "error") }),
+        "Lowercase words joined by hyphens, like networking-fundamentals."),
+      c.managed ? h("p", { class: "notice" }, icon("book", 16), "This course came from the curriculum catalogue. Your first edit takes it over, and later catalogue updates won't overwrite your changes.") : null),
     ["admin", "owner"].includes(c.my_role) ? h("div", { class: "danger-zone" },
       h("h2", null, "Delete course"),
       h("p", { class: "muted" }, "Deletes every lesson, quiz attempt, submission and enrollment in this course."),

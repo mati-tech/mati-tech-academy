@@ -1,0 +1,151 @@
+{
+ "schema": 1,
+ "slug": "git-development-workflow",
+ "title": "Git and Software Development Workflow",
+ "division": "software-delivery-engineering-tools",
+ "level": "beginner",
+ "summary": "Track your work with Git and collaborate on GitHub: commits, branches, merges, pull requests, code review and a simple CI workflow.",
+ "audience": "Anyone who writes code, documentation or configuration.",
+ "outcomes": [
+  "Explain what version control solves",
+  "Create commits with clear messages",
+  "Branch, merge and resolve conflicts",
+  "Collaborate through pull requests and code review",
+  "Use .gitignore and keep secrets out of repositories",
+  "Run tests automatically with a CI workflow"
+ ],
+ "tools": [
+  "Git",
+  "GitHub",
+  "VS Code"
+ ],
+ "tags": [
+  "git",
+  "github",
+  "version control",
+  "code review",
+  "ci"
+ ],
+ "duration_hours": [
+  10,
+  15
+ ],
+ "prerequisites": [
+  "computer-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "Pro Git book",
+   "url": "https://git-scm.com/book/en/v2"
+  },
+  {
+   "title": "GitHub Docs: Get started",
+   "url": "https://docs.github.com/en/get-started"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Version control basics",
+   "description": "Why and how.",
+   "lessons": [
+    {
+     "title": "Why version control?",
+     "objectives": [
+      "Explain history, collaboration and rollback"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Your first repository",
+     "objectives": [
+      "Init, add and commit"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Good commits",
+     "objectives": [
+      "Write focused commits and clear messages"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Branches",
+   "description": "Working in parallel.",
+   "lessons": [
+    {
+     "title": "Branching and merging",
+     "objectives": [
+      "Create and merge branches"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Resolving conflicts",
+     "objectives": [
+      "Fix a merge conflict"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Undoing changes",
+     "objectives": [
+      "Use restore, revert and reset safely"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Collaboration on GitHub",
+   "description": "Working with others.",
+   "lessons": [
+    {
+     "title": "Remotes, push and pull",
+     "objectives": [
+      "Sync with a remote repository"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Pull requests and code review",
+     "objectives": [
+      "Open, review and merge a pull request"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Keeping secrets out",
+     "objectives": [
+      "Use .gitignore and environment variables"
+     ],
+     "minutes": 20
+    }
+   ]
+  },
+  {
+   "title": "Automation",
+   "description": "Let machines check your work.",
+   "lessons": [
+    {
+     "title": "Continuous integration",
+     "objectives": [
+      "Run tests on every push with GitHub Actions"
+     ],
+     "minutes": 40
+    },
+    {
+     "title": "Project: contribute to a team repository",
+     "objectives": [
+      "Complete a full pull-request cycle"
+     ],
+     "minutes": 60
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

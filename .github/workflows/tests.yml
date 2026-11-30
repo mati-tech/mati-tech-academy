@@ -47,6 +47,12 @@ jobs:
             node --check /tmp/check.mjs || { echo "Syntax error in $f"; exit 1; }
           done
 
+      - name: Curriculum catalogue tests (schema, cycles, idempotent import)
+        run: |
+          pip install pytest
+          python -m app.curriculum validate
+          python -m pytest tests/test_curriculum.py -q
+
       - name: Use PostgreSQL
         if: matrix.db == 'postgres'
         run: |

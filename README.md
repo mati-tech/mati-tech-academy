@@ -44,6 +44,51 @@ To hire a teacher: **Team → Add a person → Teacher**. Then, in the course, *
 7. **Teach** shows the homework waiting for you. Grade it, or *Ask to revise* to send it back.
 8. **Gradebook** shows every student's quiz scores and homework grades. **Announcements** appear on students' dashboards.
 
+## Schools and the course catalogue
+
+The Academy is organised into **50 schools** (divisions), from Digital & Computer Foundations to Professional Skills. Students browse them at **Explore** (search, filter by school, level and availability) and **Explore → Browse by school**.
+
+Every course has a status:
+
+| Status | Who sees it | Students can enrol |
+| --- | --- | --- |
+| Planned | Everyone, as "In preparation" | No |
+| Outline | Everyone; the lesson titles are shown | No |
+| Draft | Course staff only | No |
+| Review | Course staff only | No |
+| Published (Open) | Everyone | Yes |
+| Retired | Hidden from the catalogue; enrolled students keep access | No |
+
+Teachers set the status, school, level, language, estimated hours, outcomes, audience, tools and topics on the course's **Details** tab.
+
+### The curriculum files
+
+The catalogue lives in `curriculum/` as plain JSON, so it can be reviewed in pull requests:
+
+```
+curriculum/
+  divisions.json            the 50 schools and their topics (built by tools/blueprint_to_divisions.py)
+  division_summaries.json   one-line summary per school
+  courses/<slug>.json       one course record: outcomes, audience, tools, prerequisites, sources, modules and lesson titles
+```
+
+```bash
+python -m app.curriculum validate          # check every file; lists all problems at once
+python -m app.curriculum import            # load into the database (also runs on every start)
+python -m app.curriculum import --force    # overwrite courses and schools a teacher edited
+```
+
+The import is safe to run any number of times:
+- It matches schools and courses by slug and skips anything whose file hasn't changed.
+- It can only create courses as **Planned** or **Outline**. Publishing is always a person's decision.
+- Once a teacher edits a course or school in the app, the import leaves it alone unless you pass `--force`.
+- Lesson outlines are rebuilt only while a course is Planned/Outline and has no students.
+- It never deletes anything.
+
+Course files contain outlines (lesson titles and objectives), not lesson content. Teachers write the lessons in the lesson editor.
+
+Set `CATALOG_AUTO_IMPORT=false` to stop the import from running on start.
+
 ## Architecture
 
 ```
@@ -57,8 +102,11 @@ app/
   perm.py              course roles: admin, owner, teacher, assistant, student
   blocks.py            BLOCK REGISTRY: lesson block types and their data models
   seed.py              demo content
+  curriculum.py        curriculum schema, validation and the idempotent import
+  migrations/          SQL migrations from 003 on
   modules/             one file per feature
     auth.py            sign up, log in, profile, team management
+    catalog.py         schools (divisions) and catalogue search
     courses.py         subjects, courses, outline, teaching team, enrollment
     lessons.py         lessons, blocks, completion, lesson questions
     assessments.py     quizzes, attempts, homework, submissions, grading
@@ -69,6 +117,8 @@ web/                   the front end; plain JavaScript modules, no build step
   js/blocks/           block renderers and editors (registry.js), quiz runner, homework
   js/pages/            one file per screen
 tests/smoke_test.py    end-to-end API check (standard library only)
+tests/test_curriculum.py  catalogue validation and import tests (pytest)
+docs/AUDIT.md          platform audit and the phased plan
 ```
 
 **Add a new lesson block type** (for example "poll" or "code exercise"):
@@ -79,7 +129,7 @@ Adding, ordering, duplicating and deleting already work for every type.
 
 **Add a new feature:** create `app/modules/yourfeature.py` with `r = Router()` and handlers, add it to `app/modules/__init__.py`, then add a page in `web/js/pages/` and a route in `web/js/app.js`.
 
-**Change the database:** append a new SQL string to `MIGRATIONS` in `app/db.py`. Never edit an old one; it runs once per database.
+**Change the database:** add a file in `app/migrations/` and append it to `MIGRATIONS` in `app/db.py`. Only add tables and columns. Never edit an old one; it runs once per database.
 
 ## Deploy on Render
 
@@ -114,7 +164,12 @@ python run.py --demo --port 8765        # on a fresh data folder
 python tests/smoke_test.py http://127.0.0.1:8765 <admin-password>
 ```
 
-It walks through building a course, enrolling, taking a quiz, handing in homework, grading, and team permissions.
+It walks through building a course, enrolling, taking a quiz, handing in homework, grading, team permissions, the catalogue search, schools and course statuses.
+
+```bash
+pip install pytest
+python -m pytest tests/test_curriculum.py -q
+```
 
 ## Not built yet
 

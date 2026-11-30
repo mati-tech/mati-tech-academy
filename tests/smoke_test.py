@@ -61,6 +61,26 @@ def main():
     assert any(t["type"] == "quiz" for t in meta["block_types"])
     ok(f"meta: {len(meta['block_types'])} block types")
 
+    # ---- catalogue: divisions, search, outline courses ------------------------------
+    divs = anon.call("GET", "/api/divisions")["divisions"]
+    assert len(divs) == 50 and divs[0]["number"] == 1, len(divs)
+    net = anon.call("GET", "/api/divisions/networking-telecommunications")
+    assert net["courses"] and net["topic_groups"] and net["previous"]["number"] == 11
+    anon.call("GET", "/api/divisions/no-such-school", expect=404)
+    found = anon.call("GET", "/api/catalog?q=subnet")["items"] or anon.call("GET", "/api/catalog?q=networking")["items"]
+    outline = next(c for c in found if c["slug"] == "networking-fundamentals")
+    assert outline["status"] == "outline" and outline["outline_only"] and not outline["enrollable"] and outline["lessons"] > 0
+    coming = anon.call("GET", "/api/catalog?availability=coming&level=beginner")
+    assert coming["total"] >= 1 and all(c["status"] in ("planned", "outline") for c in coming["items"])
+    assert anon.call("GET", "/api/catalog?division=cybersecurity")["items"][0]["division"]["slug"] == "cybersecurity"
+    page = anon.call("GET", "/api/catalog?per_page=2&page=1")
+    assert len(page["items"]) <= 2 and page["total"] >= 8 and "availability" in page["facets"]
+    od = anon.call("GET", f"/api/courses/{outline['id']}")
+    assert od["outcomes"] and od["prerequisites"][0]["slug"] == "computer-fundamentals"
+    first_outline_lesson = od["sections"][0]["lessons"][0]["id"]
+    anon.call("GET", f"/api/lessons/{first_outline_lesson}", expect=403)
+    ok(f"catalogue: {len(divs)} schools, search, filters, outline course visible but locked")
+
     cat = anon.call("GET", "/api/courses")["courses"]
     assert any(c["title"] == "Python from zero" for c in cat), "demo course missing from catalog"
     assert all(c["status"] == "published" for c in cat)
@@ -220,6 +240,39 @@ def main():
         s = admin.call("POST", "/api/subjects", {"name": "Robotics", "color": "#1AA3A3"})
         admin.call("DELETE", f"/api/subjects/{s['id']}")
         ok(f"admin: hired a teacher, assistant can grade but not edit, deactivated; {len(subjects)} subjects")
+
+    # ---- course metadata, statuses, schools ---------------------------------------
+    meta = teacher.call("PATCH", f"/api/courses/{cid}", {
+        "slug": "sql-for-beginners-qa", "division_id": next(d["id"] for d in divs if d["slug"] == "database-systems"),
+        "level": "orientation", "outcomes": ["Write a SELECT", "  ", "Join two tables"], "tools": ["PostgreSQL"],
+        "tags": ["SQL", "sql", "Databases"], "duration_min_hours": 5, "duration_max_hours": 8, "audience": "Beginners"})
+    assert meta["slug"] == "sql-for-beginners-qa" and meta["outcomes"] == ["Write a SELECT", "Join two tables"]
+    assert meta["tags"] == ["databases", "sql"] and meta["division"]["slug"] == "database-systems"
+    teacher.call("PATCH", f"/api/courses/{cid}", {"slug": "linux-fundamentals"}, expect=400)
+    teacher.call("PATCH", f"/api/courses/{cid}", {"duration_min_hours": 9, "duration_max_hours": 3}, expect=400)
+    teacher.call("PATCH", f"/api/courses/{cid}", {"status": "archived"}, expect=422)
+    hits = anon.call("GET", "/api/catalog?tag=sql")["items"]
+    assert any(c["id"] == cid for c in hits), "published course with tag should be searchable"
+    teacher.call("PATCH", f"/api/courses/{cid}", {"status": "retired"})
+    assert not any(c["id"] == cid for c in anon.call("GET", "/api/catalog?tag=sql")["items"])
+    student.call("GET", f"/api/courses/{cid}")
+    student.call("GET", f"/api/lessons/{lid}")
+    other = Client()
+    other.call("POST", "/api/auth/register", {"name": "Late", "email": f"l{uuid.uuid4().hex[:6]}@t.local", "password": "long-enough-1"})
+    other.call("GET", f"/api/courses/{cid}", expect=404)
+    other.call("POST", f"/api/courses/{cid}/enroll", expect=400)
+    teacher.call("PATCH", f"/api/courses/{cid}", {"status": "review"})
+    student.call("GET", f"/api/courses/{cid}", expect=404)
+    ok("course metadata (slug, school, outcomes, tags, duration); retired keeps enrolled students, review hides")
+
+    if ADMIN_PW:
+        d = admin.call("POST", "/api/divisions", {"slug": "qa-school", "name": "QA School"})
+        assert d["number"] == 51 and d["managed"] is False
+        admin.call("POST", "/api/divisions", {"slug": "qa-school", "name": "Again"}, expect=400)
+        teacher.call("POST", "/api/divisions", {"slug": "x", "name": "x"}, expect=403)
+        e = admin.call("PATCH", f"/api/divisions/{divs[0]['id']}", {"summary": "Edited by the admin."})
+        assert e["managed"] is False and e["summary"] == "Edited by the admin."
+        ok("admin creates and edits schools; edited schools are protected from the import")
 
     teacher.call("DELETE", f"/api/courses/{cid}")
     teacher.call("GET", f"/api/courses/{cid}", expect=404)

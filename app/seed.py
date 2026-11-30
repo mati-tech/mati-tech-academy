@@ -76,7 +76,7 @@ def seed_demo() -> None:
             subj[name] = c.insert("subjects", name=name, description=desc, color=color, position=i)
 
         # ---- Python from zero ------------------------------------------------
-        py = c.insert("courses", subject_id=subj["Programming"], title="Python from zero",
+        py = c.insert("courses", slug="python-from-zero", subject_id=subj["Programming"], title="Python from zero",
                       summary="Your first programming language, from installing Python to a small project on GitHub.",
                       description="For complete beginners. No experience needed — just a laptop and an hour a day.",
                       level="beginner", status="published", created_by=tid, created_at=t, updated_at=t)
@@ -136,7 +136,7 @@ def seed_demo() -> None:
                  body="Live code-along every Wednesday at 19:00. Bring your questions.", created_at=t)
 
         # ---- Web basics ---------------------------------------------------------
-        web = c.insert("courses", subject_id=subj["Web development"], title="Web basics: HTML and CSS",
+        web = c.insert("courses", slug="web-basics-html-css", subject_id=subj["Web development"], title="Web basics: HTML and CSS",
                        summary="Build and publish your first web page.", level="beginner", status="published",
                        created_by=tid, created_at=t, updated_at=t)
         c.run("INSERT INTO course_staff (course_id, user_id, role) VALUES (?, ?, 'owner')", web, tid)
@@ -149,7 +149,7 @@ def seed_demo() -> None:
         _block(c, wl2, 0, "code", {"language": "html", "code": "<h1>Hello</h1>\n<p>My first page.</p>", "caption": ""})
 
         # ---- a draft, to show the editor ----------------------------------------
-        fl = c.insert("courses", subject_id=subj["Mobile apps"], title="Mobile apps with Flutter",
+        fl = c.insert("courses", slug="mobile-apps-flutter", subject_id=subj["Mobile apps"], title="Mobile apps with Flutter",
                       summary="One code base for Android and iOS.", level="intermediate", status="draft",
                       created_by=tid, created_at=t, updated_at=t)
         c.run("INSERT INTO course_staff (course_id, user_id, role) VALUES (?, ?, 'owner')", fl, tid)
