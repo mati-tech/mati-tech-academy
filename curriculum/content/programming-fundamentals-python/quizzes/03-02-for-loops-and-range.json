@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: for loops and range",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which numbers does range(2, 6) produce?", "options": ["2, 3, 4, 5, 6", "2, 3, 4, 5", "3, 4, 5, 6", "0, 1, 2, 3, 4, 5"], "correct": 1,
+     "explanation": "range stops before the stop value, so 6 is not included."},
+    {"type": "single", "prompt": "How many times does the body run?\n\n```python\nfor i in range(10):\n    print(i)\n```", "options": ["9", "10", "11", "It depends"], "correct": 1,
+     "explanation": "range(10) gives 0 to 9: ten numbers."},
+    {"type": "single", "prompt": "Which call gives 10, 8, 6, 4, 2?", "options": ["range(10, 2, 2)", "range(10, 0, -2)", "range(2, 10, -2)", "range(10, 1)"], "correct": 1,
+     "explanation": "Start at 10, step -2, stop before 0."},
+    {"type": "single", "prompt": "What does this print?\n\n```python\nfor ch in \"abc\":\n    print(ch.upper())\n```", "options": ["abc", "ABC on one line", "A, B and C on separate lines", "An error"], "correct": 2,
+     "explanation": "The loop goes through each character and prints it in uppercase on its own line."},
+    {"type": "single", "prompt": "What does continue do?", "options": ["Leaves the loop", "Skips the rest of this iteration and goes to the next item", "Restarts from the first item", "Pauses the program"], "correct": 1,
+     "explanation": "continue moves straight to the next iteration."},
+    {"type": "single", "prompt": "You want to ask the user for a password until they type it correctly. Which loop fits best?", "options": ["for with range", "while", "for over a string", "No loop is needed"], "correct": 1,
+     "explanation": "You don't know how many attempts it will take, so use while."},
+    {"type": "short", "prompt": "What is the last number printed by: for i in range(1, 5): print(i)", "correct": ["4"],
+     "explanation": "range(1, 5) is 1, 2, 3, 4."}
+  ]
+}

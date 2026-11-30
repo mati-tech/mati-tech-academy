@@ -1,0 +1,80 @@
+{
+  "title": "Check yourself: if statements",
+  "pass_mark": 70,
+  "questions": [
+    {
+      "type": "single",
+      "prompt": "What does this program print?\n\n```python\nx = 15\nif x > 20:\n    print(\"A\")\nelif x > 10:\n    print(\"B\")\nelif x > 5:\n    print(\"C\")\nelse:\n    print(\"D\")\n```",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "B and C"
+      ],
+      "correct": 1,
+      "explanation": "Python runs only the first true branch. x > 10 is the first true condition."
+    },
+    {
+      "type": "single",
+      "prompt": "What does 7 != 7 give?",
+      "options": [
+        "True",
+        "False",
+        "7",
+        "Error"
+      ],
+      "correct": 1,
+      "explanation": "!= means 'not equal'. 7 is equal to 7, so the result is False."
+    },
+    {
+      "type": "single",
+      "prompt": "age = 30, is_member = False. What is age > 18 and is_member?",
+      "options": [
+        "True",
+        "False",
+        "30",
+        "Error"
+      ],
+      "correct": 1,
+      "explanation": "and needs both sides to be true; is_member is False."
+    },
+    {
+      "type": "single",
+      "prompt": "Which condition correctly checks for a weekend?",
+      "options": [
+        "day == \"Sat\" or \"Sun\"",
+        "day == \"Sat\" or day == \"Sun\"",
+        "day == \"Sat\" and day == \"Sun\"",
+        "day = \"Sat\" or \"Sun\""
+      ],
+      "correct": 1,
+      "explanation": "Write the full comparison on both sides of or. The first option is always true."
+    },
+    {
+      "type": "truefalse",
+      "prompt": "In Python, the lines inside an if block must be indented.",
+      "correct": true,
+      "explanation": "Indentation shows which lines belong to the block. Use 4 spaces."
+    },
+    {
+      "type": "single",
+      "prompt": "Which line starts an if statement correctly?",
+      "options": [
+        "if score > 50",
+        "if (score > 50) then:",
+        "if score > 50:",
+        "if score > 50 {"
+      ],
+      "correct": 2,
+      "explanation": "An if line ends with a colon; no 'then' or curly brackets."
+    },
+    {
+      "type": "short",
+      "prompt": "Which keyword means 'else if' in Python?",
+      "correct": [
+        "elif"
+      ],
+      "explanation": "elif adds another condition to check after the if."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: scope and modules",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What happens here?\n\n```python\ndef f():\n    secret = 42\n\nf()\nprint(secret)\n```", "options": ["It prints 42", "NameError: secret is local to f", "It prints None", "It prints 0"], "correct": 1,
+     "explanation": "secret exists only inside f, so it isn't visible outside."},
+    {"type": "single", "prompt": "What does this print?\n\n```python\ntotal = 10\n\ndef change():\n    total = 99\n\nchange()\nprint(total)\n```", "options": ["10", "99", "None", "Error"], "correct": 0,
+     "explanation": "Assigning inside the function creates a new local total. The global one stays 10."},
+    {"type": "single", "prompt": "After import math, how do you call the square root function?", "options": ["sqrt(9)", "math.sqrt(9)", "math(sqrt, 9)", "import.sqrt(9)"], "correct": 1,
+     "explanation": "With import math, use the module name, a dot and the function name."},
+    {"type": "single", "prompt": "Which line lets you write randint(1, 6) without a prefix?", "options": ["import random", "from random import randint", "import randint from random", "use random.randint"], "correct": 1,
+     "explanation": "from module import name brings the name in directly."},
+    {"type": "single", "prompt": "Your program has a file called random.py and import random stops working. Why?", "options": ["random is deprecated", "Python imports your file instead of the standard module", "You need to install random", "Files can't be named random"], "correct": 1,
+     "explanation": "Your own file shadows the standard module. Rename it."},
+    {"type": "truefalse", "prompt": "Code under if __name__ == \"__main__\": runs when another file imports the module.", "correct": false,
+     "explanation": "It runs only when the file itself is run directly."}
+  ]
+}

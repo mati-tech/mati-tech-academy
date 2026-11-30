@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: testing",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What happens when assert 3 > 5 runs?", "options": ["Nothing", "It prints False", "AssertionError", "SyntaxError"], "correct": 2,
+     "explanation": "The condition is false, so assert raises an AssertionError."},
+    {"type": "single", "prompt": "Which is an edge case for a function that returns the first letter of a word?", "options": ["\"apple\"", "\"banana\"", "An empty string \"\"", "\"cherry\""], "correct": 2,
+     "explanation": "An empty string has no first letter: a boundary case where bugs often appear."},
+    {"type": "single", "prompt": "Why test with return values instead of printed output?", "options": ["Printing is not allowed in functions", "Returned values can be compared automatically with assert", "assert can only check strings", "It's faster to type"], "correct": 1,
+     "explanation": "assert compares a returned value with the expected one; printed text can't be checked that way."},
+    {"type": "single", "prompt": "A test fails with AssertionError: 1900 is not a leap year. What does it tell you?", "options": ["Python is broken", "The function gives the wrong answer for 1900", "The test file is missing", "1900 is a leap year"], "correct": 1,
+     "explanation": "The failing case and its message point to the exact input the function gets wrong."},
+    {"type": "truefalse", "prompt": "When you find a bug, a good habit is to add a test that shows it before fixing it.", "correct": true,
+     "explanation": "The test proves the fix works and stops the bug from coming back."},
+    {"type": "single", "prompt": "Which test is safest for a function that returns a float?", "options": ["assert f() == 0.3", "assert round(f(), 2) == 0.3", "assert f() is 0.3", "assert str(f()) == 0.3"], "correct": 1,
+     "explanation": "Floats can have tiny rounding errors, so compare rounded values (or use math.isclose)."}
+  ]
+}

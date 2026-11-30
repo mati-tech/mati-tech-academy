@@ -1,29 +1,128 @@
 [
-  {"slug": "computer-hardware-basics", "name": "Computer hardware basics", "school": "digital-computer-foundations",
-   "description": "Names the main parts of a computer and explains what the CPU, memory, storage and peripherals each do.",
-   "evidence": "Finds the processor, memory and storage of their own computer and explains what each one is for."},
-  {"slug": "data-representation", "name": "How data is represented", "school": "digital-computer-foundations",
-   "description": "Explains bits and bytes, converts between storage units and small binary numbers, and describes how text, images and sound become numbers.",
-   "evidence": "Converts numbers between decimal and binary and estimates the size of an image or a sound file."},
-  {"slug": "operating-system-basics", "name": "Operating system basics", "school": "digital-computer-foundations",
-   "description": "Explains what an operating system does for programs and users, and inspects running programs.",
-   "evidence": "Uses Task Manager, Activity Monitor or System Monitor to find what is using memory and processor time."},
-  {"slug": "file-management", "name": "File management", "school": "digital-computer-foundations",
-   "description": "Organises files in a clear folder structure, names them well and recognises common file formats.",
-   "evidence": "Builds and documents a folder structure and identifies files by their extension."},
-  {"slug": "software-maintenance", "name": "Installing and updating software", "school": "digital-computer-foundations",
-   "description": "Installs software from trustworthy sources, keeps the system and apps updated, and removes software cleanly.",
-   "evidence": "Checks the update status of their computer and installs an app from an official source."},
-  {"slug": "internet-basics", "name": "How the internet works", "school": "digital-computer-foundations",
-   "description": "Explains in plain words how a web page reaches the browser: IP addresses, routers, ISPs, DNS and web servers.",
-   "evidence": "Describes step by step what happens between typing an address and seeing the page."},
-  {"slug": "online-safety", "name": "Staying safe online", "school": "digital-computer-foundations",
-   "description": "Uses long, unique passwords, a password manager and multi-factor authentication, and recognises phishing.",
-   "evidence": "Spots the warning signs in a suspicious message and explains how to verify it safely."},
-  {"slug": "troubleshooting", "name": "Troubleshooting", "school": "digital-computer-foundations",
-   "description": "Follows a step-by-step method to find and fix common computer problems, and records what was tried.",
-   "evidence": "Writes a troubleshooting log for a real problem: symptom, checks, cause and fix."},
-  {"slug": "command-line-basics", "name": "Command line basics", "school": "digital-computer-foundations",
-   "description": "Opens a terminal and uses basic commands to see where they are, list files, change folders and create folders.",
-   "evidence": "Creates and navigates a small folder structure using only the terminal."}
+ {
+  "slug": "computer-hardware-basics",
+  "name": "Computer hardware basics",
+  "school": "digital-computer-foundations",
+  "description": "Names the main parts of a computer and explains what the CPU, memory, storage and peripherals each do.",
+  "evidence": "Finds the processor, memory and storage of their own computer and explains what each one is for."
+ },
+ {
+  "slug": "data-representation",
+  "name": "How data is represented",
+  "school": "digital-computer-foundations",
+  "description": "Explains bits and bytes, converts between storage units and small binary numbers, and describes how text, images and sound become numbers.",
+  "evidence": "Converts numbers between decimal and binary and estimates the size of an image or a sound file."
+ },
+ {
+  "slug": "operating-system-basics",
+  "name": "Operating system basics",
+  "school": "digital-computer-foundations",
+  "description": "Explains what an operating system does for programs and users, and inspects running programs.",
+  "evidence": "Uses Task Manager, Activity Monitor or System Monitor to find what is using memory and processor time."
+ },
+ {
+  "slug": "file-management",
+  "name": "File management",
+  "school": "digital-computer-foundations",
+  "description": "Organises files in a clear folder structure, names them well and recognises common file formats.",
+  "evidence": "Builds and documents a folder structure and identifies files by their extension."
+ },
+ {
+  "slug": "software-maintenance",
+  "name": "Installing and updating software",
+  "school": "digital-computer-foundations",
+  "description": "Installs software from trustworthy sources, keeps the system and apps updated, and removes software cleanly.",
+  "evidence": "Checks the update status of their computer and installs an app from an official source."
+ },
+ {
+  "slug": "internet-basics",
+  "name": "How the internet works",
+  "school": "digital-computer-foundations",
+  "description": "Explains in plain words how a web page reaches the browser: IP addresses, routers, ISPs, DNS and web servers.",
+  "evidence": "Describes step by step what happens between typing an address and seeing the page."
+ },
+ {
+  "slug": "online-safety",
+  "name": "Staying safe online",
+  "school": "digital-computer-foundations",
+  "description": "Uses long, unique passwords, a password manager and multi-factor authentication, and recognises phishing.",
+  "evidence": "Spots the warning signs in a suspicious message and explains how to verify it safely."
+ },
+ {
+  "slug": "troubleshooting",
+  "name": "Troubleshooting",
+  "school": "digital-computer-foundations",
+  "description": "Follows a step-by-step method to find and fix common computer problems, and records what was tried.",
+  "evidence": "Writes a troubleshooting log for a real problem: symptom, checks, cause and fix."
+ },
+ {
+  "slug": "command-line-basics",
+  "name": "Command line basics",
+  "school": "digital-computer-foundations",
+  "description": "Opens a terminal and uses basic commands to see where they are, list files, change folders and create folders.",
+  "evidence": "Creates and navigates a small folder structure using only the terminal."
+ },
+ {
+  "slug": "python-running-programs",
+  "name": "Running Python programs",
+  "school": "programming-languages",
+  "description": "Installs Python and an editor, and runs Python code in the interactive shell, the editor and the terminal.",
+  "evidence": "Runs a script from the terminal and explains the difference between the shell and a script file."
+ },
+ {
+  "slug": "python-variables-types",
+  "name": "Python variables and types",
+  "school": "programming-languages",
+  "description": "Uses variables, strings, integers, floats and booleans, reads input and converts between types.",
+  "evidence": "Writes a program that reads numbers from the user, calculates with them and prints a formatted result."
+ },
+ {
+  "slug": "python-control-flow",
+  "name": "Python conditions and loops",
+  "school": "programming-languages",
+  "description": "Controls a program with if/elif/else, while and for loops, and uses common loop patterns.",
+  "evidence": "Writes loops that count, sum, search and find the largest value in a list of data."
+ },
+ {
+  "slug": "python-functions",
+  "name": "Python functions",
+  "school": "programming-languages",
+  "description": "Breaks a problem into functions with parameters and return values, and uses modules from the standard library.",
+  "evidence": "Splits a program into small functions that each do one job and are reused."
+ },
+ {
+  "slug": "python-data-structures",
+  "name": "Python data structures",
+  "school": "programming-languages",
+  "description": "Stores and processes data with lists, dictionaries, tuples and sets, and chooses the right one for a task.",
+  "evidence": "Counts words in a text with a dictionary and reports the most common ones."
+ },
+ {
+  "slug": "python-files-exceptions",
+  "name": "Files and exceptions in Python",
+  "school": "programming-languages",
+  "description": "Reads and writes text and CSV files and handles errors with try and except.",
+  "evidence": "Loads data from a CSV file, survives a missing file or bad row, and saves results."
+ },
+ {
+  "slug": "testing-basics",
+  "name": "Testing basics",
+  "school": "software-engineering",
+  "description": "Checks that functions work with simple automated tests, including edge cases.",
+  "evidence": "Writes assert-based tests that catch a deliberately introduced bug."
+ },
+ {
+  "slug": "debugging",
+  "name": "Debugging",
+  "school": "software-engineering",
+  "description": "Reads tracebacks, uses print debugging and a debugger with breakpoints to find and fix bugs.",
+  "evidence": "Finds and fixes the bugs in a broken program and explains each fix."
+ },
+ {
+  "slug": "git-github-basics",
+  "name": "Git and GitHub basics",
+  "school": "software-delivery-engineering-tools",
+  "description": "Puts a project under version control with Git, commits changes and publishes it on GitHub with a README.",
+  "evidence": "Publishes a project to a public GitHub repository with a clear README and several commits."
+ }
 ]

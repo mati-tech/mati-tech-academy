@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: functions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does this print?\n\n```python\ndef double(n):\n    return n * 2\n\nprint(double(4) + 1)\n```", "options": ["8", "9", "10", "None"], "correct": 1,
+     "explanation": "double(4) returns 8, and 8 + 1 = 9."},
+    {"type": "single", "prompt": "What does this print?\n\n```python\ndef show(n):\n    print(n * 2)\n\nresult = show(4)\nprint(result)\n```", "options": ["8 then 8", "8 then None", "None then 8", "Only 8"], "correct": 1,
+     "explanation": "show prints 8 but has no return, so result is None."},
+    {"type": "single", "prompt": "In def greet(name):, what is name?", "options": ["An argument", "A parameter", "A return value", "A module"], "correct": 1,
+     "explanation": "Names in the definition are parameters; the values passed in a call are arguments."},
+    {"type": "single", "prompt": "Given def tax(amount, rate=13):, what does tax(1000) use as the rate?", "options": ["0", "13", "1000", "It's an error"], "correct": 1,
+     "explanation": "When the argument is left out, the default value is used."},
+    {"type": "truefalse", "prompt": "Writing a def statement runs the function's body immediately.", "correct": false,
+     "explanation": "def only defines the function. The body runs when the function is called."},
+    {"type": "single", "prompt": "Why is it usually better to return a result than to print it inside the function?", "options": ["Printing is slower", "The caller can store, reuse or test the returned value", "Functions can't print", "return makes the code shorter"], "correct": 1,
+     "explanation": "A returned value can be used for more calculations, printed by the caller, or checked in tests."},
+    {"type": "short", "prompt": "Which keyword starts a function definition?", "correct": ["def"],
+     "explanation": "def name(parameters): starts a function definition."}
+  ]
+}

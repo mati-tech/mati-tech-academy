@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: setting up Python",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does the Python interpreter do?", "options": ["Colours your code", "Reads Python code and carries it out", "Stores your files online", "Checks your spelling in English"], "correct": 1,
+     "explanation": "The interpreter runs your program. The editor (VS Code) is where you write it."},
+    {"type": "single", "prompt": "On a Mac, which command checks the installed Python version?", "options": ["python version", "python3 --version", "check python", "pip --python"], "correct": 1,
+     "explanation": "On macOS and Linux use python3. --version prints the version number."},
+    {"type": "single", "prompt": "You see the prompt >>> in your terminal. Where are you?", "options": ["In VS Code's settings", "In the Python interactive shell", "In the Windows Store", "In a web browser"], "correct": 1,
+     "explanation": ">>> is the prompt of Python's interactive shell, where each line runs immediately."},
+    {"type": "short", "prompt": "What do you type to leave the Python interactive shell?", "correct": ["exit()", "quit()"],
+     "explanation": "exit() (or quit()) closes the shell and returns you to the normal terminal."},
+    {"type": "single", "prompt": "Which file name tells VS Code that the file contains Python code?", "options": ["hello.txt", "hello.py", "hello.python3", "hello.exe"], "correct": 1,
+     "explanation": "Python files end in .py."},
+    {"type": "truefalse", "prompt": "The Python extension for VS Code includes the Python interpreter, so you don't need to install Python separately.", "correct": false,
+     "explanation": "The extension only adds Python support to the editor. You install Python itself separately."}
+  ]
+}
