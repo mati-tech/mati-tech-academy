@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: the DOM and events",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does document.querySelector(\".card\") return?", "options": ["Every element with the class card", "The first element with the class card", "The number of cards", "A CSS rule"], "correct": 1,
+     "explanation": "querySelector returns the first match; querySelectorAll returns all of them."},
+    {"type": "single", "prompt": "Which line shows a user's name safely as text on the page?", "options": ["el.innerHTML = name;", "el.textContent = name;", "document.write(name);", "el.outerHTML = name;"], "correct": 1,
+     "explanation": "textContent never interprets the text as HTML, which prevents XSS."},
+    {"type": "single", "prompt": "Which line switches a dark theme on and off with each click?", "options": ["document.body.classList.add(\"dark\")", "document.body.classList.toggle(\"dark\")", "document.body.dark = true", "document.body.style = \"dark\""], "correct": 1,
+     "explanation": "toggle adds the class if it's missing and removes it if it's there."},
+    {"type": "single", "prompt": "A form reloads the page when submitted, but you want to handle it in JavaScript. What do you call in the submit listener?", "options": ["event.stop()", "event.preventDefault()", "form.cancel()", "return true"], "correct": 1,
+     "explanation": "preventDefault stops the browser's default action, here loading a new page."},
+    {"type": "single", "prompt": "Which event fires each time the user types a character in a field?", "options": ["submit", "input", "load", "click"], "correct": 1,
+     "explanation": "input fires whenever the field's value changes."},
+    {"type": "single", "prompt": "How do you add a new li to a list?", "options": ["list.add(\"li\")", "const li = document.createElement(\"li\"); list.append(li);", "list.innerHTML += li", "document.new(\"li\")"], "correct": 1,
+     "explanation": "Create the element with createElement, then add it to the parent with append."},
+    {"type": "truefalse", "prompt": "With event delegation, one listener on a <ul> can handle clicks on <li> items added later.", "correct": true,
+     "explanation": "Clicks bubble up from the li to the ul, so the parent's listener sees them."}
+  ]
+}

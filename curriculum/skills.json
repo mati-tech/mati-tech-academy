@@ -124,5 +124,54 @@
   "school": "software-delivery-engineering-tools",
   "description": "Puts a project under version control with Git, commits changes and publishes it on GitHub with a README.",
   "evidence": "Publishes a project to a public GitHub repository with a clear README and several commits."
+ },
+ {
+  "slug": "web-how-it-works",
+  "name": "How the web works",
+  "school": "web-engineering",
+  "description": "Explains requests and responses, URLs, DNS and status codes, and inspects them in the browser's developer tools.",
+  "evidence": "Uses the Network panel to find a page's requests, their status codes and sizes, and explains what each one is."
+ },
+ {
+  "slug": "html-semantic-accessible",
+  "name": "Semantic, accessible HTML",
+  "school": "web-engineering",
+  "description": "Structures pages with valid, semantic HTML, including images with alt text and labelled forms.",
+  "evidence": "Builds a page that validates and can be used with the keyboard and a screen reader."
+ },
+ {
+  "slug": "css-styling",
+  "name": "CSS styling",
+  "school": "web-engineering",
+  "description": "Styles pages with selectors, the cascade, the box model and typography.",
+  "evidence": "Explains why a style does or doesn't apply, using specificity and the developer tools."
+ },
+ {
+  "slug": "css-layout-responsive",
+  "name": "Responsive CSS layout",
+  "school": "web-engineering",
+  "description": "Builds layouts with Flexbox and Grid that adapt to phones and desktops with media queries.",
+  "evidence": "Builds a page that works from 360 px to desktop width without horizontal scrolling."
+ },
+ {
+  "slug": "javascript-dom",
+  "name": "JavaScript and the DOM",
+  "school": "web-engineering",
+  "description": "Uses JavaScript variables, functions, conditions and arrays to change the page in response to events.",
+  "evidence": "Builds an interactive widget, such as a filterable list or a form that checks its input."
+ },
+ {
+  "slug": "javascript-fetch-async",
+  "name": "Fetching data with JavaScript",
+  "school": "web-engineering",
+  "description": "Loads JSON from an API with fetch and async/await, shows it on the page and handles errors.",
+  "evidence": "Displays data from a public API with a loading state and an error message."
+ },
+ {
+  "slug": "web-publishing",
+  "name": "Publishing a website",
+  "school": "web-engineering",
+  "description": "Publishes a static site with GitHub Pages and updates it with Git.",
+  "evidence": "Shares the public link of a deployed site and pushes an update to it."
  }
 ]

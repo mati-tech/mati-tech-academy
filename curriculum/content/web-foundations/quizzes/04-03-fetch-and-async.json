@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: fetch and async",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does await response.json() do?", "options": ["Sends data to the server", "Waits for the body and converts JSON text into JavaScript values", "Checks the status code", "Saves the data to a file"], "correct": 1,
+     "explanation": "json() reads the body and parses it into arrays and objects."},
+    {"type": "single", "prompt": "The server answers 404. What does fetch do?", "options": ["Throws an error automatically", "Resolves normally, with response.ok set to false", "Retries forever", "Reloads the page"], "correct": 1,
+     "explanation": "fetch only throws for network failures, so check response.ok yourself."},
+    {"type": "single", "prompt": "Which keyword must come before a function to use await inside it?", "options": ["wait", "async", "promise", "defer"], "correct": 1,
+     "explanation": "await is allowed inside async functions."},
+    {"type": "single", "prompt": "Why show a 'Loading…' message?", "options": ["It's required by fetch", "The request takes time, and users should know something is happening", "It makes the request faster", "To hide errors"], "correct": 1,
+     "explanation": "Clear loading and error states make the page understandable while it waits."},
+    {"type": "single", "prompt": "Which is the safest way to display a name received from an API?", "options": ["el.innerHTML = person.name", "el.textContent = person.name", "eval(person.name)", "document.write(person.name)"], "correct": 1,
+     "explanation": "API data comes from someone else's server; textContent never runs it as HTML."},
+    {"type": "single", "prompt": "Which turns a JavaScript object into JSON text to send in a POST request?", "options": ["JSON.parse()", "JSON.stringify()", "response.json()", "toString()"], "correct": 1,
+     "explanation": "JSON.stringify converts an object to JSON text; JSON.parse does the opposite."},
+    {"type": "truefalse", "prompt": "Fetching a local data.json file works when you open the page by double-clicking the HTML file.", "correct": false,
+     "explanation": "Browsers block fetching local files from file:// pages. Use a local server."}
+  ]
+}

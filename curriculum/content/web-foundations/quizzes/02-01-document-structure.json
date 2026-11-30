@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: HTML document structure",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which line must come first in every HTML page?", "options": ["<html>", "<head>", "<!doctype html>", "<title>"], "correct": 2,
+     "explanation": "<!doctype html> tells the browser to use modern standards mode."},
+    {"type": "single", "prompt": "Where does the <title> element go?", "options": ["Inside <body>", "Inside <head>", "After </html>", "Inside <h1>"], "correct": 1,
+     "explanation": "The title is information about the page, so it belongs in the head."},
+    {"type": "single", "prompt": "Which element makes a numbered list?", "options": ["<ul>", "<ol>", "<li>", "<list>"], "correct": 1,
+     "explanation": "<ol> is an ordered (numbered) list; <ul> is bulleted; <li> is one item."},
+    {"type": "single", "prompt": "Which is the best alt text for a photo of the course team on a page about the Academy?", "options": ["photo.jpg", "image", "The five mati-tech Academy teachers in the Moscow classroom", "Click here"], "correct": 2,
+     "explanation": "Good alt text describes what the image shows and why it matters in context."},
+    {"type": "single", "prompt": "Which link opens a different page of your own site from the same folder?", "options": ["<a href=\"about.html\">About</a>", "<a src=\"about.html\">About</a>", "<link about.html>", "<a>about.html</a>"], "correct": 0,
+     "explanation": "Links use the href attribute; a relative URL points to a page in the same folder."},
+    {"type": "truefalse", "prompt": "You should choose <h1>–<h6> by how big you want the text to look.", "correct": false,
+     "explanation": "Headings describe structure and importance. Use CSS to change the size."},
+    {"type": "short", "prompt": "Which attribute of <html> declares the page's language?", "correct": ["lang"],
+     "explanation": "<html lang=\"en\"> (or \"ru\") tells browsers and screen readers the language."}
+  ]
+}

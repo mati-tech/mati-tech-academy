@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: semantic HTML",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which element should contain the main navigation links?", "options": ["<menu-bar>", "<nav>", "<aside>", "<footer>"], "correct": 1,
+     "explanation": "<nav> marks the main navigation."},
+    {"type": "single", "prompt": "How many <main> elements should a page have?", "options": ["None", "One", "One per section", "As many as you like"], "correct": 1,
+     "explanation": "<main> holds the content unique to the page, once."},
+    {"type": "single", "prompt": "A blog post that would make sense on its own, even shared elsewhere. Which element?", "options": ["<section>", "<article>", "<div>", "<aside>"], "correct": 1,
+     "explanation": "<article> is for self-contained content."},
+    {"type": "single", "prompt": "The user clicks something to open a menu on the same page. Which element should it be?", "options": ["<div>", "<a href=\"#\">", "<button>", "<span>"], "correct": 2,
+     "explanation": "Actions are buttons: they work with the keyboard and are announced correctly by screen readers."},
+    {"type": "single", "prompt": "How do you show the character < as text in HTML?", "options": ["<", "&lt;", "\\<", "&less;"], "correct": 1,
+     "explanation": "&lt; is the entity for <, so the browser doesn't treat it as the start of a tag."},
+    {"type": "multiple", "prompt": "Who benefits from semantic HTML?", "options": ["Screen reader users", "Keyboard users", "Search engines", "Developers maintaining the code"], "correct": [0, 1, 2, 3],
+     "explanation": "All of them: landmarks, real buttons and clear structure help people and machines."},
+    {"type": "truefalse", "prompt": "<div> tells screen readers that its content is the main part of the page.", "correct": false,
+     "explanation": "<div> has no meaning. Use <main> for the main content."}
+  ]
+}

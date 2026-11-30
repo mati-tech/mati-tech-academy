@@ -72,7 +72,7 @@ sources:                             # required, at least one, every URL starts 
 ---
 ```
 
-Put titles that contain a colon in quotation marks: `title: "Inside the box: CPU, memory, storage"`.
+Put any header value that contains a colon (`:`) in quotation marks, including titles and objectives: `title: "Inside the box: CPU, memory, storage"`.
 
 ### Body
 
@@ -286,7 +286,9 @@ Rules that matter most:
 - Only cite URLs you are certain exist. If unsure, cite the official documentation's main page and add "TODO-VERIFY: <what to check>" in the text.
 - No invented facts, numbers or quotes.
 - Code must run as written.
+- If you can browse the web, open every page before you cite it. If you can't, write "TODO-VERIFY" next to any fact or link you aren't sure about.
 - Output each file in its own code block, with the file path as a heading above it, and nothing else.
+- At the end, everything will be returned as one zip in the layout described in "What to send back" (section 9).
 
 Reply "Ready" and wait for my first lesson request.
 ```
@@ -330,9 +332,25 @@ The validator reported these problems. Fix only what's listed and output the cor
 <paste the validator output>
 ```
 
+### What to send back
+
+Return **one zip file** named after the course, with exactly this layout:
+
+```text
+<course-slug>.zip
+  <course-slug>/
+    lessons/MM-LL-<lesson-slug>.md       every lesson in the outline
+    quizzes/MM-LL-<lesson-slug>.json     one quiz per lesson
+    practice/MM-LL-<lesson-slug>.md      homework, labs and exercises
+    capstone.md                          the final project
+    skills.json                          list of the skill slugs this course teaches
+    new-skills.json                      definitions of skills that aren't in skills.json yet (section 6 format)
+    NOTES.md                             every TODO-VERIFY with its file name, changes to the outline, open questions
+```
+
 ### Before you hand the files over
 
 - Read every lesson yourself. The AI's draft is a draft.
 - Open every source link and replace any that don't work.
-- Run `python -m app.curriculum validate` until it says OK.
-- Put the files in `curriculum/content/<course-slug>/`, or send the folder to Claude to check and import.
+- If you can, run `python -m app.curriculum validate` until it says OK.
+- Send the zip to Claude to check and import, or put the folder in `curriculum/content/<course-slug>/` yourself (and add the new skills to `curriculum/skills.json`).

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: developer tools",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which keyboard shortcut opens the developer tools in Chrome on Windows?", "options": ["Ctrl + S", "F12", "Alt + F4", "Ctrl + P"], "correct": 1,
+     "explanation": "F12 or Ctrl + Shift + I opens the tools (Cmd + Option + I on a Mac)."},
+    {"type": "single", "prompt": "You change a heading's colour in the Elements panel and reload the page. What happens?", "options": ["The change is saved to the website", "The change disappears", "The website breaks", "The change is saved on your computer forever"], "correct": 1,
+     "explanation": "Edits in the developer tools are temporary and only affect your copy of the page."},
+    {"type": "single", "prompt": "Part of a page is missing. Where do you look for a request that failed with 404?", "options": ["Console only", "Network panel", "Bookmarks", "Settings"], "correct": 1,
+     "explanation": "The Network panel lists every request with its status code; failures are shown in red."},
+    {"type": "single", "prompt": "What can you do in the Console?", "options": ["Edit CSS files on the server", "Run JavaScript against the page and read errors", "Change your Wi-Fi password", "Download the website's database"], "correct": 1,
+     "explanation": "The Console shows JavaScript messages and errors and runs code you type."},
+    {"type": "single", "prompt": "How do you see how a page looks on a phone-sized screen without a phone?", "options": ["Make the font bigger", "Use the device toolbar in the developer tools", "Print the page", "Open the Network panel"], "correct": 1,
+     "explanation": "The device toolbar simulates phone and tablet screen sizes."},
+    {"type": "truefalse", "prompt": "The Network panel records requests even if you open it after the page has finished loading.", "correct": false,
+     "explanation": "It only records while it's open. Open it, then reload the page."}
+  ]
+}

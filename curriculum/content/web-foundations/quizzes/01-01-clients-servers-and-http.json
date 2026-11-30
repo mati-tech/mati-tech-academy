@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: clients, servers and HTTP",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which HTTP method does a browser use when you type an address and press Enter?", "options": ["POST", "GET", "DELETE", "PUT"], "correct": 1,
+     "explanation": "Loading a page asks the server to give you a resource: GET."},
+    {"type": "single", "prompt": "A response has the status 404. What does it mean?", "options": ["Success", "The resource wasn't found", "The server crashed", "Moved permanently"], "correct": 1,
+     "explanation": "404 Not Found is a client error: the path asked for doesn't exist."},
+    {"type": "single", "prompt": "Which status code range means the server itself failed?", "options": ["2xx", "3xx", "4xx", "5xx"], "correct": 3,
+     "explanation": "5xx codes, like 500, are server errors."},
+    {"type": "multiple", "prompt": "Which are parts of an HTTP response?", "options": ["Status code", "Headers", "Body", "Method"], "correct": [0, 1, 2],
+     "explanation": "Responses have a status, headers and usually a body. The method belongs to the request."},
+    {"type": "single", "prompt": "You submit a sign-up form. Which method is the form most likely to use?", "options": ["GET", "POST", "HEAD", "OPTIONS"], "correct": 1,
+     "explanation": "Sending data to be stored on the server is what POST is for."},
+    {"type": "truefalse", "prompt": "A web page is always a single file downloaded in one request.", "correct": false,
+     "explanation": "The HTML usually refers to CSS, JavaScript, images and fonts, each fetched with its own request."}
+  ]
+}
