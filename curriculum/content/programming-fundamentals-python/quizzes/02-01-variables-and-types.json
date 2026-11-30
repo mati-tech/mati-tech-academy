@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: variables and types",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the type of \"42\"?", "options": ["int", "float", "str", "bool"], "correct": 2,
+     "explanation": "It's in quotes, so it's a string, even though it looks like a number."},
+    {"type": "single", "prompt": "What does 17 // 5 give?", "options": ["3.4", "3", "2", "4"], "correct": 1,
+     "explanation": "// is whole-number division: 17 ÷ 5 = 3 remainder 2, so 3."},
+    {"type": "single", "prompt": "What does 17 % 5 give?", "options": ["3", "2", "3.4", "0"], "correct": 1,
+     "explanation": "% gives the remainder: 17 = 5 × 3 + 2."},
+    {"type": "single", "prompt": "Which variable name follows Python's style guide?", "options": ["TotalPrice", "total price", "total_price", "2total"], "correct": 2,
+     "explanation": "PEP 8 uses snake_case. Names can't contain spaces or start with a digit."},
+    {"type": "single", "prompt": "name = \"Ivan\". What does print(f\"Hi {name}!\") show?", "options": ["Hi {name}!", "Hi Ivan!", "Hi name!", "f\"Hi Ivan!\""], "correct": 1,
+     "explanation": "In an f-string, {name} is replaced by the variable's value."},
+    {"type": "single", "prompt": "What happens with print(\"Age: \" + 25)?", "options": ["It prints Age: 25", "TypeError: you can't add a string and a number", "It prints Age: + 25", "SyntaxError"], "correct": 1,
+     "explanation": "Use an f-string or str(25) to combine text and numbers."},
+    {"type": "truefalse", "prompt": "In Python, x = 5 checks whether x is equal to 5.", "correct": false,
+     "explanation": "A single = assigns a value. == compares."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: input and conversion",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "The user types 7 when input() asks. What type is the result?", "options": ["int", "float", "str", "bool"], "correct": 2,
+     "explanation": "input() always returns a string. Convert it with int() or float()."},
+    {"type": "single", "prompt": "What does int(\"12\") + 3 give?", "options": ["123", "15", "\"15\"", "TypeError"], "correct": 1,
+     "explanation": "int(\"12\") is the number 12, and 12 + 3 = 15."},
+    {"type": "single", "prompt": "What does int(4.8) give?", "options": ["5", "4", "4.8", "ValueError"], "correct": 1,
+     "explanation": "int() cuts off the decimal part. Use round() to round."},
+    {"type": "single", "prompt": "Which error does int(\"ten\") raise?", "options": ["TypeError", "NameError", "ValueError", "SyntaxError"], "correct": 2,
+     "explanation": "The type (string) is acceptable, but its content isn't a valid number: ValueError."},
+    {"type": "multiple", "prompt": "For which inputs is \"...\".isdigit() True?", "options": ["\"42\"", "\"-5\"", "\"3.5\"", "\"007\""], "correct": [0, 3],
+     "explanation": "isdigit() is True only when every character is a digit, so no minus sign or decimal point."},
+    {"type": "single", "prompt": "Why use .strip() on input?", "options": ["To convert it to a number", "To remove accidental spaces at the start and end", "To make it uppercase", "To hide it"], "correct": 1,
+     "explanation": "Users often add spaces by accident; strip() removes them."}
+  ]
+}

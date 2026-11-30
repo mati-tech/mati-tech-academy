@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: your first program",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does print(\"Total:\", 2 * 5) show?", "options": ["Total: 2 * 5", "Total: 10", "Total:10", "\"Total:\", 10"], "correct": 1,
+     "explanation": "Python calculates 2 * 5 = 10, and print puts a space between the items."},
+    {"type": "single", "prompt": "Which line is a comment?", "options": ["print(\"# hello\")", "# hello", "// hello", "<!-- hello -->"], "correct": 1,
+     "explanation": "In Python, a comment starts with #. In the first option, the # is inside a string, so it is printed."},
+    {"type": "single", "prompt": "What happens when you run Print(\"Hi\")?", "options": ["It prints Hi", "NameError, because Python is case-sensitive", "It prints Print(\"Hi\")", "Nothing"], "correct": 1,
+     "explanation": "print must be lowercase. Print is an unknown name."},
+    {"type": "single", "prompt": "Which line is written correctly?", "options": ["print('It's late')", "print(\"It's late\")", "print(It's late)", "print \"It's late\""], "correct": 1,
+     "explanation": "Double quotes let the string contain an apostrophe. The other options are syntax errors."},
+    {"type": "truefalse", "prompt": "To run a script from the terminal with python file.py, you must be in the folder that contains the file (or give its full path).", "correct": true,
+     "explanation": "Otherwise Python can't find the file and says No such file or directory."},
+    {"type": "short", "prompt": "Which function shows text on the screen in Python? Write just its name.", "correct": ["print", "print()"],
+     "explanation": "print() displays text and numbers."}
+  ]
+}

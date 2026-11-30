@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: while loops",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How many numbers does this print?\n\n```python\nn = 1\nwhile n <= 4:\n    print(n)\n    n += 1\n```", "options": ["3", "4", "5", "It never stops"], "correct": 1,
+     "explanation": "It prints 1, 2, 3 and 4. When n becomes 5, the condition n <= 4 is False."},
+    {"type": "single", "prompt": "What's wrong with this loop?\n\n```python\nx = 10\nwhile x > 0:\n    print(x)\n```", "options": ["Nothing", "x never changes, so it runs forever", "It needs a break", "while loops can't print"], "correct": 1,
+     "explanation": "Nothing inside the loop changes x, so x > 0 stays True: an infinite loop."},
+    {"type": "single", "prompt": "Which is the same as total = total + 5?", "options": ["total =+ 5", "total += 5", "total ++ 5", "total == total + 5"], "correct": 1,
+     "explanation": "+= adds to the variable's current value."},
+    {"type": "single", "prompt": "What does break do inside a loop?", "options": ["Skips one line", "Leaves the loop immediately", "Restarts the loop", "Stops the whole computer"], "correct": 1,
+     "explanation": "break exits the loop; the program continues after it."},
+    {"type": "single", "prompt": "Your program is stuck in an infinite loop in the terminal. What do you press?", "options": ["Ctrl + S", "Ctrl + C", "Ctrl + Z then Enter", "Esc"], "correct": 1,
+     "explanation": "Ctrl + C interrupts the running program."},
+    {"type": "truefalse", "prompt": "A while loop is a good choice when you don't know in advance how many times the code must repeat.", "correct": true,
+     "explanation": "while repeats until a condition changes, for example until the user types a valid answer."}
+  ]
+}

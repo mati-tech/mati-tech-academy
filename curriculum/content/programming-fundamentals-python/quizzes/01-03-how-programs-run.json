@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: how programs run",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In what order does Python run the lines of a simple script?", "options": ["Random order", "Bottom to top", "Top to bottom, one line at a time", "All lines at once"], "correct": 2,
+     "explanation": "Unless the code tells it to jump, Python runs from the first line to the last."},
+    {"type": "single", "prompt": "A program has a syntax error on line 5. What happens when you run it?", "options": ["Lines 1–4 run, then it stops", "Nothing runs; Python reports the error first", "Python skips line 5", "Python fixes it automatically"], "correct": 1,
+     "explanation": "Syntax is checked before running, so no line runs."},
+    {"type": "single", "prompt": "Where do you start reading a traceback?", "options": ["The first line", "The last line, with the error type and message", "The middle", "The file name"], "correct": 1,
+     "explanation": "The last line says what went wrong; the lines above say where."},
+    {"type": "single", "prompt": "print(scroe) gives \"NameError: name 'scroe' is not defined\". What's the most likely cause?", "options": ["Dividing by zero", "A typo in a variable name", "A missing file", "Python is not installed"], "correct": 1,
+     "explanation": "NameError usually means a name was misspelled or never created."},
+    {"type": "truefalse", "prompt": "When an exception happens on line 4, the lines before it have already run.", "correct": true,
+     "explanation": "Exceptions happen while running, so earlier lines have done their work."},
+    {"type": "short", "prompt": "Which error type do you get from print(5 / 0)?", "correct": ["ZeroDivisionError"],
+     "explanation": "Dividing by zero raises ZeroDivisionError."}
+  ]
+}

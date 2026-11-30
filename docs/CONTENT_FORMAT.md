@@ -159,6 +159,7 @@ The importer adds the objectives at the top of the lesson and the sources at the
 | `type` | Only `single`, `multiple`, `truefalse` or `short` |
 | `options` | 2–12 options for `single` and `multiple`; **leave it out** for `truefalse` and `short` |
 | `correct` | `single`: the index of the right option, **counting from 0**. `multiple`: a list of indexes. `truefalse`: `true` or `false`. `short`: a list of accepted answers (matching ignores upper/lower case and extra spaces) |
+| `prompt` | The question. Markdown works, including code blocks; in JSON write each line break as `\n` |
 | `explanation` | Required for every question: why the answer is right |
 | `points` | Optional, default 1 |
 | `pass_mark` | Percentage needed to pass, default 70 |
