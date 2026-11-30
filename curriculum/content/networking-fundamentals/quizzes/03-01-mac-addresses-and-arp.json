@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: MAC addresses and ARP",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How many bits does a MAC address have?", "options": ["32", "48", "64", "128"], "correct": 1,
+     "explanation": "MAC addresses are 48 bits, written as six pairs of hex digits."},
+    {"type": "single", "prompt": "What does ARP do?", "options": ["Assigns IP addresses", "Finds the MAC address that belongs to an IP address on the LAN", "Translates names into IP addresses", "Encrypts frames"], "correct": 1,
+     "explanation": "ARP maps IP addresses to MAC addresses within a local network."},
+    {"type": "single", "prompt": "Who receives an ARP request?", "options": ["Only the router", "Every device on the local network (broadcast)", "Only the DNS server", "Every device on the internet"], "correct": 1,
+     "explanation": "ARP requests are broadcast to ff:ff:ff:ff:ff:ff on the LAN."},
+    {"type": "single", "prompt": "A laptop sends a packet to a server on the internet. Whose MAC address does it put in the frame?", "options": ["The server's", "The default gateway's", "Its own, twice", "The DNS server's"], "correct": 1,
+     "explanation": "For other networks, frames go to the router (the default gateway)."},
+    {"type": "single", "prompt": "A computer can print to a printer on its LAN but can't reach any website. Which setting is a likely culprit?", "options": ["Its MAC address", "Its default gateway", "The printer's driver", "The screen resolution"], "correct": 1,
+     "explanation": "Local traffic doesn't need the gateway; internet traffic does."},
+    {"type": "truefalse", "prompt": "ARP requests are forwarded by routers to other networks.", "correct": false,
+     "explanation": "Broadcasts stay within the local network; that's why hosts use a gateway for remote destinations."},
+    {"type": "short", "prompt": "Write the Ethernet broadcast MAC address.", "correct": ["ff:ff:ff:ff:ff:ff", "ff-ff-ff-ff-ff-ff", "FF:FF:FF:FF:FF:FF", "FF-FF-FF-FF-FF-FF"],
+     "explanation": "All 48 bits set to 1: ff:ff:ff:ff:ff:ff."}
+  ]
+}

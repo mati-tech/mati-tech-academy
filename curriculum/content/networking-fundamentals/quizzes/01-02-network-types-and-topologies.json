@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: network types and topologies",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Your phone connected to Bluetooth earbuds forms which kind of network?", "options": ["PAN", "LAN", "MAN", "WAN"], "correct": 0,
+     "explanation": "A personal area network covers a few metres around one person."},
+    {"type": "single", "prompt": "A bank connects its branches in ten cities. Which type of network is that?", "options": ["PAN", "LAN", "WAN", "WLAN"], "correct": 2,
+     "explanation": "Links between cities make a wide area network."},
+    {"type": "single", "prompt": "In which topology does every device connect to one central switch?", "options": ["Bus", "Ring", "Star", "Mesh"], "correct": 2,
+     "explanation": "That's a star; the switch is the centre."},
+    {"type": "single", "prompt": "What is the main advantage of a mesh topology?", "options": ["Uses the least cable", "Many paths, so it survives link failures", "Cheapest to build", "No devices needed"], "correct": 1,
+     "explanation": "Multiple paths provide redundancy."},
+    {"type": "single", "prompt": "In a star network, one computer's cable is cut. What happens?", "options": ["The whole network stops", "Only that computer loses its connection", "The switch restarts", "All computers slow down"], "correct": 1,
+     "explanation": "Each device has its own link to the centre."},
+    {"type": "truefalse", "prompt": "The internet can be described as a network of networks.", "correct": true,
+     "explanation": "It connects millions of separate networks through providers."}
+  ]
+}

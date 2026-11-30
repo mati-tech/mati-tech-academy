@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: devices and media",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which device connects your home network to your provider's network and chooses where packets go?", "options": ["Switch", "Router", "Access point", "Hub"], "correct": 1,
+     "explanation": "Routers connect different networks."},
+    {"type": "single", "prompt": "Which device connects many computers within one office LAN?", "options": ["Switch", "Modem", "Router only", "Fibre cable"], "correct": 0,
+     "explanation": "Switches connect devices on the same local network."},
+    {"type": "single", "prompt": "What is the maximum length of a single twisted-pair Ethernet cable run?", "options": ["10 m", "100 m", "1 km", "No limit"], "correct": 1,
+     "explanation": "Twisted-pair Ethernet runs are limited to 100 metres."},
+    {"type": "single", "prompt": "Which medium is best for connecting two buildings 2 km apart at high speed?", "options": ["Twisted-pair copper", "Fibre optic", "Bluetooth", "A longer Wi-Fi antenna"], "correct": 1,
+     "explanation": "Fibre handles long distances and high speeds and isn't affected by electrical interference."},
+    {"type": "multiple", "prompt": "Which functions does a typical home router box combine?", "options": ["Router", "Small switch", "Wi-Fi access point", "Web hosting for your site"], "correct": [0, 1, 2],
+     "explanation": "Home routers combine routing, a few switch ports, Wi-Fi and usually a firewall and DHCP."},
+    {"type": "truefalse", "prompt": "A hub sends each frame only to the port where the destination device is.", "correct": false,
+     "explanation": "That's a switch. A hub copies every signal to every port."}
+  ]
+}

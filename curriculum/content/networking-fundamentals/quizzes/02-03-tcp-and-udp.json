@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: TCP and UDP",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which port does HTTPS use by default?", "options": ["22", "53", "80", "443"], "correct": 3,
+     "explanation": "HTTPS uses port 443; HTTP uses 80."},
+    {"type": "single", "prompt": "What is the correct order of the TCP three-way handshake?", "options": ["ACK, SYN, SYN-ACK", "SYN, SYN-ACK, ACK", "SYN, ACK, FIN", "HELLO, OK, START"], "correct": 1,
+     "explanation": "The client sends SYN, the server answers SYN-ACK, the client confirms with ACK."},
+    {"type": "single", "prompt": "Why do video calls usually use UDP?", "options": ["UDP is encrypted", "A late packet is useless, so resending it would only add delay", "UDP guarantees delivery", "TCP can't carry video"], "correct": 1,
+     "explanation": "Real-time media prefers low delay over perfect delivery."},
+    {"type": "multiple", "prompt": "Which features does TCP provide?", "options": ["Resending lost data", "Putting data back in order", "A connection set up with a handshake", "No overhead at all"], "correct": [0, 1, 2],
+     "explanation": "TCP is reliable and ordered, at the cost of some overhead."},
+    {"type": "single", "prompt": "Which service normally uses UDP port 53?", "options": ["SSH", "DNS", "HTTP", "SMTP"], "correct": 1,
+     "explanation": "DNS questions and answers are usually single UDP datagrams to port 53."},
+    {"type": "truefalse", "prompt": "A client normally uses the same well-known port number as the server, for example 443 on both sides.", "correct": false,
+     "explanation": "Clients use a temporary port chosen by the operating system; the server listens on the well-known port."},
+    {"type": "short", "prompt": "Which port does SSH use by default? Answer with a number.", "correct": ["22"],
+     "explanation": "SSH listens on TCP port 22."}
+  ]
+}

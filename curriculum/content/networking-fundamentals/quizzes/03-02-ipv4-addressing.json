@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: IPv4 addressing",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which mask is the same as /24?", "options": ["255.0.0.0", "255.255.0.0", "255.255.255.0", "255.255.255.255"], "correct": 2,
+     "explanation": "24 ones followed by 8 zeros is 255.255.255.0."},
+    {"type": "single", "prompt": "What is the broadcast address of 192.168.7.0/24?", "options": ["192.168.7.0", "192.168.7.1", "192.168.7.254", "192.168.7.255"], "correct": 3,
+     "explanation": "All host bits set to 1 gives .255."},
+    {"type": "single", "prompt": "How many usable host addresses does a /24 network have?", "options": ["256", "255", "254", "24"], "correct": 2,
+     "explanation": "2⁸ − 2 = 254: the network and broadcast addresses can't be used by devices."},
+    {"type": "multiple", "prompt": "Which addresses are private (RFC 1918)?", "options": ["10.15.0.7", "172.20.1.1", "192.168.1.10", "8.8.4.4"], "correct": [0, 1, 2],
+     "explanation": "10/8, 172.16/12 and 192.168/16 are private. 8.8.4.4 is public."},
+    {"type": "single", "prompt": "A laptop shows the address 169.254.33.7. What does it most likely mean?", "options": ["It has a public address", "It didn't get an address from DHCP", "It's the loopback address", "It's a router"], "correct": 1,
+     "explanation": "Hosts give themselves a 169.254.x.x link-local address when DHCP doesn't answer."},
+    {"type": "single", "prompt": "Are 10.1.1.5/16 and 10.1.200.9/16 on the same network?", "options": ["Yes, the first two octets match", "No, the third octets differ", "Only if they have the same gateway", "It can't be known"], "correct": 0,
+     "explanation": "With /16, the network part is the first two octets: 10.1 in both."},
+    {"type": "short", "prompt": "Which address always refers to the computer itself (localhost)?", "correct": ["127.0.0.1"],
+     "explanation": "127.0.0.1, in the loopback range 127.0.0.0/8."}
+  ]
+}
