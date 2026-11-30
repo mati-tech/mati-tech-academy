@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Git and GitHub",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does git commit -m \"Add report\" do?", "options": ["Uploads the project to GitHub", "Saves a snapshot of the staged changes with a message", "Deletes old files", "Creates a new repository"], "correct": 1,
+     "explanation": "A commit saves a snapshot locally. git push uploads commits to GitHub."},
+    {"type": "single", "prompt": "In which order do you usually run these commands?", "options": ["push, add, commit", "commit, add, push", "add, commit, push", "add, push, commit"], "correct": 2,
+     "explanation": "Stage changes (add), save them (commit), then upload (push)."},
+    {"type": "single", "prompt": "What is .gitignore for?", "options": ["Listing files Git should not track, like caches and personal data", "Hiding the project from GitHub", "Ignoring errors", "Storing your password"], "correct": 0,
+     "explanation": "Files listed in .gitignore are left out of commits."},
+    {"type": "single", "prompt": "Why create the GitHub repository without a README when you already have a local project?", "options": ["READMEs aren't allowed", "To avoid conflicting histories when you push your existing commits", "It's faster to type", "GitHub adds one later automatically"], "correct": 1,
+     "explanation": "An empty GitHub repository accepts your existing commits without errors."},
+    {"type": "single", "prompt": "Which is the most useful commit message?", "options": ["update", "stuff", "Fix crash when the expenses file is empty", "asdf"], "correct": 2,
+     "explanation": "A good message says what changed, so the history is easy to follow."},
+    {"type": "single", "prompt": "You accidentally committed a file with a password and pushed it. What should you do first?", "options": ["Delete the file in a new commit and forget it", "Change the password immediately", "Make the commit message private", "Nothing; nobody will see it"], "correct": 1,
+     "explanation": "The password stays in the history and bots scan public repositories. Change it at once."},
+    {"type": "truefalse", "prompt": "GitHub accepts your account password when you push from the command line.", "correct": false,
+     "explanation": "Sign in with Git Credential Manager or the GitHub CLI (or an SSH key) instead."}
+  ]
+}

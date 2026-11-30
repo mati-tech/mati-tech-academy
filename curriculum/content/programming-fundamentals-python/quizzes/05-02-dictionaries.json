@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: dictionaries",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "ages = {\"Anna\": 21, \"Ivan\": 25}. What is ages[\"Ivan\"]?", "options": ["21", "25", "\"Ivan\"", "KeyError"], "correct": 1,
+     "explanation": "The key \"Ivan\" maps to the value 25."},
+    {"type": "single", "prompt": "With the same ages dictionary, what does ages.get(\"Olga\", 0) return?", "options": ["None", "0", "KeyError", "\"Olga\""], "correct": 1,
+     "explanation": "get returns the default when the key is missing."},
+    {"type": "single", "prompt": "What does this print?\n\n```python\nd = {\"a\": 1}\nd[\"a\"] = 5\nd[\"b\"] = 2\nprint(d)\n```", "options": ["{'a': 1, 'b': 2}", "{'a': 5, 'b': 2}", "{'a': 1, 'a': 5, 'b': 2}", "KeyError"], "correct": 1,
+     "explanation": "Assigning to an existing key replaces its value; a new key adds a pair."},
+    {"type": "single", "prompt": "Which loop gives you each key and value together?", "options": ["for k in d:", "for v in d.values():", "for k, v in d.items():", "for k, v in d:"], "correct": 2,
+     "explanation": ".items() gives (key, value) pairs."},
+    {"type": "single", "prompt": "You want to look up a product's price by its name. Which structure fits best?", "options": ["A list", "A dictionary", "A string", "A range"], "correct": 1,
+     "explanation": "Dictionaries find values by key, such as a product name."},
+    {"type": "truefalse", "prompt": "A dictionary can contain the same key twice with different values.", "correct": false,
+     "explanation": "Keys are unique. Assigning to an existing key replaces the old value."},
+    {"type": "short", "prompt": "Which error do you get from d[\"x\"] when \"x\" is not a key in d?", "correct": ["KeyError"],
+     "explanation": "Square-bracket lookup of a missing key raises KeyError."}
+  ]
+}

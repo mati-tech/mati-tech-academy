@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: files",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which mode adds text to the end of an existing file without erasing it?", "options": ["\"r\"", "\"w\"", "\"a\"", "\"x\""], "correct": 2,
+     "explanation": "\"a\" appends. \"w\" erases the file first."},
+    {"type": "single", "prompt": "Why use with open(...) as f:?", "options": ["It makes reading faster", "It closes the file automatically, even if an error happens", "It's the only way to open files", "It encrypts the file"], "correct": 1,
+     "explanation": "with guarantees the file is closed at the end of the block."},
+    {"type": "single", "prompt": "Each line read from a file ends with \"\\n\". How do you remove it?", "options": ["line.upper()", "line.strip()", "line.split()", "int(line)"], "correct": 1,
+     "explanation": "strip() removes whitespace, including the newline, from both ends."},
+    {"type": "single", "prompt": "You read a CSV row and row[\"amount\"] is \"250\". What must you do before adding it to a total?", "options": ["Nothing", "Convert it with int() or float()", "Put it in quotes", "Use csv.writer"], "correct": 1,
+     "explanation": "Everything read from a file is a string. Convert numbers first."},
+    {"type": "single", "prompt": "You run python app.py and get FileNotFoundError for data.txt, which is in the same folder as app.py. What's the most likely cause?", "options": ["The file is too big", "The terminal is in a different folder (working directory)", "Python can't read .txt files", "The file is open in another program"], "correct": 1,
+     "explanation": "Relative paths are looked up from the working directory. cd into the project folder."},
+    {"type": "truefalse", "prompt": "Opening an existing file in \"w\" mode keeps its old content.", "correct": false,
+     "explanation": "\"w\" erases the content immediately. Use \"a\" to add to it."}
+  ]
+}

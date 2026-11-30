@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: exceptions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does this print when the user types abc?\n\n```python\ntry:\n    n = int(input())\n    print(\"OK\")\nexcept ValueError:\n    print(\"Bad\")\n```", "options": ["OK", "Bad", "OK then Bad", "A traceback"], "correct": 1,
+     "explanation": "int(\"abc\") raises ValueError, so Python jumps to the except block and skips print(\"OK\")."},
+    {"type": "single", "prompt": "When does an else block after try/except run?", "options": ["Always", "Only when an exception happened", "Only when no exception happened", "Never"], "correct": 2,
+     "explanation": "else runs only if the try block finished without an exception."},
+    {"type": "single", "prompt": "When does a finally block run?", "options": ["Only after errors", "Only on success", "Always", "Only if you call it"], "correct": 2,
+     "explanation": "finally always runs, which makes it right for clean-up."},
+    {"type": "single", "prompt": "Which exception does opening a missing file for reading raise?", "options": ["KeyError", "FileNotFoundError", "ValueError", "IndexError"], "correct": 1,
+     "explanation": "Opening a file that doesn't exist in read mode raises FileNotFoundError."},
+    {"type": "single", "prompt": "Why is except: pass (catching everything and doing nothing) a bad idea?", "options": ["It's slower", "It hides all errors, including your own bugs", "It's a syntax error", "It stops the program"], "correct": 1,
+     "explanation": "Swallowing every error makes problems invisible and very hard to debug."},
+    {"type": "single", "prompt": "A function receives a negative quantity, which makes no sense. What's the best response?", "options": ["Return 0 silently", "raise ValueError(\"quantity must be positive\")", "Print a message and continue with the wrong value", "Call exit()"], "correct": 1,
+     "explanation": "Raising an exception tells the caller exactly what was wrong; they decide how to handle it."},
+    {"type": "truefalse", "prompt": "When an exception happens inside a try block, the remaining lines of the try block still run.", "correct": false,
+     "explanation": "Python jumps straight to the matching except block."}
+  ]
+}

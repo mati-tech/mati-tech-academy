@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: tuples, sets and structures",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is len(set([1, 2, 2, 3, 3, 3]))?", "options": ["6", "3", "2", "1"], "correct": 1,
+     "explanation": "A set keeps one copy of each value: {1, 2, 3}."},
+    {"type": "single", "prompt": "What happens with point = (1, 2) followed by point[0] = 5?", "options": ["point becomes (5, 2)", "TypeError: tuples can't be changed", "point becomes [5, 2]", "Nothing"], "correct": 1,
+     "explanation": "Tuples are immutable."},
+    {"type": "single", "prompt": "After a, b = (10, 20), what is b?", "options": ["10", "20", "(10, 20)", "Error"], "correct": 1,
+     "explanation": "Unpacking assigns the first item to a and the second to b."},
+    {"type": "single", "prompt": "What is {1, 2, 3} & {2, 3, 4}?", "options": ["{1, 2, 3, 4}", "{2, 3}", "{1}", "{4}"], "correct": 1,
+     "explanation": "& gives the intersection: the items in both sets."},
+    {"type": "single", "prompt": "How do you create an empty set?", "options": ["{}", "[]", "set()", "()"], "correct": 2,
+     "explanation": "{} creates an empty dictionary, so use set()."},
+    {"type": "single", "prompt": "You need the number of seats left on each flight, looked up by flight number. Which structure?", "options": ["List", "Dictionary", "Tuple", "Set"], "correct": 1,
+     "explanation": "Look-up by a key (the flight number) is what dictionaries are for."},
+    {"type": "truefalse", "prompt": "Sets keep items in the order you added them, so you can get the first item with my_set[0].", "correct": false,
+     "explanation": "Sets have no order and don't support indexing."}
+  ]
+}

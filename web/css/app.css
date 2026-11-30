@@ -713,3 +713,8 @@ a.topic-chip:hover { border-color: var(--ink); }
 /* Wide content (code, tables) scrolls inside its box instead of widening the page */
 .block, .prose { min-width: 0; }
 .prose pre { max-width: 100%; overflow-x: auto; }
+
+/* Tall quiz questions (code blocks) stay above the fieldset border instead of straddling it */
+.question legend { float: left; margin-bottom: 12px; }
+.question legend + * { clear: both; }
+.q-prompt pre { margin: 10px 0 0; }
