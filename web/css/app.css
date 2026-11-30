@@ -276,7 +276,7 @@ p.pill { margin-left: 0; width: fit-content; }
 .lesson-section { color: var(--line); font-weight: 600; font-size: 14px; margin-bottom: 6px; }
 .lesson-head h1 { margin-bottom: 8px; }
 .edit-link { margin-left: 14px; display: inline-flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 500; }
-.lesson-body { display: grid; gap: 28px; }
+.lesson-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
 .lesson-nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--hair); }
 .lesson-nav-right { display: flex; gap: 10px; flex-wrap: wrap; }
 .locked { text-align: center; padding-top: 80px; }
@@ -594,7 +594,7 @@ p.pill { margin-left: 0; width: fit-content; }
   .hero-a-in { grid-template-columns: 1fr; gap: 24px; }
   .steps-a { grid-template-columns: 1fr 1fr; row-gap: 32px; }
   .steps-a::before { display: none; }
-  .player { grid-template-columns: 1fr; }
+  .player { grid-template-columns: minmax(0, 1fr); }
   .player-side { display: none; position: static; max-height: none; border-right: 0; border-bottom: 1px solid var(--hair); padding: 16px var(--gutter); }
   .player.outline-open .player-side { display: block; }
   .outline-toggle { display: inline-flex; }
@@ -703,3 +703,13 @@ a.topic-chip:hover { border-color: var(--ink); }
   .filters .seg-opt { flex: 1; text-align: center; }
 }
 .outline-note { margin: -4px 0 18px; }
+
+/* Markdown tables in lessons and homework */
+.md-table { overflow-x: auto; margin: 14px 0; }
+.md-table table { border-collapse: collapse; min-width: 100%; font-size: 15px; }
+.md-table th, .md-table td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--hair); vertical-align: top; }
+.md-table th { font-weight: 600; border-bottom: 1.5px solid var(--hair-2); }
+
+/* Wide content (code, tables) scrolls inside its box instead of widening the page */
+.block, .prose { min-width: 0; }
+.prose pre { max-width: 100%; overflow-x: auto; }

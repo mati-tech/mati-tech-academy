@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: search, email and the cloud",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which search finds pages only on python.org?", "options": ["python.org site", "site:python.org tutorial", "\"python.org\" -tutorial", "filetype:python.org"], "correct": 1,
+     "explanation": "The site: operator limits results to one website, with no space after the colon."},
+    {"type": "single", "prompt": "Why put an error message in quotation marks when searching?", "options": ["To make the search faster", "To find that exact phrase", "To exclude the words", "To search only PDFs"], "correct": 1,
+     "explanation": "Quotation marks search for the exact phrase, which finds people with the same error."},
+    {"type": "single", "prompt": "You're emailing 40 parents who don't know each other. Where do you put their addresses?", "options": ["To", "Cc", "Bcc", "Subject"], "correct": 2,
+     "explanation": "Bcc hides the recipients from each other, protecting their addresses."},
+    {"type": "single", "prompt": "You want a teacher to read your document but not change it. Which permission do you give?", "options": ["Editor", "Viewer", "Owner", "Anyone with the link can edit"], "correct": 1,
+     "explanation": "Viewer lets them read only. Give the smallest permission that does the job."},
+    {"type": "multiple", "prompt": "Which questions help you judge if a source is trustworthy?", "options": ["Who wrote it?", "When was it written?", "Is it confirmed by other good sources?", "Does it have lots of colours?"], "correct": [0, 1, 2],
+     "explanation": "Author, date and confirmation matter. Design says nothing about accuracy."},
+    {"type": "truefalse", "prompt": "Sharing a file with 'anyone with the link' is fine for private documents, because only you have the link.", "correct": false,
+     "explanation": "Links get forwarded. Anyone who gets it can open the file. Share private files with specific people."}
+  ]
+}

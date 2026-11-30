@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: binary",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "short", "prompt": "What is binary 101 in decimal?", "correct": ["5"],
+     "explanation": "4 + 0 + 1 = 5."},
+    {"type": "short", "prompt": "What is binary 11010 in decimal?", "correct": ["26"],
+     "explanation": "16 + 8 + 0 + 2 + 0 = 26."},
+    {"type": "single", "prompt": "What is decimal 9 in binary?", "options": ["1001", "1010", "111", "1100"], "correct": 0,
+     "explanation": "8 fits (1 left), 4 no, 2 no, 1 yes: 1001."},
+    {"type": "single", "prompt": "What is decimal 50 in binary?", "options": ["110010", "101100", "110100", "100110"], "correct": 0,
+     "explanation": "32 + 16 + 2 = 50, so the 32, 16 and 2 places get a 1: 110010."},
+    {"type": "single", "prompt": "How many different values can 4 bits store?", "options": ["4", "8", "15", "16"], "correct": 3,
+     "explanation": "Each bit doubles the count: 2 × 2 × 2 × 2 = 16 (the values 0 to 15)."},
+    {"type": "truefalse", "prompt": "In binary, each place is worth twice the place to its right.", "correct": true,
+     "explanation": "Binary place values are 1, 2, 4, 8, 16…, doubling each time."}
+  ]
+}

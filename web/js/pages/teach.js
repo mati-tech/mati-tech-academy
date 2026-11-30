@@ -68,9 +68,14 @@ export async function courseEditor(root, [id, tab = "outline"], app) {
   const canEdit = ["admin", "owner", "teacher"].includes(c.my_role);
   const color = lineColor(c);
 
+  const drafts = (c.sections || []).flatMap((s) => s.lessons || []).filter((l) => l.status !== "published").length;
   const setStatus = async (status) => {
+    const body = { status };
+    if (status === "published" && drafts) {
+      body.publish_lessons = window.confirm(`${plural(drafts, "lesson")} ${drafts === 1 ? "is" : "are"} still a draft. Publish ${drafts === 1 ? "it" : "them"} with the course?\n\nOK: publish everything. Cancel: publish only the course; you can publish lessons one by one.`);
+    }
     try {
-      await api.patch(`/api/courses/${id}`, { status });
+      await api.patch(`/api/courses/${id}`, body);
       toast(status === "published" ? "Course published. Students can find it in the catalog." : "Course moved back to draft.");
       app.go(`#/teach/course/${id}/${tab}`);
     } catch (e) { toast(e.message, "error"); }

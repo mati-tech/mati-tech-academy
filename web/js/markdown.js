@@ -1,7 +1,7 @@
 // A small, safe Markdown renderer. Everything is HTML-escaped first, then a
 // limited set of syntax is turned into tags, so no user text can inject HTML.
 // Supports: # headings, **bold**, *italic*, `code`, ``` code blocks ```,
-// - lists, 1. lists, > quotes, [links](https://...), --- rules, paragraphs.
+// - lists, 1. lists, > quotes, [links](https://...), --- rules, | tables |, paragraphs.
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 
@@ -49,6 +49,16 @@ export function renderMarkdown(src) {
       continue;
     }
     if (/^(-{3,}|\*{3,})\s*$/.test(line)) { out.push("<hr>"); i++; continue; }
+    if (/^\s*\|.*\|\s*$/.test(line) && i + 1 < lines.length && /^\s*\|[\s:|-]+\|\s*$/.test(lines[i + 1])) {
+      const cells = (row) => row.trim().replace(/^\||\|$/g, "").split("|").map((c) => inline(c.trim()));
+      const head = cells(line);
+      const rows = [];
+      i += 2;
+      while (i < lines.length && /^\s*\|.*\|\s*$/.test(lines[i])) rows.push(cells(lines[i++]));
+      out.push(`<div class="md-table"><table><thead><tr>${head.map((c) => `<th>${c}</th>`).join("")}</tr></thead>` +
+        `<tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`);
+      continue;
+    }
     if (/^&gt;\s?/.test(line)) {
       const buf = [];
       while (i < lines.length && /^&gt;\s?/.test(lines[i])) buf.push(lines[i++].replace(/^&gt;\s?/, ""));
@@ -68,7 +78,7 @@ export function renderMarkdown(src) {
       continue;
     }
     const buf = [];
-    while (i < lines.length && !/^\s*$/.test(lines[i]) && !/^(#{1,4}\s|```|&gt;|\s*[-*]\s+|\s*\d+[.)]\s+)/.test(lines[i])) {
+    while (i < lines.length && !/^\s*$/.test(lines[i]) && !/^(#{1,4}\s|```|&gt;|\s*[-*]\s+|\s*\d+[.)]\s+|\s*\|)/.test(lines[i])) {
       buf.push(lines[i++]);
     }
     if (!buf.length) { buf.push(lines[i++]); }

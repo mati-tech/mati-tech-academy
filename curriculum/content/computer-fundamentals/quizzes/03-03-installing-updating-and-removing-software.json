@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: installing and updating",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "multiple", "prompt": "Which are trustworthy places to get software?", "options": ["The official app store", "An advert's big Download button", "The developer's official website", "A package manager such as WinGet or apt", "A pop-up saying your PC is infected"], "correct": [0, 2, 3],
+     "explanation": "Stores, official sites and package managers are trustworthy. Adverts and scare pop-ups are common traps."},
+    {"type": "single", "prompt": "What is the most important reason to install updates promptly?", "options": ["New colours", "They close known security holes", "They free up RAM", "They make the screen brighter"], "correct": 1,
+     "explanation": "Updates fix weaknesses that attackers already know about."},
+    {"type": "single", "prompt": "Where do you find updates on Windows 11?", "options": ["Control Panel → Fonts", "Start → Settings → Windows Update", "File Explorer → Downloads", "Task Manager → Startup"], "correct": 1,
+     "explanation": "Windows Update is in Settings."},
+    {"type": "truefalse", "prompt": "A browser pop-up saying 'Your computer is infected, install this cleaner now' should be trusted because it came from the browser.", "correct": false,
+     "explanation": "That's a scam. Real security tools don't ask you to install software from a web page pop-up."},
+    {"type": "single", "prompt": "On Ubuntu, which command installs the package vlc?", "options": ["apt remove vlc", "sudo apt install vlc", "install vlc.exe", "winget vlc"], "correct": 1,
+     "explanation": "sudo apt install installs a package; apt remove uninstalls it."},
+    {"type": "single", "prompt": "Why remove software you no longer use?", "options": ["It can still have security holes and takes space", "It makes the CPU faster", "It makes Wi-Fi faster", "There is no reason"], "correct": 0,
+     "explanation": "Unused apps take space and may stay unpatched."}
+  ]
+}

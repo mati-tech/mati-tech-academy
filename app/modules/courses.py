@@ -65,6 +65,7 @@ def delete_subject(ctx: Ctx):
 # ---- courses ------------------------------------------------------------------
 
 class CourseIn(BaseModel):
+    publish_lessons: Optional[bool] = None   # with status=published: publish every draft lesson too
     title: Optional[str] = Field(None, min_length=1, max_length=150)
     slug: Optional[str] = Field(None, pattern=r"^[a-z0-9]+(?:-[a-z0-9]+)*$", max_length=80)
     summary: Optional[str] = Field(None, max_length=300)
@@ -237,6 +238,8 @@ def edit_course(ctx: Ctx):
     lo, hi = data.get("duration_min_hours"), data.get("duration_max_hours")
     if lo is not None and hi is not None and hi < lo:
         bad("The longest estimate must be at least the shortest.")
+    if data.pop("publish_lessons", None) and data.get("status") == "published":
+        ctx.db.run("UPDATE lessons SET status = 'published', updated_at = ? WHERE course_id = ?", now(), cid)
     if "tags" in data:
         set_tags(ctx, cid, data.pop("tags") or [])
     for k in JSON_LISTS:

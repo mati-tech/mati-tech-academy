@@ -9,6 +9,7 @@ Course roles, strongest first:
 """
 from __future__ import annotations
 
+from .db import now
 from .http import Ctx, forbidden, not_found
 
 EDITORS = ("admin", "owner", "teacher")
@@ -34,9 +35,12 @@ def get_course(ctx: Ctx, course_id: int) -> dict:
 
 
 def require_editor(ctx: Ctx, course_id: int) -> str:
+    """Allow only the course's editors. Every caller is about to change the course, so this
+    also records the edit; the curriculum import then leaves the course's lessons alone."""
     role = course_role(ctx, course_id)
     if role not in EDITORS:
         forbidden("Only the course's teachers can change it.")
+    ctx.db.run("UPDATE courses SET updated_at = ? WHERE id = ?", now(), course_id)
     return role
 
 

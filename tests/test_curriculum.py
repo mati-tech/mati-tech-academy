@@ -100,3 +100,88 @@ def test_import_is_idempotent_and_respects_manual_edits(tmp_path):
     run_py(setup + "import_catalog(root=root, force=True, verbose=False)", data_dir)
     title = run_py(setup + "\nwith db.connect() as c: print(c.value(\"SELECT title FROM courses WHERE slug = 'linux-fundamentals'\"))", data_dir)
     assert title.strip() == "Linux Fundamentals, 2nd edition"
+
+
+# ---- authored content --------------------------------------------------------------------
+
+from app.content import md_to_blocks  # noqa: E402
+from app.curriculum import load_all  # noqa: E402
+
+
+def test_markdown_becomes_blocks():
+    body = (
+        "## Idea\nSome **text**.\n\n"
+        "> [!WARNING]\n> Be careful.\n\n"
+        "```python\nprint('hi')\n```\n\n"
+        "https://www.youtube.com/watch?v=abc123\n\n"
+        "## Key terms\n\n- **CPU:** The processor.\n- **RAM:** Working memory.\n"
+    )
+    types = [t for t, _ in md_to_blocks(body)]
+    assert types == ["text", "callout", "code", "video", "text", "flashcards"]
+    blocks = dict((t, d) for t, d in md_to_blocks(body))
+    assert blocks["callout"] == {"style": "warning", "md": "Be careful."}
+    assert blocks["code"]["language"] == "python" and blocks["code"]["code"] == "print('hi')"
+    assert blocks["flashcards"]["cards"][1] == {"front": "RAM", "back": "Working memory."}
+
+
+def test_real_content_is_valid():
+    _, _, contents, _ = load_all()
+    cf = contents["computer-fundamentals"]
+    assert len(cf.lessons) == 15 and all(l.quiz for l in cf.lessons) and cf.capstone
+
+
+def test_content_validation_errors(tmp_path):
+    cat = copy_catalog(tmp_path)
+    folder = cat / "content" / "computer-fundamentals"
+    q = folder / "quizzes" / "01-01-computers-around-us.json"
+    quiz = json.loads(q.read_text())
+    quiz["questions"][1]["correct"] = 9
+    q.write_text(json.dumps(quiz))
+    (folder / "quizzes" / "09-09-no-such-lesson.json").write_text(json.dumps(quiz))
+    lesson = folder / "lessons" / "01-03-input-and-output-devices.md"
+    lesson.write_text(lesson.read_text() + "\n<script>alert(1)</script>\n")
+    with pytest.raises(CatalogError) as e:
+        load(cat)
+    msg = str(e.value)
+    assert "01-01-computers-around-us.json: questions.1" in msg
+    assert "no lesson file lessons/09-09-no-such-lesson.md" in msg
+    assert "raw HTML is not allowed" in msg
+
+
+def test_content_import_builds_drafts_and_protects_edits(tmp_path):
+    cat = copy_catalog(tmp_path)
+    data_dir = tmp_path / "data"
+    data_dir.mkdir()
+    setup = (
+        "from pathlib import Path; from app.db import db; from app.curriculum import import_catalog; db.migrate(); "
+        f"root = Path({str(cat)!r}); "
+    )
+    count = ("\nwith db.connect() as c:\n"
+             "    cid = c.value(\"SELECT id FROM courses WHERE slug = 'computer-fundamentals'\")\n"
+             "    print(c.value('SELECT COUNT(*) AS n FROM lessons WHERE course_id = ?', cid),"
+             " c.value(\"SELECT COUNT(*) AS n FROM lessons WHERE course_id = ? AND status = 'published'\", cid),"
+             " c.value('SELECT COUNT(*) AS n FROM quizzes WHERE course_id = ?', cid),"
+             " c.value('SELECT COUNT(*) AS n FROM assignments WHERE course_id = ?', cid),"
+             " c.value(\"SELECT COUNT(*) AS n FROM blocks b JOIN lessons l ON l.id = b.lesson_id WHERE l.course_id = ? AND b.type = 'flashcards'\", cid),"
+             " c.value(\"SELECT title FROM lessons WHERE course_id = ? ORDER BY section_id DESC, position DESC LIMIT 1\", cid))")
+    run_py(setup + "import_catalog(root=root, verbose=False)", data_dir)
+    out = run_py(setup + count, data_dir).split(" ", 5)
+    assert out[:5] == ["16", "0", "15", "8", "14"], out      # 15 lessons + capstone, all drafts; 14 have key terms
+    assert out[5].strip().startswith("Capstone")
+
+    second = run_py(setup + "import json; print(json.dumps(import_catalog(root=root, verbose=False)))", data_dir)
+    assert json.loads(second.strip().splitlines()[-1])["courses_updated"] == 0
+
+    # A teacher edits a lesson in the app (require_editor bumps courses.updated_at); then the file changes.
+    run_py(setup + "\nimport time; time.sleep(1.1)\nfrom app.db import now\nwith db.connect() as c: "
+           "c.run(\"UPDATE courses SET updated_at = ? WHERE slug = 'computer-fundamentals'\", now())", data_dir)
+    f = cat / "content" / "computer-fundamentals" / "lessons" / "01-01-computers-around-us.md"
+    f.write_text(f.read_text().replace("title: Computers around us", "title: Computers all around us"))
+    third = run_py(setup + "import json; print(json.dumps(import_catalog(root=root, verbose=False)))", data_dir)
+    assert json.loads(third.strip().splitlines()[-1])["lessons_kept"] == 1
+    titles = run_py(setup + "\nwith db.connect() as c: print(c.value(\"SELECT COUNT(*) AS n FROM lessons WHERE title = 'Computers all around us'\"))", data_dir)
+    assert titles.strip() == "0"
+
+    run_py(setup + "import_catalog(root=root, force=True, verbose=False)", data_dir)
+    titles = run_py(setup + "\nwith db.connect() as c: print(c.value(\"SELECT COUNT(*) AS n FROM lessons WHERE title = 'Computers all around us'\"))", data_dir)
+    assert titles.strip() == "1"
