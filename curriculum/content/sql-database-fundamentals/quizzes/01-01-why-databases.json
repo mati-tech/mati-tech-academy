@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Why databases?",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a DBMS?", "options": ["A spreadsheet with many sheets", "Software that stores and manages databases, such as PostgreSQL", "A programming language", "A type of hard disk"], "correct": 1,
+     "explanation": "A database management system stores data, enforces rules, handles many users and answers queries."},
+    {"type": "multiple", "prompt": "Which problems of keeping a shop's data in one spreadsheet does a relational database solve? (Choose all that apply.)", "options": ["The same customer details typed on every order", "No rules stopping invalid values like a price of \"free\"", "Two people overwriting each other's edits", "The need to have any data at all"], "correct": [0, 1, 2],
+     "explanation": "Databases store each fact once, enforce rules and handle many users safely."},
+    {"type": "single", "prompt": "In the relational model, how are tables linked?", "options": ["By colour", "By storing the key of a row in another table", "By putting them in the same file", "They can't be linked"], "correct": 1,
+     "explanation": "For example, each order stores the ID of its customer."},
+    {"type": "single", "prompt": "SQL is called declarative. What does that mean?", "options": ["You describe what you want and the DBMS decides how to get it", "You must give every step to find the data", "It only works with declarations of war", "It can only create tables"], "correct": 0,
+     "explanation": "You say what result you want; the database plans how to compute it."},
+    {"type": "single", "prompt": "Which kind of database is most often used as a fast cache for sessions?", "options": ["Graph", "Key-value", "Wide-column", "Spreadsheet"], "correct": 1,
+     "explanation": "Key-value stores like Redis and Valkey are typical caches and session stores."},
+    {"type": "truefalse", "prompt": "The relational model was introduced in 1970 and is still the most common choice for business applications.", "correct": true,
+     "explanation": "Codd published it in 1970; relational databases remain the default for most apps."}
+  ]
+}

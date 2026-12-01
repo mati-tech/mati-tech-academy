@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Indexes and performance",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a Seq Scan in a query plan mean?", "options": ["The query uses an index", "Every row of the table is read", "The query is sequenced in a transaction", "The query failed"], "correct": 1,
+     "explanation": "A sequential scan reads the whole table."},
+    {"type": "single", "prompt": "What's the difference between EXPLAIN and EXPLAIN ANALYZE?", "options": ["No difference", "EXPLAIN shows the plan; EXPLAIN ANALYZE also runs the query and shows real timings", "EXPLAIN ANALYZE creates indexes", "EXPLAIN only works on small tables"], "correct": 1,
+     "explanation": "EXPLAIN ANALYZE executes the query, so be careful using it on UPDATE or DELETE."},
+    {"type": "single", "prompt": "Which query benefits most from an index on orders.customer_id in a table of millions of orders?", "options": ["SELECT * FROM orders;", "SELECT * FROM orders WHERE customer_id = 4242;", "SELECT * FROM orders WHERE customer_id > 0;", "SELECT count(*) FROM orders;"], "correct": 1,
+     "explanation": "Indexes help selective conditions that match a small part of the table."},
+    {"type": "single", "prompt": "Which columns does PostgreSQL index automatically?", "options": ["All columns", "Primary key and UNIQUE columns", "Foreign key columns", "None"], "correct": 1,
+     "explanation": "Foreign keys are not indexed automatically; add indexes for the ones you join on."},
+    {"type": "multiple", "prompt": "What are costs of indexes? (Choose all that apply.)", "options": ["They use disk space", "They slow down INSERT, UPDATE and DELETE", "They make every SELECT slower", "They must be updated when data changes"], "correct": [0, 1, 3],
+     "explanation": "Indexes speed up matching reads but cost space and write time."},
+    {"type": "single", "prompt": "Why might `WHERE lower(email) = 'tom@example.com'` not use an index on email?", "options": ["lower() is not allowed in WHERE", "A function is applied to the column, so a plain index on email can't be used", "Emails can't be indexed", "It always uses the index"], "correct": 1,
+     "explanation": "You'd need an index on the expression lower(email)."},
+    {"type": "truefalse", "prompt": "You should add an index to every column, just in case.", "correct": false,
+     "explanation": "Index for real queries and check with EXPLAIN ANALYZE that each index helps."}
+  ]
+}

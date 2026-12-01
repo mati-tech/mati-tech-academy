@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Database security basics",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the principle of least privilege?", "options": ["Give everyone superuser rights to avoid errors", "Give each user and program only the access it needs", "Use as few tables as possible", "Never use passwords"], "correct": 1,
+     "explanation": "Limiting access limits the damage from mistakes and attacks."},
+    {"type": "single", "prompt": "Which statement lets the role reporter read the books table?", "options": ["GRANT SELECT ON books TO reporter;", "ALLOW reporter books;", "CREATE ROLE books;", "SET ROLE books;"], "correct": 0,
+     "explanation": "GRANT gives privileges; REVOKE removes them."},
+    {"type": "single", "prompt": "How can an analyst count customers per city without seeing names or emails?", "options": ["Grant SELECT on customers", "Grant SELECT on a view containing only customer_id and city", "Give them the postgres password", "Export the table to a spreadsheet"], "correct": 1,
+     "explanation": "A view can expose only some columns while the table stays protected."},
+    {"type": "single", "prompt": "Code builds `\"... WHERE email = '\" + email + \"'\"` from user input. What's the risk?", "options": ["None", "SQL injection: the input can change the meaning of the query", "The query will be slow", "Emails with dots will fail"], "correct": 1,
+     "explanation": "Input like ' OR '1'='1 turns the condition into one that is always true."},
+    {"type": "single", "prompt": "What prevents SQL injection?", "options": ["Removing spaces from input", "Parameterized queries, with values sent separately from the SQL text", "Using capital letters in SQL", "Longer passwords"], "correct": 1,
+     "explanation": "With parameters, input is always treated as data, never as SQL."},
+    {"type": "multiple", "prompt": "Which are good practices for a production database? (Choose all that apply.)", "options": ["Expose port 5432 to the whole internet", "Keep passwords out of code and Git", "Back up regularly and test restores", "Install security updates"], "correct": [1, 2, 3],
+     "explanation": "Only application servers should be able to reach the database."},
+    {"type": "truefalse", "prompt": "Database backups need no protection because they're just copies.", "correct": false,
+     "explanation": "Backups contain the same sensitive data and must be protected like the database."}
+  ]
+}

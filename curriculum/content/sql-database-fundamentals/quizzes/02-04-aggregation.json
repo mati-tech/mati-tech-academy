@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Aggregation",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "7 customers, one with a NULL city. What does `SELECT count(city) FROM customers;` return?", "options": ["7", "6", "5", "NULL"], "correct": 1,
+     "explanation": "count(column) counts non-NULL values; count(*) would return 7."},
+    {"type": "single", "prompt": "Which query gives the number of books per genre?", "options": ["SELECT genre, count(*) FROM books;", "SELECT genre, count(*) FROM books GROUP BY genre;", "SELECT count(genre) FROM books;", "SELECT genre FROM books GROUP BY count(*);"], "correct": 1,
+     "explanation": "GROUP BY genre makes one row per genre."},
+    {"type": "single", "prompt": "Which clause keeps only groups whose total is above 25?", "options": ["WHERE sum(total) > 25", "HAVING sum(total) > 25", "ORDER BY sum(total) > 25", "LIMIT 25"], "correct": 1,
+     "explanation": "HAVING filters groups after aggregation; WHERE runs before groups exist."},
+    {"type": "single", "prompt": "Why does `SELECT genre, title FROM books GROUP BY genre;` fail?", "options": ["title isn't grouped or aggregated, so there's no single title per genre", "genre must be in quotes", "GROUP BY needs ORDER BY", "books has no genre column"], "correct": 0,
+     "explanation": "Every selected column must be in GROUP BY or inside an aggregate."},
+    {"type": "single", "prompt": "Counting orders per customer with customers LEFT JOIN orders, why use count(o.order_id) instead of count(*)?", "options": ["It's faster", "A customer with no orders still has one row, so count(*) would give 1 instead of 0", "count(*) doesn't work with joins", "There's no difference"], "correct": 1,
+     "explanation": "count(o.order_id) skips the NULL from the unmatched row."},
+    {"type": "single", "prompt": "What does `SELECT sum(price) FROM books WHERE genre = 'Poetry';` return when there are no Poetry books?", "options": ["0", "NULL", "An error", "An empty text"], "correct": 1,
+     "explanation": "sum, avg, min and max return NULL for no rows; use COALESCE(sum(price), 0) for 0."},
+    {"type": "multiple", "prompt": "Which run before SELECT in a query? (Choose all that apply.)", "options": ["WHERE", "GROUP BY", "HAVING", "ORDER BY"], "correct": [0, 1, 2],
+     "explanation": "FROM, WHERE, GROUP BY, HAVING, then SELECT, ORDER BY and LIMIT."}
+  ]
+}

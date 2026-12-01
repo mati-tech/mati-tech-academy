@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Tables, rows and columns",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which type should store product prices?", "options": ["double precision", "numeric(8,2)", "text", "integer"], "correct": 1,
+     "explanation": "numeric stores exact decimals; floating point introduces small rounding errors."},
+    {"type": "single", "prompt": "What does NULL mean in SQL?", "options": ["Zero", "An empty text ''", "A missing or unknown value", "False"], "correct": 2,
+     "explanation": "NULL means unknown or not applicable, and is different from 0 and ''."},
+    {"type": "single", "prompt": "What happens when you run `INSERT INTO reviews (book_id, rating) VALUES (1, 'great');` and rating is an integer column?", "options": ["The rating is stored as 0", "The row is stored with rating NULL", "PostgreSQL refuses the row with an error", "The text is stored anyway"], "correct": 2,
+     "explanation": "Values must match the column type; nothing is inserted."},
+    {"type": "single", "prompt": "Which statement adds a column to an existing table?", "options": ["CREATE COLUMN", "ALTER TABLE ... ADD COLUMN", "INSERT COLUMN", "UPDATE TABLE"], "correct": 1,
+     "explanation": "ALTER TABLE changes the structure of an existing table."},
+    {"type": "single", "prompt": "What does `GENERATED ALWAYS AS IDENTITY` do?", "options": ["Makes the column hidden", "Lets the database number the rows automatically", "Copies the value from another table", "Encrypts the column"], "correct": 1,
+     "explanation": "PostgreSQL generates 1, 2, 3… for each new row."},
+    {"type": "multiple", "prompt": "Which of these are DDL statements? (Choose all that apply.)", "options": ["CREATE TABLE", "SELECT", "ALTER TABLE", "DROP TABLE"], "correct": [0, 2, 3],
+     "explanation": "DDL defines structure; SELECT is DML."},
+    {"type": "truefalse", "prompt": "DROP TABLE can be undone with Ctrl + Z.", "correct": false,
+     "explanation": "It deletes the table and its rows permanently; only a backup brings them back."}
+  ]
+}

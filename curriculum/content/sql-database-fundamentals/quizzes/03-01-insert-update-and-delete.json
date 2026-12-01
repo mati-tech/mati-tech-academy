@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: INSERT, UPDATE and DELETE",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does `UPDATE books SET price = 5;` do?", "options": ["Sets the price of the first book to 5", "Sets the price of every book to 5", "Nothing, because WHERE is missing", "Asks for confirmation"], "correct": 1,
+     "explanation": "Without WHERE, UPDATE changes every row, with no confirmation."},
+    {"type": "single", "prompt": "What is the safest first step before running a DELETE?", "options": ["Run a SELECT with the same WHERE and check the rows", "Drop the table", "Restart the server", "Remove all constraints"], "correct": 0,
+     "explanation": "Check exactly which rows match, then turn the SELECT into a DELETE."},
+    {"type": "single", "prompt": "What does `RETURNING book_id` do after an INSERT?", "options": ["Undoes the insert", "Shows the values of the inserted rows, such as generated IDs", "Returns to the previous query", "Sorts the table"], "correct": 1,
+     "explanation": "RETURNING shows values from the affected rows."},
+    {"type": "single", "prompt": "Which statement raises every Adventure book's price by 10%?", "options": ["UPDATE books SET price = 1.10 WHERE genre = 'Adventure';", "UPDATE books SET price = price * 1.10 WHERE genre = 'Adventure';", "UPDATE books price + 10% WHERE genre = 'Adventure';", "INSERT INTO books (price) VALUES (price * 1.10);"], "correct": 1,
+     "explanation": "price * 1.10 uses each row's own current price."},
+    {"type": "single", "prompt": "`DELETE FROM orders WHERE order_id = 4;` fails because order 4 has items. Why?", "options": ["Orders can never be deleted", "order_items has a foreign key to orders without ON DELETE CASCADE", "The WHERE is wrong", "You need to use DROP"], "correct": 1,
+     "explanation": "The foreign key protects the items from pointing to a missing order."},
+    {"type": "single", "prompt": "What does `ON CONFLICT (email) DO NOTHING` do when the email already exists?", "options": ["Raises an error", "Skips the insert without an error", "Deletes the old row", "Inserts a duplicate"], "correct": 1,
+     "explanation": "The conflicting row is simply not inserted."},
+    {"type": "single", "prompt": "In `ON CONFLICT (email) DO UPDATE SET city = EXCLUDED.city`, what is EXCLUDED?", "options": ["The existing row", "The row you tried to insert", "A deleted row", "A system table"], "correct": 1,
+     "explanation": "EXCLUDED holds the values from the attempted insert."}
+  ]
+}

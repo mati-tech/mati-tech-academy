@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: NULL, expressions and functions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which condition finds customers with no city?", "options": ["city = NULL", "city IS NULL", "city = ''", "city = 0"], "correct": 1,
+     "explanation": "Nothing is equal to NULL; use IS NULL."},
+    {"type": "single", "prompt": "Kwame's city is NULL. Is he returned by `WHERE city <> 'Almaty'`?", "options": ["Yes, because NULL is not Almaty", "No, because the comparison is unknown, and WHERE keeps only true rows", "Only if he has orders", "It's an error"], "correct": 1,
+     "explanation": "Comparisons with NULL are unknown. Add OR city IS NULL to include him."},
+    {"type": "single", "prompt": "What does `COALESCE(city, 'unknown')` return when city is NULL?", "options": ["NULL", "'unknown'", "An empty text", "An error"], "correct": 1,
+     "explanation": "COALESCE returns the first argument that isn't NULL."},
+    {"type": "single", "prompt": "What is `DATE '2026-03-01' + 14`?", "options": ["2026-03-15", "2026-03-14", "2026-17-01", "An error"], "correct": 0,
+     "explanation": "Adding a whole number to a date adds days."},
+    {"type": "single", "prompt": "In `CASE WHEN stock = 0 THEN 'sold out' WHEN stock <= 3 THEN 'low' ELSE 'ok' END`, what does a stock of 0 give?", "options": ["'sold out'", "'low'", "'ok'", "Both 'sold out' and 'low'"], "correct": 0,
+     "explanation": "Conditions are checked from the top; the first true one wins."},
+    {"type": "single", "prompt": "What is the result of `NULL + 5`?", "options": ["5", "0", "NULL", "An error"], "correct": 2,
+     "explanation": "NULL spreads through calculations."},
+    {"type": "short", "prompt": "Which function returns the part of 'tom@example.com' after the @ when called as ___('tom@example.com', '@', 2)?", "correct": ["split_part"],
+     "explanation": "split_part(text, separator, n) returns the nth piece."}
+  ]
+}

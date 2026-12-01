@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Setting up PostgreSQL",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which psql command lists the tables in the current database?", "options": ["\\l", "\\dt", "\\q", "SHOW TABLES;"], "correct": 1,
+     "explanation": "\\dt lists tables; \\l lists databases; \\q quits."},
+    {"type": "single", "prompt": "You type `SELECT * FROM books` and press Enter, but nothing happens and the prompt changes to `bookshop-#`. Why?", "options": ["The table is empty", "The statement has no semicolon, so psql is waiting for more", "psql has crashed", "You need to be an administrator"], "correct": 1,
+     "explanation": "SQL statements end with a semicolon. Type ; and press Enter."},
+    {"type": "single", "prompt": "How do you write the text value Almaty in SQL?", "options": ["\"Almaty\"", "'Almaty'", "Almaty", "(Almaty)"], "correct": 1,
+     "explanation": "Text values (string literals) go in single quotes."},
+    {"type": "single", "prompt": "Which command shows the columns, types and constraints of the books table?", "options": ["\\d books", "\\c books", "\\i books", "\\x books"], "correct": 0,
+     "explanation": "\\d describes a table."},
+    {"type": "single", "prompt": "What does `SELECT * FROM authors;` return?", "options": ["Only the first author", "All columns of all rows in authors", "The number of authors", "The table definition"], "correct": 1,
+     "explanation": "* means all columns; with no WHERE clause, every row is returned."},
+    {"type": "truefalse", "prompt": "SQL keywords like SELECT must be written in capital letters.", "correct": false,
+     "explanation": "Keywords aren't case-sensitive; capitals are a readability convention."}
+  ]
+}

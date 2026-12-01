@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Entity-relationship diagrams",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In an ERD, what does an entity usually become in the database?", "options": ["A column", "A table", "An index", "A row"], "correct": 1,
+     "explanation": "Entities become tables; attributes become columns."},
+    {"type": "single", "prompt": "An author writes many books; each book has one author. Which relationship is this?", "options": ["One-to-one", "One-to-many", "Many-to-many", "None"], "correct": 1,
+     "explanation": "One author, many books."},
+    {"type": "single", "prompt": "Where does the foreign key go in a one-to-many relationship?", "options": ["In the \"one\" table", "In the \"many\" table", "In both tables", "In a separate junction table"], "correct": 1,
+     "explanation": "Each book stores its author_id: books is the \"many\" side."},
+    {"type": "single", "prompt": "Students take many courses and courses have many students. How is this stored?", "options": ["A course_ids column in students", "A junction table with student_id and course_id", "A student_id column in courses", "It can't be stored"], "correct": 1,
+     "explanation": "Many-to-many relationships need a junction table."},
+    {"type": "single", "prompt": "In crow's foot notation, what does the crow's foot (three prongs) mean?", "options": ["Exactly one", "Many", "Optional", "Primary key"], "correct": 1,
+     "explanation": "The crow's foot marks the \"many\" end; a bar means one, a circle means optional."},
+    {"type": "single", "prompt": "Why is a tags column holding 'classic, russian' a poor design?", "options": ["Text columns are slow", "It stores a list in one cell, making searching, counting and renaming tags hard", "Tags must be numbers", "Commas aren't allowed"], "correct": 1,
+     "explanation": "Use a tags table and a junction table: one fact per row."},
+    {"type": "truefalse", "prompt": "order_items stores unit_price even though books has a price, because the price paid can differ from today's price.", "correct": true,
+     "explanation": "The price at the time of the order is a separate fact that must not change later."}
+  ]
+}
