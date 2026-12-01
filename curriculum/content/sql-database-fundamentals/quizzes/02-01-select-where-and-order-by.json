@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: SELECT, WHERE and ORDER BY",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which query lists book titles from cheapest to most expensive?", "options": ["SELECT title FROM books ORDER BY price DESC;", "SELECT title FROM books ORDER BY price;", "SELECT title FROM books SORT price;", "SELECT title ORDER BY price FROM books;"], "correct": 1,
+     "explanation": "ORDER BY sorts ascending by default; DESC would sort most expensive first."},
+    {"type": "single", "prompt": "Which condition matches titles that start with \"The\"?", "options": ["title = 'The%'", "title LIKE 'The%'", "title LIKE '%The'", "title IN ('The')"], "correct": 1,
+     "explanation": "In LIKE patterns, % means any characters; = compares literally."},
+    {"type": "single", "prompt": "`WHERE published BETWEEN 1850 AND 1880` includes which years?", "options": ["1851 to 1879", "1850 to 1880, including both", "1850 to 1879", "Only 1850 and 1880"], "correct": 1,
+     "explanation": "BETWEEN includes both ends."},
+    {"type": "single", "prompt": "How does PostgreSQL read `WHERE genre = 'Romance' OR genre = 'Literary' AND price < 11`?", "options": ["(Romance OR Literary) AND under 11", "Romance OR (Literary AND under 11)", "It's a syntax error", "Only Literary books under 11"], "correct": 1,
+     "explanation": "AND is evaluated before OR. Use brackets to say what you mean."},
+    {"type": "single", "prompt": "Why does `SELECT title, price * stock AS value FROM books WHERE value > 70;` fail?", "options": ["You can't multiply columns", "WHERE runs before SELECT, so the alias doesn't exist yet", "Aliases must be in quotes", "70 must be written as 70.00"], "correct": 1,
+     "explanation": "Repeat the expression in WHERE; aliases work in ORDER BY."},
+    {"type": "single", "prompt": "What does `LIMIT 5 OFFSET 10` return (after ORDER BY)?", "options": ["Rows 5 to 10", "Rows 11 to 15", "The first 10 rows", "Rows 10 to 15"], "correct": 1,
+     "explanation": "It skips 10 rows, then returns the next 5."},
+    {"type": "truefalse", "prompt": "Without ORDER BY, PostgreSQL always returns rows in the order they were inserted.", "correct": false,
+     "explanation": "Order isn't guaranteed without ORDER BY and can change."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Normalization",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A customer's email is stored on every order row. They change it, but one row is missed. Which anomaly is this?", "options": ["Insert anomaly", "Update anomaly", "Delete anomaly", "No anomaly"], "correct": 1,
+     "explanation": "A fact stored in many places was only partly updated."},
+    {"type": "single", "prompt": "Deleting a customer's only order also deletes all record of the customer. Which anomaly is this?", "options": ["Insert anomaly", "Update anomaly", "Delete anomaly", "Transaction anomaly"], "correct": 2,
+     "explanation": "Removing one fact destroyed another."},
+    {"type": "single", "prompt": "A phones column holds '555-1234, 555-9876'. Which normal form does this break?", "options": ["1NF", "2NF", "3NF", "None"], "correct": 0,
+     "explanation": "1NF requires one value per cell."},
+    {"type": "single", "prompt": "enrollments(student_id, course_id, grade, course_title) with key (student_id, course_id). What's wrong?", "options": ["grade depends only on student_id", "course_title depends only on course_id, part of the key (breaks 2NF)", "Nothing", "The key should be grade"], "correct": 1,
+     "explanation": "Move course_title to a courses table."},
+    {"type": "single", "prompt": "books(book_id, title, author_id, author_country). Which normal form is broken?", "options": ["1NF", "2NF", "3NF", "None"], "correct": 2,
+     "explanation": "author_country depends on author_id, a non-key column: a transitive dependency."},
+    {"type": "single", "prompt": "Which statement fills a new customers table with one row per distinct customer from an import?", "options": ["INSERT INTO customers SELECT DISTINCT name, email, city FROM sales_import;", "UPDATE customers FROM sales_import;", "COPY DISTINCT sales_import;", "CREATE DISTINCT customers;"], "correct": 0,
+     "explanation": "INSERT ... SELECT DISTINCT copies unique rows from a query."},
+    {"type": "single", "prompt": "Before normalizing an import, why fix values like 'UK' versus 'United Kingdom'?", "options": ["To save disk space", "Otherwise DISTINCT treats them as different and creates duplicate rows", "PostgreSQL can't store abbreviations", "It's not necessary"], "correct": 1,
+     "explanation": "Clean the data first so one real thing becomes one row."}
+  ]
+}

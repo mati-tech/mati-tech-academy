@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Keys and constraints",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "multiple", "prompt": "Which statements about a primary key are true? (Choose all that apply.)", "options": ["Its values must be unique", "It can be NULL for some rows", "It can be made of several columns", "Each table should have one"], "correct": [0, 2, 3],
+     "explanation": "Primary keys are unique, never NULL, may be composite, and each table has one."},
+    {"type": "single", "prompt": "Why are surrogate keys usually safer than natural keys like an email address?", "options": ["They are shorter to type", "They never need to change, while real-world data can change", "They are encrypted", "They are faster to read aloud"], "correct": 1,
+     "explanation": "Emails, names and even \"unique\" codes can change or repeat; a generated ID never has to."},
+    {"type": "single", "prompt": "orders.customer_id REFERENCES customers (customer_id). What happens if you insert an order with customer_id 99 and there is no customer 99?", "options": ["The order is saved and customer 99 is created", "The order is saved with a NULL customer", "The insert is refused with a foreign key error", "The customer table is deleted"], "correct": 2,
+     "explanation": "A foreign key value must exist in the referenced table."},
+    {"type": "single", "prompt": "A book is deleted and you want its reviews deleted automatically. Which option goes on reviews.book_id?", "options": ["ON DELETE RESTRICT", "ON DELETE CASCADE", "ON DELETE SET NULL", "UNIQUE"], "correct": 1,
+     "explanation": "CASCADE deletes referencing rows along with the referenced one."},
+    {"type": "single", "prompt": "Which constraint allows only ratings from 1 to 5?", "options": ["UNIQUE (rating)", "NOT NULL", "CHECK (rating BETWEEN 1 AND 5)", "DEFAULT 5"], "correct": 2,
+     "explanation": "CHECK enforces a condition on every row."},
+    {"type": "single", "prompt": "`order_items` has PRIMARY KEY (order_id, book_id). What does this prevent?", "options": ["An order with more than one book", "The same book appearing twice in the same order", "A book appearing in more than one order", "Orders without books"], "correct": 1,
+     "explanation": "The pair must be unique; one order can still have many books, and a book many orders."},
+    {"type": "truefalse", "prompt": "If an insert fails, its identity number is reused by the next insert, so IDs never have gaps.", "correct": false,
+     "explanation": "Numbers taken by failed or rolled-back inserts are not reused; gaps are normal."}
+  ]
+}

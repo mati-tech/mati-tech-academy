@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Using a database from Python",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which line safely finds customers in a city typed by the user (sqlite3)?", "options": ["conn.execute(\"SELECT * FROM customers WHERE city = '\" + city + \"'\")", "conn.execute(f\"SELECT * FROM customers WHERE city = '{city}'\")", "conn.execute(\"SELECT * FROM customers WHERE city = ?\", (city,))", "conn.execute(\"SELECT * FROM customers WHERE city = city\")"], "correct": 2,
+     "explanation": "Pass values with a placeholder and a tuple; string building and f-strings allow SQL injection."},
+    {"type": "single", "prompt": "What is the bug in `conn.execute(\"SELECT * FROM books WHERE book_id = ?\", (book_id))`?", "options": ["? should be %s in sqlite3", "(book_id) isn't a tuple; it needs a comma: (book_id,)", "SELECT * isn't allowed", "There's no bug"], "correct": 1,
+     "explanation": "Brackets alone don't make a tuple; the trailing comma does."},
+    {"type": "single", "prompt": "Which placeholder does psycopg use?", "options": ["?", "%s", "$value", "{}"], "correct": 1,
+     "explanation": "psycopg uses %s for every type; sqlite3 uses ?."},
+    {"type": "single", "prompt": "Inside `with conn:` (sqlite3), the second of two statements raises an error. What happens to the first?", "options": ["It stays committed", "It's rolled back", "It's run again", "Python crashes without changing anything else"], "correct": 1,
+     "explanation": "The block is one transaction: commit on success, rollback on an exception."},
+    {"type": "single", "prompt": "Where should the database password for your app be stored?", "options": ["In the source code", "In an environment variable (or a secrets store), not in code or Git", "In a comment in the SQL file", "In the README"], "correct": 1,
+     "explanation": "Read it from e.g. DATABASE_URL so it never ends up in Git."},
+    {"type": "single", "prompt": "What is SQLite?", "options": ["A cloud version of PostgreSQL", "A small relational database stored in a single file, built into Python", "A query language different from SQL", "A Python web framework"], "correct": 1,
+     "explanation": "SQLite needs no server; Python's sqlite3 module talks to it."},
+    {"type": "truefalse", "prompt": "Numbers are harmless, so it's fine to put them into SQL text with an f-string.", "correct": false,
+     "explanation": "Any value from outside the program goes through placeholders, without exceptions."}
+  ]
+}

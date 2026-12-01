@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Transactions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does atomicity guarantee?", "options": ["Queries are fast", "All changes in a transaction happen, or none do", "Data is encrypted", "Only one user can connect"], "correct": 1,
+     "explanation": "A transaction is all-or-nothing."},
+    {"type": "single", "prompt": "Inside a transaction, the third statement fails. What happens to the first two?", "options": ["They are kept", "They are undone when the transaction is rolled back", "Only the second is undone", "They are committed automatically"], "correct": 1,
+     "explanation": "A failed transaction can only be rolled back, undoing everything in it."},
+    {"type": "single", "prompt": "After an error in a transaction, you type more statements. What does PostgreSQL say?", "options": ["It runs them normally", "current transaction is aborted, commands ignored until end of transaction block", "It commits automatically", "It restarts the server"], "correct": 1,
+     "explanation": "End the transaction with ROLLBACK first."},
+    {"type": "single", "prompt": "You type COMMIT after an error in the transaction. What does psql answer?", "options": ["COMMIT", "ROLLBACK", "ERROR", "Nothing"], "correct": 1,
+     "explanation": "A failed transaction can only be rolled back, so COMMIT acts as ROLLBACK."},
+    {"type": "single", "prompt": "Window A has run an UPDATE inside BEGIN but not committed. What does window B see?", "options": ["The new value", "The old, committed value", "An error", "NULL"], "correct": 1,
+     "explanation": "With Read Committed, others only see committed data."},
+    {"type": "multiple", "prompt": "Which are ACID properties? (Choose all that apply.)", "options": ["Atomicity", "Consistency", "Isolation", "Durability", "Availability"], "correct": [0, 1, 2, 3],
+     "explanation": "ACID: atomicity, consistency, isolation, durability."},
+    {"type": "truefalse", "prompt": "It's fine to leave a transaction open for hours while you think.", "correct": false,
+     "explanation": "Open transactions hold locks and can block other users; keep them short."}
+  ]
+}

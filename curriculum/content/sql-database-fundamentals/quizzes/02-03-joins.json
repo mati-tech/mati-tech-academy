@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Joins",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the usual join condition between books and authors?", "options": ["ON books.title = authors.name", "ON books.author_id = authors.author_id", "ON books.book_id = authors.author_id", "No condition is needed"], "correct": 1,
+     "explanation": "Join the foreign key (books.author_id) to the primary key (authors.author_id)."},
+    {"type": "single", "prompt": "Rabindranath Tagore has no books. Which query includes him with a NULL title?", "options": ["authors JOIN books", "authors LEFT JOIN books", "books LEFT JOIN authors", "authors INNER JOIN books"], "correct": 1,
+     "explanation": "LEFT JOIN keeps every row of the left table, here authors."},
+    {"type": "single", "prompt": "How do you find customers who have never placed an order with a join?", "options": ["customers JOIN orders WHERE orders.order_id IS NULL", "customers LEFT JOIN orders ... WHERE orders.order_id IS NULL", "customers CROSS JOIN orders", "customers LEFT JOIN orders ... WHERE orders.order_id IS NOT NULL"], "correct": 1,
+     "explanation": "Left join, then keep the rows where nothing matched."},
+    {"type": "single", "prompt": "Tom Fischer has two orders. How many rows does he produce in `customers JOIN orders`?", "options": ["1", "2", "0", "7"], "correct": 1,
+     "explanation": "A join returns one row per matching pair."},
+    {"type": "single", "prompt": "Why does `SELECT title FROM books JOIN authors ON author_id = author_id;` fail?", "options": ["books has no title column", "author_id exists in both tables, so the reference is ambiguous", "JOIN needs the word INNER", "author_id must be quoted"], "correct": 1,
+     "explanation": "Qualify columns with the table name or alias: b.author_id = a.author_id."},
+    {"type": "single", "prompt": "With `customers c LEFT JOIN orders o ON o.customer_id = c.customer_id`, where should `o.status = 'new'` go to keep every customer?", "options": ["In the WHERE clause", "In the ON clause", "In ORDER BY", "It doesn't matter"], "correct": 1,
+     "explanation": "In WHERE, it removes the NULL rows and turns the LEFT JOIN into an inner join."},
+    {"type": "single", "prompt": "A CROSS JOIN of 10 books and 7 authors returns how many rows?", "options": ["10", "17", "70", "7"], "correct": 2,
+     "explanation": "Every row is combined with every row: 10 × 7."}
+  ]
+}

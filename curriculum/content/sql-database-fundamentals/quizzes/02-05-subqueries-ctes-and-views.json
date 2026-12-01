@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Subqueries, CTEs and views",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which query lists books that cost more than the average price?", "options": ["SELECT title FROM books WHERE price > avg(price);", "SELECT title FROM books WHERE price > (SELECT avg(price) FROM books);", "SELECT title FROM books HAVING price > avg(price);", "SELECT avg(price) FROM books WHERE price > title;"], "correct": 1,
+     "explanation": "The subquery computes the average first; aggregates can't be used directly in WHERE."},
+    {"type": "single", "prompt": "What does `EXISTS (subquery)` test?", "options": ["Whether the subquery returns at least one row", "Whether a table exists", "Whether a value is NULL", "Whether the subquery returns exactly one row"], "correct": 0,
+     "explanation": "EXISTS is true if any row comes back."},
+    {"type": "single", "prompt": "What does `WHERE city NOT IN ('Almaty', NULL)` return?", "options": ["Everyone not in Almaty", "Everyone", "No rows", "Only customers with no city"], "correct": 2,
+     "explanation": "Comparing with NULL is unknown, so no row passes. Prefer NOT EXISTS."},
+    {"type": "single", "prompt": "What is a correlated subquery?", "options": ["A subquery that refers to columns of the outer query", "A subquery stored as a view", "Two subqueries joined together", "A subquery that returns one value"], "correct": 0,
+     "explanation": "It's evaluated for each outer row, like 'the max price in this book's genre'."},
+    {"type": "single", "prompt": "What does a view store?", "options": ["A copy of the result rows", "The query, so it always shows current data", "A backup of the tables", "An index"], "correct": 1,
+     "explanation": "A (normal) view stores the query; the data stays in the tables."},
+    {"type": "single", "prompt": "Why use WITH (a CTE)?", "options": ["To make the query run as a transaction", "To name steps of a long query so it reads top to bottom, and reuse them", "To create a permanent table", "It's required for joins"], "correct": 1,
+     "explanation": "CTEs make complex queries readable and let you refer to a step more than once."},
+    {"type": "truefalse", "prompt": "A subquery used as a single value may return several rows; PostgreSQL uses the first.", "correct": false,
+     "explanation": "It raises an error: more than one row returned by a subquery used as an expression."}
+  ]
+}

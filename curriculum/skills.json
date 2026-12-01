@@ -243,5 +243,40 @@
   "school": "operating-systems",
   "description": "Connects to remote machines with SSH keys and copies files securely.",
   "evidence": "Sets up key-based SSH login to a server and copies files with scp."
+ },
+ {
+  "slug": "relational-modeling",
+  "name": "Relational data modeling",
+  "school": "database-systems",
+  "description": "Explains tables, rows, columns, data types, primary and foreign keys and constraints, and reads a table definition.",
+  "evidence": "Creates tables with suitable types, keys and constraints that reject invalid data."
+ },
+ {
+  "slug": "sql-querying",
+  "name": "SQL querying",
+  "school": "database-systems",
+  "description": "Writes SELECT queries with filtering, sorting, expressions, NULL handling, joins, aggregation and subqueries.",
+  "evidence": "Answers business questions about a multi-table database with correct queries."
+ },
+ {
+  "slug": "sql-data-changes",
+  "name": "Changing data safely with SQL",
+  "school": "database-systems",
+  "description": "Inserts, updates and deletes rows with care and groups changes into transactions with COMMIT and ROLLBACK.",
+  "evidence": "Applies a multi-step change inside a transaction and checks it before committing."
+ },
+ {
+  "slug": "database-design",
+  "name": "Database design",
+  "school": "database-systems",
+  "description": "Turns requirements into an entity-relationship model and a schema normalized to third normal form.",
+  "evidence": "Designs, documents and builds a normalized schema for a small real-world system."
+ },
+ {
+  "slug": "database-performance-security",
+  "name": "Database performance and security basics",
+  "school": "database-systems",
+  "description": "Explains when indexes help, reads a simple query plan, uses roles and privileges, and prevents SQL injection with parameters.",
+  "evidence": "Adds an index that a query plan shows being used and queries a database from code with parameters."
  }
 ]

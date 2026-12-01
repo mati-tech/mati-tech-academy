@@ -136,6 +136,8 @@ def test_real_content_is_valid():
     assert len(net.lessons) == 17 and all(l.quiz for l in net.lessons) and net.capstone
     linux = contents["linux-fundamentals"]
     assert len(linux.lessons) == 16 and all(l.quiz for l in linux.lessons) and linux.capstone
+    sql = contents["sql-database-fundamentals"]
+    assert len(sql.lessons) == 17 and all(l.quiz for l in sql.lessons) and sql.capstone
 
 
 def test_content_validation_errors(tmp_path):

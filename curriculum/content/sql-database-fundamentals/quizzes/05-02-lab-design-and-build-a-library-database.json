@@ -1,0 +1,30 @@
+{
+  "title": "Final check: SQL and Database Fundamentals",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why does the library design separate titles from copies?", "options": ["To use more tables", "A title can have many physical copies; storing them together would repeat the title's details for every copy", "Copies are optional", "PostgreSQL requires it"], "correct": 1,
+     "explanation": "One title, many copies: a one-to-many relationship that avoids redundancy."},
+    {"type": "single", "prompt": "What does `CREATE UNIQUE INDEX ... ON loans (copy_id) WHERE returned_on IS NULL` enforce?", "options": ["Each copy can only ever be lent once", "Among open loans, each copy appears only once, so a copy can't be lent twice at the same time", "Every loan must be returned", "Copies can't be deleted"], "correct": 1,
+     "explanation": "A partial unique index applies only to rows matching its WHERE."},
+    {"type": "single", "prompt": "Which query finds members who have never borrowed anything?", "options": ["SELECT name FROM members m WHERE NOT EXISTS (SELECT 1 FROM loans l WHERE l.member_id = m.member_id);", "SELECT name FROM members JOIN loans USING (member_id);", "SELECT name FROM members WHERE loans IS NULL;", "SELECT name FROM loans WHERE member_id IS NULL;"], "correct": 0,
+     "explanation": "NOT EXISTS (or LEFT JOIN ... IS NULL) finds rows with no match."},
+    {"type": "single", "prompt": "What does `count(c.copy_id) FILTER (WHERE c.condition <> 'damaged')` count?", "options": ["All copies", "Only copies in each group that aren't damaged", "Damaged copies", "Groups"], "correct": 1,
+     "explanation": "FILTER limits which rows the aggregate counts."},
+    {"type": "single", "prompt": "Which clause filters groups after aggregation?", "options": ["WHERE", "HAVING", "ORDER BY", "LIMIT"], "correct": 1,
+     "explanation": "HAVING works on groups; WHERE works on rows before grouping."},
+    {"type": "single", "prompt": "With customers LEFT JOIN orders, a customer with no orders appears with…", "options": ["No row at all", "NULLs in the order columns", "An error", "A copy of another customer's orders"], "correct": 1,
+     "explanation": "LEFT JOIN keeps every left row; unmatched columns are NULL."},
+    {"type": "single", "prompt": "A transaction's second statement fails. What should you do?", "options": ["COMMIT anyway", "ROLLBACK; nothing from the transaction is kept", "Keep typing statements", "Restart PostgreSQL"], "correct": 1,
+     "explanation": "A failed transaction can only be rolled back."},
+    {"type": "single", "prompt": "A table stores `author_country` next to `author_id` in books. Which normal form does this break?", "options": ["1NF", "2NF", "3NF", "None"], "correct": 2,
+     "explanation": "author_country depends on author_id, not on the book's key: a transitive dependency."},
+    {"type": "single", "prompt": "A query on a million-row table filters `WHERE member_id = 42` and shows Seq Scan. What is the usual fix?", "options": ["Add an index on member_id", "Use SELECT *", "Remove the WHERE", "Add more columns"], "correct": 0,
+     "explanation": "An index lets PostgreSQL find the few matching rows without reading everything."},
+    {"type": "single", "prompt": "Which is the safe way to send a user's input to the database?", "options": ["Join it into the SQL string", "Use a parameterized query with placeholders", "Remove quotes from it first", "Put it in a comment"], "correct": 1,
+     "explanation": "Parameters keep data separate from SQL text and prevent injection."},
+    {"type": "single", "prompt": "How do you prove a backup made with pg_dump works?", "options": ["Check the file size", "Restore it into a new database and query it", "Open it in a text editor", "Run pg_dump twice"], "correct": 1,
+     "explanation": "Only a successful restore proves a backup."},
+    {"type": "short", "prompt": "Which keyword in an UPDATE limits which rows are changed? (Without it, every row changes.)", "correct": ["WHERE", "where"],
+     "explanation": "Always write UPDATE ... SET ... WHERE ..., and check it as a SELECT first."}
+  ]
+}
