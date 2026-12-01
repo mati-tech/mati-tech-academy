@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: processes",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command lists all processes on the system?", "options": ["ps", "ps aux", "jobs", "pwd"], "correct": 1,
+     "explanation": "ps alone shows only your terminal's processes."},
+    {"type": "single", "prompt": "Which signal does kill send by default?", "options": ["SIGKILL (9)", "SIGTERM (15)", "SIGINT (2)", "SIGHUP (1)"], "correct": 1,
+     "explanation": "SIGTERM asks the program to stop cleanly."},
+    {"type": "single", "prompt": "When should you use kill -9?", "options": ["Always, it's fastest", "Only when the process ignores a normal kill", "To restart a service", "To pause a process"], "correct": 1,
+     "explanation": "SIGKILL gives no chance to clean up or save data."},
+    {"type": "single", "prompt": "How do you start a long command in the background?", "options": ["command &", "bg command", "command --background", "nohup only"], "correct": 0,
+     "explanation": "& at the end runs the command in the background."},
+    {"type": "single", "prompt": "free -h shows little 'free' memory but plenty 'available'. What does it mean?", "options": ["The system is out of memory", "Linux is using spare RAM as a cache that it will give back when needed", "The RAM is broken", "Swap is disabled"], "correct": 1,
+     "explanation": "'Available' is what matters for running programs."},
+    {"type": "single", "prompt": "A 2-core server has had a load average around 6 for an hour. What does it suggest?", "options": ["It's idle", "It's overloaded: more processes are waiting than cores can run", "The disk is full", "The network is down"], "correct": 1,
+     "explanation": "A load above the number of cores means work is waiting."},
+    {"type": "truefalse", "prompt": "Ctrl + C sends the SIGINT signal to the running command.", "correct": true,
+     "explanation": "SIGINT (2) interrupts the foreground process."}
+  ]
+}

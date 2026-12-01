@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: users and groups",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is root's UID?", "options": ["0", "1", "100", "1000"], "correct": 0,
+     "explanation": "root always has UID 0."},
+    {"type": "single", "prompt": "Which command shows your UID, GID and all your groups?", "options": ["whoami", "id", "pwd", "groups -u"], "correct": 1,
+     "explanation": "id shows all of them; whoami shows only the name."},
+    {"type": "single", "prompt": "In /etc/passwd, what does the last field (for example /bin/bash) mean?", "options": ["The home directory", "The user's login shell", "The password", "The group"], "correct": 1,
+     "explanation": "The last field is the shell; /usr/sbin/nologin means the account can't log in."},
+    {"type": "single", "prompt": "Where are password hashes stored?", "options": ["/etc/passwd", "/etc/shadow", "/home/user/.password", "/var/log/auth.log"], "correct": 1,
+     "explanation": "/etc/shadow, readable only by root."},
+    {"type": "single", "prompt": "Which command adds ivan to the group docker without removing his other groups?", "options": ["usermod -G docker ivan", "usermod -aG docker ivan", "groupadd ivan docker", "adduser docker"], "correct": 1,
+     "explanation": "-a (append) with -G keeps existing groups."},
+    {"type": "single", "prompt": "Why do services like web servers run as their own system user?", "options": ["It's faster", "So a compromised service can't access everything", "They need a home directory", "Linux requires one user per program"], "correct": 1,
+     "explanation": "Limited accounts limit the damage if a service is attacked."},
+    {"type": "truefalse", "prompt": "A user's new group membership works immediately in the sessions they already have open.", "correct": false,
+     "explanation": "It takes effect at the next login."}
+  ]
+}

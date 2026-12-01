@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: viewing and editing text",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command shows new lines of a log as they're written?", "options": ["head -f log", "tail -f log", "cat -n log", "less -n log"], "correct": 1,
+     "explanation": "tail -f follows the file until you press Ctrl + C."},
+    {"type": "single", "prompt": "Which command finds 'error', 'Error' and 'ERROR' in app.log?", "options": ["grep error app.log", "grep -i error app.log", "grep -v error app.log", "grep -c error app.log"], "correct": 1,
+     "explanation": "-i ignores case."},
+    {"type": "single", "prompt": "What does grep -v DEBUG app.log show?", "options": ["Only DEBUG lines", "All lines that don't contain DEBUG", "The number of DEBUG lines", "Nothing"], "correct": 1,
+     "explanation": "-v inverts the match."},
+    {"type": "single", "prompt": "How do you search every file in the folder config/ for 'port'?", "options": ["grep port config/", "grep -r port config/", "find port config/", "grep -c port config"], "correct": 1,
+     "explanation": "-r searches recursively through a directory."},
+    {"type": "single", "prompt": "In nano, how do you save the file?", "options": ["Ctrl + S", "Ctrl + O, then Enter", ":w", "Ctrl + X only"], "correct": 1,
+     "explanation": "Ctrl + O writes the file out; Ctrl + X exits."},
+    {"type": "single", "prompt": "You're stuck in vim and want to quit without saving. What do you type?", "options": ["Ctrl + C", "Esc, then :q! and Enter", "exit", "Ctrl + X"], "correct": 1,
+     "explanation": "Esc returns to normal mode; :q! quits and discards changes."},
+    {"type": "short", "prompt": "Which command counts the lines in a file? (Write the command and option.)", "correct": ["wc -l"],
+     "explanation": "wc -l prints the number of lines."}
+  ]
+}

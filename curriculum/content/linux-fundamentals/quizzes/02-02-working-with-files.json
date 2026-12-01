@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: working with files",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How do you rename report.txt to final.txt?", "options": ["rename report.txt final.txt", "mv report.txt final.txt", "cp -r report.txt final.txt", "cd report.txt final.txt"], "correct": 1,
+     "explanation": "mv moves or renames."},
+    {"type": "single", "prompt": "Which command copies a directory with everything in it?", "options": ["cp dir new", "cp -r dir new", "mv -c dir new", "mkdir -p dir new"], "correct": 1,
+     "explanation": "cp needs -r (recursive) for directories."},
+    {"type": "single", "prompt": "Which files does ls file?.log match?", "options": ["file1.log and file10.log", "file1.log and fileA.log, but not file10.log", "Only file?.log", "Every .log file"], "correct": 1,
+     "explanation": "? matches exactly one character."},
+    {"type": "single", "prompt": "Which command finds every directory under the current folder?", "options": ["find . -type d", "find . -name d", "ls -d *", "find -dir ."], "correct": 0,
+     "explanation": "-type d selects directories."},
+    {"type": "single", "prompt": "What does tar -czf site.tar.gz site do?", "options": ["Extracts site.tar.gz", "Creates a compressed archive of the site folder", "Lists the archive", "Deletes site"], "correct": 1,
+     "explanation": "-c create, -z gzip, -f the archive's name."},
+    {"type": "single", "prompt": "What's the safest step before running rm *.tmp?", "options": ["Run ls *.tmp to see what matches", "Add -f", "Run it as root", "Nothing; it's always safe"], "correct": 0,
+     "explanation": "Check exactly which files the pattern matches before deleting."},
+    {"type": "truefalse", "prompt": "Files deleted with rm go to the Trash, where you can restore them.", "correct": false,
+     "explanation": "rm deletes permanently."}
+  ]
+}

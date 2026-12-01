@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: what Linux is",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Strictly speaking, what is Linux?", "options": ["A desktop theme", "A kernel", "A programming language", "A web browser"], "correct": 1,
+     "explanation": "Linux is the kernel; distributions add everything else."},
+    {"type": "single", "prompt": "What does a distribution add to the kernel?", "options": ["Nothing", "The shell, commands, a package manager and other software", "Only a wallpaper", "Faster hardware"], "correct": 1,
+     "explanation": "A distribution packages the kernel with the tools you actually use."},
+    {"type": "single", "prompt": "Which package manager does Ubuntu use?", "options": ["dnf", "pacman", "apt", "apk"], "correct": 2,
+     "explanation": "Ubuntu and Debian use apt."},
+    {"type": "single", "prompt": "On Windows 11, which command installs WSL with Ubuntu?", "options": ["install linux", "wsl --install", "apt install wsl", "sudo wsl"], "correct": 1,
+     "explanation": "Run wsl --install in PowerShell as administrator, then restart."},
+    {"type": "multiple", "prompt": "Where is Linux widely used?", "options": ["Web servers", "Cloud virtual machines", "Android phones", "Containers"], "correct": [0, 1, 2, 3],
+     "explanation": "All of these run Linux or the Linux kernel."},
+    {"type": "truefalse", "prompt": "Commands learned on Ubuntu are completely different on other distributions.", "correct": false,
+     "explanation": "Distributions share the same kernel and almost all the same commands; mostly the package manager differs."}
+  ]
+}

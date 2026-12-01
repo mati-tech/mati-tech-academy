@@ -208,5 +208,40 @@
   "school": "networking-telecommunications",
   "description": "Uses ipconfig/ip, ping, traceroute, nslookup and packet captures to find network faults layer by layer.",
   "evidence": "Finds and fixes the faults in a simulated network and explains each one."
+ },
+ {
+  "slug": "linux-shell-files",
+  "name": "Linux shell and files",
+  "school": "operating-systems",
+  "description": "Navigates the Linux filesystem from the shell, manages files, finds help, and views and edits text.",
+  "evidence": "Organises, searches and edits files using only the terminal."
+ },
+ {
+  "slug": "linux-users-permissions",
+  "name": "Linux users and permissions",
+  "school": "operating-systems",
+  "description": "Manages users and groups, reads and sets file permissions and ownership, and uses sudo safely.",
+  "evidence": "Sets up a shared folder that one group can edit and others can only read."
+ },
+ {
+  "slug": "linux-processes-services",
+  "name": "Linux processes, services and packages",
+  "school": "operating-systems",
+  "description": "Inspects and stops processes, manages systemd services and logs, and installs software with apt.",
+  "evidence": "Installs a service, starts it, enables it at boot and finds its logs."
+ },
+ {
+  "slug": "bash-scripting",
+  "name": "Bash scripting",
+  "school": "operating-systems",
+  "description": "Combines commands with pipes and redirection and writes Bash scripts with variables, conditions, loops and arguments.",
+  "evidence": "Writes and schedules a script that automates a daily task and logs its result."
+ },
+ {
+  "slug": "ssh-remote-access",
+  "name": "SSH remote access",
+  "school": "operating-systems",
+  "description": "Connects to remote machines with SSH keys and copies files securely.",
+  "evidence": "Sets up key-based SSH login to a server and copies files with scp."
  }
 ]
