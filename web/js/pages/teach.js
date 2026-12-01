@@ -81,6 +81,13 @@ export async function courseEditor(root, [id, tab = "outline"], app) {
     } catch (e) { toast(e.message, "error"); }
   };
 
+  const publishDrafts = async () => {
+    try {
+      await api.patch(`/api/courses/${id}`, { status: "published", publish_lessons: true });
+      toast(`${plural(drafts, "lesson")} published. Students can open ${drafts === 1 ? "it" : "them"} now.`);
+      app.go(`#/teach/course/${id}/${tab}`);
+    } catch (e) { toast(e.message, "error"); }
+  };
   const body = h("div", { class: "tab-body" });
   mount(root, h("div", { class: "page", style: { "--line": color } },
     h("a", { class: "back", href: "#/teach" }, icon("left", 16), "Teaching"),
@@ -92,6 +99,8 @@ export async function courseEditor(root, [id, tab = "outline"], app) {
           ` ${plural(c.students, "student")}, ${plural(c.lessons, "published lesson")}`)),
       h("div", { class: "head-actions" },
         h("a", { class: "btn btn-quiet", href: `#/course/${id}` }, icon("eye", 16), "View as student"),
+        canEdit && c.status === "published" && drafts
+          ? h("button", { type: "button", class: "btn btn-primary", onclick: publishDrafts }, `Publish ${plural(drafts, "draft lesson")}`) : null,
         canEdit ? (c.status === "published"
           ? h("button", { type: "button", class: "btn btn-quiet", onclick: () => setStatus("draft") }, "Unpublish")
           : h("button", { type: "button", class: "btn btn-primary", onclick: () => setStatus("published") }, "Publish course")) : null)),
