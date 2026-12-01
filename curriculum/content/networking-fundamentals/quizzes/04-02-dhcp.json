@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: DHCP",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the correct order of the DHCP messages?", "options": ["Request, Offer, Discover, Acknowledge", "Discover, Offer, Request, Acknowledge", "Offer, Discover, Acknowledge, Request", "Discover, Request, Offer, Acknowledge"], "correct": 1,
+     "explanation": "DORA: Discover, Offer, Request, Acknowledge."},
+    {"type": "multiple", "prompt": "Which settings can a DHCP server provide?", "options": ["IP address", "Subnet mask", "Default gateway", "DNS servers"], "correct": [0, 1, 2, 3],
+     "explanation": "DHCP provides all of these, plus the lease time."},
+    {"type": "single", "prompt": "Why is the first DHCP message a broadcast?", "options": ["To be faster", "The client has no address yet and doesn't know where the server is", "Broadcasts are encrypted", "Routers require it"], "correct": 1,
+     "explanation": "A new client has no IP configuration, so it asks everyone on the LAN."},
+    {"type": "single", "prompt": "A network printer should always have the same address but still use DHCP. What do you configure?", "options": ["A bigger pool", "A DHCP reservation for its MAC address", "A shorter lease", "A second DHCP server"], "correct": 1,
+     "explanation": "A reservation ties a specific address to the device's MAC address."},
+    {"type": "single", "prompt": "A laptop shows 169.254.10.5. What should you suspect first?", "options": ["DNS is down", "No DHCP server answered", "The website is down", "The address is public"], "correct": 1,
+     "explanation": "Hosts assign themselves a 169.254 address when DHCP fails."},
+    {"type": "single", "prompt": "Which UDP port does a DHCP server listen on?", "options": ["53", "67", "80", "443"], "correct": 1,
+     "explanation": "Servers listen on UDP 67; clients use UDP 68."},
+    {"type": "truefalse", "prompt": "Manually assigned static addresses should be inside the DHCP pool.", "correct": false,
+     "explanation": "Keep them outside the pool, or the server may hand the same address to another device."}
+  ]
+}

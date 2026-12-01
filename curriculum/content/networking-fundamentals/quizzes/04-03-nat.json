@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: NAT",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why do home networks need NAT to reach the internet over IPv4?", "options": ["To encrypt traffic", "Private addresses aren't routed on the internet, so they must be translated to a public address", "To speed up Wi-Fi", "To assign IP addresses"], "correct": 1,
+     "explanation": "NAT replaces private source addresses with the router's public address."},
+    {"type": "single", "prompt": "How can many devices share one public address with PAT?", "options": ["They take turns every second", "The router gives each connection a different public port and tracks it in a table", "They all use port 80", "Each device gets part of the address"], "correct": 1,
+     "explanation": "PAT translates the port as well as the address and remembers the mapping."},
+    {"type": "single", "prompt": "Someone on the internet connects to your public address on port 8080, and you have no port forwarding. What happens?", "options": ["It reaches every device", "The router drops it, because no device is mapped to it", "It reaches the first device on the LAN", "The router asks DHCP"], "correct": 1,
+     "explanation": "Without a table entry or forwarding rule, the router doesn't know where to send it."},
+    {"type": "single", "prompt": "Which address range is used for carrier-grade NAT?", "options": ["10.0.0.0/8", "100.64.0.0/10", "169.254.0.0/16", "127.0.0.0/8"], "correct": 1,
+     "explanation": "100.64.0.0/10 is reserved as shared address space for providers."},
+    {"type": "single", "prompt": "What should a device behind a port forwarding rule have?", "options": ["A changing address", "A fixed address, for example a DHCP reservation", "No firewall", "A public IP on its network card"], "correct": 1,
+     "explanation": "If its address changes, the rule points to the wrong device."},
+    {"type": "truefalse", "prompt": "NAT is a complete replacement for a firewall.", "correct": false,
+     "explanation": "NAT isn't designed for security. Use a real firewall, especially with IPv6."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: DNS",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which record type maps a name to an IPv4 address?", "options": ["A", "AAAA", "MX", "CNAME"], "correct": 0,
+     "explanation": "A records hold IPv4 addresses; AAAA records hold IPv6 addresses."},
+    {"type": "single", "prompt": "Which record type tells other servers where to deliver email for a domain?", "options": ["NS", "TXT", "MX", "PTR"], "correct": 2,
+     "explanation": "MX (mail exchanger) records list the domain's mail servers."},
+    {"type": "single", "prompt": "In what order does a resolver ask DNS servers when nothing is cached?", "options": ["Authoritative, TLD, root", "Root, TLD, authoritative", "TLD, root, authoritative", "Only the root"], "correct": 1,
+     "explanation": "The root points to the TLD servers, which point to the domain's authoritative servers."},
+    {"type": "single", "prompt": "What does a TTL of 3600 on a DNS record mean?", "options": ["The record expires forever after an hour", "Others may cache the answer for up to 3600 seconds", "The server answers 3600 times", "It's the record's port"], "correct": 1,
+     "explanation": "TTL is how long a cached answer may be reused."},
+    {"type": "single", "prompt": "Which transport and port does DNS normally use?", "options": ["TCP 80", "UDP 53", "TCP 22", "UDP 67"], "correct": 1,
+     "explanation": "DNS questions usually go over UDP port 53."},
+    {"type": "single", "prompt": "ping 8.8.8.8 works but ping example.com says the host can't be found. What's most likely broken?", "options": ["The cable", "The default gateway", "DNS", "The network card"], "correct": 2,
+     "explanation": "Reaching an IP address proves the path works; turning the name into an address fails."},
+    {"type": "short", "prompt": "Which record type creates an alias from one name to another?", "correct": ["CNAME"],
+     "explanation": "A CNAME record points one name at another."}
+  ]
+}
