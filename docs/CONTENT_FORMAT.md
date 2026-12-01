@@ -263,6 +263,16 @@ Warnings (like "no quiz" or "has TODO-VERIFY notes") don't stop the import, but 
 
 To test the whole import on your computer: `python run.py --demo`, log in as the admin, open the course from Explore, and read the lessons.
 
+### Updating a course that is already published
+
+Once a course has been published or edited in the app, the import leaves it alone, so nobody's work in the app is overwritten. To load new files into such a course **once**, while **nobody is enrolled** in it:
+
+```bash
+python -m app.curriculum hash git-development-workflow
+```
+
+Put the printed hash in `curriculum/reimport.json`, for example `{"git-development-workflow": "fc374cc9bf9fece1"}`, commit and deploy. On the next start, that course alone is rebuilt from the files: it keeps its status, and its lessons arrive as drafts to review and publish in Teach. The request only matches that exact version of the files, so it does nothing on later deploys; remove the entry whenever convenient. Courses with enrolled learners are never rebuilt.
+
 ---
 
 ## 9. Prompts for AI models

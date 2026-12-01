@@ -199,3 +199,57 @@ def test_content_import_builds_drafts_and_protects_edits(tmp_path):
     run_py(setup + "import_catalog(root=root, force=True, verbose=False)", data_dir)
     titles = run_py(setup + "\nwith db.connect() as c: print(c.value(\"SELECT COUNT(*) AS n FROM lessons WHERE title = 'Computers all around us'\"))", data_dir)
     assert titles.strip() == "1"
+
+
+def test_reimport_request_rebuilds_a_published_course_once(tmp_path):
+    cat = copy_catalog(tmp_path)
+    data_dir = tmp_path / "data"
+    data_dir.mkdir()
+    setup = (
+        "from pathlib import Path; from app.db import db, now; from app.curriculum import import_catalog, load_all, course_hash; "
+        f"db.migrate(); root = Path({str(cat)!r}); "
+    )
+    imp = setup + "import json; print(json.dumps(import_catalog(root=root, verbose=False)))"
+    stats = lambda out: json.loads(out.strip().splitlines()[-1])
+    slug = "computer-fundamentals"
+    q = lambda sql: run_py(setup + f"\nwith db.connect() as c: print(c.value({sql!r}))", data_dir).strip()
+    run_py(setup + "import_catalog(root=root, verbose=False)", data_dir)
+
+    # The owner publishes the course in the app: it becomes unmanaged and "edited". Then the files change.
+    run_py(setup + "\nimport time; time.sleep(1.1)\nwith db.connect() as c: "
+           f"c.run(\"UPDATE courses SET status = 'published', managed = 0, updated_at = ? WHERE slug = '{slug}'\", now())", data_dir)
+    f = cat / "content" / slug / "lessons" / "01-01-computers-around-us.md"
+    f.write_text(f.read_text().replace("title: Computers around us", "title: Computers all around us"))
+    new_title = "SELECT COUNT(*) AS n FROM lessons WHERE title = 'Computers all around us'"
+    assert stats(run_py(imp, data_dir))["courses_kept"] == 1
+    assert q(new_title) == "0"
+
+    # A request for a different content version is ignored.
+    (cat / "reimport.json").write_text(json.dumps({slug: "0000000000000000"}))
+    assert stats(run_py(imp, data_dir))["reimported"] == 0
+
+    # The matching hash rebuilds it once, keeping the published status; lessons arrive as drafts.
+    h = run_py(setup + f"_d, cs, ct, _w = load_all(root); print(course_hash(next(r for r in cs if r.slug == '{slug}'), ct))", data_dir).strip()
+    (cat / "reimport.json").write_text(json.dumps({slug: h}))
+    assert stats(run_py(imp, data_dir))["reimported"] == 1
+    assert q(new_title) == "1"
+    assert q(f"SELECT status FROM courses WHERE slug = '{slug}'") == "published"
+    assert q(f"SELECT managed FROM courses WHERE slug = '{slug}'") == "0"
+    assert q("SELECT COUNT(*) AS n FROM lessons l JOIN courses c ON c.id = l.course_id "
+             f"WHERE c.slug = '{slug}' AND l.status = 'published'") == "0"
+
+    # Running again changes nothing: the request has been used up.
+    again = stats(run_py(imp, data_dir))
+    assert again["reimported"] == 0 and again["courses_kept"] == 0
+
+    # Never rebuilds a course people are enrolled in, even with a matching request.
+    run_py(setup + "\nwith db.connect() as c:\n"
+           "    uid = c.insert('users', email='s@example.com', name='S', password_hash='x', role='student', created_at=now())\n"
+           f"    cid = c.value(\"SELECT id FROM courses WHERE slug = '{slug}'\")\n"
+           "    c.run('INSERT INTO enrollments (course_id, user_id, enrolled_at) VALUES (?, ?, ?)', cid, uid, now())", data_dir)
+    f.write_text(f.read_text().replace("title: Computers all around us", "title: Computers everywhere"))
+    h2 = run_py(setup + f"_d, cs, ct, _w = load_all(root); print(course_hash(next(r for r in cs if r.slug == '{slug}'), ct))", data_dir).strip()
+    (cat / "reimport.json").write_text(json.dumps({slug: h2}))
+    blocked = stats(run_py(imp, data_dir))
+    assert blocked["reimported"] == 0 and blocked["courses_kept"] == 1
+    assert q("SELECT COUNT(*) AS n FROM lessons WHERE title = 'Computers everywhere'") == "0"

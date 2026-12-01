@@ -16,6 +16,8 @@ Update policy (safe by default):
 - Nothing is ever deleted.
 - A record the import created stays "managed". When a teacher or admin edits it in the app,
   it becomes unmanaged and the import skips it (unless --force).
+- curriculum/reimport.json can name {slug: content hash} to rebuild one edited or published course once
+  (only while nobody is enrolled; its status is kept). `python -m app.curriculum hash <slug>` prints the hash.
 - Lessons are only (re)built while a course is still "planned" or "outline", has no enrolled
   students and hasn't been edited in the app since the last import, so a teacher's work is never
   replaced. A course with a content folder gets its full lessons; otherwise its outline.
@@ -319,10 +321,27 @@ def _build_content(c: Conn, course_id: int, modules: list[ModuleOutline], cc: Co
     return last_lid
 
 
+def course_hash(rec: "CourseRecord", contents: dict) -> str:
+    payload = rec.model_dump()
+    payload["content"] = contents[rec.slug].digest if rec.slug in contents else None
+    return _hash(payload)
+
+
+def _reimport_requests(root: Path) -> dict[str, str]:
+    f = root / "reimport.json"
+    if not f.exists():
+        return {}
+    data = json.loads(f.read_text(encoding="utf-8"))
+    if not isinstance(data, dict) or not all(isinstance(k, str) and isinstance(v, str) for k, v in data.items()):
+        raise CatalogError("curriculum/reimport.json must map course slugs to content hashes")
+    return data
+
+
 def import_catalog(force: bool = False, root: Path = ROOT, verbose: bool = True) -> dict:
     divisions, courses, contents, _warnings = load_all(root)
+    reimport = _reimport_requests(root)
     stats = {"divisions_added": 0, "divisions_updated": 0, "divisions_kept": 0,
-             "courses_added": 0, "courses_updated": 0, "courses_kept": 0, "lessons_kept": 0, "unchanged": 0}
+             "courses_added": 0, "courses_updated": 0, "courses_kept": 0, "lessons_kept": 0, "reimported": 0, "unchanged": 0}
 
     def build(c: Conn, cid: int, rec: CourseRecord) -> None:
         if rec.slug in contents:
@@ -352,9 +371,7 @@ def import_catalog(force: bool = False, root: Path = ROOT, verbose: bool = True)
                 stats["divisions_kept"] += 1
 
         for rec in courses:
-            payload = rec.model_dump()
-            payload["content"] = contents[rec.slug].digest if rec.slug in contents else None
-            h = _hash(payload)
+            h = course_hash(rec, contents)
             dmin, dmax = rec.duration_hours or (None, None)
             fields = dict(title=rec.title, summary=rec.summary, description=rec.description or rec.notes, level=rec.level,
                           status=rec.status, division_id=div_ids.get(rec.division), language=rec.language,
@@ -371,6 +388,17 @@ def import_catalog(force: bool = False, root: Path = ROOT, verbose: bool = True)
                 continue
             if row["source_hash"] == h and not force:
                 stats["unchanged"] += 1
+                continue
+            if reimport.get(rec.slug) == h:
+                # One-time rebuild requested in curriculum/reimport.json for exactly this content version.
+                if c.value("SELECT COUNT(*) AS n FROM enrollments WHERE course_id = ?", row["id"]):
+                    stats["courses_kept"] += 1
+                    continue
+                keep = {k: v for k, v in fields.items() if k != "status"}
+                c.update("courses", row["id"], updated_at=t, imported_at=t, **keep)
+                _set_tags(c, row["id"], rec.tags)
+                build(c, row["id"], rec)
+                stats["reimported"] += 1
                 continue
             if not (row["managed"] or force):
                 stats["courses_kept"] += 1
@@ -405,6 +433,13 @@ def main(argv: list[str]) -> int:
                       f"{', capstone' if cc.capstone else ''}")
             for w in warnings:
                 print("  warning:", w)
+            return 0
+        if cmd == "hash":
+            _divisions, courses, contents, _w = load_all()
+            wanted = argv[2:] or [c.slug for c in courses]
+            for rec in courses:
+                if rec.slug in wanted:
+                    print(rec.slug, course_hash(rec, contents))
             return 0
         if cmd == "import":
             db.migrate()
