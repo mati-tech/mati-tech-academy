@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Injection and XSS",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the common cause of injection flaws?", "options": ["Slow servers", "User data glued into code and then run as code", "Weak passwords", "Missing backups"], "correct": 1,
+     "explanation": "Keep data and code separate."},
+    {"type": "single", "prompt": "Why does `admin' --` as a user name bypass a badly built login query?", "options": ["It's the admin's real password", "The quote ends the string and -- comments out the password check", "SQL ignores user names", "It crashes the database"], "correct": 1,
+     "explanation": "Parameters would treat the whole input as a name."},
+    {"type": "single", "prompt": "Which Python call is safe with a user-supplied file name?", "options": ["subprocess.run(f\"ls {name}\", shell=True)", "subprocess.run([\"ls\", name])", "os.system(\"ls \" + name)", "eval(name)"], "correct": 1,
+     "explanation": "An argument list doesn't go through the shell."},
+    {"type": "single", "prompt": "A malicious comment saved in a blog runs JavaScript for every visitor. Which kind of XSS is this?", "options": ["Reflected", "Stored", "DOM-based", "SQL injection"], "correct": 1,
+     "explanation": "It's stored in the database and shown to everyone."},
+    {"type": "single", "prompt": "What does `html.escape(\"<script>\")` return?", "options": ["<script>", "&lt;script&gt;", "An empty string", "An error"], "correct": 1,
+     "explanation": "Special characters become HTML entities, displayed as text."},
+    {"type": "single", "prompt": "In JavaScript, which shows user text safely?", "options": ["element.innerHTML = text", "element.textContent = text", "document.write(text)", "eval(text)"], "correct": 1,
+     "explanation": "textContent never interprets HTML."},
+    {"type": "single", "prompt": "What does a Content Security Policy like `script-src 'self'` do?", "options": ["Encrypts the page", "Tells the browser to run only scripts from the site's own origin, blocking injected inline scripts", "Hides the page from search engines", "Validates forms"], "correct": 1,
+     "explanation": "CSP is a strong second layer against XSS."}
+  ]
+}

@@ -278,5 +278,40 @@
   "school": "database-systems",
   "description": "Explains when indexes help, reads a simple query plan, uses roles and privileges, and prevents SQL injection with parameters.",
   "evidence": "Adds an index that a query plan shows being used and queries a database from code with parameters."
+ },
+ {
+  "slug": "security-principles",
+  "name": "Security principles and risk",
+  "school": "cybersecurity",
+  "description": "Explains assets, threats, vulnerabilities and risk, the CIA triad and the NIST CSF functions, and builds a simple threat model.",
+  "evidence": "Produces a threat model for a small system with prioritised mitigations."
+ },
+ {
+  "slug": "identity-authentication",
+  "name": "Identity and authentication security",
+  "school": "cybersecurity",
+  "description": "Recognises phishing and social engineering, explains authentication factors, MFA and passkeys, and how passwords must be stored.",
+  "evidence": "Analyses a phishing message and implements salted, slow password hashing."
+ },
+ {
+  "slug": "system-network-defense",
+  "name": "System and network defense",
+  "school": "cybersecurity",
+  "description": "Applies firewalls, segmentation, patching, hardening, encryption and logging to protect systems and detect attacks.",
+  "evidence": "Hardens a virtual machine and verifies the result with scans and logs."
+ },
+ {
+  "slug": "application-security",
+  "name": "Application security basics",
+  "school": "cybersecurity",
+  "description": "Explains the OWASP Top 10, prevents injection and XSS, and follows secure development habits such as validation, least privilege and dependency management.",
+  "evidence": "Finds and fixes injection and XSS flaws in a small application."
+ },
+ {
+  "slug": "incident-response",
+  "name": "Incident response basics",
+  "school": "cybersecurity",
+  "description": "Describes the incident response life cycle and acts on a simple incident with containment, recovery and lessons learned.",
+  "evidence": "Writes an incident report and playbook for a realistic scenario."
  }
 ]

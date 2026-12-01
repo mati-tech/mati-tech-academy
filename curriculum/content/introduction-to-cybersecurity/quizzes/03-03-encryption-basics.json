@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Encryption basics",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A config file stores a password as `bXkgc2VjcmV0IHBhc3N3b3Jk` (Base64). Is it protected?", "options": ["Yes, it's encrypted", "No, Base64 is encoding that anyone can reverse", "Yes, it's hashed", "Only on Windows"], "correct": 1,
+     "explanation": "Encoding is not security."},
+    {"type": "single", "prompt": "Which is true of symmetric encryption such as AES?", "options": ["It uses a public and a private key", "The same key encrypts and decrypts", "It can't be decrypted", "It's only used for passwords"], "correct": 1,
+     "explanation": "It's fast, but the key must be shared securely."},
+    {"type": "single", "prompt": "Anna signs a message with her private key. What can others do with her public key?", "options": ["Decrypt her private files", "Verify the message came from her and wasn't changed", "Sign messages as Anna", "Nothing"], "correct": 1,
+     "explanation": "Signatures prove authenticity and integrity."},
+    {"type": "single", "prompt": "What does the HTTPS padlock tell you?", "options": ["The site is honest and safe", "Your connection to this domain is encrypted", "The site has no viruses", "The site belongs to a bank"], "correct": 1,
+     "explanation": "Phishing sites have padlocks too; check the domain."},
+    {"type": "single", "prompt": "What protects data on a stolen, powered-off laptop?", "options": ["HTTPS", "Full-disk encryption such as BitLocker, FileVault or LUKS", "A firewall", "A strong Wi-Fi password"], "correct": 1,
+     "explanation": "Disk encryption protects data at rest."},
+    {"type": "single", "prompt": "Where should an application's encryption key be kept?", "options": ["In the source code", "In a secrets manager or environment variable, out of Git", "In the README", "Next to the encrypted data, unprotected"], "correct": 1,
+     "explanation": "Whoever has the key can decrypt the data."},
+    {"type": "truefalse", "prompt": "Writing your own encryption algorithm is a good way to make data more secure.", "correct": false,
+     "explanation": "Use well-reviewed libraries and standard protocols."}
+  ]
+}

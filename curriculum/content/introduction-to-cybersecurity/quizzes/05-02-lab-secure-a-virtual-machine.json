@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Securing a virtual machine",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why record a baseline before hardening?", "options": ["It's required by Nmap", "To compare before and after, and prove what changed", "To speed up the server", "To create user accounts"], "correct": 1,
+     "explanation": "Measure, harden, verify, document."},
+    {"type": "single", "prompt": "Why name the SSH hardening file `00-hardening.conf`?", "options": ["sshd only reads files starting with 00", "For most settings sshd uses the first value it reads, and files are read alphabetically", "It's shorter", "It makes the file hidden"], "correct": 1,
+     "explanation": "A later file like 50-cloud-init.conf could otherwise switch password login back on."},
+    {"type": "single", "prompt": "Which command shows SSH's effective settings?", "options": ["sudo sshd -T", "ssh -V", "cat ~/.ssh/config", "ufw status"], "correct": 0,
+     "explanation": "sshd -T prints the configuration sshd will actually use."},
+    {"type": "single", "prompt": "Before turning off SSH password login, what must you confirm?", "options": ["That the firewall is off", "That key login works, keeping a session open", "That Nmap is installed", "That root can log in"], "correct": 1,
+     "explanation": "Otherwise you can lock yourself out."},
+    {"type": "single", "prompt": "What does fail2ban do?", "options": ["Encrypts the disk", "Bans addresses that show repeated failed logins", "Installs updates", "Scans other computers"], "correct": 1,
+     "explanation": "It reads logs and adds temporary firewall blocks."},
+    {"type": "single", "prompt": "Which machines may you scan with Nmap in this lab?", "options": ["Any server on the internet", "Only your own VM", "Your neighbour's router", "The school's servers"], "correct": 1,
+     "explanation": "Scan only systems you own or have written permission to test."},
+    {"type": "truefalse", "prompt": "Lynis suggestions should all be applied without understanding them.", "correct": false,
+     "explanation": "Apply changes you understand, one at a time, and test after each."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: The OWASP Top 10",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which category is number 1 in the OWASP Top 10:2025?", "options": ["Injection", "Broken Access Control", "Cryptographic Failures", "Security Misconfiguration"], "correct": 1,
+     "explanation": "Broken Access Control stays at number 1, now including SSRF."},
+    {"type": "single", "prompt": "Changing /invoice/1041 to /invoice/1042 shows another customer's invoice. Which category?", "options": ["Broken Access Control", "Injection", "Insecure Design", "Cryptographic Failures"], "correct": 0,
+     "explanation": "The server didn't check that the invoice belongs to the user."},
+    {"type": "single", "prompt": "Which category is new in 2025 and covers dependencies, build systems and distribution?", "options": ["Software Supply Chain Failures", "Authentication Failures", "Security Logging and Alerting Failures", "Injection"], "correct": 0,
+     "explanation": "It widens 2021's Vulnerable and Outdated Components."},
+    {"type": "single", "prompt": "A payment check fails with an error and the order is approved anyway. Which category?", "options": ["Mishandling of Exceptional Conditions", "Cryptographic Failures", "Security Misconfiguration", "Injection"], "correct": 0,
+     "explanation": "The code fails open; it should fail safe."},
+    {"type": "single", "prompt": "Detailed error pages with stack traces are shown to users. Which category?", "options": ["Security Misconfiguration", "Broken Access Control", "Supply chain failures", "Authentication Failures"], "correct": 0,
+     "explanation": "Production configuration should hide internal details."},
+    {"type": "single", "prompt": "Which habit prevents many Top 10 risks?", "options": ["Hiding buttons in the interface", "Never trusting anything from the client; checking on the server", "Using longer URLs", "Disabling logs"], "correct": 1,
+     "explanation": "Attackers can change everything the browser sends."},
+    {"type": "truefalse", "prompt": "The OWASP Top 10 is a list of the ten individual bugs found most often.", "correct": false,
+     "explanation": "Each entry is a category of related weaknesses."}
+  ]
+}

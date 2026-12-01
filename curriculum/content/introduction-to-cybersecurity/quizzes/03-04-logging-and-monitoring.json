@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Logging and monitoring",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "multiple", "prompt": "Which should a web application log? (Choose all that apply.)", "options": ["Failed logins", "Users' passwords", "Permission changes", "Authorisation failures"], "correct": [0, 2, 3],
+     "explanation": "Never log passwords, even wrong ones."},
+    {"type": "single", "prompt": "Why should logs be sent to a central system?", "options": ["To save disk space on the server", "So an attacker on one server can't simply delete them, and events can be connected", "Because local logs are illegal", "To make them public"], "correct": 1,
+     "explanation": "Centralised logs survive a compromised server and allow correlation."},
+    {"type": "single", "prompt": "Where are SSH login attempts recorded on Ubuntu?", "options": ["/etc/passwd", "/var/log/auth.log and the systemd journal", "~/.bashrc", "/tmp"], "correct": 1,
+     "explanation": "Also visible with journalctl -u ssh."},
+    {"type": "single", "prompt": "Which pattern most deserves investigation?", "options": ["One failed login", "A successful login after many failures from the same address", "A user logging out", "A server starting at boot"], "correct": 1,
+     "explanation": "It can mean a password was guessed."},
+    {"type": "single", "prompt": "What is a SIEM?", "options": ["A firewall", "A system that collects and correlates logs and raises alerts", "An encryption method", "A type of malware"], "correct": 1,
+     "explanation": "Security information and event management."},
+    {"type": "single", "prompt": "What is alert fatigue?", "options": ["Servers overheating", "Too many false alarms, so people start ignoring alerts", "Logs filling the disk", "Users forgetting passwords"], "correct": 1,
+     "explanation": "Detection rules need tuning."},
+    {"type": "truefalse", "prompt": "Accurate, synchronised clocks matter for logs.", "correct": true,
+     "explanation": "Without them, events from different systems can't be put in order during an investigation."}
+  ]
+}

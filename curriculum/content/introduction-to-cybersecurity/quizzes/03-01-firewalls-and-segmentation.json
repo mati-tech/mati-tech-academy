@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Firewalls and segmentation",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does \"default deny\" mean?", "options": ["Block known bad traffic and allow the rest", "Block everything except what's explicitly allowed", "Deny all outgoing traffic only", "Turn off the firewall by default"], "correct": 1,
+     "explanation": "Allow only what's needed; everything else is blocked."},
+    {"type": "single", "prompt": "What does a stateful firewall do that a simple packet filter doesn't?", "options": ["Encrypts traffic", "Tracks connections and allows replies to connections started from inside", "Scans for viruses", "Assigns IP addresses"], "correct": 1,
+     "explanation": "It remembers connection state."},
+    {"type": "single", "prompt": "Setting up ufw on a remote server over SSH, what must you do before `sudo ufw enable`?", "options": ["Reboot", "Allow SSH (e.g. `sudo ufw allow OpenSSH`)", "Disable SSH", "Delete all rules"], "correct": 1,
+     "explanation": "Otherwise enabling the firewall locks you out."},
+    {"type": "single", "prompt": "Where should a company's public web server be placed?", "options": ["On the staff network", "In a DMZ, separated from the internal network by a firewall", "On the guest Wi-Fi", "On the payroll server"], "correct": 1,
+     "explanation": "If it's compromised, the attacker still faces a firewall."},
+    {"type": "single", "prompt": "Why is a flat network dangerous?", "options": ["It's slower", "One compromised device can reach every other device", "It uses more IP addresses", "It can't use Wi-Fi"], "correct": 1,
+     "explanation": "Segmentation limits how far an attacker can move."},
+    {"type": "single", "prompt": "Which command shows which programs are listening on which ports on Linux?", "options": ["ss -tulpn", "ufw enable", "ping", "ls -l"], "correct": 0,
+     "explanation": "Check what's listening before writing rules."},
+    {"type": "truefalse", "prompt": "A web application firewall means you no longer need to fix SQL injection in your code.", "correct": false,
+     "explanation": "A WAF is an extra layer; the code must still be fixed."}
+  ]
+}

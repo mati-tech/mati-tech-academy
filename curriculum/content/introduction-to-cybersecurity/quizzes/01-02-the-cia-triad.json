@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: The CIA triad",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A customer database is published online by attackers. Which property is mainly affected?", "options": ["Confidentiality", "Integrity", "Availability", "Accountability"], "correct": 0,
+     "explanation": "Information was disclosed to people who shouldn't see it."},
+    {"type": "single", "prompt": "An attacker changes the bank account number on an invoice. Which property is affected?", "options": ["Confidentiality", "Integrity", "Availability", "Authentication"], "correct": 1,
+     "explanation": "The data was changed without authorisation."},
+    {"type": "single", "prompt": "A website is knocked offline by a flood of traffic. Which property is affected?", "options": ["Confidentiality", "Integrity", "Availability", "Non-repudiation"], "correct": 2,
+     "explanation": "Users can't reach the service: availability."},
+    {"type": "single", "prompt": "Which control mainly protects availability?", "options": ["Encryption", "Tested backups", "A privacy screen", "Data classification"], "correct": 1,
+     "explanation": "Backups let you restore systems and data after loss."},
+    {"type": "single", "prompt": "\"Students can read lessons; teachers can edit them.\" This is…", "options": ["Authentication", "Authorisation", "Accountability", "Availability"], "correct": 1,
+     "explanation": "Authorisation decides what an identity is allowed to do."},
+    {"type": "single", "prompt": "Ransomware encrypts files and threatens to publish stolen copies. Which properties are affected?", "options": ["Only availability", "Availability and confidentiality", "Only integrity", "None"], "correct": 1,
+     "explanation": "Files are unusable (availability) and data may be disclosed (confidentiality)."},
+    {"type": "truefalse", "prompt": "Strong encryption can hurt availability if the key is lost.", "correct": true,
+     "explanation": "Controls can conflict; without the key, encrypted data can't be read."}
+  ]
+}

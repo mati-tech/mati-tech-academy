@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Updates and hardening",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a CVE?", "options": ["A type of firewall", "A unique identifier for a publicly known vulnerability", "An encryption algorithm", "A virus"], "correct": 1,
+     "explanation": "For example, CVE-2021-44228 is Log4Shell."},
+    {"type": "single", "prompt": "A vulnerability has a CVSS score of 9.8. What is its severity?", "options": ["Low", "Medium", "High", "Critical"], "correct": 3,
+     "explanation": "9.0–10.0 is critical."},
+    {"type": "single", "prompt": "Why does the CISA Known Exploited Vulnerabilities catalog matter for prioritising?", "options": ["It lists only low-severity flaws", "It lists flaws attackers are actively using, which should be patched first", "It replaces CVE numbers", "It's a list of antivirus products"], "correct": 1,
+     "explanation": "Active exploitation makes a flaw urgent, whatever its score."},
+    {"type": "single", "prompt": "What happens when software reaches end of life?", "options": ["It gets faster", "It stops receiving security fixes", "It's automatically uninstalled", "It becomes open source"], "correct": 1,
+     "explanation": "Every new flaw stays open forever; upgrade or isolate it."},
+    {"type": "single", "prompt": "Which is a hardening step?", "options": ["Installing extra software just in case", "Disabling services you don't use", "Keeping default passwords on devices", "Using an admin account for daily work"], "correct": 1,
+     "explanation": "Hardening shrinks the attack surface."},
+    {"type": "single", "prompt": "What are the CIS Benchmarks?", "options": ["Speed tests for computers", "Free, detailed hardening guides for operating systems and other technology", "A list of CVEs", "A certification exam"], "correct": 1,
+     "explanation": "They're widely used as hardening standards."},
+    {"type": "truefalse", "prompt": "On personal laptops and phones, turning on automatic updates is a recommended basic step.", "correct": true,
+     "explanation": "It closes known holes quickly with no effort."}
+  ]
+}

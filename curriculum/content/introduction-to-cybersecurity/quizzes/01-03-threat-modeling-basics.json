@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Threat modeling basics",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which is the first question of threat modeling?", "options": ["What can go wrong?", "What are we working on?", "Who is the attacker?", "How much will it cost?"], "correct": 1,
+     "explanation": "You must understand the system before you can find what could go wrong."},
+    {"type": "single", "prompt": "In a data flow diagram, what is a trust boundary?", "options": ["A firewall product", "A line where the level of trust changes, such as between the internet and a server", "The edge of the screen", "A database table"], "correct": 1,
+     "explanation": "Data crossing a trust boundary deserves the most attention."},
+    {"type": "single", "prompt": "A student downloads another student's homework by changing a number in the URL. Which STRIDE category is this?", "options": ["Spoofing", "Repudiation", "Information disclosure", "Denial of service"], "correct": 2,
+     "explanation": "Data leaked to someone not allowed to see it."},
+    {"type": "single", "prompt": "Which STRIDE category means pretending to be someone else?", "options": ["Spoofing", "Tampering", "Elevation of privilege", "Repudiation"], "correct": 0,
+     "explanation": "Spoofing violates authenticity."},
+    {"type": "single", "prompt": "A student opens the teacher's grading page and it works. Which STRIDE category?", "options": ["Tampering", "Elevation of privilege", "Denial of service", "Repudiation"], "correct": 1,
+     "explanation": "They gained rights they shouldn't have."},
+    {"type": "single", "prompt": "Which single habit prevents many of the threats in the homework example?", "options": ["Using a dark theme", "Checking authorisation on the server for every request", "Hiding buttons in the interface", "Using longer URLs"], "correct": 1,
+     "explanation": "Hidden buttons can still be called directly; the server must check every request."},
+    {"type": "truefalse", "prompt": "A threat model is done once at the start of a project and never updated.", "correct": false,
+     "explanation": "Update it whenever the system changes."}
+  ]
+}
