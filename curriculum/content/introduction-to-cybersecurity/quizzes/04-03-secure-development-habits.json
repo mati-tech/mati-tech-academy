@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Secure development habits",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Where must input validation happen to be effective?", "options": ["Only in the browser", "On the server", "Only in the database", "In the user's email client"], "correct": 1,
+     "explanation": "Attackers can skip browser checks; browser checks only help usability."},
+    {"type": "single", "prompt": "Why is an allowlist better than a blocklist for validation?", "options": ["It's shorter to write", "It defines exactly what is allowed, so unexpected input is rejected; blocklists always miss something", "Blocklists are illegal", "There's no difference"], "correct": 1,
+     "explanation": "Describe what IS allowed."},
+    {"type": "single", "prompt": "An API key was committed to a public repository and then deleted in the next commit. What must you do first?", "options": ["Nothing, it's deleted", "Revoke or rotate the key", "Rename the repository", "Delete the README"], "correct": 1,
+     "explanation": "It's still in the history and may already have been copied."},
+    {"type": "single", "prompt": "Which tool checks a Python project's dependencies for known vulnerabilities?", "options": ["pip-audit", "pip freeze", "python -m http.server", "black"], "correct": 0,
+     "explanation": "npm audit does the same for JavaScript."},
+    {"type": "single", "prompt": "A security check fails with an unexpected error. What should the code do?", "options": ["Allow the action so users aren't blocked", "Deny the action and log the error", "Show the stack trace to the user", "Retry forever"], "correct": 1,
+     "explanation": "Fail safe, and log it."},
+    {"type": "single", "prompt": "Users choose a sort column. How do you use it safely in SQL?", "options": ["Put it in a parameter placeholder", "Check it against a fixed set of allowed column names", "Escape the quotes", "Trust it"], "correct": 1,
+     "explanation": "Placeholders work for values, not column names."},
+    {"type": "truefalse", "prompt": "Input validation alone is enough to prevent SQL injection and XSS.", "correct": false,
+     "explanation": "It's a layer; parameters and output encoding are the real fixes."}
+  ]
+}

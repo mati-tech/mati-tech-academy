@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Incident response",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which is the first phase of the incident response life cycle?", "options": ["Containment", "Preparation", "Eradication", "Lessons learned"], "correct": 1,
+     "explanation": "Most of what decides an incident's outcome happens before it starts."},
+    {"type": "single", "prompt": "A phished account is sending fake invoices. What's the most urgent containment step?", "options": ["Hold a lessons-learned meeting", "Reset the password and sign out all sessions", "Buy new computers", "Write the final report"], "correct": 1,
+     "explanation": "Stop the damage first."},
+    {"type": "single", "prompt": "Why check for new mail forwarding rules after an account takeover?", "options": ["They make email faster", "Attackers add them to keep receiving mail even after the password is changed (persistence)", "They are required by law", "They contain the user's password"], "correct": 1,
+     "explanation": "Removing persistence is part of eradication."},
+    {"type": "single", "prompt": "Ransomware is spreading on the network. What should you do with infected machines first?", "options": ["Pay the ransom", "Disconnect them from the network", "Wipe them immediately", "Ignore them"], "correct": 1,
+     "explanation": "Isolate to stop the spread, while preserving evidence."},
+    {"type": "single", "prompt": "How does NIST SP 800-61 Rev. 3 (2025) organise incident response?", "options": ["Only as a list of tools", "Using the six CSF 2.0 functions, as part of overall risk management", "It removes preparation", "Only for government agencies"], "correct": 1,
+     "explanation": "Preparation maps to Govern, Identify and Protect; response to Detect, Respond and Recover."},
+    {"type": "single", "prompt": "Under the EU's GDPR, how soon must the supervisory authority usually be notified of a personal data breach?", "options": ["Within 24 days", "Within 72 hours of becoming aware", "Within one year", "Never"], "correct": 1,
+     "explanation": "Article 33, unless the breach is unlikely to put people at risk."},
+    {"type": "truefalse", "prompt": "Lessons-learned reviews should identify who to blame, so others are more careful.", "correct": false,
+     "explanation": "Blameless reviews keep people reporting quickly."}
+  ]
+}

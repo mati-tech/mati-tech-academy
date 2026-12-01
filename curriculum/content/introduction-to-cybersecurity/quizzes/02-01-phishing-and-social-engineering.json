@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Phishing and social engineering",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the real domain of `https://paypal.com.account-check.example/login`?", "options": ["paypal.com", "account-check.example", "login", "paypal.com.account-check"], "correct": 1,
+     "explanation": "Read from the right before the first single slash: paypal.com is only a subdomain here."},
+    {"type": "single", "prompt": "A caller from \"your bank\" asks you to read out the code you just got by SMS. What should you do?", "options": ["Read it out quickly", "Refuse, hang up and call the bank on a number you know", "Read only half of it", "Send it by email instead"], "correct": 1,
+     "explanation": "Real services never ask for the codes they send you."},
+    {"type": "single", "prompt": "An email says a supplier's bank details have changed for the next payment. What's the right step?", "options": ["Update them and pay", "Verify by calling the supplier on a number you already have", "Reply to the email to confirm", "Forward it to colleagues"], "correct": 1,
+     "explanation": "This is the classic business email compromise; check through a separate channel."},
+    {"type": "multiple", "prompt": "Which are common social engineering levers? (Choose all that apply.)", "options": ["Urgency", "Authority", "Fear", "Encryption"], "correct": [0, 1, 2],
+     "explanation": "They push people to act before thinking."},
+    {"type": "single", "prompt": "You typed your password into a page that turned out to be fake. What first?", "options": ["Do nothing and hope", "Report it immediately and change the password on the real site", "Delete the email", "Turn off your computer for a week"], "correct": 1,
+     "explanation": "Quick reporting and changing the password limit the damage."},
+    {"type": "single", "prompt": "What is \"quishing\"?", "options": ["Phishing by phone", "Phishing using QR codes", "Phishing in online games", "A quiz about phishing"], "correct": 1,
+     "explanation": "A malicious QR code leads to a fake page."},
+    {"type": "truefalse", "prompt": "A message with perfect spelling and grammar is probably not phishing.", "correct": false,
+     "explanation": "AI tools write fluent messages; judge what the message asks you to do."}
+  ]
+}

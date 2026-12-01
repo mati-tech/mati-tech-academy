@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Why security matters",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "An unpatched web server is an example of…", "options": ["An asset", "A threat", "A vulnerability", "A control"], "correct": 2,
+     "explanation": "A vulnerability is a weakness a threat can exploit."},
+    {"type": "single", "prompt": "Turning on MFA for all staff is an example of which risk treatment?", "options": ["Mitigate", "Transfer", "Avoid", "Accept"], "correct": 0,
+     "explanation": "Adding a control reduces (mitigates) the risk."},
+    {"type": "single", "prompt": "A shop stops storing card numbers and lets a payment provider handle payments. Which treatment is this?", "options": ["Mitigate", "Avoid", "Accept", "Ignore"], "correct": 1,
+     "explanation": "The risky activity is stopped altogether. (One could also argue part of the risk is transferred, but the shop no longer holds the data.)"},
+    {"type": "single", "prompt": "Likelihood 3, impact 5. Using likelihood × impact, what is the risk score?", "options": ["8", "15", "2", "35"], "correct": 1,
+     "explanation": "3 × 5 = 15."},
+    {"type": "multiple", "prompt": "Which are functions of the NIST Cybersecurity Framework 2.0? (Choose all that apply.)", "options": ["Govern", "Detect", "Encrypt", "Recover"], "correct": [0, 1, 3],
+     "explanation": "The six functions are Govern, Identify, Protect, Detect, Respond and Recover."},
+    {"type": "single", "prompt": "Why do small organisations and ordinary people get attacked?", "options": ["They don't; only big companies are targets", "Most attacks are automated and hit anyone who is vulnerable", "Attackers prefer people they know", "Only because of insider threats"], "correct": 1,
+     "explanation": "Automated scans and mass phishing don't pick victims by importance."},
+    {"type": "truefalse", "prompt": "Scanning a website you don't own is legal as long as you don't change anything.", "correct": false,
+     "explanation": "Unauthorised probing is illegal in many countries. Practise only on your own systems or with written permission."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Authentication and MFA",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which combination is real multi-factor authentication?", "options": ["Password and security question", "Password and a code from an authenticator app", "Two different passwords", "Username and password"], "correct": 1,
+     "explanation": "Something you know plus something you have."},
+    {"type": "single", "prompt": "How does an authenticator app compute its code?", "options": ["It receives it by SMS", "From a shared secret and the current time", "From your password", "Randomly, and the site guesses it"], "correct": 1,
+     "explanation": "Both sides compute the same TOTP from the secret and the time window."},
+    {"type": "single", "prompt": "Which second factor resists phishing best?", "options": ["SMS codes", "Security questions", "Passkeys or hardware security keys", "Email codes"], "correct": 2,
+     "explanation": "They're bound to the real site's domain and won't work on a fake one."},
+    {"type": "single", "prompt": "According to NIST SP 800-63B-4, what minimum length applies to a password used as the only factor?", "options": ["8 characters", "12 characters", "15 characters", "64 characters"], "correct": 2,
+     "explanation": "15 characters for single-factor use; at least 8 when used with MFA."},
+    {"type": "single", "prompt": "What does NIST say about forcing users to change passwords every 90 days?", "options": ["Required", "Don't do it; force a change only when there's evidence of compromise", "Do it every 30 days instead", "Only for administrators"], "correct": 1,
+     "explanation": "Forced changes lead to predictable patterns like Password1!, Password2!."},
+    {"type": "single", "prompt": "Attackers try passwords leaked from one site on many other sites. What is this called?", "options": ["Credential stuffing", "MFA fatigue", "Spear phishing", "Denial of service"], "correct": 0,
+     "explanation": "Unique passwords and MFA defeat it."},
+    {"type": "truefalse", "prompt": "If you receive an MFA prompt you didn't request, it's safe to approve it to make it stop.", "correct": false,
+     "explanation": "Someone has your password. Deny it, change the password and report it."}
+  ]
+}

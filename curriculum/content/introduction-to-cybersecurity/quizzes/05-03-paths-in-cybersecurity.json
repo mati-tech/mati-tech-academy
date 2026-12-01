@@ -1,0 +1,30 @@
+{
+  "title": "Final check: Introduction to Cybersecurity",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A threat exploits a vulnerability to harm an asset. What reduces the resulting risk?", "options": ["A control", "An exploit", "A CVE", "A DMZ alone"], "correct": 0,
+     "explanation": "Controls such as MFA, updates and backups reduce risk."},
+    {"type": "single", "prompt": "Ransomware encrypts a company's files. Which CIA property is mainly affected?", "options": ["Confidentiality", "Integrity", "Availability", "Authenticity"], "correct": 2,
+     "explanation": "Data can't be used when it's needed."},
+    {"type": "single", "prompt": "In STRIDE, what does the E stand for?", "options": ["Encryption", "Elevation of privilege", "Exploitation", "Eavesdropping"], "correct": 1,
+     "explanation": "Gaining rights you shouldn't have; it violates authorisation."},
+    {"type": "single", "prompt": "Which second factor resists phishing?", "options": ["SMS code", "Security question", "Passkey or hardware security key", "Email link"], "correct": 2,
+     "explanation": "It's bound to the real site's domain."},
+    {"type": "single", "prompt": "How should passwords be stored?", "options": ["Encrypted with AES", "As salted hashes from a slow function such as Argon2id", "As SHA-256 hashes", "In plain text in a protected table"], "correct": 1,
+     "explanation": "Slow, memory-hard, salted hashing."},
+    {"type": "single", "prompt": "What should a firewall's final rule usually be?", "options": ["Allow everything", "Deny everything not explicitly allowed", "Allow SSH from anywhere", "Log nothing"], "correct": 1,
+     "explanation": "Default deny."},
+    {"type": "single", "prompt": "Which category is number 1 in the OWASP Top 10:2025?", "options": ["Injection", "Broken Access Control", "Security Misconfiguration", "Cryptographic Failures"], "correct": 1,
+     "explanation": "It now also includes SSRF."},
+    {"type": "single", "prompt": "What is the main fix for cross-site scripting?", "options": ["A longer password", "Context-aware output encoding, safe DOM methods and CSP", "Disabling HTTPS", "Removing the word script from input"], "correct": 1,
+     "explanation": "Filtering words doesn't work; encode output."},
+    {"type": "single", "prompt": "A phished account is sending fake invoices. What comes first?", "options": ["Lessons-learned meeting", "Containment: reset the password and end all sessions", "Buying new laptops", "Publishing a press release"], "correct": 1,
+     "explanation": "Stop the damage spreading."},
+    {"type": "single", "prompt": "You find a vulnerability on a website by accident. What's the ethical step?", "options": ["Publish it on social media", "Report it privately to the owner and allow time to fix it", "Test it further to see how far it goes", "Sell it"], "correct": 1,
+     "explanation": "Responsible disclosure; don't keep probing without permission."},
+    {"type": "single", "prompt": "Which is a legal way to practise attack techniques?", "options": ["Scanning a random company's servers", "Running OWASP Juice Shop on your own computer", "Guessing a friend's email password", "Testing outside a bug bounty's scope"], "correct": 1,
+     "explanation": "Practise on systems you own or are explicitly invited to test."},
+    {"type": "short", "prompt": "What is the name for an authorised, scoped attempt to find and exploit weaknesses in a system? (Two words.)", "correct": ["penetration test", "pen test", "pentest", "penetration testing"],
+     "explanation": "Penetration testers attack with written permission and report fixes."}
+  ]
+}
