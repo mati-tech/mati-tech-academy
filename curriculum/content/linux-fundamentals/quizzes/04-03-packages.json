@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: packages",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does sudo apt update do?", "options": ["Upgrades all packages", "Downloads the latest list of available packages", "Updates the kernel only", "Restarts the system"], "correct": 1,
+     "explanation": "update refreshes the package lists; upgrade installs newer versions."},
+    {"type": "single", "prompt": "Which command installs the package htop?", "options": ["apt get htop", "sudo apt install htop", "install htop", "sudo apt add htop"], "correct": 1,
+     "explanation": "sudo apt install name installs a package and its dependencies."},
+    {"type": "single", "prompt": "What is a dependency?", "options": ["A bug", "Software a package needs to work", "A repository", "A user account"], "correct": 1,
+     "explanation": "apt installs dependencies automatically."},
+    {"type": "single", "prompt": "Which command removes dependencies that nothing needs any more?", "options": ["apt clean", "sudo apt autoremove", "apt delete", "apt prune"], "correct": 1,
+     "explanation": "autoremove cleans up unused dependencies."},
+    {"type": "single", "prompt": "Which package manager do Fedora and RHEL use?", "options": ["apt", "dnf", "pacman", "brew"], "correct": 1,
+     "explanation": "Fedora and RHEL-compatible systems use dnf with .rpm packages."},
+    {"type": "single", "prompt": "Why should you add third-party repositories only from vendors you trust?", "options": ["They are slower", "Their packages are installed with root rights", "They cost money", "apt can't read them"], "correct": 1,
+     "explanation": "A malicious package could do anything to the system."},
+    {"type": "truefalse", "prompt": "After a kernel upgrade, the new kernel runs immediately without a reboot.", "correct": false,
+     "explanation": "A reboot is needed to start the new kernel."}
+  ]
+}

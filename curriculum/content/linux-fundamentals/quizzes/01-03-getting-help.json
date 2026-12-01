@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: getting help",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How do you leave a man page?", "options": ["Ctrl + C", "q", "exit", "Esc"], "correct": 1,
+     "explanation": "Press q to quit the viewer."},
+    {"type": "single", "prompt": "You know what you want to do but not the command's name. What do you run?", "options": ["man name", "man -k keyword", "help me", "which keyword"], "correct": 1,
+     "explanation": "man -k (apropos) searches manual descriptions."},
+    {"type": "single", "prompt": "Which manual section holds configuration file formats?", "options": ["1", "5", "8", "3"], "correct": 1,
+     "explanation": "Section 5 is file formats, for example man 5 crontab."},
+    {"type": "single", "prompt": "Which command tells you whether cd is a shell builtin?", "options": ["type cd", "man cd", "which cd", "ls cd"], "correct": 0,
+     "explanation": "type reports builtins, aliases and program files."},
+    {"type": "single", "prompt": "Inside a man page, how do you search for the word 'recursive'?", "options": ["Type /recursive and press Enter", "Ctrl + F", "search recursive", "?recursive?"], "correct": 0,
+     "explanation": "/ starts a forward search; n jumps to the next match."},
+    {"type": "truefalse", "prompt": "It's safe to paste any command from a forum into your terminal, as long as it starts with sudo.", "correct": false,
+     "explanation": "sudo gives a command full control of the system. Understand every part first."}
+  ]
+}

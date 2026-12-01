@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: the filesystem hierarchy",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Where are system-wide configuration files kept?", "options": ["/home", "/etc", "/tmp", "/dev"], "correct": 1,
+     "explanation": "/etc holds configuration for the whole system."},
+    {"type": "single", "prompt": "Where do you usually find log files?", "options": ["/var/log", "/usr/bin", "/boot", "/root"], "correct": 0,
+     "explanation": "Logs are changing data, kept in /var/log."},
+    {"type": "single", "prompt": "What is the home directory of the user ivan?", "options": ["/root/ivan", "/home/ivan", "/usr/ivan", "/etc/ivan"], "correct": 1,
+     "explanation": "Normal users' homes are under /home."},
+    {"type": "single", "prompt": "What is /dev/null?", "options": ["A broken disk", "A special file that discards anything written to it", "The root user's folder", "A network card"], "correct": 1,
+     "explanation": "It's a device file that throws data away."},
+    {"type": "single", "prompt": "On WSL, where does the Windows C: drive appear?", "options": ["/c", "/mnt/c", "/media/windows", "C:/"], "correct": 1,
+     "explanation": "WSL mounts Windows drives under /mnt."},
+    {"type": "single", "prompt": "Which command shows mounted filesystems and their free space?", "options": ["ls -la", "df -h", "pwd", "free -h"], "correct": 1,
+     "explanation": "df -h shows disk usage per mounted filesystem."},
+    {"type": "truefalse", "prompt": "Like Windows, Linux uses drive letters such as C: and D:.", "correct": false,
+     "explanation": "Linux has one tree from /; other disks are mounted into it."}
+  ]
+}

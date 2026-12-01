@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: permissions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What can 'others' do with a file whose permissions are -rw-r-----?", "options": ["Read it", "Read and write it", "Nothing", "Run it"], "correct": 2,
+     "explanation": "The last three characters, ---, are the permissions for others."},
+    {"type": "single", "prompt": "What is the numeric form of rwxr-xr-x?", "options": ["644", "755", "777", "700"], "correct": 1,
+     "explanation": "rwx = 7, r-x = 5, r-x = 5."},
+    {"type": "single", "prompt": "Which permissions should an SSH private key have?", "options": ["777", "644", "600", "755"], "correct": 2,
+     "explanation": "Only the owner may read and write it: 600."},
+    {"type": "single", "prompt": "Which command makes deploy.sh executable for its owner?", "options": ["chmod u+x deploy.sh", "chmod o+w deploy.sh", "chown x deploy.sh", "chmod 600 deploy.sh"], "correct": 0,
+     "explanation": "u+x adds execute permission for the owner (user)."},
+    {"type": "single", "prompt": "To delete a file inside a directory, which permission do you need?", "options": ["Write on the file", "Write (and execute) on the directory", "Read on the file", "Execute on the file"], "correct": 1,
+     "explanation": "Deleting changes the directory's list of names."},
+    {"type": "single", "prompt": "Which command makes ivan the owner and developers the group of report.txt?", "options": ["chmod ivan:developers report.txt", "sudo chown ivan:developers report.txt", "chgrp ivan report.txt", "usermod report.txt"], "correct": 1,
+     "explanation": "chown user:group sets both; changing the owner requires sudo."},
+    {"type": "truefalse", "prompt": "chmod 777 is a good way to fix permission errors on a server.", "correct": false,
+     "explanation": "It gives everyone full control. Grant only the access that's needed."}
+  ]
+}

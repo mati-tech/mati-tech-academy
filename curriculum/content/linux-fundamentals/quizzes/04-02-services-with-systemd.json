@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: services with systemd",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command shows whether the nginx service is running, with its latest log lines?", "options": ["systemctl status nginx", "ps nginx", "journalctl nginx", "service-check nginx"], "correct": 0,
+     "explanation": "systemctl status shows the state, PID and recent logs."},
+    {"type": "single", "prompt": "What does sudo systemctl enable nginx do?", "options": ["Starts it immediately only", "Makes it start automatically at boot", "Restarts it", "Installs it"], "correct": 1,
+     "explanation": "enable controls boot; use enable --now to also start it now."},
+    {"type": "single", "prompt": "You changed nginx's configuration. Which command applies it without fully stopping the server, if supported?", "options": ["systemctl stop nginx", "systemctl reload nginx", "systemctl disable nginx", "systemctl status nginx"], "correct": 1,
+     "explanation": "reload asks the service to re-read its configuration."},
+    {"type": "single", "prompt": "Which command shows the logs of the ssh service from the last hour?", "options": ["journalctl -u ssh --since \"1 hour ago\"", "tail ssh", "systemctl log ssh", "cat /etc/ssh"], "correct": 0,
+     "explanation": "journalctl -u filters by unit; --since limits the time."},
+    {"type": "single", "prompt": "Which command lists units that have failed?", "options": ["systemctl --failed", "journalctl -f", "ps -failed", "systemctl list-files"], "correct": 0,
+     "explanation": "systemctl --failed shows broken units."},
+    {"type": "single", "prompt": "Which process ID does systemd have?", "options": ["0", "1", "1000", "It varies"], "correct": 1,
+     "explanation": "systemd is the first process the kernel starts: PID 1."},
+    {"type": "truefalse", "prompt": "Starting a service with systemctl start also makes it start automatically after a reboot.", "correct": false,
+     "explanation": "Starting and enabling are separate; use enable (or enable --now)."}
+  ]
+}

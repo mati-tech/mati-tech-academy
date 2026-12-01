@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: pipes and redirection",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What's the difference between > and >>?", "options": ["None", "> replaces the file's contents; >> appends to it", "> appends; >> replaces", ">> sends errors"], "correct": 1,
+     "explanation": "> overwrites, >> adds to the end."},
+    {"type": "single", "prompt": "Which redirection discards error messages?", "options": ["> /dev/null", "2>/dev/null", "< /dev/null", "| /dev/null"], "correct": 1,
+     "explanation": "Stream 2 is stderr; /dev/null discards it."},
+    {"type": "single", "prompt": "What does ls /etc | wc -l do?", "options": ["Lists /etc twice", "Counts the lines of ls's output: the number of entries in /etc", "Saves the list to wc", "Deletes /etc"], "correct": 1,
+     "explanation": "The pipe sends ls's output into wc -l."},
+    {"type": "single", "prompt": "Why sort before uniq -c?", "options": ["uniq only removes adjacent duplicates", "uniq needs numbers", "sort makes it faster", "It isn't necessary"], "correct": 0,
+     "explanation": "Sorting puts equal lines next to each other, so uniq can count them."},
+    {"type": "single", "prompt": "In mkdir backup && cp file backup/, when does cp run?", "options": ["Always", "Only if mkdir succeeded", "Only if mkdir failed", "Never"], "correct": 1,
+     "explanation": "&& runs the next command only after success."},
+    {"type": "single", "prompt": "What exit status means success?", "options": ["1", "0", "-1", "255"], "correct": 1,
+     "explanation": "0 means success; other values mean failure."},
+    {"type": "truefalse", "prompt": "sort names.txt > names.txt sorts the file in place.", "correct": false,
+     "explanation": "> empties the file before sort reads it, so you lose the data."}
+  ]
+}

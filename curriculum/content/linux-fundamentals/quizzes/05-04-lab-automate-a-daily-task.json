@@ -1,0 +1,30 @@
+{
+  "title": "Final check: Linux Fundamentals",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In the crontab line `30 2 * * * /home/anna/bin/backup.sh`, when does the job run?", "options": ["At 02:30 every day", "At 30 minutes past every hour", "On the 2nd of every month at 00:30", "Every 30 minutes for 2 hours"], "correct": 0,
+     "explanation": "The fields are minute (30), hour (2), day of month, month, day of week (all *)."},
+    {"type": "single", "prompt": "Which crontab schedule runs at 09:00 Monday to Friday?", "options": ["9 0 * * 1-5", "0 9 * * 1-5", "0 9 1-5 * *", "* 9 * * 1-5"], "correct": 1,
+     "explanation": "Minute 0, hour 9, any day of month, any month, days of week 1–5. `* 9` would run every minute from 09:00 to 09:59."},
+    {"type": "single", "prompt": "Why should cron jobs use full paths and redirect their output?", "options": ["Cron only accepts absolute paths for security", "Cron runs with a minimal PATH and no terminal, so short commands may not be found and output is lost", "Relative paths are slower", "It's only a style rule"], "correct": 1,
+     "explanation": "Cron doesn't load your shell setup, and nobody sees a cron job's output unless you save it."},
+    {"type": "single", "prompt": "Which command lists the files inside backup.tar.gz without extracting them?", "options": ["tar -czf backup.tar.gz", "tar -xzf backup.tar.gz", "tar -tzf backup.tar.gz", "cat backup.tar.gz"], "correct": 2,
+     "explanation": "-t lists, -x extracts, -c creates."},
+    {"type": "single", "prompt": "In a script, what does `${2:-$HOME/backups}` mean?", "options": ["The second argument, or $HOME/backups if there isn't one", "Delete the second argument", "Always $HOME/backups", "The last two characters of $HOME/backups"], "correct": 0,
+     "explanation": "`${var:-default}` uses the default when the variable is unset or empty."},
+    {"type": "multiple", "prompt": "Which tests should you run before trusting a backup script? (Choose all that apply.)", "options": ["The normal path: it creates an archive and logs it", "The limit: it keeps only the newest N copies", "The error path: a missing folder gives an error and exit status 1", "A restore: the extracted files match the originals"], "correct": [0, 1, 2, 3],
+     "explanation": "Each test proves a different promise the script makes. A backup is only proven by restoring it."},
+    {"type": "single", "prompt": "Which command makes the file script.sh executable for its owner, group and others?", "options": ["chmod 644 script.sh", "chmod +x script.sh", "chown +x script.sh", "sudo script.sh"], "correct": 1,
+     "explanation": "chmod +x adds execute permission (module 3)."},
+    {"type": "single", "prompt": "What does `ls -1t ~/backups/*.tar.gz | tail -n +8` print?", "options": ["The 8 newest archives", "Everything except the newest 7 archives", "The 8th archive only", "The last 8 lines of each archive"], "correct": 1,
+     "explanation": "ls -1t sorts newest first; tail -n +8 starts at line 8, so it prints the older ones beyond the newest 7."},
+    {"type": "single", "prompt": "You need to see the last 50 log lines of the ssh service on a systemd system. Which command?", "options": ["systemctl stop ssh", "journalctl -u ssh -n 50", "top -u ssh", "cat /etc/ssh/sshd_config"], "correct": 1,
+     "explanation": "journalctl -u shows a unit's logs; -n limits the number of lines (module 4)."},
+    {"type": "single", "prompt": "What does `2>&1` at the end of a command do?", "options": ["Runs the command twice", "Sends errors (stderr) to the same place as normal output (stdout)", "Deletes errors", "Runs the command in the background"], "correct": 1,
+     "explanation": "File descriptor 2 (stderr) is redirected to wherever 1 (stdout) is going (lesson 5.1)."},
+    {"type": "truefalse", "prompt": "It's safest to restore a backup straight over the original folder, so the test is realistic.", "correct": false,
+     "explanation": "Restore into a test folder first; restoring over the originals can overwrite newer work."},
+    {"type": "short", "prompt": "Which command opens your own crontab for editing?", "correct": ["crontab -e"],
+     "explanation": "`crontab -e` edits your crontab; `crontab -l` lists it."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: SSH",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which port does SSH use by default?", "options": ["21", "22", "80", "443"], "correct": 1,
+     "explanation": "SSH listens on TCP port 22."},
+    {"type": "single", "prompt": "Which file must never leave your computer?", "options": ["~/.ssh/id_ed25519.pub", "~/.ssh/id_ed25519", "~/.ssh/known_hosts", "~/.ssh/config"], "correct": 1,
+     "explanation": "That's the private key. The .pub file is the public key and is safe to share."},
+    {"type": "single", "prompt": "What does ssh-copy-id anna@server do?", "options": ["Copies your private key to the server", "Appends your public key to anna's authorized_keys on the server", "Copies all your files", "Creates a new user"], "correct": 1,
+     "explanation": "It installs the public key so you can log in with your key."},
+    {"type": "single", "prompt": "SSH warns that a server's host key has changed. What should you do?", "options": ["Ignore it", "Find out why before connecting: it may be an attack, or the server was reinstalled", "Delete your private key", "Use telnet instead"], "correct": 1,
+     "explanation": "An unexpected host key change can mean someone is intercepting the connection."},
+    {"type": "single", "prompt": "Which command copies report.pdf to anna's home directory on server 203.0.113.20?", "options": ["cp report.pdf 203.0.113.20", "scp report.pdf anna@203.0.113.20:/home/anna/", "ssh report.pdf anna@203.0.113.20", "scp anna@203.0.113.20 report.pdf"], "correct": 1,
+     "explanation": "scp source user@host:path copies to the remote machine."},
+    {"type": "single", "prompt": "What should you check before turning off SSH password login on a remote server?", "options": ["That the server has a GUI", "That key login works in a second session, keeping the current one open", "That port 80 is open", "Nothing"], "correct": 1,
+     "explanation": "Otherwise a mistake can lock you out permanently."},
+    {"type": "truefalse", "prompt": "Ed25519 is the recommended modern type of SSH key.", "correct": true,
+     "explanation": "ssh-keygen -t ed25519 is the recommended choice."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: first shell session",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In the prompt anna@server:/var/log$, what is the current directory?", "options": ["anna", "server", "/var/log", "$"], "correct": 2,
+     "explanation": "The part after the colon is the current directory."},
+    {"type": "single", "prompt": "In ls -la /etc, which part is the argument?", "options": ["ls", "-la", "/etc", "There is none"], "correct": 2,
+     "explanation": "/etc is what the command works on; -la are options."},
+    {"type": "single", "prompt": "Which command takes you to your home directory from anywhere?", "options": ["cd ..", "cd /", "cd ~", "cd -"], "correct": 2,
+     "explanation": "cd ~ (or just cd) goes home. cd / goes to the root."},
+    {"type": "single", "prompt": "You're in /home/anna. Which path points to /home/anna/Documents/cv.pdf?", "options": ["/Documents/cv.pdf", "Documents/cv.pdf", "../Documents/cv.pdf", "~/cv.pdf"], "correct": 1,
+     "explanation": "A relative path starts from the current directory."},
+    {"type": "single", "prompt": "Which option makes ls show hidden files?", "options": ["-l", "-a", "-h", "-r"], "correct": 1,
+     "explanation": "-a (all) includes names starting with a dot."},
+    {"type": "single", "prompt": "Which keyboard shortcut searches your command history as you type?", "options": ["Ctrl + C", "Ctrl + R", "Ctrl + L", "Tab"], "correct": 1,
+     "explanation": "Ctrl + R starts a reverse search through history."},
+    {"type": "truefalse", "prompt": "On Linux, Report.txt and report.txt are the same file.", "correct": false,
+     "explanation": "Linux is case-sensitive: they're two different files."}
+  ]
+}

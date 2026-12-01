@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: sudo and root",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which password does sudo ask for on Ubuntu?", "options": ["root's password", "Your own password", "No password", "The Wi-Fi password"], "correct": 1,
+     "explanation": "sudo asks for the password of the user running it."},
+    {"type": "single", "prompt": "On Ubuntu, which group gives users permission to use sudo?", "options": ["admin", "sudo", "root", "wheel"], "correct": 1,
+     "explanation": "Ubuntu uses the sudo group; Fedora and RHEL use wheel."},
+    {"type": "single", "prompt": "Why does sudo echo text >> /etc/hosts fail with Permission denied?", "options": ["echo is not allowed with sudo", "The redirection is done by your own shell, not by root", "/etc/hosts is read-only", "sudo needs -i"], "correct": 1,
+     "explanation": "Use echo text | sudo tee -a /etc/hosts instead."},
+    {"type": "single", "prompt": "Which command should you use to edit the sudoers configuration?", "options": ["sudo nano /etc/sudoers", "sudo visudo", "sudo edit sudoers", "chmod 777 /etc/sudoers"], "correct": 1,
+     "explanation": "visudo checks the file before saving, so you can't break sudo."},
+    {"type": "single", "prompt": "What does a prompt ending in # usually mean?", "options": ["You're in a comment", "You're working as root", "The command failed", "You're in a script"], "correct": 1,
+     "explanation": "$ is a normal user; # is root."},
+    {"type": "truefalse", "prompt": "It's good practice to do all your daily work logged in as root.", "correct": false,
+     "explanation": "Use a normal account and sudo for the commands that need it."}
+  ]
+}

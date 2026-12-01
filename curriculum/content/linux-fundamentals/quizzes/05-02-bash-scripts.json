@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Bash scripts",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which line correctly assigns a variable in Bash?", "options": ["name = \"Anna\"", "name=\"Anna\"", "$name=\"Anna\"", "set name Anna"], "correct": 1,
+     "explanation": "No spaces around = in Bash assignments."},
+    {"type": "single", "prompt": "What does $(date +%F) do inside a script?", "options": ["Prints $(date +%F) literally", "Runs date +%F and inserts its output", "Defines a function", "Creates a variable named date"], "correct": 1,
+     "explanation": "$( ) is command substitution."},
+    {"type": "single", "prompt": "In a script run as ./backup.sh /home docs, what is $2?", "options": ["./backup.sh", "/home", "docs", "2"], "correct": 2,
+     "explanation": "$1 is /home, $2 is docs."},
+    {"type": "single", "prompt": "Which test is true when report.txt exists and is a regular file?", "options": ["[ -d report.txt ]", "[ -f report.txt ]", "[ -z report.txt ]", "[ report.txt -eq 1 ]"], "correct": 1,
+     "explanation": "-f tests for a regular file; -d for a directory."},
+    {"type": "single", "prompt": "What does set -e do at the top of a script?", "options": ["Enables echo", "Stops the script at the first failing command", "Exports all variables", "Makes the script executable"], "correct": 1,
+     "explanation": "-e exits on errors, preventing a failure from cascading."},
+    {"type": "single", "prompt": "Why put variables in double quotes, like \"$file\"?", "options": ["It's faster", "So values with spaces stay one argument", "Bash requires it for numbers", "To make them read-only"], "correct": 1,
+     "explanation": "Without quotes, a file name with spaces is split into several words."},
+    {"type": "short", "prompt": "Which command makes the script deploy.sh executable? (Write the full command.)", "correct": ["chmod +x deploy.sh", "chmod u+x deploy.sh", "chmod 755 deploy.sh"],
+     "explanation": "chmod +x adds execute permission."}
+  ]
+}
