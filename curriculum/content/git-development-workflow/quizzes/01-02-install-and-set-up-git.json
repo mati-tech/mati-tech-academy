@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Installing and setting up Git",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command checks that Git is installed?", "options": ["git check", "git --version", "git start", "git install"], "correct": 1,
+     "explanation": "It prints the installed version."},
+    {"type": "single", "prompt": "Why should you set user.name and user.email?", "options": ["Git needs them to connect to the internet", "Every commit records the author's name and email", "They're your GitHub password", "They make Git faster"], "correct": 1,
+     "explanation": "They identify you as the author of your commits."},
+    {"type": "single", "prompt": "What does `--global` mean in `git config --global user.name \"Anna Kim\"`?", "options": ["The setting is shared with everyone on GitHub", "The setting applies to all your repositories on this computer", "The setting applies only to the current repository", "The setting is temporary"], "correct": 1,
+     "explanation": "Global settings are stored in ~/.gitconfig."},
+    {"type": "single", "prompt": "Which setting names the first branch of new repositories `main`?", "options": ["git config --global init.defaultBranch main", "git branch main --global", "git init main", "git config main"], "correct": 0,
+     "explanation": "init.defaultBranch sets the name for new repositories."},
+    {"type": "single", "prompt": "On Windows, which terminal comes with Git for Windows?", "options": ["Git Bash", "PowerShell Git", "GitHub Desktop", "Command Prompt only"], "correct": 0,
+     "explanation": "All this course's commands work in Git Bash."},
+    {"type": "truefalse", "prompt": "VS Code's Source Control panel uses the same Git commands underneath.", "correct": true,
+     "explanation": "Buttons and commands do the same things."}
+  ]
+}

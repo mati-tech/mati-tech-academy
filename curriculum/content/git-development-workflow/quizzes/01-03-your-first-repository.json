@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Your first repository",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command turns the current folder into a Git repository?", "options": ["git start", "git init", "git create", "git new"], "correct": 1,
+     "explanation": "It creates the hidden .git folder."},
+    {"type": "single", "prompt": "What does `git add tip.py` do?", "options": ["Saves a commit", "Stages the current changes to tip.py for the next commit", "Uploads tip.py to GitHub", "Creates tip.py"], "correct": 1,
+     "explanation": "It moves changes into the staging area."},
+    {"type": "single", "prompt": "What does \"untracked\" mean in git status?", "options": ["The file is deleted", "Git sees the file but isn't keeping its history yet", "The file has been committed", "The file is ignored forever"], "correct": 1,
+     "explanation": "Add and commit it to start tracking it."},
+    {"type": "single", "prompt": "In `git diff` output, what does a line starting with `+` mean?", "options": ["A line that was added", "A line that was removed", "A comment", "An error"], "correct": 0,
+     "explanation": "- means removed, + means added."},
+    {"type": "single", "prompt": "Which command shows the history with one line per commit?", "options": ["git status", "git log --oneline", "git diff", "git show --all"], "correct": 1,
+     "explanation": "Newest first, with short IDs."},
+    {"type": "single", "prompt": "What is the correct order of the everyday loop?", "options": ["commit, add, edit", "edit, add, commit", "add, edit, commit", "commit, edit, add"], "correct": 1,
+     "explanation": "Edit files, stage them, then commit."},
+    {"type": "truefalse", "prompt": "Your commit IDs will be the same as the ones in this lesson if you type the same files.", "correct": false,
+     "explanation": "IDs include the author and time, so yours will differ."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Pull requests and code review",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a pull request?", "options": ["A command that downloads changes", "A proposal to merge a branch, with review and discussion", "A request for repository access", "A backup of the main branch"], "correct": 1,
+     "explanation": "It's where review and automated checks happen before merging."},
+    {"type": "single", "prompt": "What does writing `Closes #12` in a pull request description do?", "options": ["Closes the pull request immediately", "Closes issue 12 automatically when the pull request is merged", "Deletes 12 commits", "Nothing"], "correct": 1,
+     "explanation": "It links the change to the issue it solves."},
+    {"type": "single", "prompt": "A reviewer asks for changes. How do you update your pull request?", "options": ["Open a new pull request", "Push new commits to the same branch", "Email the changes", "Force-push main"], "correct": 1,
+     "explanation": "The pull request updates automatically."},
+    {"type": "single", "prompt": "Which review comment is most helpful?", "options": ["\"Wrong.\"", "\"Why would you do this?\"", "\"This runs the loop twice per item; we could compute the total once before the loop. What do you think?\"", "\"I'd write it differently.\""], "correct": 2,
+     "explanation": "Specific, explains why, about the code, and open to discussion."},
+    {"type": "single", "prompt": "Which merge method turns all of a branch's commits into one commit on main?", "options": ["Create a merge commit", "Squash and merge", "Rebase and merge", "Fast-forward only"], "correct": 1,
+     "explanation": "Squashing keeps main's history tidy."},
+    {"type": "single", "prompt": "After your pull request is merged and the branch deleted on GitHub, what should you do locally?", "options": ["Nothing", "git switch main, git pull, git branch -d <branch>, git fetch --prune", "Delete the whole repository", "Revert the merge"], "correct": 1,
+     "explanation": "Update main and remove the merged branch."},
+    {"type": "truefalse", "prompt": "Large pull requests with thousands of lines get the most careful reviews.", "correct": false,
+     "explanation": "Small pull requests are reviewed far more carefully."}
+  ]
+}

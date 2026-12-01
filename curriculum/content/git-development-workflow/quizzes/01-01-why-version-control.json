@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Why version control?",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a commit?", "options": ["A copy of the project on GitHub", "A saved snapshot of the project with a message, author and date", "A type of branch", "A file that lists ignored files"], "correct": 1,
+     "explanation": "Commits form the project's history."},
+    {"type": "single", "prompt": "What is the difference between Git and GitHub?", "options": ["They are the same thing", "Git is a version control program; GitHub is a website that hosts Git repositories", "GitHub is the program; Git is the website", "Git only works on Linux"], "correct": 1,
+     "explanation": "You can use Git without GitHub."},
+    {"type": "single", "prompt": "Where does Git store a repository's history?", "options": ["Only on GitHub", "In a hidden .git folder inside the project", "In the cloud only", "In a file called history.txt"], "correct": 1,
+     "explanation": "Every clone has its own complete .git folder."},
+    {"type": "single", "prompt": "What does \"distributed\" mean for Git?", "options": ["It only works over the internet", "Every copy of the repository contains the full history", "Files are split across many servers", "Only one person can commit at a time"], "correct": 1,
+     "explanation": "So you can work offline and every clone is a backup."},
+    {"type": "multiple", "prompt": "Which problems does version control solve? (Choose all that apply.)", "options": ["Going back to an earlier version", "Several people working on the same project", "Seeing who changed what and why", "Making the computer faster"], "correct": [0, 1, 2],
+     "explanation": "History, undo, collaboration and accountability."},
+    {"type": "truefalse", "prompt": "Version control is only useful for program code.", "correct": false,
+     "explanation": "Documentation, configuration, websites and books are also kept in Git."}
+  ]
+}

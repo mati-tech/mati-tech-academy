@@ -313,5 +313,33 @@
   "school": "cybersecurity",
   "description": "Describes the incident response life cycle and acts on a simple incident with containment, recovery and lessons learned.",
   "evidence": "Writes an incident report and playbook for a realistic scenario."
+ },
+ {
+  "slug": "git-version-control",
+  "name": "Version control with Git",
+  "school": "software-delivery-engineering-tools",
+  "description": "Creates repositories and focused commits with clear messages, reads history and differences, and undoes changes safely.",
+  "evidence": "Maintains a project history of small, well-described commits and recovers from mistakes without losing work."
+ },
+ {
+  "slug": "git-branching",
+  "name": "Branching and merging",
+  "school": "software-delivery-engineering-tools",
+  "description": "Works on branches, merges them, and resolves merge conflicts.",
+  "evidence": "Develops features on branches and resolves a conflict correctly."
+ },
+ {
+  "slug": "github-collaboration",
+  "name": "Collaborating on GitHub",
+  "school": "software-delivery-engineering-tools",
+  "description": "Syncs with remotes, opens and reviews pull requests, and keeps secrets and generated files out of repositories.",
+  "evidence": "Completes a pull request cycle with review feedback in a shared repository."
+ },
+ {
+  "slug": "continuous-integration",
+  "name": "Continuous integration",
+  "school": "software-delivery-engineering-tools",
+  "description": "Writes a GitHub Actions workflow that runs tests on every push and pull request, and uses status checks to protect the main branch.",
+  "evidence": "Sets up a workflow whose failing tests block a pull request from merging."
  }
 ]

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Continuous integration",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is continuous integration?", "options": ["Merging all branches once a month", "Automatically building and testing every change on a clean machine", "Writing code with a partner", "Deploying by hand"], "correct": 1,
+     "explanation": "Problems are caught minutes after a push."},
+    {"type": "single", "prompt": "Where do GitHub Actions workflow files live?", "options": ["In the project root as workflow.txt", "In .github/workflows/ as YAML files", "In GitHub's settings only", "In .git/hooks"], "correct": 1,
+     "explanation": "They're committed with the code."},
+    {"type": "single", "prompt": "In the workflow, what does `actions/checkout@v7` do?", "options": ["Checks out a book", "Downloads the repository's code onto the runner", "Merges the pull request", "Installs Python"], "correct": 1,
+     "explanation": "Without it, the runner has no code to test."},
+    {"type": "single", "prompt": "What makes a CI check turn red?", "options": ["Any warning in the log", "A step's command exits with an error, such as failing tests", "A long run time", "A missing README"], "correct": 1,
+     "explanation": "pytest exits with an error when a test fails."},
+    {"type": "single", "prompt": "A pull request's test check fails. What do you do?", "options": ["Merge anyway", "Reproduce locally, fix, and push a new commit to the same branch", "Delete the workflow", "Open a new repository"], "correct": 1,
+     "explanation": "The workflow reruns on the new commit."},
+    {"type": "single", "prompt": "Where should an API key used by a workflow be stored?", "options": ["In the YAML file", "In the repository's Actions secrets, used as ${{ secrets.NAME }}", "In the README", "In a commit message"], "correct": 1,
+     "explanation": "GitHub hides secret values in logs."},
+    {"type": "truefalse", "prompt": "Branch protection can require the tests to pass before a pull request can be merged.", "correct": true,
+     "explanation": "Turn on Require status checks to pass before merging."}
+  ]
+}

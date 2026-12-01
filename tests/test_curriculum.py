@@ -140,6 +140,8 @@ def test_real_content_is_valid():
     assert len(sql.lessons) == 17 and all(l.quiz for l in sql.lessons) and sql.capstone
     cyber = contents["introduction-to-cybersecurity"]
     assert len(cyber.lessons) == 16 and all(l.quiz for l in cyber.lessons) and cyber.capstone
+    git = contents["git-development-workflow"]
+    assert len(git.lessons) == 13 and all(l.quiz for l in git.lessons) and git.capstone
 
 
 def test_content_validation_errors(tmp_path):

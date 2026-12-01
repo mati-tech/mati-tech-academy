@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: History, tags and the stash",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command lists only the commits that changed test_tip.py?", "options": ["git log --oneline -- test_tip.py", "git show test_tip.py", "git status test_tip.py", "git diff test_tip.py"], "correct": 0,
+     "explanation": "-- <file> limits the log to commits that touched the file."},
+    {"type": "single", "prompt": "What does `git blame -L 1,4 tip.py` show?", "options": ["Who broke the build", "The commit and author that last changed each of lines 1 to 4", "The first four commits", "Lines 1 to 4 of every version"], "correct": 1,
+     "explanation": "Then use git show on that commit to see why."},
+    {"type": "single", "prompt": "How is a tag different from a branch?", "options": ["A tag moves with every commit; a branch doesn't", "A tag permanently names one commit; a branch moves forward as you commit", "There's no difference", "Tags can only be created on GitHub"], "correct": 1,
+     "explanation": "Tags usually mark releases."},
+    {"type": "single", "prompt": "Which command creates an annotated tag v1.0?", "options": ["git tag v1.0", "git tag -a v1.0 -m \"First release\"", "git branch v1.0", "git release v1.0"], "correct": 1,
+     "explanation": "-a stores a message, author and date."},
+    {"type": "single", "prompt": "You need a clean working directory but don't want to commit half-finished work. What do you use?", "options": ["git reset --hard", "git stash push -m \"...\"", "git restore .", "git revert"], "correct": 1,
+     "explanation": "Stash saves the changes; reset and restore would throw them away."},
+    {"type": "single", "prompt": "What does `git stash pop` do?", "options": ["Deletes all stashes", "Re-applies the latest stash and removes it from the list", "Shows the stash list", "Creates a new stash"], "correct": 1,
+     "explanation": "git stash apply re-applies without removing."},
+    {"type": "truefalse", "prompt": "`git log --since=\"2026-03-03\"` always starts at midnight on 3 March.", "correct": false,
+     "explanation": "Git fills a missing time with the current time of day; give an explicit time."}
+  ]
+}

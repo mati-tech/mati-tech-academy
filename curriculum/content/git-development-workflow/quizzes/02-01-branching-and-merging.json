@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Branching and merging",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a Git branch?", "options": ["A copy of the whole project folder", "A movable label pointing to a commit", "A backup on GitHub", "A type of commit message"], "correct": 1,
+     "explanation": "That's why branches are instant and cheap."},
+    {"type": "single", "prompt": "Which command creates a branch called add-split and switches to it?", "options": ["git branch add-split --go", "git switch -c add-split", "git merge add-split", "git new add-split"], "correct": 1,
+     "explanation": "-c creates the branch; git checkout -b does the same in older tutorials."},
+    {"type": "single", "prompt": "To merge add-split into main, which branch must you be on?", "options": ["add-split", "main", "Either", "A new branch"], "correct": 1,
+     "explanation": "Switch to the branch you're merging into, then run git merge add-split."},
+    {"type": "single", "prompt": "When does Git do a fast-forward merge?", "options": ["When there are conflicts", "When the target branch hasn't moved since the other branch started", "Always", "When files were deleted"], "correct": 1,
+     "explanation": "Git just moves the label forward; no merge commit is needed."},
+    {"type": "single", "prompt": "What is special about a merge commit?", "options": ["It has no parent", "It has two parents", "It can't be undone", "It deletes the branch"], "correct": 1,
+     "explanation": "It combines two lines of history."},
+    {"type": "single", "prompt": "Which command shows the history of all branches as a graph?", "options": ["git log --oneline --graph --all", "git branch --graph", "git status --all", "git show --tree"], "correct": 0,
+     "explanation": "--graph draws the structure; --all includes every branch."},
+    {"type": "truefalse", "prompt": "Long-lived branches that run for months are easier to merge.", "correct": false,
+     "explanation": "The longer a branch lives, the more it drifts from main."}
+  ]
+}
