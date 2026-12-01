@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Good commits",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should one commit contain?", "options": ["Everything changed today", "One logical change you can describe in one sentence", "Exactly one file", "At least 100 lines"], "correct": 1,
+     "explanation": "Focused commits are easy to review, understand and undo."},
+    {"type": "single", "prompt": "Which commit message follows the usual conventions best?", "options": ["fixed stuff", "Add total function", "Added the total function to tip.py and also updated README.", "CHANGES"], "correct": 1,
+     "explanation": "Short, imperative, capitalised, no full stop, one change."},
+    {"type": "single", "prompt": "What does `git commit --amend` do?", "options": ["Edits any old commit in place", "Replaces the last commit with a new, corrected one", "Deletes the last commit", "Pushes the commit"], "correct": 1,
+     "explanation": "The amended commit gets a new ID."},
+    {"type": "single", "prompt": "When should you NOT amend a commit?", "options": ["When it's only on your computer", "When you've already pushed it and others may have it", "When the message has a typo", "When you forgot a file"], "correct": 1,
+     "explanation": "Rewriting shared history causes problems for others."},
+    {"type": "single", "prompt": "How do you stage only some of the changes inside one file?", "options": ["git add -p", "git commit -a", "git add --all", "git stage --file"], "correct": 0,
+     "explanation": "Patch mode asks about each hunk."},
+    {"type": "single", "prompt": "What should the body of a commit message mainly explain?", "options": ["Which lines changed", "Why the change was made", "The author's name", "The date"], "correct": 1,
+     "explanation": "The diff shows what changed; the message explains why."},
+    {"type": "truefalse", "prompt": "HEAD refers to the commit you currently have checked out.", "correct": true,
+     "explanation": "Usually the latest commit on your current branch."}
+  ]
+}

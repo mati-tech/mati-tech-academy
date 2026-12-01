@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Resolving conflicts",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "When does a merge conflict happen?", "options": ["Whenever two branches change the same file", "When two branches change the same lines of a file", "When a branch is deleted", "When you commit too often"], "correct": 1,
+     "explanation": "Changes to different parts of a file merge automatically."},
+    {"type": "single", "prompt": "In conflict markers, what does the part between `<<<<<<< HEAD` and `=======` show?", "options": ["The version from the branch you're merging in", "Your version, on the branch you're on", "The original version", "A comment from Git"], "correct": 1,
+     "explanation": "The incoming version comes after =======."},
+    {"type": "single", "prompt": "After editing a conflicted file to the correct result, what tells Git it's resolved?", "options": ["git resolve", "git add <file>", "git merge --continue-now", "Deleting the .git folder"], "correct": 1,
+     "explanation": "Stage the file, then commit to finish the merge."},
+    {"type": "single", "prompt": "How do you cancel a merge in progress and go back to before it?", "options": ["git merge --abort", "git reset --everything", "Close the terminal", "git branch -d"], "correct": 0,
+     "explanation": "It restores the state before the merge started."},
+    {"type": "single", "prompt": "Both changes in a conflict are good. What should the result usually be?", "options": ["Always your version", "Always their version", "A combination that keeps both intentions", "Delete both"], "correct": 2,
+     "explanation": "Decide what the code should be; often that's a combination."},
+    {"type": "single", "prompt": "Which habit reduces conflicts?", "options": ["Very long-lived branches", "Merging from main often and keeping branches small", "Reformatting whole files often", "Never pulling changes"], "correct": 1,
+     "explanation": "The less your branch drifts, the fewer conflicts."},
+    {"type": "truefalse", "prompt": "It's fine to commit a file that still contains conflict markers if the program runs.", "correct": false,
+     "explanation": "Remove all markers; git diff --check helps find leftovers."}
+  ]
+}

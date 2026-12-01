@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Undoing changes",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "You edited tip.py but haven't staged it, and want it back as in the last commit. Which command?", "options": ["git revert tip.py", "git restore tip.py", "git reset --soft", "git commit --amend"], "correct": 1,
+     "explanation": "It discards the uncommitted changes in that file."},
+    {"type": "single", "prompt": "How do you unstage README.md but keep your edits?", "options": ["git restore --staged README.md", "git restore README.md", "git rm README.md", "git reset --hard"], "correct": 0,
+     "explanation": "The changes stay in the working directory."},
+    {"type": "single", "prompt": "A bad commit has already been pushed and others have it. How do you undo it?", "options": ["git reset --hard HEAD~1 and force push", "git revert <commit>", "Delete the repository", "git restore"], "correct": 1,
+     "explanation": "Revert adds a new commit and doesn't rewrite shared history."},
+    {"type": "single", "prompt": "What does `git reset --soft HEAD~1` do?", "options": ["Deletes all changes", "Moves the branch back one commit and keeps that commit's changes staged", "Creates a revert commit", "Pushes to GitHub"], "correct": 1,
+     "explanation": "--mixed would leave them unstaged; --hard would discard them."},
+    {"type": "single", "prompt": "In `git status --short`, what does `M ` (M in the left column) mean?", "options": ["Modified and staged", "Modified but not staged", "Merged", "Missing"], "correct": 0,
+     "explanation": "Left column: staging area; right column: working directory."},
+    {"type": "single", "prompt": "After a `git reset --hard`, how can you find the commit you removed?", "options": ["git reflog", "git status", "git diff", "It's impossible"], "correct": 0,
+     "explanation": "The reflog records where HEAD has been."},
+    {"type": "truefalse", "prompt": "Uncommitted changes discarded with `git restore` can be recovered from the reflog.", "correct": false,
+     "explanation": "The reflog only knows commits. Commit often."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: Remotes, push and pull",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does `git push -u origin main` do?", "options": ["Downloads main from origin", "Sends main to the origin remote and makes main track origin/main", "Deletes the remote branch", "Creates a new repository on GitHub"], "correct": 1,
+     "explanation": "After -u, plain git push and git pull know where to go."},
+    {"type": "single", "prompt": "What's the difference between git fetch and git pull?", "options": ["No difference", "fetch downloads new commits without changing your branch; pull downloads and merges them", "fetch uploads, pull downloads", "pull only works with SSH"], "correct": 1,
+     "explanation": "fetch lets you look before merging."},
+    {"type": "single", "prompt": "Your push is rejected with \"Updates were rejected because the remote contains work that you do not have locally\". What should you do?", "options": ["git push --force", "Pull the remote changes, resolve any conflicts, then push", "Delete your repository and clone again", "Wait a day and try again"], "correct": 1,
+     "explanation": "Someone else pushed first; integrate their work."},
+    {"type": "single", "prompt": "How do you sign in to GitHub for Git operations over HTTPS?", "options": ["With your GitHub account password", "With the credential manager, gh auth login, or a personal access token", "No sign-in is needed to push", "With your email only"], "correct": 1,
+     "explanation": "GitHub doesn't accept account passwords for Git operations. SSH keys are another option."},
+    {"type": "single", "prompt": "What does `git clone <url>` give you?", "options": ["Only the latest files", "The full history, with origin set up", "Only the main branch's last commit", "A zip file"], "correct": 1,
+     "explanation": "Every clone has the complete history."},
+    {"type": "single", "prompt": "Why do recent Git versions refuse a plain `git pull` on diverged branches until you configure pull.rebase?", "options": ["Pulling is disabled by default", "They want you to choose whether to combine branches by merging or rebasing", "Because of a network error", "Because tags are missing"], "correct": 1,
+     "explanation": "Set it once, e.g. git config --global pull.rebase false."},
+    {"type": "truefalse", "prompt": "`git push --force` is the right fix for a rejected push to a shared branch.", "correct": false,
+     "explanation": "It overwrites others' commits. Pull, resolve, then push."}
+  ]
+}

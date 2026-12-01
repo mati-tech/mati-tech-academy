@@ -1,0 +1,30 @@
+{
+  "title": "Final check: Git and Software Development Workflow",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the correct order to record a change?", "options": ["commit, add, edit", "edit, git add, git commit", "git push, git add, edit", "git commit, git push, edit"], "correct": 1,
+     "explanation": "Changes move from the working directory to the staging area to the repository."},
+    {"type": "single", "prompt": "Which commit message follows the conventions best?", "options": ["updates", "Add input validation to split", "Fixed some stuff in tip.py.", "WIP"], "correct": 1,
+     "explanation": "Short, imperative, specific."},
+    {"type": "single", "prompt": "You merge a branch and Git reports a conflict in tip.py. What do you do?", "options": ["Delete tip.py", "Edit the file to the correct result, remove the markers, git add, git commit", "git push --force", "Start a new repository"], "correct": 1,
+     "explanation": "Or git merge --abort to go back."},
+    {"type": "single", "prompt": "A bad commit is already on the shared main branch. How do you undo it?", "options": ["git reset --hard HEAD~1 and force-push", "git revert <commit>", "git restore", "git stash"], "correct": 1,
+     "explanation": "Revert doesn't rewrite shared history."},
+    {"type": "single", "prompt": "Your push is rejected because the remote has new commits. What next?", "options": ["git push --force", "git pull, resolve any conflicts, run the tests, then git push", "Delete the remote branch", "Clone again"], "correct": 1,
+     "explanation": "Integrate others' work before pushing."},
+    {"type": "single", "prompt": "Why work on a branch and open a pull request instead of pushing to main?", "options": ["Branches are faster", "So the change is reviewed and tested before it reaches main", "GitHub charges for pushes to main", "Pull requests compress the code"], "correct": 1,
+     "explanation": "main always stays working."},
+    {"type": "single", "prompt": "A reviewer requests changes on your pull request. How do you update it?", "options": ["Open a new pull request", "Push more commits to the same branch", "Edit main directly", "Email the reviewer"], "correct": 1,
+     "explanation": "The pull request updates automatically."},
+    {"type": "single", "prompt": "What does a GitHub Actions workflow in .github/workflows/tests.yml typically do on every push?", "options": ["Deletes old branches", "Checks out the code, sets up the language and runs the tests", "Merges all pull requests", "Creates issues"], "correct": 1,
+     "explanation": "A failing test turns the check red."},
+    {"type": "single", "prompt": "How do you make sure pull requests can't be merged with failing tests?", "options": ["Ask people nicely", "Require the test status check in a branch protection rule or ruleset", "Delete failing tests", "Disable Actions"], "correct": 1,
+     "explanation": "GitHub then blocks the merge button until the check passes."},
+    {"type": "single", "prompt": "You committed and pushed an API key. What's the first step?", "options": ["Delete it in a new commit", "Revoke or rotate the key", "Make the repository private", "Rename the file"], "correct": 1,
+     "explanation": "Assume it's compromised; history still contains it."},
+    {"type": "single", "prompt": "Which file stops `.env` and `__pycache__/` from being committed?", "options": ["README.md", ".gitignore", ".env.example", "requirements.txt"], "correct": 1,
+     "explanation": "Commit .gitignore so the whole team shares it."},
+    {"type": "short", "prompt": "Which Git command shows the history as a graph of all branches, one line per commit? (Write the full command.)", "correct": ["git log --oneline --graph --all", "git log --graph --oneline --all", "git log --all --oneline --graph", "git log --all --graph --oneline", "git log --oneline --all --graph", "git log --graph --all --oneline"],
+     "explanation": "--oneline, --graph and --all can be given in any order."}
+  ]
+}
