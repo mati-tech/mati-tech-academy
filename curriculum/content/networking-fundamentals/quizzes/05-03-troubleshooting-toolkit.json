@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: troubleshooting tools",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "You can ping your default gateway but not 1.1.1.1. Where is the problem most likely?", "options": ["Your network card", "The local Wi-Fi", "Between your router and the internet (router or provider)", "DNS"], "correct": 2,
+     "explanation": "The local network works; the path beyond the router doesn't."},
+    {"type": "single", "prompt": "A server doesn't answer ping, but its website opens. What's the most likely explanation?", "options": ["The server is off", "A firewall blocks ping (ICMP)", "DNS is broken", "The cable is cut"], "correct": 1,
+     "explanation": "Many servers block ICMP, so no ping reply doesn't mean the device is down."},
+    {"type": "single", "prompt": "Which tool shows each router on the path to a destination?", "options": ["nslookup", "traceroute / tracert", "ipconfig", "arp"], "correct": 1,
+     "explanation": "traceroute uses increasing TTLs to reveal each hop."},
+    {"type": "single", "prompt": "Which Wireshark display filter shows only DNS traffic?", "options": ["port dns", "dns", "show dns", "udp == dns"], "correct": 1,
+     "explanation": "Typing the protocol name, dns, filters DNS packets."},
+    {"type": "single", "prompt": "In PowerShell, how do you check whether TCP port 443 on a server is reachable?", "options": ["ping server -443", "Test-NetConnection server -Port 443", "nslookup server 443", "ipconfig /port 443"], "correct": 1,
+     "explanation": "Test-NetConnection with -Port tries to open a TCP connection."},
+    {"type": "single", "prompt": "What should you check first when a computer has no network access at all?", "options": ["The DNS records of the website", "The physical connection: cable, link light or Wi-Fi", "The BGP routes", "The website's HTML"], "correct": 1,
+     "explanation": "Start at the bottom layer: if the link is down, nothing above can work."},
+    {"type": "truefalse", "prompt": "It's fine to capture traffic with Wireshark on any public Wi-Fi network without permission.", "correct": false,
+     "explanation": "Capture only on networks you own or are allowed to analyse."}
+  ]
+}

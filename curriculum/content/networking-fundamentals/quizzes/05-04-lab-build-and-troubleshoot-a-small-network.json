@@ -1,0 +1,30 @@
+{
+  "title": "Final quiz: Networking Fundamentals",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "PC-1 can ping PC-2 in its own subnet but not the web server in the other subnet. Which setting is most likely wrong on PC-1?", "options": ["DNS server", "Default gateway", "Its name", "The browser"], "correct": 1,
+     "explanation": "Same-subnet traffic doesn't need the gateway; traffic to other subnets does."},
+    {"type": "single", "prompt": "Pings to every IP address work, but host www.company.lab fails. What is wrong?", "options": ["The cable", "The router", "The DNS server setting or the DNS server", "The switch"], "correct": 2,
+     "explanation": "If addresses work and names don't, it's DNS."},
+    {"type": "single", "prompt": "Which device forwards traffic between 192.168.1.0/24 and 192.168.2.0/24?", "options": ["Switch-1", "Switch-2", "The router", "The DNS server"], "correct": 2,
+     "explanation": "Routers connect different networks."},
+    {"type": "single", "prompt": "At which OSI layer does a switch forward frames?", "options": ["1", "2", "3", "7"], "correct": 1,
+     "explanation": "Switches use MAC addresses at layer 2."},
+    {"type": "single", "prompt": "How many usable hosts does 192.168.10.0/26 have?", "options": ["64", "62", "30", "126"], "correct": 1,
+     "explanation": "6 host bits: 2⁶ − 2 = 62."},
+    {"type": "single", "prompt": "Which protocol finds the MAC address that belongs to an IP address on a LAN?", "options": ["DNS", "DHCP", "ARP", "NAT"], "correct": 2,
+     "explanation": "ARP maps IP addresses to MAC addresses locally."},
+    {"type": "single", "prompt": "Which protocol uses the Discover, Offer, Request, Acknowledge exchange?", "options": ["DNS", "DHCP", "TCP", "ARP"], "correct": 1,
+     "explanation": "DHCP's four messages are DORA."},
+    {"type": "single", "prompt": "Which transport protocol guarantees delivery and order?", "options": ["UDP", "TCP", "IP", "ICMP"], "correct": 1,
+     "explanation": "TCP numbers, acknowledges and resends data."},
+    {"type": "single", "prompt": "What is the shortest correct form of 2001:0db8:0000:0000:0000:0000:0000:0010?", "options": ["2001:db8::10", "2001:db8::0010", "2001::db8::10", "2001:db8:0::10"], "correct": 0,
+     "explanation": "Drop leading zeros and replace the run of zero groups with :: once."},
+    {"type": "single", "prompt": "A home router translates many private addresses to one public address using ports. What is this called?", "options": ["DHCP", "PAT (NAT overload)", "VLAN", "BGP"], "correct": 1,
+     "explanation": "PAT translates addresses and ports and tracks connections in a table."},
+    {"type": "single", "prompt": "Which route does a router use when no more specific route matches?", "options": ["The connected route", "The default route 0.0.0.0/0", "The loopback route", "None, it always floods"], "correct": 1,
+     "explanation": "0.0.0.0/0 matches every address."},
+    {"type": "truefalse", "prompt": "When two devices have the same IP address, both may lose their connection or behave unpredictably.", "correct": true,
+     "explanation": "An address conflict confuses ARP and replies, so both devices suffer."}
+  ]
+}

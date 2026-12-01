@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: switching and VLANs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How does a switch learn which port a device is on?", "options": ["From the destination MAC address", "From the source MAC address of frames it receives", "From DNS", "The administrator types every entry"], "correct": 1,
+     "explanation": "The switch records the source MAC and incoming port of each frame."},
+    {"type": "single", "prompt": "What does a switch do with a frame whose destination MAC address isn't in its table?", "options": ["Drops it", "Floods it out of every other port", "Sends it to the router", "Sends it back"], "correct": 1,
+     "explanation": "Unknown destinations are flooded until the switch learns where they are."},
+    {"type": "single", "prompt": "Which device separates broadcast domains?", "options": ["Hub", "Switch (without VLANs)", "Router", "Cable"], "correct": 2,
+     "explanation": "Routers don't forward broadcasts; switches flood them within a VLAN."},
+    {"type": "single", "prompt": "Why put guests and staff in different VLANs?", "options": ["To make Wi-Fi faster", "To keep them in separate networks so traffic between them can be controlled", "Because VLANs are required for internet access", "To save electricity"], "correct": 1,
+     "explanation": "Each VLAN is separate; traffic between them passes a router where rules apply."},
+    {"type": "single", "prompt": "A cable between two switches must carry VLANs 10, 20 and 30. What kind of port is that?", "options": ["Access port", "Trunk port", "Console port", "Broadcast port"], "correct": 1,
+     "explanation": "Trunk ports carry many VLANs, with 802.1Q tags."},
+    {"type": "truefalse", "prompt": "Two PCs on the same switch but in different VLANs can communicate directly without a router.", "correct": false,
+     "explanation": "VLANs are separate networks; inter-VLAN traffic needs a router or layer 3 switch."}
+  ]
+}
