@@ -86,7 +86,8 @@ export function quizBlock(block, ctx) {
       h("div", null, h("h3", null, q.title), h("p", { class: "muted" }, summaryLine(q)))), form);
 
     if (att.time_limit_min) {
-      const end = new Date(att.started_at).getTime() + att.time_limit_min * 60000;
+      // Count down from the server's figure: the computer's own clock may be wrong.
+      const end = Date.now() + (att.seconds_left ?? att.time_limit_min * 60) * 1000;
       const tick = () => {
         const left = Math.max(0, Math.round((end - Date.now()) / 1000));
         clock.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")} left`;
@@ -137,8 +138,10 @@ export function quizBlock(block, ctx) {
       h("div", { class: `quiz-result ${res.passed ? "is-pass" : "is-fail"}` },
         h("p", { class: "quiz-score" }, `${res.percent}%`),
         h("div", null,
-          h("h3", null, res.passed ? "You passed" : "Not passed yet"),
-          h("p", { class: "muted" }, `${res.score} of ${res.max_score} points. The pass mark is ${res.pass_percent}%.`))),
+          h("h3", null, res.timed_out ? "Time ran out" : res.passed ? "You passed" : "Not passed yet"),
+          h("p", { class: "muted" }, res.timed_out
+            ? `Your answers arrived after the ${res.time_limit_min}-minute limit, so this attempt scored 0.`
+            : `${res.score} of ${res.max_score} points. The pass mark is ${res.pass_percent}%.`))),
       h("ol", { class: "review-list" }, review),
       h("div", { class: "quiz-actions" },
         h("button", { type: "button", class: "btn btn-quiet", onclick: intro }, "Back to the quiz")));

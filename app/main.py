@@ -12,7 +12,7 @@ from starlette.responses import FileResponse, JSONResponse
 from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
 
-from . import blocks, config
+from . import blocks, config, mail
 from .db import db, now
 from .modules import ALL
 from .security import hash_password
@@ -76,7 +76,8 @@ async def lifespan(app):
 
 async def meta(request):
     return JSONResponse({"app_name": config.APP_NAME, "allow_signup": config.ALLOW_SIGNUP,
-                         "max_upload_mb": config.MAX_UPLOAD_MB, "block_types": blocks.catalog()})
+                         "max_upload_mb": config.MAX_UPLOAD_MB, "block_types": blocks.catalog(),
+                         "reset_email": mail.enabled()})
 
 
 async def spa(request):

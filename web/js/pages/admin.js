@@ -54,7 +54,19 @@ export async function team(root, _p, app, query) {
             if (!(await dialog({ title: `New password for ${u.name}`, body: field("Password", pw, "Send it to them privately."), confirm: "Set password" }))) return;
             try { await api.patch(`/api/users/${u.id}`, { password: pw.value }); toast("Password changed."); }
             catch (ex) { toast(ex.message, "error"); }
-          } }, "Reset password"))))))))));
+          } }, "Set password"),
+          h("button", { type: "button", class: "link-btn", onclick: async () => {
+            try {
+              const r = await api.post(`/api/users/${u.id}/reset-link`, {});
+              const box = h("input", { type: "text", readonly: true, value: r.link, class: "copy-box", onfocus: (e) => e.target.select() });
+              const copy = h("button", { type: "button", class: "btn btn-quiet btn-small", onclick: async () => {
+                try { await navigator.clipboard.writeText(r.link); copy.textContent = "Copied"; } catch { box.select(); }
+              } }, "Copy");
+              await dialog({ title: `Reset link for ${u.name}`, confirm: "Done", cancel: null,
+                body: h("div", { class: "stack" }, h("p", null, `Send this link to ${r.email} privately, for example in a direct message. They choose a new password themselves. It works once, for ${r.hours} hours.`),
+                  h("div", { class: "row" }, box, copy)) });
+            } catch (ex) { toast(ex.message, "error"); }
+          } }, "Reset link"))))))))));
 }
 
 export async function subjects(root, _p, app) {

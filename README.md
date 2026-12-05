@@ -158,6 +158,13 @@ Things to know about the free plan:
 
 **Other hosts:** `docker build -t academy . && docker run -p 8000:8000 -v academy-data:/data --env-file .env academy`. On a VPS with a real disk you can use `FILE_STORAGE=disk`.
 
+## Security
+
+- **Logins are server-side sessions.** The cookie holds a random token and the database stores only its SHA-256 hash. Logging out, changing your password, a password reset, or the admin turning an account off ends sessions on the server immediately. Everyone sees and can end their other sessions on the Profile page.
+- **Failed logins are limited:** 10 per account and 30 per address in 15 minutes, with the same answer for a wrong password and an unknown email. Sign-ups, reset requests and wrong reset links are limited too.
+- **Password reset:** "Forgot your password?" on the login page sends a single-use link valid for 2 hours when email is configured (`SMTP_*` and `PUBLIC_URL`, see `.env.example`). Without email, the admin makes the same kind of link with **Reset link** on the Team page and sends it privately.
+- **Quiz time limits are enforced by the server:** answers that arrive more than a minute after the limit score zero, an expired attempt can't be reopened, and the countdown uses the server's clock.
+
 ## Test
 
 Every push runs `.github/workflows/tests.yml` on GitHub: the full API test against SQLite and against PostgreSQL, plus a syntax check of the front end. Render deploys only after these checks pass (`autoDeployTrigger: checksPass`).
@@ -178,4 +185,4 @@ python -m pytest tests/test_curriculum.py -q
 
 ## Not built yet
 
-Email notifications, payments, certificates, live-class scheduling and a code runner inside lessons. Each fits as a new module or block type.
+Email notifications (other than password resets), payments, certificates, live-class scheduling and a code runner inside lessons. Each fits as a new module or block type.

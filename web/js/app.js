@@ -32,6 +32,8 @@ const ROUTES = [
   [/^\/grades\/(\d+)$/, student.grades, "user"],
   [/^\/login$/, auth.login, null],
   [/^\/register$/, auth.register, null],
+  [/^\/forgot$/, auth.forgot, null],
+  [/^\/reset$/, auth.resetPassword, null],
   [/^\/profile$/, auth.profile, "user"],
   [/^\/teach$/, teach.dashboard, "teacher"],
   [/^\/teach\/course\/(\d+)(?:\/(\w+))?$/, teach.courseEditor, "user"],

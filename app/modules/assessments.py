@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import random
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from typing import Any, Literal, Optional
 
 from pydantic import BaseModel, Field
@@ -10,6 +10,7 @@ from pydantic import BaseModel, Field
 from ..db import dumps, loads, now
 from ..http import Ctx, Router, bad, forbidden, not_found
 from ..perm import STAFF, course_role, require_editor, require_staff
+from ..security import utcnow
 
 r = Router()
 
@@ -217,6 +218,29 @@ def reorder_questions(ctx: Ctx):
     return get_quiz(ctx)
 
 
+GRACE_SECONDS = 60   # allowance for slow networks after a quiz's time limit
+
+
+def _deadline(att: dict, quiz: dict) -> datetime | None:
+    if not quiz["time_limit_min"]:
+        return None
+    return datetime.fromisoformat(att["started_at"]) + timedelta(minutes=quiz["time_limit_min"])
+
+
+def _expired(att: dict, quiz: dict) -> bool:
+    end = _deadline(att, quiz)
+    return bool(end and not att["submitted_at"] and utcnow() > end + timedelta(seconds=GRACE_SECONDS))
+
+
+def _close_timed_out(ctx: Ctx, att: dict, quiz: dict) -> dict:
+    """Time ran out (by more than the grace period): close the attempt with no answers and zero points."""
+    points = {q["id"]: q["points"] for q in ctx.db.all("SELECT id, points FROM questions WHERE quiz_id = ?", quiz["id"])}
+    max_score = sum(points.get(i, 0) for i in loads(att["question_order"], []))
+    ctx.db.update("quiz_attempts", att["id"], submitted_at=now(), answers="{}", score=0, max_score=max_score,
+                  passed=0, timed_out=1)
+    return ctx.db.one("SELECT * FROM quiz_attempts WHERE id = ?", att["id"])
+
+
 def _attempt_out(ctx: Ctx, att: dict, quiz: dict) -> dict:
     order = loads(att["question_order"], [])
     qs = {q["id"]: q for q in ctx.db.all("SELECT * FROM questions WHERE quiz_id = ?", quiz["id"])}
@@ -224,10 +248,13 @@ def _attempt_out(ctx: Ctx, att: dict, quiz: dict) -> dict:
     out = {"id": att["id"], "quiz_id": quiz["id"], "quiz_title": quiz["title"], "started_at": att["started_at"],
            "submitted_at": att["submitted_at"], "time_limit_min": quiz["time_limit_min"]}
     if not att["submitted_at"]:
+        end = _deadline(att, quiz)
+        # Seconds left by the server's clock, so a wrong clock on the student's computer doesn't matter.
+        out["seconds_left"] = max(0, int((end - utcnow()).total_seconds())) if end else None
         out["questions"] = [_question_out(q, False) for q in questions]
         return out
     answers = loads(att["answers"], {})
-    out.update(score=att["score"], max_score=att["max_score"], passed=bool(att["passed"]),
+    out.update(score=att["score"], max_score=att["max_score"], passed=bool(att["passed"]), timed_out=bool(att["timed_out"]),
                percent=round(100 * att["score"] / att["max_score"]) if att["max_score"] else 0,
                pass_percent=quiz["pass_percent"])
     show = bool(quiz["show_answers"]) or course_role(ctx, quiz["course_id"]) in STAFF
@@ -249,6 +276,9 @@ def start_attempt(ctx: Ctx):
         forbidden("Enroll in this course to take the quiz.")
     open_att = ctx.db.one("SELECT * FROM quiz_attempts WHERE quiz_id = ? AND user_id = ? AND submitted_at IS NULL",
                           quiz["id"], ctx.uid)
+    if open_att and _expired(open_att, quiz):
+        _close_timed_out(ctx, open_att, quiz)   # can't be reopened after the time limit
+        open_att = None
     if open_att:
         return _attempt_out(ctx, open_att, quiz)
     used = ctx.db.value("SELECT COUNT(*) AS n FROM quiz_attempts WHERE quiz_id = ? AND user_id = ? AND submitted_at IS NOT NULL",
@@ -270,6 +300,8 @@ def get_attempt(ctx: Ctx):
     quiz = _quiz(ctx, att["quiz_id"])
     if att["user_id"] != ctx.uid and course_role(ctx, quiz["course_id"]) not in STAFF:
         forbidden()
+    if _expired(att, quiz):
+        att = _close_timed_out(ctx, att, quiz)
     return _attempt_out(ctx, att, quiz)
 
 
@@ -281,6 +313,8 @@ def submit_attempt(ctx: Ctx):
     if att["submitted_at"]:
         bad("This attempt was already submitted.")
     quiz = _quiz(ctx, att["quiz_id"])
+    if _expired(att, quiz):
+        return _attempt_out(ctx, _close_timed_out(ctx, att, quiz), quiz)   # answers after the time limit don't count
     given = ctx.parse(SubmitIn).answers
     qs = {q["id"]: q for q in ctx.db.all("SELECT * FROM questions WHERE quiz_id = ?", quiz["id"])}
     order = [i for i in loads(att["question_order"], []) if i in qs]
