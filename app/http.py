@@ -26,7 +26,7 @@ from starlette.routing import Route
 
 from . import config
 from .db import db
-from .security import COOKIE, make_token, read_token, token_matches
+from .security import COOKIE, create_session, load_session, revoke_session
 
 M = TypeVar("M", bound=BaseModel)
 
@@ -66,8 +66,10 @@ class Ctx:
         self.uploads = uploads
         self.user: dict | None = None
         self.db = None
-        self.login_user: dict | None = None   # set to log a user in
-        self.logout = False
+        self.session: dict | None = None      # the current server-side session row
+        self.login_user: dict | None = None   # set to log a user in (starts a new session)
+        self.logout = False                   # set to end the current session
+        self.session_token: str | None = None # new cookie value, set by the framework
 
     def parse(self, model: Type[M]) -> M:
         try:
@@ -95,14 +97,9 @@ def _public_user(u: dict) -> dict:
     return {k: u[k] for k in ("id", "email", "name", "role", "bio", "is_active", "created_at")}
 
 
-def _load_user(conn, token: str | None) -> dict | None:
-    payload = read_token(token)
-    if not payload:
-        return None
-    u = conn.one("SELECT * FROM users WHERE id = ?", int(payload["sub"]))
-    if not u or not u["is_active"] or not token_matches(payload, u):
-        return None
-    return u
+def _load_user(conn, token: str | None) -> tuple[dict | None, dict | None]:
+    found = load_session(conn, token)
+    return found if found else (None, None)
 
 
 class Router:
@@ -128,10 +125,10 @@ class Router:
                     resp = result
                 else:
                     resp = JSONResponse({"ok": True} if result is None else result)
-                if ctx.login_user:
-                    resp.set_cookie(COOKIE, make_token(ctx.login_user), max_age=config.SESSION_DAYS * 86400,
+                if ctx.session_token:
+                    resp.set_cookie(COOKIE, ctx.session_token, max_age=config.SESSION_DAYS * 86400,
                                     httponly=True, samesite="lax", secure=config.COOKIE_SECURE, path="/")
-                if ctx.logout:
+                elif ctx.logout:
                     resp.delete_cookie(COOKIE, path="/")
                 return resp
 
@@ -149,14 +146,19 @@ class Router:
 def _run(fn, ctx: Ctx, request: Request, auth: str | None):
     with db.connect() as conn:
         ctx.db = conn
-        ctx.user = _load_user(conn, request.cookies.get(COOKIE))
+        ctx.user, ctx.session = _load_user(conn, request.cookies.get(COOKIE))
         if auth and not ctx.user:
             raise ApiError(401, "Please log in to continue.")
         if auth == "teacher" and ctx.user["role"] not in ("teacher", "admin"):
             raise ApiError(403, "Only teachers can do this.")
         if auth == "admin" and ctx.user["role"] != "admin":
             raise ApiError(403, "Only the platform admin can do this.")
-        return fn(ctx)
+        result = fn(ctx)
+        if (ctx.logout or ctx.login_user) and ctx.session:
+            revoke_session(conn, ctx.session["id"])   # logging in again also replaces the old session
+        if ctx.login_user:
+            ctx.session_token = create_session(conn, ctx.login_user["id"], request)
+        return result
 
 
 async def _read_body(request: Request) -> tuple[dict, dict[str, Upload]]:

@@ -41,6 +41,19 @@ CATALOG_AUTO_IMPORT = os.getenv("CATALOG_AUTO_IMPORT", "true").lower() in ("1", 
 ALLOW_SIGNUP = os.getenv("ALLOW_SIGNUP", "true").lower() in ("1", "true", "yes")
 COOKIE_SECURE = os.getenv("COOKIE_SECURE", "false").lower() in ("1", "true", "yes")
 SESSION_DAYS = int(os.getenv("SESSION_DAYS", "14"))
+# Behind a reverse proxy (Render), read the visitor's address from X-Forwarded-For.
+TRUST_PROXY = os.getenv("TRUST_PROXY", "true" if ON_RENDER else "false").lower() in ("1", "true", "yes")
+
+# Public address of the site, used in password-reset links sent by email (e.g. https://academy.example.com).
+PUBLIC_URL = os.getenv("PUBLIC_URL", "").rstrip("/")
+
+# Outgoing email for password resets. Without SMTP_HOST no email is sent; the admin can make a reset link instead.
+SMTP_HOST = os.getenv("SMTP_HOST", "")
+SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
+SMTP_USER = os.getenv("SMTP_USER", "")
+SMTP_PASSWORD = os.getenv("SMTP_PASSWORD", "")
+SMTP_FROM = os.getenv("SMTP_FROM", SMTP_USER)
+SMTP_SSL = os.getenv("SMTP_SSL", "false").lower() in ("1", "true", "yes")   # true: SSL on connect (port 465); false: STARTTLS
 
 
 def _secret() -> str:

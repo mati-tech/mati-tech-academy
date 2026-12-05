@@ -277,6 +277,26 @@ def main():
     teacher.call("DELETE", f"/api/courses/{cid}")
     teacher.call("GET", f"/api/courses/{cid}", expect=404)
     ok("course deleted")
+
+    # Security: server-side sessions, failed-login limits, password reset.
+    email = f"sec{uuid.uuid4().hex[:6]}@t.local"
+    a, b = Client(), Client()
+    a.call("POST", "/api/auth/register", {"name": "Sec", "email": email, "password": "long-enough-1"})
+    b.call("POST", "/api/auth/login", {"email": email, "password": "long-enough-1"})
+    assert len(a.call("GET", "/api/auth/sessions")["sessions"]) == 2
+    a.call("POST", "/api/auth/sessions/others")
+    assert b.call("GET", "/api/auth/me")["user"] is None and a.call("GET", "/api/auth/me")["user"]["email"] == email
+    a.call("POST", "/api/auth/logout")
+    assert a.call("GET", "/api/auth/me")["user"] is None
+    bad = Client()
+    for _ in range(10):
+        bad.call("POST", "/api/auth/login", {"email": email, "password": "wrong-password"}, expect=401)
+    bad.call("POST", "/api/auth/login", {"email": email, "password": "long-enough-1"}, expect=429)
+    r1 = Client().call("POST", "/api/auth/forgot", {"email": email})
+    r2 = Client().call("POST", "/api/auth/forgot", {"email": "nobody@t.local"})
+    assert r1["message"] == r2["message"]
+    Client().call("POST", "/api/auth/reset", {"token": "not-a-real-token-123", "password": "long-enough-2"}, expect=400)
+    ok("sessions end on the server; failed logins are limited; reset never reveals accounts")
     print("\nAll checks passed.")
 
 
