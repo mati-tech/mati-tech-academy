@@ -208,3 +208,17 @@ def test_quiz_time_limit_is_enforced_by_the_server(server):
     sql(dbfile, "UPDATE quiz_attempts SET started_at = ? WHERE id = ?", nearly, again["id"])
     ok = student.call("POST", f"/api/attempts/{again['id']}/submit", {"answers": perfect})
     assert ok["timed_out"] is False and ok["passed"] is True
+
+
+def test_static_files_are_revalidated_so_deploys_show_up(server):
+    base, _ = server
+    for path in ("/static/js/app.js", "/static/css/app.css", "/static/js/theme.js"):
+        with urllib.request.urlopen(base + path) as r:
+            assert r.headers["Cache-Control"] == "no-cache"
+            etag = r.headers["ETag"]
+        req = urllib.request.Request(base + path, headers={"If-None-Match": etag})
+        try:
+            urllib.request.urlopen(req)
+            raise AssertionError("expected 304 Not Modified")
+        except urllib.error.HTTPError as e:
+            assert e.code == 304                                  # unchanged file: nothing re-downloaded

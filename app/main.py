@@ -74,6 +74,19 @@ async def lifespan(app):
     yield
 
 
+class RevalidatingStatic(StaticFiles):
+    """Static files that browsers must re-check on every visit.
+
+    The check is cheap: an unchanged file comes back as 304 Not Modified
+    (ETag / Last-Modified), and a changed file is downloaded straight away,
+    so a new deploy shows up without a hard refresh."""
+
+    def file_response(self, *args, **kwargs):
+        response = super().file_response(*args, **kwargs)
+        response.headers["Cache-Control"] = "no-cache"
+        return response
+
+
 async def meta(request):
     return JSONResponse({"app_name": config.APP_NAME, "allow_signup": config.ALLOW_SIGNUP,
                          "max_upload_mb": config.MAX_UPLOAD_MB, "block_types": blocks.catalog(),
@@ -94,7 +107,7 @@ def create_app() -> Starlette:
         routes += module.r.routes
     routes += [
         Route("/api/{rest:path}", api_404, methods=["GET", "POST", "PUT", "PATCH", "DELETE"]),
-        Mount("/static", StaticFiles(directory=WEB), name="static"),
+        Mount("/static", RevalidatingStatic(directory=WEB), name="static"),
         Route("/", spa),
     ]
     return Starlette(routes=routes, lifespan=lifespan,
