@@ -1,6 +1,7 @@
 // mati-tech Academy — app shell and router.
 import { api } from "./api.js";
 import { h, icon, mount, toast } from "./ui.js";
+import * as theme from "./theme.js";
 import * as auth from "./pages/auth.js";
 import * as catalog from "./pages/catalog.js";
 import * as explore from "./pages/explore.js";
@@ -60,8 +61,10 @@ function header() {
         h("a", { href: "#/profile", class: "avatar-link", title: "Your profile" },
           h("span", { class: "avatar", "aria-hidden": "true" }, (app.me.name || "?").trim().charAt(0).toUpperCase()),
           h("span", { class: "top-name" }, app.me.name)),
+        themeButton(),
         h("button", { type: "button", class: "icon-btn", title: "Log out", "aria-label": "Log out", onclick: logout }, icon("logout")))
     : h("div", { class: "top-user" },
+        themeButton(),
         h("a", { href: "#/login", class: "btn btn-quiet btn-small" }, "Log in"),
         app.meta.allow_signup ? h("a", { href: "#/register", class: "btn btn-primary btn-small" }, "Sign up") : null);
 
@@ -79,6 +82,22 @@ function header() {
         h("span", { class: "brand-mark", "aria-hidden": "true" }, h("i"), h("i"), h("i")),
         h("span", { class: "brand-name" }, "mati-tech", h("b", null, " Academy"))),
       menuBtn, nav, right));
+}
+
+// Quick switch between light and dark; the Profile page also offers "Same as device".
+function themeButton() {
+  const btn = h("button", { type: "button", class: "icon-btn theme-btn" });
+  const show = () => {
+    const dark = theme.effective() === "dark";
+    const label = dark ? "Switch to light theme" : "Switch to dark theme";
+    btn.title = label;
+    btn.setAttribute("aria-label", label);
+    mount(btn, icon(dark ? "sun" : "moon"));
+  };
+  btn.onclick = () => theme.setChoice(theme.effective() === "dark" ? "light" : "dark");
+  window.addEventListener("themechange", show);
+  show();
+  return btn;
 }
 
 async function logout() {

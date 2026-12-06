@@ -158,6 +158,10 @@ Things to know about the free plan:
 
 **Other hosts:** `docker build -t academy . && docker run -p 8000:8000 -v academy-data:/data --env-file .env academy`. On a VPS with a real disk you can use `FILE_STORAGE=disk`.
 
+## Themes
+
+Light and dark themes. By default the site follows the device's setting; the sun/moon button in the top bar switches between light and dark, and **Profile → Appearance** offers Light, Dark or Same as device. The choice is saved in the browser. Colors are CSS variables in `web/css/app.css` (`:root` for light, `[data-theme="dark"]` for dark); `web/js/theme-init.js` applies a saved choice before the page draws.
+
 ## Security
 
 - **Logins are server-side sessions.** The cookie holds a random token and the database stores only its SHA-256 hash. Logging out, changing your password, a password reset, or the admin turning an account off ends sessions on the server immediately. Everyone sees and can end their other sessions on the Profile page.

@@ -126,7 +126,7 @@ export async function page(root, [lessonId], app) {
     if (!e.target.closest(".inserter")) document.querySelectorAll(".inserter.is-open").forEach((x) => x.classList.remove("is-open"));
   });
 
-  mount(root, h("div", { class: "page editor-page", style: { "--line": (course.subject && course.subject.color) || "#1B1E2B" } },
+  mount(root, h("div", { class: "page editor-page", style: { "--line": (course.subject && course.subject.color) || "var(--line-default)" } },
     h("div", { class: "editor-bar" },
       h("a", { class: "back", href: `#/teach/course/${course.id}` }, icon("left", 16), course.title),
       h("div", { class: "editor-bar-right" }, status.el,

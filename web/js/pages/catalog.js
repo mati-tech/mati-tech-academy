@@ -32,7 +32,9 @@ function metroMap(subjects, courses) {
   const NS = "http://www.w3.org/2000/svg";
   const el = (tag, attrs, text) => {
     const n = document.createElementNS(NS, tag);
-    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (String(v).startsWith("var(")) n.style.setProperty(k, v); else n.setAttribute(k, v);
+    }
     if (text) n.textContent = text;
     return n;
   };
@@ -54,15 +56,15 @@ function metroMap(subjects, courses) {
     slots.forEach((c, j) => {
       const cx = slots.length === 1 ? x1 : x0 + (j * (x1 - x0)) / (slots.length - 1);
       const g = el("g", { class: c ? "mm-stop" : "mm-stop mm-soon" });
-      g.appendChild(el("circle", { cx, cy: y, r: 9, fill: "#fff", stroke: s.color, "stroke-width": 4 }));
+      g.appendChild(el("circle", { cx, cy: y, r: 9, fill: "var(--surface)", stroke: s.color, "stroke-width": 4 }));
       const last = j === slots.length - 1;
       g.appendChild(el("text", { x: last ? cx + 10 : cx, y: y + 26, "text-anchor": last ? "end" : "middle", class: "mm-label" },
         c ? (c.title.length > 22 ? c.title.slice(0, 21) + "…" : c.title) : "Coming soon"));
       svg.appendChild(g);
     });
   });
-  svg.appendChild(el("circle", { cx: 24, cy: top + ((lines.length - 1) * rowH) / 2, r: 12, fill: "#1B1E2B" }));
-  svg.appendChild(el("circle", { cx: 24, cy: top + ((lines.length - 1) * rowH) / 2, r: 5, fill: "#fff" }));
+  svg.appendChild(el("circle", { cx: 24, cy: top + ((lines.length - 1) * rowH) / 2, r: 12, fill: "var(--ink)" }));
+  svg.appendChild(el("circle", { cx: 24, cy: top + ((lines.length - 1) * rowH) / 2, r: 5, fill: "var(--bg)" }));
   return svg;
 }
 

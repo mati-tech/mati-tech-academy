@@ -9,7 +9,7 @@ export async function dashboard(root, _p, app) {
 
   const courses = d.courses.length
     ? h("ul", { class: "journeys" }, d.courses.map((c) => {
-        const color = (c.subject && c.subject.color) || "#1B1E2B";
+        const color = (c.subject && c.subject.color) || "var(--line-default)";
         const finished = c.progress.total && c.progress.done >= c.progress.total;
         return h("li", { class: "journey", style: { "--line": color } },
           h("div", { class: "journey-top" },
@@ -80,8 +80,8 @@ export async function grades(root, [courseId]) {
   mount(root, h("div", { class: "page narrow" },
     h("a", { class: "back", href: `#/course/${courseId}` }, icon("left", 16), course.title),
     h("h1", null, "My grades"),
-    h("div", { class: "progress-line", style: { "--line": (course.subject && course.subject.color) || "#1B1E2B" } },
-      strip(g.progress.total, g.progress.done, (course.subject && course.subject.color) || "#1B1E2B"),
+    h("div", { class: "progress-line", style: { "--line": (course.subject && course.subject.color) || "var(--line-default)" } },
+      strip(g.progress.total, g.progress.done, (course.subject && course.subject.color) || "var(--line-default)"),
       h("span", null, `${g.progress.done} of ${g.progress.total} lessons done`)),
     h("h2", null, "Quizzes"),
     quizRows.length ? h("div", { class: "table-wrap" }, h("table", { class: "table" },

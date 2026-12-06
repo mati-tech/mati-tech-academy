@@ -1,5 +1,6 @@
 import { api } from "../api.js";
 import { dialog, field, fmtDate, h, mount, timeAgo, toast } from "../ui.js";
+import * as theme from "../theme.js";
 
 function authShell(title, lead, form, foot) {
   return h("div", { class: "auth" },
@@ -118,7 +119,16 @@ export async function profile(root, _p, app) {
   api.get("/api/auth/sessions").then((r) => showDevices(r.sessions)).catch(() => mount(devices, h("h2", null, "Where you're logged in"),
     h("p", { class: "muted" }, "Couldn't load your devices. Reload the page to try again.")));
 
-  mount(root, h("div", { class: "page narrow" }, h("h1", null, "Profile"), save, pwForm, devices));
+  const current = theme.getChoice();
+  const appearance = h("section", { class: "stack card" }, h("h2", null, "Appearance"),
+    h("div", { class: "seg", role: "radiogroup", "aria-label": "Theme" },
+      Object.entries(theme.CHOICES).map(([value, label]) => h("label", { class: "seg-opt" },
+        h("input", { type: "radio", name: "theme", value, checked: value === current,
+          onchange: () => { theme.setChoice(value); toast(value === "system" ? "The theme now follows your device." : `${label} theme on.`); } }),
+        h("span", null, label)))),
+    h("p", { class: "muted" }, "Saved in this browser. \"Same as device\" follows your phone or computer's light or dark setting."));
+
+  mount(root, h("div", { class: "page narrow" }, h("h1", null, "Profile"), save, pwForm, appearance, devices));
 }
 
 export async function forgot(root, _p, app) {

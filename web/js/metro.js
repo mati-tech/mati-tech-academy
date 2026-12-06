@@ -4,14 +4,16 @@ import { h } from "./ui.js";
 const NS = "http://www.w3.org/2000/svg";
 const s = (tag, attrs) => {
   const el = document.createElementNS(NS, tag);
-  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (String(v).startsWith("var(")) el.style.setProperty(k, v); else el.setAttribute(k, v);
+  }
   return el;
 };
 
-export const lineColor = (course) => (course && course.subject && course.subject.color) || "#1B1E2B";
+export const lineColor = (course) => (course && course.subject && course.subject.color) || "var(--line-default)";
 
 // A horizontal strip of stations; `done` of `total` filled. Used on cards and the dashboard.
-export function strip(total, done = 0, color = "#1B1E2B", label = "") {
+export function strip(total, done = 0, color = "var(--line-default)", label = "") {
   // Percent coordinates: the line stretches to any width while stations stay round.
   const n = Math.max(total, 1);
   const shown = Math.min(n, 16);
@@ -25,7 +27,7 @@ export function strip(total, done = 0, color = "#1B1E2B", label = "") {
     svg.appendChild(s("line", { x1: `${pad}%`, y1: 11, x2: `${pos(doneShown - 1)}%`, y2: 11, stroke: color, "stroke-width": 4, "stroke-linecap": "round" }));
   }
   for (let i = 0; i < shown; i++) {
-    svg.appendChild(s("circle", { cx: `${pos(i)}%`, cy: 11, r: 5.5, fill: i < doneShown ? color : "#fff", stroke: color, "stroke-width": 2.5 }));
+    svg.appendChild(s("circle", { cx: `${pos(i)}%`, cy: 11, r: 5.5, fill: i < doneShown ? color : "var(--surface)", stroke: color, "stroke-width": 2.5 }));
   }
   return svg;
 }
