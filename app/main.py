@@ -1,6 +1,8 @@
 """mati-tech Academy — application entry point.  Run:  python run.py"""
 from __future__ import annotations
 
+import hashlib
+import os
 import secrets
 from contextlib import asynccontextmanager
 
@@ -8,7 +10,7 @@ from starlette.applications import Starlette
 from starlette.concurrency import run_in_threadpool
 from starlette.middleware import Middleware
 from starlette.middleware.gzip import GZipMiddleware
-from starlette.responses import FileResponse, JSONResponse
+from starlette.responses import HTMLResponse, JSONResponse
 from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
 
@@ -74,17 +76,54 @@ async def lifespan(app):
     yield
 
 
-class RevalidatingStatic(StaticFiles):
-    """Static files that browsers must re-check on every visit.
+def _asset_version() -> str:
+    """A short fingerprint of every file under web/ (except index.html).
 
-    The check is cheap: an unchanged file comes back as 304 Not Modified
-    (ETag / Last-Modified), and a changed file is downloaded straight away,
-    so a new deploy shows up without a hard refresh."""
+    It changes whenever any CSS/JS/image changes, so each deploy gets new
+    asset addresses (/static/v/<fingerprint>/...) and browsers can never mix an
+    old cached file with a new page."""
+    digest = hashlib.sha256()
+    for f in sorted(WEB.rglob("*")):
+        if f.is_file() and f.name != "index.html":
+            digest.update(f.relative_to(WEB).as_posix().encode())
+            digest.update(f.read_bytes())
+    return digest.hexdigest()[:12]
 
-    def file_response(self, *args, **kwargs):
-        response = super().file_response(*args, **kwargs)
-        response.headers["Cache-Control"] = "no-cache"
+
+ASSET_VERSION = _asset_version()
+IMMUTABLE = "public, max-age=31536000, immutable"
+
+
+class AppStatic(StaticFiles):
+    """Serves web/ at /static/... and at /static/v/<version>/...
+
+    - /static/v/<current version>/... can be cached for a year: the address
+      changes on every deploy, so a cached copy is always the right one.
+    - Anything else (plain /static/..., or an older version still referenced by
+      a page opened before a deploy) gets the current file with no-cache, so
+      the browser re-checks it; unchanged files come back as 304 Not Modified."""
+
+    def get_path(self, scope) -> str:
+        path = super().get_path(scope)
+        parts = path.split(os.sep, 2)
+        if len(parts) == 3 and parts[0] == "v":
+            scope["mt_asset_version"] = parts[1]
+            return parts[2]
+        return path
+
+    def file_response(self, full_path, stat_result, scope, status_code=200):
+        response = super().file_response(full_path, stat_result, scope, status_code)
+        current = scope.get("mt_asset_version") == ASSET_VERSION
+        response.headers["Cache-Control"] = IMMUTABLE if current else "no-cache"
         return response
+
+
+def _index_html() -> str:
+    html = (WEB / "index.html").read_text(encoding="utf-8")
+    return html.replace('"/static/', f'"/static/v/{ASSET_VERSION}/')
+
+
+INDEX_HTML = _index_html()
 
 
 async def meta(request):
@@ -94,7 +133,7 @@ async def meta(request):
 
 
 async def spa(request):
-    return FileResponse(WEB / "index.html", headers={"Cache-Control": "no-cache"})
+    return HTMLResponse(INDEX_HTML, headers={"Cache-Control": "no-cache"})
 
 
 async def api_404(request):
@@ -107,7 +146,7 @@ def create_app() -> Starlette:
         routes += module.r.routes
     routes += [
         Route("/api/{rest:path}", api_404, methods=["GET", "POST", "PUT", "PATCH", "DELETE"]),
-        Mount("/static", RevalidatingStatic(directory=WEB), name="static"),
+        Mount("/static", AppStatic(directory=WEB), name="static"),
         Route("/", spa),
     ]
     return Starlette(routes=routes, lifespan=lifespan,

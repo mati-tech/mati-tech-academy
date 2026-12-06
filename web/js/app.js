@@ -54,7 +54,8 @@ function header() {
     app.me ? link("#/", "My learning", /^\/(learn|grades)?\/?$|^\/learn/) : null,
     app.isTeacher() ? link("#/teach", "Teach", /^\/teach/) : null,
     app.isAdmin() ? link("#/admin/team", "Team", /^\/admin\/team/) : null,
-    app.isAdmin() ? link("#/admin/subjects", "Subjects", /^\/admin\/subjects/) : null);
+    app.isAdmin() ? link("#/admin/subjects", "Subjects", /^\/admin\/subjects/) : null,
+    themeMenuItem());
 
   const right = app.me
     ? h("div", { class: "top-user" },
@@ -93,6 +94,19 @@ function themeButton() {
     btn.title = label;
     btn.setAttribute("aria-label", label);
     mount(btn, icon(dark ? "sun" : "moon"));
+  };
+  btn.onclick = () => theme.setChoice(theme.effective() === "dark" ? "light" : "dark");
+  window.addEventListener("themechange", show);
+  show();
+  return btn;
+}
+
+// Phones: a labelled item inside the menu, so the theme switch is easy to find.
+function themeMenuItem() {
+  const btn = h("button", { type: "button", class: "nav-link nav-theme" });
+  const show = () => {
+    const dark = theme.effective() === "dark";
+    mount(btn, icon(dark ? "sun" : "moon"), h("span", null, dark ? "Light theme" : "Dark theme"));
   };
   btn.onclick = () => theme.setChoice(theme.effective() === "dark" ? "light" : "dark");
   window.addEventListener("themechange", show);

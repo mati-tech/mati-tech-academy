@@ -210,15 +210,30 @@ def test_quiz_time_limit_is_enforced_by_the_server(server):
     assert ok["timed_out"] is False and ok["passed"] is True
 
 
-def test_static_files_are_revalidated_so_deploys_show_up(server):
+def test_static_files_get_new_addresses_on_every_deploy(server):
     base, _ = server
-    for path in ("/static/js/app.js", "/static/css/app.css", "/static/js/theme.js"):
+    with urllib.request.urlopen(base + "/") as r:
+        assert r.headers["Cache-Control"] == "no-cache"           # the page itself is always re-checked
+        page = r.read().decode()
+    import re
+    found = re.findall(r'"(/static/v/([0-9a-f]{12})/(?:js/app\.js|css/app\.css))"', page)
+    assert len(found) == 2 and len({v for _, v in found}) == 1
+    for path, _ in found:                                         # current version: cache for a year
+        with urllib.request.urlopen(base + path) as r:
+            assert "immutable" in r.headers["Cache-Control"]
+    version = found[0][1]
+    # Modules import each other with relative paths, so they inherit the versioned prefix.
+    with urllib.request.urlopen(f"{base}/static/v/{version}/js/theme.js") as r:
+        assert "immutable" in r.headers["Cache-Control"]
+    # Plain and outdated addresses still work but must be re-checked; unchanged files give a cheap 304.
+    for path in ("/static/js/app.js", "/static/v/000000000000/js/app.js"):
         with urllib.request.urlopen(base + path) as r:
             assert r.headers["Cache-Control"] == "no-cache"
             etag = r.headers["ETag"]
-        req = urllib.request.Request(base + path, headers={"If-None-Match": etag})
         try:
-            urllib.request.urlopen(req)
+            urllib.request.urlopen(urllib.request.Request(base + path, headers={"If-None-Match": etag}))
             raise AssertionError("expected 304 Not Modified")
         except urllib.error.HTTPError as e:
-            assert e.code == 304                                  # unchanged file: nothing re-downloaded
+            assert e.code == 304
+    with pytest.raises(urllib.error.HTTPError):                    # no escaping the web folder
+        urllib.request.urlopen(f"{base}/static/v/{version}/../../app/config.py")
