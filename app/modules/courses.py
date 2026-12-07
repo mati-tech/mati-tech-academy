@@ -81,6 +81,7 @@ class CourseIn(BaseModel):
     outcomes: Optional[list[str]] = Field(None, max_length=20)
     tools: Optional[list[str]] = Field(None, max_length=30)
     tags: Optional[list[str]] = Field(None, max_length=20)
+    prerequisites: Optional[list[str]] = Field(None, max_length=10)   # course slugs that should come first
 
 
 JSON_LISTS = ("outcomes", "tools")
@@ -194,9 +195,10 @@ def course_detail(ctx: Ctx):
         not_found("This course")
     card = _course_card(ctx, c)
     card["my_role"] = role
-    prereq = card.get("prerequisite_slugs") or []
-    card["prerequisites"] = [ctx.db.one("SELECT id, slug, title, status FROM courses WHERE slug = ?", s) or {"slug": s, "title": s}
-                             for s in prereq]
+    from .paths import course_paths, course_prerequisites, course_skills
+    card["prerequisites"] = course_prerequisites(ctx, card.get("prerequisite_slugs") or [])
+    card["skills"] = course_skills(ctx, cid)
+    card["paths"] = course_paths(ctx, c["slug"])
     done_ids = set()
     if ctx.user:
         done_ids = {r["lesson_id"] for r in ctx.db.all(
@@ -242,6 +244,11 @@ def edit_course(ctx: Ctx):
         ctx.db.run("UPDATE lessons SET status = 'published', updated_at = ? WHERE course_id = ?", now(), cid)
     if "tags" in data:
         set_tags(ctx, cid, data.pop("tags") or [])
+    if "prerequisites" in data:
+        from .paths import check_prerequisites
+        current = ctx.db.one("SELECT slug FROM courses WHERE id = ?", cid)
+        data["prerequisite_slugs"] = dumps(check_prerequisites(ctx, cid, data.get("slug") or current["slug"],
+                                                                data.pop("prerequisites") or []))
     for k in JSON_LISTS:
         if k in data:
             data[k] = dumps([x.strip() for x in (data[k] or []) if x and x.strip()])

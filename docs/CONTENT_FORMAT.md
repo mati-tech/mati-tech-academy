@@ -220,6 +220,8 @@ The points in the grading table must add up to `points`. Labs must work on a nor
 - `school`: one of the 50 school slugs in `curriculum/divisions.json` (for example `programming-languages`, `web-engineering`, `operating-systems`, `networking-telecommunications`, `database-systems`, `cybersecurity`, `software-delivery-engineering-tools`).
 - `content/<course>/skills.json` is a list of the slugs the course teaches: `["data-representation", "file-management"]`.
 - A lesson's `skills:` may only use slugs defined in `curriculum/skills.json`.
+- Students earn a skill by completing every published lesson tagged with it in one course, so tag lessons honestly: only the skills the lesson really practises.
+- Learning paths (`curriculum/paths.json`) are described in the README under "Learning paths, skills and prerequisites".
 
 ---
 

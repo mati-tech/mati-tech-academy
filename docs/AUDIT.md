@@ -26,15 +26,15 @@ Date: 2026-11-30. Baseline commit: `c1cd234`. Baseline tests: `tests/smoke_test.
 | §7 Course metadata (slug, outcomes, audience, tools, duration, language, version, tags, sources) | Missing | Courses have title, summary, description, level, status |
 | §7 Statuses planned / outline / draft / review / published / retired | Partial | Has draft, published, archived |
 | §19 Idempotent catalogue import | Missing | Only `app/seed.py` demo data |
-| §6 Learning paths, §10 skills and competencies | Missing | Phase 2 |
-| §7 Prerequisites | Missing | Phase 2 (needs cycle checks) |
+| §6 Learning paths, §10 skills and competencies | Done (Phase 2) | 7 paths, 49 skills, path pages, follow and progress, skills earned from lessons |
+| §7 Prerequisites | Done (Phase 2) | Cycle checks in the import and in the teacher's editor; shown to students as a recommendation |
 | §8 Content validation, review, versioning | Missing | Phase 3 |
 | §7 Expanded block registry (heading, table, math, poll, glossary, references, exercises…) | Partial | 11 of ~27 types |
 | §10 Question banks, rubrics, projects, matching/ordering/fill-in questions | Missing | Phase 5 |
 | §11 Labs | Missing | Phase 6; must run outside the app process |
 | §13 Audit log, analytics, review queue | Missing | Phase 7 |
 | §15 Certificates | Missing | Phase 9 |
-| §21 Security: rate limiting, password reset, server-side session revocation, server-side quiz timer | Missing | Found in QA; recommended before real cohorts |
+| §21 Security: rate limiting, password reset, server-side session revocation, server-side quiz timer | Done | Email reset needs SMTP settings |
 | SEO for public pages | Missing | Hash routes; public pages should be server-rendered later |
 
 ## 3. Risks found during the audit
@@ -48,7 +48,7 @@ Date: 2026-11-30. Baseline commit: `c1cd234`. Baseline tests: `tests/smoke_test.
 ## 4. Phased plan
 
 1. **Phase 1 (this change):** divisions taxonomy, extended course metadata and statuses, the 50 divisions as data, outline records for the 8 starter courses, idempotent import, catalogue search and filters, division pages, course detail with outcomes, teacher editing of the new fields, tests.
-2. **Phase 2:** skills, prerequisites with cycle checks, learning paths (75 pathway records), path pages and progress.
+2. **Phase 2 (done):** skills, prerequisites with cycle checks, learning paths, path pages and progress. 7 paths are written for the 8 starter courses; the blueprint's 75 pathway records are added as the courses they need exist.
 3. **Phase 3:** content validation, review state, versioning, expanded block registry.
 4. **Security hardening (can run in parallel):** rate limits, session revocation, server-side quiz timer, password reset by email.
 5. **Phase 4–5:** player polish, bookmarks, question banks, rubrics, projects, skill evidence.

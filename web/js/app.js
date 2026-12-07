@@ -6,6 +6,7 @@ import * as auth from "./pages/auth.js";
 import * as catalog from "./pages/catalog.js";
 import * as explore from "./pages/explore.js";
 import * as learn from "./pages/learn.js";
+import * as paths from "./pages/paths.js";
 import * as student from "./pages/student.js";
 import * as teach from "./pages/teach.js";
 import * as lessonEditor from "./pages/lesson-editor.js";
@@ -29,6 +30,8 @@ const ROUTES = [
   [/^\/divisions$/, explore.divisions, null],
   [/^\/division\/([a-z0-9-]+)$/, explore.division, null],
   [/^\/course\/(\d+)$/, catalog.course, null],
+  [/^\/paths$/, paths.list, null],
+  [/^\/path\/([a-z0-9-]+)$/, paths.detail, null],
   [/^\/learn\/(\d+)\/(\d+)$/, learn.player, null],
   [/^\/grades\/(\d+)$/, student.grades, "user"],
   [/^\/login$/, auth.login, null],
@@ -51,6 +54,7 @@ function header() {
     h("a", { href, class: "nav-link", "aria-current": match.test(here) ? "page" : null }, label);
   const nav = h("nav", { class: "nav", "aria-label": "Main" },
     link("#/catalog", "Explore", /^\/(catalog|course|division)/),
+    link("#/paths", "Paths", /^\/paths?(\/|$)/),
     app.me ? link("#/", "My learning", /^\/(learn|grades)?\/?$|^\/learn/) : null,
     app.isTeacher() ? link("#/teach", "Teach", /^\/teach/) : null,
     app.isAdmin() ? link("#/admin/team", "Team", /^\/admin\/team/) : null,

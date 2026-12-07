@@ -227,7 +227,8 @@ const LEVELS = { orientation: "Orientation", beginner: "Beginner", intermediate:
 const splitList = (v, sep) => v.split(sep).map((x) => x.trim()).filter(Boolean);
 
 async function details(body, c, { app, canEdit }) {
-  const [{ subjects }, { divisions }] = await Promise.all([api.get("/api/subjects"), api.get("/api/divisions")]);
+  const [{ subjects }, { divisions }, catalog] = await Promise.all([api.get("/api/subjects"), api.get("/api/divisions"),
+    api.get("/api/catalog?per_page=48")]);
   const status = saveIndicator();
   const pending = {};
   const flush = debounce(async () => {
@@ -271,6 +272,7 @@ async function details(body, c, { app, canEdit }) {
       h("div", { class: "row" },
         field("Tools (comma-separated)", h("input", { type: "text", value: (c.tools || []).join(", "), disabled: dis, oninput: (e) => save("tools", splitList(e.target.value, ",")) })),
         field("Topics for search (comma-separated)", h("input", { type: "text", value: (c.tags || []).join(", "), disabled: dis, oninput: (e) => save("tags", splitList(e.target.value, ",")) }))),
+      prerequisitePicker(c, catalog.items, dis),
       field("Web address (slug)", h("input", { type: "text", value: c.slug || "", maxlength: 80, pattern: "[a-z0-9]+(-[a-z0-9]+)*", disabled: dis,
         onchange: (e) => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(e.target.value) ? save("slug", e.target.value) : toast("Use lowercase letters, numbers and hyphens.", "error") }),
         "Lowercase words joined by hyphens, like networking-fundamentals."),
@@ -284,6 +286,36 @@ async function details(body, c, { app, canEdit }) {
         toast("Course deleted.");
         app.go("#/teach");
       } }, "Delete this course")) : null));
+}
+
+// Courses a student should finish first. Saved straight away so a loop can be refused and undone.
+function prerequisitePicker(c, courses, dis) {
+  const chosen = new Set(c.prerequisite_slugs || []);
+  const others = courses.filter((x) => x.id !== c.id && x.slug).sort((a, b) => a.title.localeCompare(b.title));
+  const msg = h("p", { class: "hint", role: "status" });
+  const box = (x) => {
+    const input = h("input", { type: "checkbox", disabled: dis, checked: chosen.has(x.slug) });
+    input.onchange = async () => {
+      const next = new Set(chosen);
+      if (input.checked) next.add(x.slug); else next.delete(x.slug);
+      try {
+        await api.patch(`/api/courses/${c.id}`, { prerequisites: [...next] });
+        chosen.clear(); next.forEach((s) => chosen.add(s));
+        msg.textContent = chosen.size ? `Saved. Students see ${chosen.size === 1 ? "this course" : "these courses"} under “Take these first”.` : "Saved. No prerequisites.";
+        msg.className = "hint";
+      } catch (e) {
+        input.checked = !input.checked;
+        msg.textContent = e.message;
+        msg.className = "hint error-text";
+      }
+    };
+    return h("label", { class: "check-row" }, input, h("span", null, x.title));
+  };
+  msg.textContent = "Students are told about these before they enroll. They can still start.";
+  return h("fieldset", { class: "field prereq-picker" },
+    h("legend", { class: "label" }, "Courses to take first"),
+    others.length ? h("div", { class: "check-grid" }, others.map(box)) : h("p", { class: "muted" }, "There are no other courses yet."),
+    msg);
 }
 
 // ---- Teachers -------------------------------------------------------------------

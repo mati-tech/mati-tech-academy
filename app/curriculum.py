@@ -5,6 +5,7 @@ The catalogue lives in /curriculum as files, separate from UI code:
     curriculum/courses/<slug>.json   course outline records
     curriculum/content/<slug>/       authored lessons, quizzes and tasks (see app/content.py)
     curriculum/skills.json           skill definitions
+    curriculum/paths.json            learning paths: ordered courses toward a goal
 
 Commands:
     python -m app.curriculum validate        check every file, change nothing
@@ -137,6 +138,100 @@ class CourseRecord(BaseModel):
         return v
 
 
+class PathStep(BaseModel):
+    course: Optional[str] = None        # slug of a course in the catalogue...
+    title: str = Field("", max_length=150)   # ...or the title of a course that doesn't exist yet
+    division: Optional[str] = None      # school of a not-yet-built course
+    note: str = Field("", max_length=300)
+    optional: bool = False
+
+
+class PathRecord(BaseModel):
+    slug: str
+    title: str = Field(min_length=1, max_length=150)
+    summary: str = Field(min_length=1, max_length=300)
+    description: str = Field("", max_length=5000)
+    audience: str = Field("", max_length=500)
+    level: Level = "beginner"
+    outcomes: list[str] = Field(default_factory=list, max_length=12)
+    roles: list[str] = Field(default_factory=list, max_length=8)
+    steps: list[PathStep] = Field(min_length=2, max_length=30)
+
+    @field_validator("slug")
+    @classmethod
+    def check_slug(cls, v: str) -> str:
+        if not SLUG.match(v):
+            raise ValueError("slug must be lowercase words joined by hyphens")
+        return v
+
+
+def find_cycle(graph: dict[str, list[str]]) -> list[str] | None:
+    """Return one prerequisite cycle as [a, b, ..., a], or None. graph: slug -> prerequisite slugs."""
+    state: dict[str, int] = {}
+
+    def visit(node: str, path: list[str]) -> list[str] | None:
+        state[node] = 1
+        for nxt in graph.get(node, []):
+            if state.get(nxt) == 1:
+                return path[path.index(nxt):] + [node, nxt] if nxt in path else path + [node, nxt]
+            if not state.get(nxt):
+                found = visit(nxt, path + [node])
+                if found:
+                    return found
+        state[node] = 2
+        return None
+
+    for slug in graph:
+        if not state.get(slug):
+            found = visit(slug, [])
+            if found:
+                return found
+    return None
+
+
+def load_paths(root: Path, course_slugs: set[str], div_slugs: set[str],
+               prereqs: dict[str, list[str]]) -> tuple[list[PathRecord], list[str]]:
+    f = root / "paths.json"
+    if not f.exists():
+        return [], []
+    problems: list[str] = []
+    paths: list[PathRecord] = []
+    try:
+        raw = json.loads(f.read_text(encoding="utf-8"))
+    except ValueError as e:
+        return [], [f"paths.json: invalid JSON ({e})"]
+    for i, item in enumerate(raw.get("paths", []) if isinstance(raw, dict) else []):
+        try:
+            pr = PathRecord.model_validate(item)
+        except ValidationError as e:
+            err = e.errors()[0]
+            problems.append(f"paths.json #{i + 1}: {'.'.join(str(x) for x in err['loc'])}: {err['msg']}")
+            continue
+        where = f"paths.json '{pr.slug}'"
+        seen: list[str] = []
+        for n, st in enumerate(pr.steps, start=1):
+            if bool(st.course) == bool(st.title):
+                problems.append(f"{where} step {n}: give either a course slug or the title of a planned course")
+                continue
+            if st.division and st.division not in div_slugs:
+                problems.append(f"{where} step {n}: unknown school '{st.division}'")
+            if st.course:
+                if st.course not in course_slugs:
+                    problems.append(f"{where} step {n}: course '{st.course}' is not in the catalogue")
+                    continue
+                if st.course in seen:
+                    problems.append(f"{where} step {n}: '{st.course}' is already in this path")
+                for need in prereqs.get(st.course, []):
+                    later = [s.course for s in pr.steps[n:] if s.course]
+                    if need in later:
+                        problems.append(f"{where}: '{need}' must come before '{st.course}' (it is a prerequisite)")
+                seen.append(st.course)
+        paths.append(pr)
+    for s in {p.slug for p in paths if [q.slug for q in paths].count(p.slug) > 1}:
+        problems.append(f"paths.json: duplicate path slug '{s}'")
+    return paths, problems
+
+
 class CatalogError(Exception):
     pass
 
@@ -206,21 +301,9 @@ def load_all(root: Path = ROOT) -> tuple[list[DivisionRecord], list[CourseRecord
             problems.append(f"{c.slug}: an 'outline' course needs modules with lessons (or use status 'planned')")
 
     # Required prerequisites must not form a cycle.
-    graph = {c.slug: [p for p in c.prerequisites if p in course_slugs] for c in courses}
-    state: dict[str, int] = {}
-
-    def visit(node: str, path: list[str]) -> None:
-        state[node] = 1
-        for nxt in graph.get(node, []):
-            if state.get(nxt) == 1:
-                problems.append("prerequisite cycle: " + " -> ".join(path + [node, nxt]))
-            elif not state.get(nxt):
-                visit(nxt, path + [node])
-        state[node] = 2
-
-    for slug in graph:
-        if not state.get(slug):
-            visit(slug, [])
+    cycle = find_cycle({c.slug: [p for p in c.prerequisites if p in course_slugs] for c in courses})
+    if cycle:
+        problems.append("prerequisite cycle: " + " -> ".join(cycle))
 
     # Authored content
     warnings: list[str] = []
@@ -239,6 +322,9 @@ def load_all(root: Path = ROOT) -> tuple[list[DivisionRecord], list[CourseRecord
         if cc:
             contents[rec.slug] = cc
             warnings += cc.warnings
+
+    _paths, path_problems = load_paths(root, course_slugs, div_slugs, {c.slug: c.prerequisites for c in courses})
+    problems += path_problems
 
     if problems:
         raise CatalogError("\n".join(problems))
@@ -337,11 +423,81 @@ def _reimport_requests(root: Path) -> dict[str, str]:
     return data
 
 
+def _import_skills(c: Conn, skills: dict, contents: dict[str, CourseContent], div_ids: dict[str, int],
+                   force: bool, stats: dict) -> None:
+    """Skills are upserted by slug. Course and lesson links are only ever added, never removed, so links
+    a teacher adds in the app survive. Lessons are matched by title inside their course, which also tags
+    courses that were imported (and published) before skills were stored."""
+    skill_ids: dict[str, int] = {}
+    for sk in skills.values():
+        h = _hash(sk.model_dump())
+        fields = dict(name=sk.name, division_id=div_ids.get(sk.school), description=sk.description,
+                      evidence=sk.evidence, source_hash=h)
+        row = c.one("SELECT id, managed, source_hash FROM skills WHERE slug = ?", sk.slug)
+        if not row:
+            skill_ids[sk.slug] = c.insert("skills", slug=sk.slug, managed=1, **fields)
+            stats["skills_added"] += 1
+            continue
+        skill_ids[sk.slug] = row["id"]
+        if row["source_hash"] != h and (row["managed"] or force):
+            c.update("skills", row["id"], managed=1, **fields)
+            stats["skills_updated"] += 1
+
+    def link(table: str, col: str, owner_id: int, skill_slug: str) -> None:
+        sid = skill_ids.get(skill_slug)
+        if sid and not c.one(f"SELECT 1 AS x FROM {table} WHERE {col} = ? AND skill_id = ?", owner_id, sid):
+            c.run(f"INSERT INTO {table} ({col}, skill_id) VALUES (?, ?)", owner_id, sid)
+            stats["skill_links_added"] += 1
+
+    for slug, cc in contents.items():
+        cid = c.value("SELECT id FROM courses WHERE slug = ?", slug)
+        if not cid:
+            continue
+        for sk in cc.skills:
+            link("course_skills", "course_id", cid, sk)
+        by_title: dict[str, list[int]] = {}
+        for row in c.all("SELECT id, title FROM lessons WHERE course_id = ?", cid):
+            by_title.setdefault(row["title"], []).append(row["id"])
+        for lesson in cc.lessons:
+            for lid in by_title.get(lesson.front.title, []):
+                for sk in lesson.front.skills:
+                    link("lesson_skills", "lesson_id", lid, sk)
+
+
+def _import_paths(c: Conn, paths: list[PathRecord], div_ids: dict[str, int], force: bool, stats: dict) -> None:
+    for pos, pr in enumerate(paths):
+        h = _hash(pr.model_dump())
+        fields = dict(title=pr.title, summary=pr.summary, description=pr.description, audience=pr.audience,
+                      outcomes=dumps(pr.outcomes), roles=dumps(pr.roles), level=pr.level, position=pos, source_hash=h)
+        row = c.one("SELECT id, managed, source_hash FROM paths WHERE slug = ?", pr.slug)
+        if row and row["source_hash"] == h:
+            stats["unchanged"] += 1
+            continue
+        if row and not (row["managed"] or force):
+            stats["paths_kept"] += 1
+            continue
+        if row:
+            pid = row["id"]
+            c.update("paths", pid, managed=1, **fields)
+            c.run("DELETE FROM path_steps WHERE path_id = ?", pid)      # followers are kept: they point at the path
+            stats["paths_updated"] += 1
+        else:
+            pid = c.insert("paths", slug=pr.slug, status="published", managed=1, **fields)
+            stats["paths_added"] += 1
+        for i, st in enumerate(pr.steps):
+            c.insert("path_steps", path_id=pid, position=i, course_slug=st.course, title=st.title,
+                     division_id=div_ids.get(st.division) if st.division else None, note=st.note, optional=int(st.optional))
+
+
 def import_catalog(force: bool = False, root: Path = ROOT, verbose: bool = True) -> dict:
     divisions, courses, contents, _warnings = load_all(root)
     reimport = _reimport_requests(root)
+    skills, _ = content_mod.load_skills(root)
+    paths, _ = load_paths(root, {c.slug for c in courses}, {d.slug for d in divisions},
+                          {c.slug: c.prerequisites for c in courses})
     stats = {"divisions_added": 0, "divisions_updated": 0, "divisions_kept": 0,
-             "courses_added": 0, "courses_updated": 0, "courses_kept": 0, "lessons_kept": 0, "reimported": 0, "unchanged": 0}
+             "courses_added": 0, "courses_updated": 0, "courses_kept": 0, "lessons_kept": 0, "reimported": 0, "unchanged": 0,
+             "skills_added": 0, "skills_updated": 0, "skill_links_added": 0, "paths_added": 0, "paths_updated": 0, "paths_kept": 0}
 
     def build(c: Conn, cid: int, rec: CourseRecord) -> None:
         if rec.slug in contents:
@@ -414,6 +570,9 @@ def import_catalog(force: bool = False, root: Path = ROOT, verbose: bool = True)
             else:
                 stats["lessons_kept"] += 1
             stats["courses_updated"] += 1
+
+        _import_skills(c, skills, contents, div_ids, force, stats)
+        _import_paths(c, paths, div_ids, force, stats)
     if verbose:
         print("Catalogue import:", ", ".join(f"{k.replace('_', ' ')} {v}" for k, v in stats.items()))
     return stats

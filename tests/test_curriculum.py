@@ -79,6 +79,8 @@ def test_import_is_idempotent_and_respects_manual_edits(tmp_path):
     second = run_py(setup + "import json; print(json.dumps(import_catalog(root=root, verbose=False)))", data_dir)
     s2 = json.loads(second.strip().splitlines()[-1])
     assert s2["divisions_added"] == s2["courses_added"] == s2["courses_updated"] == 0
+    assert s1["paths_added"] >= 5 and s1["skills_added"] >= 40 and s1["skill_links_added"] > 100
+    assert s2["paths_added"] == s2["paths_updated"] == s2["skills_added"] == s2["skill_links_added"] == 0
 
     counts = run_py(setup + "\nwith db.connect() as c: "
                     "print(c.value('SELECT COUNT(*) AS n FROM divisions'), c.value('SELECT COUNT(*) AS n FROM courses'), "
@@ -253,3 +255,39 @@ def test_reimport_request_rebuilds_a_published_course_once(tmp_path):
     blocked = stats(run_py(imp, data_dir))
     assert blocked["reimported"] == 0 and blocked["courses_kept"] == 1
     assert q("SELECT COUNT(*) AS n FROM lessons WHERE title = 'Computers everywhere'") == "0"
+
+
+# ---- learning paths --------------------------------------------------------------------
+
+def _paths_problems(tmp_path, edit) -> str:
+    cat = copy_catalog(tmp_path)
+    f = cat / "paths.json"
+    data = json.loads(f.read_text())
+    edit(data["paths"])
+    f.write_text(json.dumps(data))
+    with pytest.raises(CatalogError) as e:
+        load(cat)
+    return str(e.value)
+
+
+def test_path_steps_must_follow_prerequisites(tmp_path):
+    def swap(paths):
+        steps = next(p for p in paths if p["slug"] == "cybersecurity-analyst")["steps"]
+        steps[0], steps[3] = steps[3], steps[0]       # security before computer fundamentals
+    assert "must come before" in _paths_problems(tmp_path, swap)
+
+
+def test_path_step_needs_a_known_course_or_a_title(tmp_path):
+    def bad(paths):
+        paths[0]["steps"].append({"course": "no-such-course"})
+        paths[0]["steps"].append({"course": "web-foundations", "title": "Both"})
+        paths[0]["steps"].append({"title": "Somewhere", "division": "no-such-school"})
+    msg = _paths_problems(tmp_path, bad)
+    assert "not in the catalogue" in msg and "either a course slug" in msg and "unknown school" in msg
+
+
+def test_find_cycle():
+    from app.curriculum import find_cycle
+    assert find_cycle({"a": ["b"], "b": ["c"], "c": []}) is None
+    cyc = find_cycle({"a": ["b"], "b": ["c"], "c": ["a"]})
+    assert cyc[0] == cyc[-1] and set(cyc) == {"a", "b", "c"}

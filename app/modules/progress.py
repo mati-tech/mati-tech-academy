@@ -59,8 +59,11 @@ def dashboard(ctx: Ctx):
             f"WHERE n.course_id IN ({marks}) ORDER BY n.created_at DESC LIMIT 5", *ids)
     done_total = ctx.db.value("SELECT COUNT(*) AS n FROM lesson_progress WHERE user_id = ?", ctx.uid)
     quizzes_passed = ctx.db.value("SELECT COUNT(DISTINCT quiz_id) AS n FROM quiz_attempts WHERE user_id = ? AND passed = 1", ctx.uid)
+    from .paths import my_paths, my_skills
+    skills = my_skills(ctx)
     return {"courses": courses, "deadlines": deadlines[:6], "feedback": feedback, "announcements": news,
-            "stats": {"lessons_done": done_total, "quizzes_passed": quizzes_passed}}
+            "paths": my_paths(ctx), "skills": skills,
+            "stats": {"lessons_done": done_total, "quizzes_passed": quizzes_passed, "skills_earned": skills["earned_count"]}}
 
 
 @r.get("/api/teach/queue", auth="teacher")

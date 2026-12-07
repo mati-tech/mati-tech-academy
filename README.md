@@ -71,6 +71,7 @@ curriculum/
   division_summaries.json   one-line summary per school
   courses/<slug>.json       one course record: outcomes, audience, tools, prerequisites, sources, modules and lesson titles
   skills.json               every skill, defined once
+  paths.json                learning paths: courses in order toward a goal (see below)
   content/<slug>/           the full course: lessons (Markdown), quizzes (JSON), homework, capstone
 ```
 
@@ -92,6 +93,27 @@ The import is safe to run any number of times:
 A course without a `content/` folder is imported as an outline (lesson titles and objectives only).
 
 Set `CATALOG_AUTO_IMPORT=false` to stop the import from running on start.
+
+## Learning paths, skills and prerequisites
+
+**Paths** (menu: **Paths**) put courses in order for a goal such as *Python backend developer* or *Data analyst*. Each path is drawn as one metro line, and every course on it is a station. A step is either a course in the catalogue or a course that isn't built yet, shown as *Coming soon*. Students can **follow** a path: it then appears on **My learning** with its percentage and the next course to take. Progress comes from lesson completion; the only thing stored is which paths a student follows.
+
+```json
+{"slug": "data-analyst", "title": "Data analyst", "summary": "...", "level": "beginner",
+ "roles": ["Junior data analyst"], "outcomes": ["Query and summarise data with SQL"],
+ "steps": [
+   {"course": "computer-fundamentals"},
+   {"course": "sql-database-fundamentals"},
+   {"course": "programming-fundamentals-python", "optional": true, "note": "Why this step matters."},
+   {"title": "Data analysis with pandas", "division": "data-science-analytics", "note": "Coming soon."}
+ ]}
+```
+
+`validate` checks that every course exists, that each step is either a course or a title, and that a course's prerequisites come before it in the path.
+
+**Skills** are defined in `skills.json` and attached to courses (`content/<slug>/skills.json`) and lessons (the `skills:` line in each lesson header). A student **earns** a skill by completing every published lesson tagged with it in a course. Skills show on the course page (*Skills you'll build*), the path page and the student's dashboard. The import only adds skill links and never removes them.
+
+**Prerequisites** are courses a student should finish first. They come from the course record (`prerequisites`) or the teacher's **Details** tab (*Courses to take first*). Saving a list that would make a loop (A needs B, B needs A) is refused with the loop spelled out. Students see the list as *Take these first*, ticked when finished. If they enrol without finishing them they get a recommendation, not a block.
 
 ## Architecture
 

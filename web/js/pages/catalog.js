@@ -2,6 +2,7 @@ import { api } from "../api.js";
 import { renderMarkdown } from "../markdown.js";
 import { lineColor, strip } from "../metro.js";
 import { emptyState, h, icon, mount, plural, toast } from "../ui.js";
+import { pathCard, skillItem } from "./paths.js";
 
 export const LEVEL = { orientation: "Orientation", beginner: "Beginner", intermediate: "Intermediate", advanced: "Advanced", professional: "Professional", expert: "Expert / research" };
 export const STATUS = { planned: "Planned", outline: "In preparation", draft: "Draft", review: "In review", published: "Open", retired: "Retired" };
@@ -69,7 +70,7 @@ function metroMap(subjects, courses) {
 }
 
 export async function home(root, _p, app) {
-  const [{ subjects }, { courses }] = await Promise.all([api.get("/api/subjects"), api.get("/api/courses")]);
+  const [{ subjects }, { courses }, { paths }] = await Promise.all([api.get("/api/subjects"), api.get("/api/courses"), api.get("/api/paths")]);
   mount(root,
     h("section", { class: "hero-a" },
       h("div", { class: "page hero-a-in" },
@@ -87,6 +88,9 @@ export async function home(root, _p, app) {
         h("li", null, h("h3", null, "Check yourself"), h("p", null, "Quizzes grade you instantly and explain every answer.")),
         h("li", null, h("h3", null, "Build something"), h("p", null, "Homework is real work. Hand in code, files or a GitHub link.")),
         h("li", null, h("h3", null, "Get feedback"), h("p", null, "Your teacher grades it and tells you what to improve.")))),
+    paths.length ? h("section", { class: "page section-a" },
+      h("div", { class: "section-a-head" }, h("h2", null, "Choose a path"), h("a", { href: "#/paths" }, "All paths")),
+      h("div", { class: "card-grid" }, paths.slice(0, 3).map(pathCard))) : null,
     h("section", { class: "page section-a" },
       h("div", { class: "section-a-head" }, h("h2", null, "Open courses"), h("a", { href: "#/catalog" }, "All courses")),
       courses.length
@@ -120,6 +124,14 @@ export async function course(root, [id], app) {
     : enrolled
       ? (firstOpen ? h("a", { class: "btn btn-primary btn-lg", href: `#/learn/${id}/${firstOpen.id}` }, c.progress && c.progress.done ? "Continue learning" : "Start the course") : null)
       : h("button", { type: "button", class: "btn btn-primary btn-lg", onclick: enroll }, app.me ? "Enroll for free" : "Sign up to enroll");
+  const missing = (c.prerequisites || []).filter((p) => !p.done);
+  const prereqNote = app.me && !staff && !enrolled && c.enrollable && missing.length
+    ? h("p", { class: "notice prereq-note" }, icon("info", 18),
+        h("span", null, "This course builds on ", ...missing.flatMap((p, i) => [
+          i ? (i === missing.length - 1 ? " and " : ", ") : "",
+          p.id ? h("a", { href: `#/course/${p.id}` }, p.title) : p.title]),
+        ". We recommend finishing ", missing.length > 1 ? "them" : "it", " first, but you can start now."))
+    : null;
 
   const syllabus = h("ol", { class: "syllabus", style: { "--line": color } },
     c.sections.filter((s) => s.lessons.length).map((s) => h("li", { class: "syl-section" },
@@ -156,6 +168,7 @@ export async function course(root, [id], app) {
         enrolled && c.progress ? h("div", { class: "course-progress" }, strip(c.progress.total, c.progress.done, color),
           h("span", null, `${c.progress.done} of ${c.progress.total} lessons done`),
           h("a", { href: `#/grades/${id}` }, "My grades")) : null,
+        prereqNote,
         h("div", { class: "course-actions" }, action))),
     h("div", { class: "page course-body" },
       h("div", null,
@@ -168,10 +181,16 @@ export async function course(root, [id], app) {
           allLessons.length ? syllabus : h("p", { class: "muted" }, "Lessons are coming soon."))),
       h("aside", { class: "course-side" },
         c.audience ? h("section", { class: "side-block" }, h("h2", null, "Who it's for"), h("p", null, c.audience)) : null,
-        c.prerequisites && c.prerequisites.length ? h("section", { class: "side-block" }, h("h2", null, "Before you start"),
-          h("ul", { class: "plain-list" }, c.prerequisites.map((p) => h("li", null,
-            p.id ? h("a", { href: `#/course/${p.id}` }, p.title) : p.title,
-            p.status && p.status !== "published" ? h("span", { class: "muted small" }, ` (${(STATUS[p.status] || p.status).toLowerCase()})`) : null)))) : null,
+        c.prerequisites && c.prerequisites.length ? h("section", { class: "side-block" }, h("h2", null, "Take these first"),
+          h("ul", { class: "prereq-list" }, c.prerequisites.map((p) => h("li", { class: p.done ? "is-done" : "" },
+            h("span", { class: "skill-mark", "aria-hidden": "true" }, p.done ? icon("check", 14) : null),
+            h("span", null, p.id ? h("a", { href: `#/course/${p.id}` }, p.title) : p.title,
+              p.done ? h("small", { class: "muted" }, " Finished")
+                : p.status && p.status !== "published" ? h("small", { class: "muted" }, ` ${(STATUS[p.status] || p.status).toLowerCase()}`) : null))))) : null,
+        c.skills && c.skills.length ? h("section", { class: "side-block" }, h("h2", null, "Skills you'll build"),
+          h("ul", { class: "skill-list" }, c.skills.map((s) => skillItem(s)))) : null,
+        c.paths && c.paths.length ? h("section", { class: "side-block" }, h("h2", null, "Part of these paths"),
+          h("ul", { class: "plain-list" }, c.paths.map((p) => h("li", null, h("a", { href: `#/path/${p.slug}` }, p.title))))) : null,
         c.tools && c.tools.length ? h("section", { class: "side-block" }, h("h2", null, "Tools"),
           h("ul", { class: "plain-list" }, c.tools.map((t) => h("li", null, t)))) : null,
         c.tags && c.tags.length ? h("section", { class: "side-block" }, h("h2", null, "Topics"),

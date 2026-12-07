@@ -2,6 +2,7 @@ import { api } from "../api.js";
 import { renderMarkdown } from "../markdown.js";
 import { strip } from "../metro.js";
 import { emptyState, fmtDate, h, icon, mount, plural, timeAgo } from "../ui.js";
+import { pathColor, shorten, skillItem } from "./paths.js";
 
 export async function dashboard(root, _p, app) {
   const d = await api.get("/api/dashboard");
@@ -29,6 +30,29 @@ export async function dashboard(root, _p, app) {
     : emptyState("You haven't joined a course yet", "Pick one from the catalog. Every course starts from zero.",
         h("a", { class: "btn btn-primary", href: "#/catalog" }, "Browse courses"));
 
+  const paths = d.paths.length
+    ? h("ul", { class: "journeys path-journeys" }, d.paths.map((p) => h("li", { class: "journey", style: { "--line": pathColor(p) } },
+        h("div", { class: "journey-top" },
+          h("div", null,
+            h("p", { class: "journey-subject" }, "Learning path"),
+            h("h3", null, h("a", { href: `#/path/${p.slug}` }, p.title))),
+          h("p", { class: "journey-pct" }, `${p.percent}%`)),
+        h("span", { class: "pl-bar" }, h("span", { style: { width: `${p.percent}%` } })),
+        h("div", { class: "journey-bottom" },
+          h("span", { class: "muted" }, `${p.steps_done} of ${plural(p.steps_total, "course")} finished`),
+          h("span", { class: "journey-links" },
+            h("a", { href: `#/path/${p.slug}` }, "See the route"),
+            p.next ? h("a", { class: "btn btn-quiet btn-small", href: `#/course/${p.next.course_id}` },
+              `${p.next.state === "in_progress" ? "Continue" : "Next"}: ${shorten(p.next.title)}`) : null)))))
+    : h("a", { class: "path-prompt", href: "#/paths" }, icon("book", 18),
+        h("span", null, h("strong", null, "Choose a learning path"), h("small", { class: "muted" }, "Courses in the right order for a goal, like backend developer or data analyst.")),
+        icon("right", 16));
+
+  const skills = (d.skills.earned.length || d.skills.in_progress.length) ? h("section", { class: "side-card" },
+    h("h2", null, "Your skills"),
+    h("p", { class: "muted small" }, d.skills.earned_count ? `${plural(d.skills.earned_count, "skill")} earned` : "Finish the lessons for a skill to earn it."),
+    h("ul", { class: "skill-list" }, [...d.skills.earned.slice(0, 8), ...d.skills.in_progress.slice(0, 4)].map((s) => skillItem(s)))) : null;
+
   const deadlines = h("section", { class: "side-card" }, h("h2", null, "Homework to do"),
     d.deadlines.length
       ? h("ul", { class: "mini-list" }, d.deadlines.map((a) => h("li", null,
@@ -53,11 +77,14 @@ export async function dashboard(root, _p, app) {
   mount(root, h("div", { class: "page" },
     h("div", { class: "dash-head" },
       h("h1", null, first ? `Hi, ${first}` : "My learning"),
-      h("p", { class: "muted" }, `${plural(d.stats.lessons_done, "lesson")} done, ${plural(d.stats.quizzes_passed, "quiz", "quizzes")} passed`)),
+      h("p", { class: "muted" }, `${plural(d.stats.lessons_done, "lesson")} done, ${plural(d.stats.quizzes_passed, "quiz", "quizzes")} passed`,
+        d.stats.skills_earned ? `, ${plural(d.stats.skills_earned, "skill")} earned` : "")),
     app.isTeacher() ? h("a", { class: "teach-banner", href: "#/teach" }, icon("edit", 18), "Go to your teaching space", icon("right", 16)) : null,
     h("div", { class: "dash" },
-      h("section", null, h("h2", { class: "sr-only" }, "Your courses"), courses),
-      h("div", { class: "dash-side" }, deadlines, feedback, news))));
+      h("div", { class: "dash-main" },
+        h("section", null, h("h2", { class: d.paths.length ? "dash-h2" : "sr-only" }, "Your paths"), paths),
+        h("section", null, h("h2", { class: d.paths.length ? "dash-h2" : "sr-only" }, "Your courses"), courses)),
+      h("div", { class: "dash-side" }, skills, deadlines, feedback, news))));
 }
 
 export async function grades(root, [courseId]) {
