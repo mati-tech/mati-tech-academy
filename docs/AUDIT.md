@@ -52,7 +52,7 @@ Date: 2026-11-30. Baseline commit: `c1cd234`. Baseline tests: `tests/smoke_test.
 3. **Phase 3:** content validation, review state, versioning, expanded block registry.
 4. **Security hardening (can run in parallel):** rate limits, session revocation, server-side quiz timer, password reset by email.
 5. **Phase 4–5:** player polish, bookmarks, question banks, rubrics, projects, skill evidence.
-6. **Seed stage C:** author the 8 starter courses in full (real lessons, quizzes, labs, capstones).
+6. **Seed stage C (done):** author the 8 starter courses in full (real lessons, quizzes, labs, capstones). Next courses are chosen by how many career paths need them; the first is C Programming (needed by 8 paths).
 7. **Phases 6–10:** labs, admin analytics and audit log, AI tutor, community and certificates, production hardening.
 
 ## 5. Rollback strategy

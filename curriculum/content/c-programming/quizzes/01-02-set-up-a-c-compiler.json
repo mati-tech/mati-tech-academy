@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: setting up a compiler",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "On Windows, what does this course recommend for getting GCC and make?", "options": ["Install WSL and use Ubuntu", "Use Notepad", "Download a .exe from a random website", "Use Python instead"], "correct": 0,
+     "explanation": "WSL runs a real Linux system on Windows, so you get the same tools as on Linux with sudo apt install build-essential."},
+    {"type": "single", "prompt": "What does -Wall do?", "options": ["Makes the program run faster", "Turns on a large set of warnings about questionable code", "Deletes old executables", "Adds debugging information"], "correct": 1,
+     "explanation": "-Wall enables many warnings. -g adds debugging information."},
+    {"type": "single", "prompt": "After gcc hello.c -o hello, how do you run the program on Linux or macOS?", "options": ["run hello.c", "./hello", "python hello", "gcc ./hello"], "correct": 1,
+     "explanation": "./hello runs the executable called hello in the current folder."},
+    {"type": "single", "prompt": "In the message warn.c:7:21: warning: …, what does 7:21 mean?", "options": ["The program ran for 7.21 seconds", "Line 7, column 21", "Warning number 721", "7 warnings and 21 errors"], "correct": 1,
+     "explanation": "Compiler messages give file:line:column, so you can jump straight to the problem."},
+    {"type": "truefalse", "prompt": "return 0; at the end of main tells the operating system the program succeeded.", "correct": true,
+     "explanation": "An exit status of 0 means success; non-zero values mean some kind of failure."},
+    {"type": "multiple", "prompt": "Which of these does the line printf(\"Total: %d\\n\"); get wrong, as the compiler warned?", "options": ["%d asks for an int argument, but none is given", "printf can't print text", "\\n is not allowed", "It will print a random value from memory"], "correct": [0, 3],
+     "explanation": "The format asks for an int but no argument is passed, so printf reads whatever happens to be there. -Wformat warns about it."},
+    {"type": "short", "prompt": "Which escape sequence in a string makes printf start a new line?", "correct": ["\\n"],
+     "explanation": "\\n is the newline character. Unlike Python's print, printf doesn't add one automatically."}
+  ]
+}

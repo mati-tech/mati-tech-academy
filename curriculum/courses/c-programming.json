@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "c-programming",
+  "title": "C Programming",
+  "division": "programming-languages",
+  "level": "beginner",
+  "summary": "Learn C, the language under operating systems, devices and fast software: compiling, types, functions, arrays, strings, pointers, memory and files.",
+  "audience": "Learners who have written a few programs (for example in our Python course) and want to understand how software works close to the hardware.",
+  "outcomes": [
+    "Compile, run and debug C programs from the terminal with compiler warnings turned on",
+    "Use C's types, operators, conditions, loops and functions to solve problems",
+    "Organise a program in several files with headers and a Makefile",
+    "Work with arrays, strings and pointers safely",
+    "Manage memory with malloc and free, and find memory bugs with sanitizers",
+    "Read and write files and build a small command-line tool"
+  ],
+  "tools": ["GCC or Clang", "A terminal (Linux, WSL on Windows, or macOS)", "VS Code", "Make", "AddressSanitizer and Valgrind"],
+  "tags": ["c", "programming", "pointers", "memory", "compilers", "systems programming", "embedded"],
+  "duration_hours": [35, 50],
+  "prerequisites": ["computer-fundamentals", "programming-fundamentals-python"],
+  "sources": [
+    {"title": "GNU C Language Introduction and Reference Manual", "url": "https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html"},
+    {"title": "cppreference.com: C reference", "url": "https://en.cppreference.com/w/c"},
+    {"title": "GCC manual: Language Standards Supported by GCC", "url": "https://gcc.gnu.org/onlinedocs/gcc/Standards.html"},
+    {"title": "ISO/IEC 9899:2024 (C23)", "url": "https://www.iso.org/standard/82075.html"}
+  ],
+  "modules": [
+    {"title": "Getting started with C", "description": "Why C matters, set up a compiler and see how source code becomes a program.", "lessons": [
+      {"title": "Why C, and how it differs from Python", "objectives": ["Explain where C is used and why", "Compare compiled C with interpreted Python"], "minutes": 20},
+      {"title": "Set up a C compiler", "objectives": ["Install GCC or Clang and compile a first program", "Turn on compiler warnings"], "minutes": 30},
+      {"title": "From source code to program", "objectives": ["Explain preprocessing, compiling and linking", "Read compiler errors and warnings"], "minutes": 25}
+    ]},
+    {"title": "Data, input and decisions", "description": "Types, printf, reading input safely and making decisions.", "lessons": [
+      {"title": "Variables, types and printf", "objectives": ["Declare variables of the basic types", "Print values with printf format specifiers"], "minutes": 30},
+      {"title": "Reading input safely", "objectives": ["Read a line with fgets", "Convert text to numbers and check for errors"], "minutes": 30},
+      {"title": "Making decisions", "objectives": ["Write if, else if and switch statements", "Combine conditions with logical operators"], "minutes": 25}
+    ]},
+    {"title": "Loops and functions", "description": "Repetition, functions and programs split across files.", "lessons": [
+      {"title": "Loops", "objectives": ["Write while, for and do-while loops", "Use break and continue"], "minutes": 25},
+      {"title": "Functions", "objectives": ["Declare and define functions with prototypes", "Explain pass by value"], "minutes": 30},
+      {"title": "Programs in several files", "objectives": ["Split a program into .c and .h files", "Build it with a Makefile"], "minutes": 35}
+    ]},
+    {"title": "Arrays, strings and pointers", "description": "C's core data tools and the mistakes to avoid.", "lessons": [
+      {"title": "Arrays", "objectives": ["Create, fill and loop over arrays", "Pass arrays to functions with their length"], "minutes": 25},
+      {"title": "Strings", "objectives": ["Explain null-terminated strings", "Copy, compare and build strings safely"], "minutes": 35},
+      {"title": "Pointers", "objectives": ["Use the address and dereference operators", "Change a caller's variables through pointers"], "minutes": 35}
+    ]},
+    {"title": "Structures and memory", "description": "Group data, allocate memory and find memory bugs.", "lessons": [
+      {"title": "Structs and enums", "objectives": ["Group related data with struct and typedef", "Name fixed choices with enum"], "minutes": 30},
+      {"title": "Dynamic memory", "objectives": ["Allocate and free memory with malloc and free", "Grow an array with realloc"], "minutes": 35},
+      {"title": "Finding memory bugs", "objectives": ["Explain undefined behaviour", "Use AddressSanitizer, Valgrind and GDB"], "minutes": 35}
+    ]},
+    {"title": "Files and real programs", "description": "Work with files and the command line, then review the course.", "lessons": [
+      {"title": "Reading and writing files", "objectives": ["Open, read, write and close files", "Report errors with perror and exit codes"], "minutes": 30},
+      {"title": "Command-line arguments", "objectives": ["Read argc and argv", "Build a small command-line tool"], "minutes": 30},
+      {"title": "Final check", "objectives": ["Review the main ideas of the course", "Show the course outcomes in a final quiz"], "minutes": 30}
+    ]}
+  ],
+  "status": "outline",
+  "language": "en"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: finding memory bugs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A program writes one element past the end of a malloc'd array but prints the right answer. What can you conclude?", "options": ["The program is correct", "It has undefined behaviour; it only appears to work", "The compiler fixed it", "malloc always allocates extra space, so it's safe"], "correct": 1,
+     "explanation": "Undefined behaviour can look like success. A sanitizer would report the overflow."},
+    {"type": "single", "prompt": "Which option turns on AddressSanitizer in GCC and Clang?", "options": ["-Wall", "-fsanitize=address", "-O2", "-lm"], "correct": 1,
+     "explanation": "-fsanitize=address adds run-time checks for invalid memory accesses. Combine it with -g for file and line numbers."},
+    {"type": "single", "prompt": "ASan reports heap-use-after-free. What happened?", "options": ["Memory was allocated twice", "The program read or wrote memory after freeing it", "The program ran out of memory", "A loop never ended"], "correct": 1,
+     "explanation": "Use after free: the memory was given back with free and then accessed again."},
+    {"type": "single", "prompt": "Valgrind ends with \"18 bytes in 3 blocks are definitely lost\". What should you look for?", "options": ["A missing free for memory allocated at the lines in the report", "A missing semicolon", "An integer division", "A wrong printf format"], "correct": 0,
+     "explanation": "\"Definitely lost\" means memory that was never freed and is no longer reachable: a leak. The report shows where it was allocated."},
+    {"type": "truefalse", "prompt": "You can run a program built with -fsanitize=address under Valgrind to get both tools' checks at once.", "correct": false,
+     "explanation": "The two tools conflict. Make one build with ASan and a separate plain -g build for Valgrind."},
+    {"type": "single", "prompt": "In GDB, which command shows the chain of function calls that led to the current line?", "options": ["print", "next", "backtrace", "break"], "correct": 2,
+     "explanation": "backtrace (bt) lists the call stack, which is especially useful after a crash."},
+    {"type": "single", "prompt": "Your program runs without any sanitizer reports but prints a wrong total. Which tool fits best?", "options": ["AddressSanitizer", "Valgrind", "A debugger such as GDB", "The -lm option"], "correct": 2,
+     "explanation": "Sanitizers find memory errors. For logic errors, pause the program and inspect the variables with a debugger."}
+  ]
+}

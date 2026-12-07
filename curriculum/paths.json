@@ -2682,9 +2682,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "C programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "c-programming"
     },
     {
      "title": "Computer architecture and assembly",
@@ -2731,9 +2729,7 @@
      "course": "programming-fundamentals-python"
     },
     {
-     "title": "C programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "c-programming"
     },
     {
      "title": "Computer architecture and assembly",
@@ -2875,9 +2871,7 @@
      "course": "programming-fundamentals-python"
     },
     {
-     "title": "C programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "c-programming"
     },
     {
      "title": "Digital electronics",
@@ -2922,9 +2916,7 @@
    ],
    "steps": [
     {
-     "title": "C programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "c-programming"
     },
     {
      "title": "Digital electronics",
@@ -2985,9 +2977,7 @@
      "course": "networking-fundamentals"
     },
     {
-     "title": "C programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "c-programming"
     },
     {
      "title": "Embedded systems programming",
@@ -3094,9 +3084,7 @@
      "course": "computer-fundamentals"
     },
     {
-     "title": "C programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "c-programming"
     },
     {
      "title": "Digital electronics",
@@ -3342,9 +3330,7 @@
      "course": "programming-fundamentals-python"
     },
     {
-     "title": "C programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "c-programming"
     },
     {
      "title": "Scientific computing with Python",
@@ -3588,9 +3574,7 @@
      "course": "computer-fundamentals"
     },
     {
-     "title": "C programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "c-programming"
     },
     {
      "title": "C++ programming",

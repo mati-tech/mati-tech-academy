@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: files",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which mode adds new lines to the end of an existing file without erasing it?", "options": ["\"r\"", "\"w\"", "\"a\"", "\"rb\""], "correct": 2,
+     "explanation": "\"a\" appends. \"w\" erases the file's contents as soon as it opens."},
+    {"type": "single", "prompt": "What does fopen return if the file can't be opened?", "options": ["0 bytes", "NULL", "An empty file", "-1"], "correct": 1,
+     "explanation": "fopen returns NULL on failure; check it and report the reason with perror."},
+    {"type": "single", "prompt": "perror(\"data.csv\") prints what?", "options": ["The file's contents", "data.csv followed by a description of the last system error", "Only the error number", "Nothing unless the program crashes"], "correct": 1,
+     "explanation": "perror prints your text, a colon and the message for the current errno, such as \"No such file or directory\"."},
+    {"type": "single", "prompt": "Why check the return value of fclose after writing?", "options": ["fclose never fails", "Buffered data may only be written during fclose, so errors like a full disk can appear there", "To find out how many lines were written", "To reopen the file"], "correct": 1,
+     "explanation": "Output is buffered. A failure while flushing the buffer is reported by fclose."},
+    {"type": "single", "prompt": "Why does the example use %63s with a char name[64] buffer?", "options": ["To read faster", "So sscanf stores at most 63 characters plus '\\0', never overflowing the buffer", "Because names are always 63 characters", "It's required by fgets"], "correct": 1,
+     "explanation": "A field width limits how much %s can write; without it, a long word overflows the buffer."},
+    {"type": "truefalse", "prompt": "In ./report > out.txt, messages printed to stderr also go into out.txt.", "correct": false,
+     "explanation": "> redirects only standard output. stderr still goes to the screen, which is why errors belong there. 2> redirects stderr."},
+    {"type": "single", "prompt": "fgets has just returned NULL. How do you know whether a read error happened?", "options": ["Check feof only", "Call ferror on the file", "fgets always means end of file", "Check strlen of the buffer"], "correct": 1,
+     "explanation": "NULL means end of file or an error; ferror(f) is true if an error occurred."}
+  ]
+}

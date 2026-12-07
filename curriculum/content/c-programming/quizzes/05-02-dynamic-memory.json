@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: dynamic memory",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which call allocates space for 20 doubles?", "options": ["malloc(20)", "malloc(20 * sizeof(double))", "malloc(sizeof(20))", "free(20)"], "correct": 1,
+     "explanation": "malloc counts bytes, so multiply the number of elements by the size of one element."},
+    {"type": "single", "prompt": "What must you check right after calling malloc?", "options": ["That the memory is zero", "That the returned pointer isn't NULL", "That free was called", "Nothing"], "correct": 1,
+     "explanation": "malloc returns NULL when it can't allocate memory. Using NULL would crash."},
+    {"type": "single", "prompt": "What's wrong with p = realloc(p, bigger_size);?", "options": ["Nothing", "If realloc fails it returns NULL, and the only pointer to the old block is lost: a leak", "realloc can't make blocks bigger", "It frees p twice"], "correct": 1,
+     "explanation": "Assign to a temporary first. On failure the old block is still valid and you still need its address."},
+    {"type": "single", "prompt": "A server program allocates memory for each request but never frees it. What is this called?", "options": ["Double free", "Use after free", "Memory leak", "Buffer overflow"], "correct": 2,
+     "explanation": "Memory that is allocated and never freed is a leak; it builds up until memory runs out."},
+    {"type": "truefalse", "prompt": "Memory from malloc is freed automatically when the function that called malloc returns.", "correct": false,
+     "explanation": "Allocated memory lasts until you call free. That's what makes it useful for data that outlives a function."},
+    {"type": "single", "prompt": "How does calloc(10, sizeof(int)) differ from malloc(10 * sizeof(int))?", "options": ["calloc is faster", "calloc sets all the bytes to zero", "calloc never fails", "calloc frees memory automatically"], "correct": 1,
+     "explanation": "calloc allocates and zero-fills; malloc leaves the contents unknown."},
+    {"type": "multiple", "prompt": "Which practices help avoid memory bugs?", "options": ["Free every allocation exactly once", "Set a pointer to NULL after freeing it", "Document who must free memory a function returns", "Call free on local arrays"], "correct": [0, 1, 2],
+     "explanation": "Only free memory that came from malloc, calloc or realloc. Freeing a local array is undefined behaviour."}
+  ]
+}

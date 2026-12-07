@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: why C",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a C compiler produce from your source code?", "options": ["An executable file of machine code", "A Python script", "A web page", "A list of tests"], "correct": 0,
+     "explanation": "The compiler translates the whole program into machine code saved as an executable, which you then run."},
+    {"type": "single", "prompt": "Which statement about C and Python is true?", "options": ["C is interpreted line by line; Python is compiled first", "C is compiled before it runs; the standard Python is interpreted while it runs", "Both are always compiled into executables", "Neither checks types at all"], "correct": 1,
+     "explanation": "C goes through a compiler before running. Python's interpreter reads and runs the source code while the program runs."},
+    {"type": "multiple", "prompt": "Which of these are commonly written in C?", "options": ["The Linux kernel", "SQLite", "The standard Python interpreter (CPython)", "Most web page styling"], "correct": [0, 1, 2],
+     "explanation": "Linux, SQLite and CPython are written in C. Web page styling is done with CSS."},
+    {"type": "truefalse", "prompt": "In C, reading past the end of an array always stops the program with a clear error message.", "correct": false,
+     "explanation": "C usually doesn't check array bounds. Reading outside an array is undefined behaviour: it may crash, corrupt data or seem to work."},
+    {"type": "single", "prompt": "Why did the sum-to-100-million example use long long instead of int?", "options": ["long long is faster than int", "The result is too large for a typical 32-bit int", "int can't be used in loops", "printf can't print int"], "correct": 1,
+     "explanation": "The total, 5,000,000,050,000,000, is far bigger than a 32-bit int can hold, so a 64-bit long long is needed."},
+    {"type": "single", "prompt": "What is the current C standard?", "options": ["C89", "C99", "C17", "C23 (ISO/IEC 9899:2024)"], "correct": 3,
+     "explanation": "C23 was published in 2024 as ISO/IEC 9899:2024. C17 is the version before it."},
+    {"type": "short", "prompt": "What does the C standard call it when a program breaks the rules, so that anything may happen? (two words)", "correct": ["undefined behaviour", "undefined behavior"],
+     "explanation": "Undefined behaviour: the standard places no requirements on what the program does."}
+  ]
+}

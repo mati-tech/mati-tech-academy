@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: strings",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How many bytes does char word[] = \"code\"; use?", "options": ["4", "5", "8", "It depends on the compiler"], "correct": 1,
+     "explanation": "Four characters plus the terminating '\\0': 5 bytes."},
+    {"type": "single", "prompt": "char buf[50] = \"hello\"; What are strlen(buf) and sizeof buf?", "options": ["5 and 50", "6 and 50", "50 and 5", "5 and 6"], "correct": 0,
+     "explanation": "strlen counts characters before '\\0' (5); sizeof gives the whole array (50 bytes)."},
+    {"type": "single", "prompt": "How do you check that the string name equals \"admin\"?", "options": ["name == \"admin\"", "strcmp(name, \"admin\")", "strcmp(name, \"admin\") == 0", "strlen(name) == strlen(\"admin\")"], "correct": 2,
+     "explanation": "strcmp returns 0 for equal strings. == compares addresses, and strcmp alone is true when they differ."},
+    {"type": "single", "prompt": "Why is snprintf(dest, sizeof dest, \"%s\", src) safer than strcpy(dest, src)?", "options": ["It's faster", "It never writes more than sizeof dest bytes and always adds '\\0'", "It converts to upper case", "strcpy doesn't exist"], "correct": 1,
+     "explanation": "strcpy copies until src ends, whatever the size of dest. snprintf stops at the buffer size and reports truncation."},
+    {"type": "truefalse", "prompt": "Changing a character of a string literal, through const char *s = \"hi\";, is allowed and safe.", "correct": false,
+     "explanation": "Modifying a string literal is undefined behaviour. Copy it into a char array if you need to change it."},
+    {"type": "single", "prompt": "What does line[strcspn(line, \"\\n\")] = '\\0'; do after fgets?", "options": ["Deletes the whole line", "Replaces the first newline (if any) with the end-of-string marker", "Adds a newline", "Converts the line to upper case"], "correct": 1,
+     "explanation": "strcspn finds the position of the first '\\n' (or the end), and writing '\\0' there cuts the newline off."},
+    {"type": "short", "prompt": "What is the name of the character '\\0' that ends every C string? (two words)", "correct": ["null character", "null terminator", "nul character"],
+     "explanation": "The null character (value 0) marks the end of a C string."}
+  ]
+}

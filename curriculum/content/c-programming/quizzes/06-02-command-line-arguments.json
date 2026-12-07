@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: command-line arguments",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "You run ./convert 25 C. What is argc?", "options": ["2", "3", "1", "25"], "correct": 1,
+     "explanation": "argc counts the program name too: \"./convert\", \"25\" and \"C\"."},
+    {"type": "single", "prompt": "For the same command, what is argv[1]?", "options": ["\"./convert\"", "The number 25", "The string \"25\"", "\"C\""], "correct": 2,
+     "explanation": "argv[0] is the program name and every argument is a string; convert \"25\" with strtol."},
+    {"type": "single", "prompt": "What should a tool do when it gets the wrong number of arguments?", "options": ["Guess what the user meant", "Print a usage message to stderr and return EXIT_FAILURE", "Crash", "Print nothing and return 0"], "correct": 1,
+     "explanation": "A short usage message on stderr and a failure exit status tell both people and scripts what went wrong."},
+    {"type": "single", "prompt": "Why must the result of fgetc be stored in an int rather than a char?", "options": ["int is faster", "So EOF can be told apart from every real character", "fgetc only returns digits", "char can't hold letters"], "correct": 1,
+     "explanation": "fgetc returns a character value or EOF; an int has room for all of them, so the comparison with EOF works."},
+    {"type": "truefalse", "prompt": "In ./mywc *.txt, the shell expands *.txt into a list of file names before the program starts.", "correct": true,
+     "explanation": "Wildcard expansion is done by the shell; the program just sees each matching file name in argv."},
+    {"type": "single", "prompt": "mywc is run with no file arguments. What does it read?", "options": ["Nothing; it exits", "Standard input", "All files in the folder", "Its own source code"], "correct": 1,
+     "explanation": "Like Unix tools, it reads stdin when no files are given, so it works with pipes and redirection."},
+    {"type": "short", "prompt": "Which array element always holds the name the program was run with? (write it as in C)", "correct": ["argv[0]"],
+     "explanation": "argv[0] is the program name, useful in usage and error messages."}
+  ]
+}

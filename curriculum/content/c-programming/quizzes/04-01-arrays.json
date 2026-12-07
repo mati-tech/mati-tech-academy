@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: arrays",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "For int marks[8], what are the first and last valid indexes?", "options": ["1 and 8", "0 and 8", "0 and 7", "1 and 7"], "correct": 2,
+     "explanation": "Indexes start at 0, so an 8-element array uses 0 to 7."},
+    {"type": "single", "prompt": "What does int counts[5] = {3, 1}; contain?", "options": ["3, 1, then three garbage values", "3, 1, 0, 0, 0", "3, 1, 3, 1, 3", "It's a compile error"], "correct": 1,
+     "explanation": "Elements without an initial value are set to zero when part of the array is initialised."},
+    {"type": "single", "prompt": "What happens if a C program writes to scores[10] in a 10-element array?", "options": ["The array grows automatically", "The program always stops with an IndexError", "Undefined behaviour: it may corrupt other data, crash, or seem to work", "Nothing; the write is ignored"], "correct": 2,
+     "explanation": "C doesn't check indexes. Writing out of bounds is undefined behaviour and a classic buffer overflow."},
+    {"type": "single", "prompt": "Why do functions that take an array usually also take its length?", "options": ["For speed", "The function receives only the address of the first element, so it can't know the length", "C requires two parameters", "So the function can resize it"], "correct": 1,
+     "explanation": "An array parameter is really an address. sizeof inside the function gives the address size, not the array's."},
+    {"type": "truefalse", "prompt": "A function that receives an array can change the elements of the caller's array.", "correct": true,
+     "explanation": "The function works on the caller's memory through the address it receives. Mark the parameter const if it shouldn't change anything."},
+    {"type": "single", "prompt": "Given double t[] = {1.5, 2.5, 3.5, 4.5}; what is sizeof t / sizeof t[0]?", "options": ["4", "8", "32", "16"], "correct": 0,
+     "explanation": "sizeof t is 32 bytes (4 × 8), and sizeof t[0] is 8, so the length is 4."},
+    {"type": "single", "prompt": "What does const mean in double average(const int values[], size_t count)?", "options": ["The array has a fixed length", "average promises not to change the elements", "The values are always positive", "The function returns a constant"], "correct": 1,
+     "explanation": "const makes the elements read-only inside the function; the compiler rejects any attempt to modify them."}
+  ]
+}

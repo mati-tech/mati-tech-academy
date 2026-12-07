@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: from source to program",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In which order do the build stages run?", "options": ["Linking, compiling, preprocessing", "Preprocessing, compiling, linking", "Compiling, preprocessing, linking", "Preprocessing, linking, compiling"], "correct": 1,
+     "explanation": "The preprocessor edits the text first, the compiler turns it into object code, and the linker joins object files and libraries."},
+    {"type": "single", "prompt": "What does #include <stdio.h> do?", "options": ["Downloads stdio from the internet", "Pastes the declarations from stdio.h into your file before compiling", "Runs a program called stdio", "Links the maths library"], "correct": 1,
+     "explanation": "The preprocessor replaces the #include line with the contents of the header file."},
+    {"type": "single", "prompt": "You see: undefined reference to `report'. Which stage failed?", "options": ["Preprocessing", "Compiling", "Linking", "Running the program"], "correct": 2,
+     "explanation": "\"Undefined reference\" comes from the linker: it couldn't find the code for report."},
+    {"type": "single", "prompt": "What does gcc -c main.c produce?", "options": ["An executable called main", "An object file main.o", "The preprocessed source on the screen", "Nothing; -c means check only"], "correct": 1,
+     "explanation": "-c stops after compiling and writes an object file, which still needs linking."},
+    {"type": "truefalse", "prompt": "A program with warnings but no errors still builds an executable.", "correct": true,
+     "explanation": "Warnings don't stop the build, but they usually point to real bugs, so fix them."},
+    {"type": "single", "prompt": "The compiler shows 12 errors. What should you do first?", "options": ["Fix the last one", "Fix the first one and compile again", "Delete the file", "Add -w to hide them"], "correct": 1,
+     "explanation": "Later errors are often caused by the first one. Fix it and recompile to see what's really left."},
+    {"type": "short", "prompt": "Which option, added at the end of the gcc command, links the maths library on Linux?", "correct": ["-lm"],
+     "explanation": "-lm links the library called m, which contains sqrt, sin, pow and other maths functions."}
+  ]
+}

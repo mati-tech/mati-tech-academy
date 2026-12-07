@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: reading input",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does scanf(\"%d\", &n) return if the user types hello?", "options": ["1", "0", "The letter h", "It crashes"], "correct": 1,
+     "explanation": "scanf returns how many values it converted. No number was read, so it returns 0."},
+    {"type": "single", "prompt": "Why is fgets(line, sizeof line, stdin) safer than scanf(\"%s\", line)?", "options": ["fgets is faster", "fgets never writes more than the buffer's size", "fgets converts to numbers automatically", "scanf can't read from the keyboard"], "correct": 1,
+     "explanation": "fgets is given the buffer size and stops in time. %s with no width can write past the end of the buffer."},
+    {"type": "single", "prompt": "After strtol(line, &end, 10), what does end == line mean?", "options": ["The number was too big", "No digits were found", "The number was negative", "Everything was read"], "correct": 1,
+     "explanation": "If strtol couldn't read any digits, end is left pointing at the start of the string."},
+    {"type": "single", "prompt": "The user types 12abc. After strtol, what is *end?", "options": ["'1'", "'2'", "'a'", "'\\0'"], "correct": 2,
+     "explanation": "strtol reads 12 and stops at the first character that isn't a digit, the 'a'. That's how you detect extra text."},
+    {"type": "truefalse", "prompt": "fgets returns NULL when there is no more input to read.", "correct": true,
+     "explanation": "At end of input (or on an error), fgets returns NULL, so always check its return value."},
+    {"type": "single", "prompt": "What does strtol do with errno when the number is too large for a long?", "options": ["Nothing", "Sets errno to ERANGE", "Sets errno to 0", "Deletes errno"], "correct": 1,
+     "explanation": "On overflow, strtol returns LONG_MAX or LONG_MIN and sets errno to ERANGE. Reset errno to 0 before the call."},
+    {"type": "short", "prompt": "Which function converts a string to a double, working like strtol?", "correct": ["strtod"],
+     "explanation": "strtod (string to double) has the same end-pointer interface as strtol."}
+  ]
+}

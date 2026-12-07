@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: pointers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "int x = 9; int *p = &x; What is *p?", "options": ["The address of x", "9", "The address of p", "0"], "correct": 1,
+     "explanation": "p holds x's address, and *p is the value at that address: 9."},
+    {"type": "single", "prompt": "What does this print?\n\n```c\nint a = 4;\nint *p = &a;\n*p = *p * 3;\nprintf(\"%d\\n\", a);\n```", "options": ["4", "7", "12", "An address"], "correct": 2,
+     "explanation": "*p is a, so *p = *p * 3 sets a to 12."},
+    {"type": "single", "prompt": "Which call lets void reset(int *n) set the variable count to zero?", "options": ["reset(count);", "reset(&count);", "reset(*count);", "reset(count = 0);"], "correct": 1,
+     "explanation": "The function needs count's address, which &count gives."},
+    {"type": "single", "prompt": "int v[] = {5, 10, 15, 20}; int *p = v; What is *(p + 2)?", "options": ["7", "10", "15", "20"], "correct": 2,
+     "explanation": "p + 2 points two elements along, to v[2], which is 15."},
+    {"type": "truefalse", "prompt": "Dereferencing a NULL pointer is safe; it just gives 0.", "correct": false,
+     "explanation": "Dereferencing NULL is undefined behaviour and usually crashes the program with a segmentation fault."},
+    {"type": "single", "prompt": "Why is returning &n, where n is a local variable, a bug?", "options": ["Addresses can't be returned", "n no longer exists after the function returns, so the pointer dangles", "It returns the wrong type", "It's slower"], "correct": 1,
+     "explanation": "Local variables disappear when their function returns. Using the returned address is undefined behaviour."},
+    {"type": "multiple", "prompt": "Which statements are true?", "options": ["In a declaration, int *p means p is a pointer to int", "Adding 1 to an int * moves it to the next int, not the next byte", "An array name in an expression becomes a pointer to its first element", "Pointers must always be printed with %d"], "correct": [0, 1, 2],
+     "explanation": "Print addresses with %p (cast to void *). The other three statements are correct."}
+  ]
+}

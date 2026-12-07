@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: structs and enums",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Book b; Book *p = &b; Which two expressions both reach the year member?", "options": ["b.year and p.year", "b->year and p->year", "b.year and p->year", "*b.year and p.year"], "correct": 2,
+     "explanation": "Use . on a struct variable and -> through a pointer. p->year means (*p).year."},
+    {"type": "single", "prompt": "Why do functions usually take const Item *item rather than Item item?", "options": ["Structs can't be passed by value", "Passing a pointer avoids copying the whole struct, and const promises not to change it", "const makes the function faster to write", "Pointers are required for printf"], "correct": 1,
+     "explanation": "A pointer is small to pass; const documents and enforces read-only access."},
+    {"type": "single", "prompt": "Item it = {.name = \"Pen\", .quantity = 5}; What is it.unit_price?", "options": ["Garbage", "0.0", "5", "It's a compile error"], "correct": 1,
+     "explanation": "Members not named in an initialiser are set to zero."},
+    {"type": "single", "prompt": "typedef enum { LOW, MEDIUM, HIGH } Level; What is the integer value of HIGH?", "options": ["0", "1", "2", "3"], "correct": 2,
+     "explanation": "Enumeration constants count from 0: LOW is 0, MEDIUM 1, HIGH 2."},
+    {"type": "truefalse", "prompt": "You can compare two struct variables with == to check that all their members are equal.", "correct": false,
+     "explanation": "C doesn't allow == on structs. Compare the members you care about, one by one."},
+    {"type": "single", "prompt": "What does typedef do?", "options": ["Creates a new variable", "Gives an existing type another name", "Allocates memory", "Converts between types"], "correct": 1,
+     "explanation": "typedef creates an alias, so you can write Book instead of struct book."},
+    {"type": "single", "prompt": "Why are enums often used with switch?", "options": ["switch only works with enums", "Each named value gets a readable case, and -Wall warns if a value isn't handled", "Enums are faster than integers", "It's required by the standard"], "correct": 1,
+     "explanation": "Named cases read clearly, and GCC's -Wswitch warning catches values you forgot to handle."}
+  ]
+}

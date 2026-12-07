@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: functions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does this print?\n\n```c\nint twice(int n) {\n    return n * 2;\n}\n\nint main(void) {\n    printf(\"%d\\n\", twice(twice(3)));\n    return 0;\n}\n```", "options": ["6", "9", "12", "3"], "correct": 2,
+     "explanation": "twice(3) is 6, and twice(6) is 12."},
+    {"type": "single", "prompt": "What is a prototype?", "options": ["The first version of a program", "A declaration of a function's signature, ending with a semicolon, placed before it is used", "A function with no parameters", "A test for a function"], "correct": 1,
+     "explanation": "A prototype like int square(int n); tells the compiler the function's name and types so calls can be checked before the definition appears."},
+    {"type": "single", "prompt": "Why does swap(x, y) with int parameters leave x and y unchanged?", "options": ["Because swap has a bug in its temp variable", "Because C passes copies of the values, so swap changes only its own copies", "Because x and y are constants", "Because swap returns void"], "correct": 1,
+     "explanation": "C passes arguments by value. To change the caller's variables you pass their addresses with pointers."},
+    {"type": "single", "prompt": "Which return type means a function gives no value back?", "options": ["int", "null", "void", "empty"], "correct": 2,
+     "explanation": "void as a return type means the function doesn't return a value. (void) in the parameter list means it takes no arguments."},
+    {"type": "truefalse", "prompt": "GCC 14 and later refuse to compile a call to a function that has not been declared.", "correct": true,
+     "explanation": "Implicit function declarations became an error in GCC 14 (Clang rejects them too). Declare functions with prototypes or define them before use."},
+    {"type": "single", "prompt": "What happens when assert(condition) finds that the condition is false?", "options": ["Nothing", "It prints a warning and continues", "The program stops with a message showing the failed condition, file and line", "It returns false to the caller"], "correct": 2,
+     "explanation": "A failed assert aborts the program and reports where and what failed, which makes it useful for tests."},
+    {"type": "multiple", "prompt": "Which are good edge cases to test for int max_of_three(int a, int b, int c)?", "options": ["All three numbers equal", "All three negative", "The largest number in each position", "Only the case 1, 2, 3"], "correct": [0, 1, 2],
+     "explanation": "Edge cases cover equal values, negative numbers and the answer appearing in each position. Testing only one ordering misses bugs."}
+  ]
+}

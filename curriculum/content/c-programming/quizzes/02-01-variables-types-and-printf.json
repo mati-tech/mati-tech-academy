@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: variables, types and printf",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does this print?\n\n```c\nprintf(\"%d\\n\", 17 / 4);\n```", "options": ["4.25", "4", "5", "1"], "correct": 1,
+     "explanation": "Both operands are int, so / does integer division and drops the fractional part: 4."},
+    {"type": "single", "prompt": "What does this print?\n\n```c\nprintf(\"%d\\n\", 17 % 4);\n```", "options": ["4", "0", "1", "4.25"], "correct": 2,
+     "explanation": "% gives the remainder: 17 = 4 × 4 + 1."},
+    {"type": "single", "prompt": "int total = 7, count = 2; Which expression gives 3.5?", "options": ["total / count", "(double)(total / count)", "(double)total / count", "(int)total / count"], "correct": 2,
+     "explanation": "Casting total to double first makes the division a floating-point one. (double)(total / count) casts too late and gives 3.0."},
+    {"type": "single", "prompt": "Which format specifier prints a long long?", "options": ["%d", "%f", "%lld", "%c"], "correct": 2,
+     "explanation": "%lld is for long long; %d is for int, %f for double and %c for char."},
+    {"type": "truefalse", "prompt": "In C, 0.1 + 0.2 == 0.3 is guaranteed to be true for double values.", "correct": false,
+     "explanation": "0.1, 0.2 and 0.3 can't be stored exactly in binary, so the sum is 0.30000000000000004. Don't compare doubles with ==."},
+    {"type": "single", "prompt": "Why does the till example store prices in kopecks in an integer type?", "options": ["Integers print faster", "To avoid floating-point rounding errors with money", "double can't hold prices above 100", "printf can't print double"], "correct": 1,
+     "explanation": "Whole kopecks are exact integers, so totals and VAT are calculated without rounding surprises."},
+    {"type": "multiple", "prompt": "Which statements are true?", "options": ["Reading an uninitialised local variable is undefined behaviour", "sizeof(int) is 4 on every computer by law", "Overflowing a signed int is undefined behaviour", "const stops a variable from being changed after initialisation"], "correct": [0, 2, 3],
+     "explanation": "The standard only sets minimum sizes, so sizeof(int) can vary (it's 4 on typical desktops). The other three are true."}
+  ]
+}

@@ -144,6 +144,9 @@ def test_real_content_is_valid():
     assert len(cyber.lessons) == 16 and all(l.quiz for l in cyber.lessons) and cyber.capstone
     git = contents["git-development-workflow"]
     assert len(git.lessons) == 13 and all(l.quiz for l in git.lessons) and git.capstone
+    c = contents["c-programming"]
+    assert len(c.lessons) == 18 and all(l.quiz for l in c.lessons) and c.capstone
+    assert sum(1 for l in c.lessons if l.practice) == 8
 
 
 def test_content_validation_errors(tmp_path):

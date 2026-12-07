@@ -50,7 +50,9 @@ export function renderMarkdown(src) {
     }
     if (/^(-{3,}|\*{3,})\s*$/.test(line)) { out.push("<hr>"); i++; continue; }
     if (/^\s*\|.*\|\s*$/.test(line) && i + 1 < lines.length && /^\s*\|[\s:|-]+\|\s*$/.test(lines[i + 1])) {
-      const cells = (row) => row.trim().replace(/^\||\|$/g, "").split("|").map((c) => inline(c.trim()));
+      // "\|" inside a cell is a literal pipe (for example `a \|\| b`), not a column separator.
+      const cells = (row) => row.trim().replace(/^\||\|$/g, "").replace(/\\\|/g, "\u0001").split("|")
+        .map((c) => inline(c.trim().replace(/\u0001/g, "|")));
       const head = cells(line);
       const rows = [];
       i += 2;

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: programs in several files",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What usually goes in a header (.h) file?", "options": ["The full code of every function", "Declarations such as prototypes, constants and types", "The main function", "Compiled machine code"], "correct": 1,
+     "explanation": "Headers hold the interface: declarations other files need. Definitions go in .c files."},
+    {"type": "single", "prompt": "What is the purpose of #ifndef CONVERT_H / #define CONVERT_H / #endif?", "options": ["It makes the header faster", "It stops the header's contents being included twice in the same file", "It hides the header from other files", "It links the header"], "correct": 1,
+     "explanation": "That's an include guard. The second time the header is included, CONVERT_H is already defined, so the contents are skipped."},
+    {"type": "single", "prompt": "What does static in front of a function in convert.c do?", "options": ["Makes it run faster", "Makes it callable only from convert.c", "Makes its return value constant", "Runs it once at start-up"], "correct": 1,
+     "explanation": "A static function is private to its source file. Calling it from another file gives a linker error."},
+    {"type": "single", "prompt": "Which command builds a program from main.c and convert.c?", "options": ["gcc main.c convert.h -o app", "gcc main.c convert.c -o app", "gcc convert.h -o app", "make main.c"], "correct": 1,
+     "explanation": "Pass all .c files to gcc. Headers are never compiled directly; they're pulled in by #include."},
+    {"type": "single", "prompt": "make prints: Makefile:5: *** missing separator.  Stop. What's the most likely cause?", "options": ["A missing semicolon in main.c", "A recipe line starts with spaces instead of a tab", "The compiler isn't installed", "The program has a bug"], "correct": 1,
+     "explanation": "Recipe lines in a Makefile must begin with a tab character."},
+    {"type": "truefalse", "prompt": "If you change only main.c, a correct Makefile recompiles main.c and relinks, but doesn't recompile convert.c.", "correct": true,
+     "explanation": "make compares modification times and rebuilds only targets whose dependencies changed."},
+    {"type": "single", "prompt": "Why should main.o list convert.h as a dependency in the Makefile?", "options": ["It doesn't need to", "Because main.c includes convert.h, so a change to the header must trigger a rebuild of main.o", "Because make can't find headers otherwise", "To make make run faster"], "correct": 1,
+     "explanation": "If the header changes (for example a prototype), main.o must be recompiled. Listing it as a dependency makes that happen."}
+  ]
+}

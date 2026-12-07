@@ -341,5 +341,54 @@
   "school": "software-delivery-engineering-tools",
   "description": "Writes a GitHub Actions workflow that runs tests on every push and pull request, and uses status checks to protect the main branch.",
   "evidence": "Sets up a workflow whose failing tests block a pull request from merging."
+ },
+ {
+  "slug": "c-compiling",
+  "name": "Compiling C programs",
+  "school": "programming-languages",
+  "description": "Compiles C programs with GCC or Clang with warnings turned on, explains preprocessing, compiling and linking, and reads compiler messages.",
+  "evidence": "Compiles a program with -Wall -Wextra -pedantic and fixes every warning and error it reports."
+ },
+ {
+  "slug": "c-types-control-flow",
+  "name": "C types and control flow",
+  "school": "programming-languages",
+  "description": "Uses C's integer, floating-point and character types, printf and safe input, and controls a program with if, switch and loops.",
+  "evidence": "Writes a program that reads numbers safely, rejects bad input and loops until the user quits."
+ },
+ {
+  "slug": "c-functions-modules",
+  "name": "C functions and multi-file programs",
+  "school": "programming-languages",
+  "description": "Writes functions with prototypes, explains pass by value, and splits a program into .c and .h files built with a Makefile.",
+  "evidence": "Builds a two-file program with a header and a Makefile that recompiles only what changed."
+ },
+ {
+  "slug": "c-arrays-strings",
+  "name": "C arrays and strings",
+  "school": "programming-languages",
+  "description": "Works with fixed-size arrays and null-terminated strings, passes them with their lengths, and copies and joins strings without overflowing buffers.",
+  "evidence": "Writes string functions that respect buffer sizes and pass AddressSanitizer."
+ },
+ {
+  "slug": "c-pointers-memory",
+  "name": "C pointers and dynamic memory",
+  "school": "programming-languages",
+  "description": "Uses pointers to change data in place, allocates and frees memory with malloc, realloc and free, and avoids leaks and dangling pointers.",
+  "evidence": "Builds a growable array that holds any number of items and frees everything it allocates."
+ },
+ {
+  "slug": "c-structs",
+  "name": "C structs and enums",
+  "school": "programming-languages",
+  "description": "Groups related data with struct and typedef, passes structs by pointer, and names fixed choices with enum.",
+  "evidence": "Models a small record type with a struct and writes functions that create, print and update it."
+ },
+ {
+  "slug": "c-file-io",
+  "name": "C files and command-line tools",
+  "school": "programming-languages",
+  "description": "Reads and writes files with the standard library, reports errors with perror and exit codes, and handles command-line arguments.",
+  "evidence": "Builds a command-line tool that processes a file named on the command line and fails cleanly on bad input."
  }
 ]

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: making decisions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does this print?\n\n```c\nint x = 7;\nif (x > 10) {\n    printf(\"big\\n\");\n} else if (x > 5) {\n    printf(\"medium\\n\");\n} else {\n    printf(\"small\\n\");\n}\n```", "options": ["big", "medium", "small", "medium and small"], "correct": 1,
+     "explanation": "7 > 10 is false, 7 > 5 is true, so only the medium branch runs."},
+    {"type": "single", "prompt": "In C, which of these values counts as false in a condition?", "options": ["-1", "0", "1", "100"], "correct": 1,
+     "explanation": "Only zero is false. Every non-zero value, including negative numbers, is true."},
+    {"type": "single", "prompt": "What is wrong with if (count = 5)?", "options": ["Nothing", "It assigns 5 to count instead of comparing, so the condition is always true", "It's a syntax error", "It compares but is slow"], "correct": 1,
+     "explanation": "= assigns. The assignment's value is 5, which is true, and count is overwritten. Use == to compare; -Wall warns about this."},
+    {"type": "single", "prompt": "What happens in a switch when a case has no break?", "options": ["Compile error", "Execution falls through into the next case", "The switch restarts", "The default case is skipped"], "correct": 1,
+     "explanation": "Without break, C keeps running the statements of the following cases. Sometimes that's intended (several labels sharing code); usually it's a bug."},
+    {"type": "truefalse", "prompt": "In count > 0 && total / count > 10, the division never runs when count is 0.", "correct": true,
+     "explanation": "&& short-circuits: if the left side is false, the right side isn't evaluated."},
+    {"type": "single", "prompt": "Which can NOT be used as a case label?", "options": ["case 3:", "case 'y':", "case score > 50:", "case 'Q':"], "correct": 2,
+     "explanation": "case labels must be constant values. Use if/else for ranges and other conditions."},
+    {"type": "short", "prompt": "Which operator means \"or\" in a C condition?", "correct": ["||"],
+     "explanation": "|| is logical or, && is and, ! is not."}
+  ]
+}
