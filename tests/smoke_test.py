@@ -300,26 +300,26 @@ def main():
 
     # Learning paths, skills and prerequisites.
     paths = anon.call("GET", "/api/paths")["paths"]
-    assert len(paths) >= 5 and all(p["steps_total"] >= 2 for p in paths)
-    be = anon.call("GET", "/api/paths/python-backend-developer")
-    assert be["steps"][0]["course"]["slug"] == "computer-fundamentals" and be["skills"]
+    assert len(paths) >= 70 and all(p["steps_total"] >= 2 and p["area"] for p in paths)
+    be = anon.call("GET", "/api/paths/backend-engineer")
+    assert be["steps"][0]["course"]["slug"] == "computer-fundamentals" and be["skills"] and be["entry"] and be["related"]
     assert any(s["course"] is None and s["state"] == "coming" for s in be["steps"])       # not-yet-built course
     anon.call("GET", "/api/paths/no-such-path", expect=404)
-    anon.call("POST", "/api/paths/python-backend-developer/follow", expect=401)
+    anon.call("POST", "/api/paths/backend-engineer/follow", expect=401)
     if ADMIN_PW:
         boss = Client()
         boss.call("POST", "/api/auth/login", {"email": "admin@mati-tech.info", "password": ADMIN_PW})
-        cf = anon.call("GET", "/api/paths/python-backend-developer")["steps"][0]["course"]["id"]
+        cf = anon.call("GET", "/api/paths/backend-engineer")["steps"][0]["course"]["id"]
         boss.call("PATCH", f"/api/courses/{cf}", {"status": "published", "publish_lessons": True})
         learner = Client()
         learner.call("POST", "/api/auth/register", {"name": "Path", "email": f"path{uuid.uuid4().hex[:6]}@t.local", "password": "long-enough-1"})
-        assert learner.call("POST", "/api/paths/python-backend-developer/follow")["following"]
+        assert learner.call("POST", "/api/paths/backend-engineer/follow")["following"]
         learner.call("POST", f"/api/courses/{cf}/enroll")
         lessons = [l for s in learner.call("GET", f"/api/courses/{cf}")["sections"] for l in s["lessons"]]
         for l in lessons:
             learner.call("POST", f"/api/lessons/{l['id']}/complete")
         dash = learner.call("GET", "/api/dashboard")
-        mine = next(p for p in dash["paths"] if p["slug"] == "python-backend-developer")
+        mine = next(p for p in dash["paths"] if p["slug"] == "backend-engineer")
         assert mine["steps_done"] == 1 and mine["percent"] > 0 and dash["skills"]["earned_count"] >= 3
         linux = next(s for s in be["steps"] if s["course"] and s["course"]["slug"] == "linux-fundamentals")["course"]["id"]
         detail = learner.call("GET", f"/api/courses/{linux}")
@@ -329,7 +329,7 @@ def main():
         boss.call("PATCH", f"/api/courses/{linux}", {"prerequisites": ["no-such-course"]}, expect=400)
         boss.call("PATCH", f"/api/courses/{linux}", {"prerequisites": ["computer-fundamentals", "networking-fundamentals"]})
         assert boss.call("GET", f"/api/courses/{linux}")["prerequisite_slugs"] == ["computer-fundamentals", "networking-fundamentals"]
-        learner.call("DELETE", "/api/paths/python-backend-developer/follow")
+        learner.call("DELETE", "/api/paths/backend-engineer/follow")
         assert not learner.call("GET", "/api/dashboard")["paths"]
     ok("learning paths, follow and progress, skills earned, prerequisite loops refused")
     print("\nAll checks passed.")

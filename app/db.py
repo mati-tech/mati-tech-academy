@@ -29,6 +29,7 @@ MIGRATIONS: list[str] = [
     (Path(__file__).with_name("migrations") / "004_content.sql").read_text(encoding="utf-8"),  # 4: content import marker
     (Path(__file__).with_name("migrations") / "005_security.sql").read_text(encoding="utf-8"),  # 5: sessions, rate limits, resets
     (Path(__file__).with_name("migrations") / "006_paths_skills.sql").read_text(encoding="utf-8"),  # 6: skills, learning paths
+    (Path(__file__).with_name("migrations") / "007_path_details.sql").read_text(encoding="utf-8"),  # 7: path area, entry, related
 ]
 
 

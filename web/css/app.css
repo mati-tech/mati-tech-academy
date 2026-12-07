@@ -902,3 +902,20 @@ a.topic-chip:hover { border-color: var(--ink); }
   .pl-action { grid-column: 2; padding-top: 6px; }
   .path-prompt small { display: none; }
 }
+.path-tools { display: grid; gap: 12px; margin-bottom: 28px; }
+.path-search { width: 100%; max-width: 520px; min-height: 44px; padding: 0 14px; border: 1.5px solid var(--hair-2); border-radius: var(--r); background: var(--surface); color: var(--ink); font: inherit; }
+.path-search:focus { outline: 2px solid var(--focus); outline-offset: 1px; border-color: var(--focus); }
+.chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+button.chip { font-family: inherit; cursor: pointer; }
+button.chip:hover { border-color: var(--hair-2); }
+.chip-n { font-size: 12px; color: var(--muted); }
+.chip[aria-current="true"] .chip-n { color: inherit; opacity: .75; }
+.path-group { margin-bottom: 40px; }
+.path-group h2 { margin-bottom: 16px; }
+.group-n { font-weight: 500; font-size: .8em; }
+.paths-head .lead { max-width: 60ch; }
+.path-honest { margin-top: 8px; }
+@media (max-width: 760px) {
+  .chip-row { flex-wrap: nowrap; overflow-x: auto; margin: 0 calc(-1 * var(--gutter)); padding: 2px var(--gutter) 6px; scrollbar-width: thin; }
+  .chip-row .chip { flex: none; }
+}

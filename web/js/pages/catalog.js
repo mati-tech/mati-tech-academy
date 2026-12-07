@@ -89,8 +89,8 @@ export async function home(root, _p, app) {
         h("li", null, h("h3", null, "Build something"), h("p", null, "Homework is real work. Hand in code, files or a GitHub link.")),
         h("li", null, h("h3", null, "Get feedback"), h("p", null, "Your teacher grades it and tells you what to improve.")))),
     paths.length ? h("section", { class: "page section-a" },
-      h("div", { class: "section-a-head" }, h("h2", null, "Choose a path"), h("a", { href: "#/paths" }, "All paths")),
-      h("div", { class: "card-grid" }, paths.slice(0, 3).map(pathCard))) : null,
+      h("div", { class: "section-a-head" }, h("h2", null, "Choose a path"), h("a", { href: "#/paths" }, `All ${paths.length} paths`)),
+      h("div", { class: "card-grid" }, (paths.filter((p) => p.featured).length ? paths.filter((p) => p.featured) : paths).slice(0, 6).map(pathCard))) : null,
     h("section", { class: "page section-a" },
       h("div", { class: "section-a-head" }, h("h2", null, "Open courses"), h("a", { href: "#/catalog" }, "All courses")),
       courses.length

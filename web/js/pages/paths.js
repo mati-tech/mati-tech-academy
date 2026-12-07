@@ -41,11 +41,12 @@ function pathStrip(p, color) {
   return svg;
 }
 
-export function pathCard(p) {
+export function pathCard(p, opts = {}) {
   const color = pathColor(p);
+  const kicker = opts.byLevel ? `Starts at ${(LEVEL[p.level] || p.level).toLowerCase()}` : p.area || p.roles.join(", ") || LEVEL[p.level];
   return h("a", { class: "path-card", href: `#/path/${p.slug}`, style: { "--line": color } },
     h("span", { class: "pc-top" },
-      h("span", { class: "pc-roles" }, p.roles.join(", ") || LEVEL[p.level]),
+      h("span", { class: "pc-roles" }, kicker),
       p.following ? h("span", { class: "pill pill-ok" }, "Following") : null),
     h("h3", { class: "pc-title" }, p.title),
     h("p", { class: "pc-summary" }, p.summary),
@@ -58,17 +59,54 @@ export function pathCard(p) {
 
 export async function list(root, _p, app) {
   const { paths } = await api.get("/api/paths");
-  const mine = paths.filter((p) => p.following);
+  const areas = [...new Set(paths.map((p) => p.area || "Other"))];
+  let area = "", query = "";
+  try { area = sessionStorage.getItem("mt-path-area") || ""; } catch (e) { /* storage blocked */ }
+  if (area && !areas.includes(area)) area = "";
+
+  const results = h("div", { class: "path-results" });
+  const count = h("p", { class: "muted small", role: "status" });
+  const chips = h("div", { class: "chip-row", role: "group", "aria-label": "Filter by area" });
+
+  const matches = (p) => {
+    if (area && (p.area || "Other") !== area) return false;
+    if (!query) return true;
+    const hay = [p.title, p.summary, p.area, ...p.step_titles].join(" ").toLowerCase();
+    return query.split(/\s+/).every((w) => hay.includes(w));
+  };
+
+  const drawChips = () => mount(chips, ["", ...areas].map((a) => h("button", {
+    type: "button", class: "chip", "aria-current": a === area ? "true" : "false",
+    onclick: () => { area = a; try { sessionStorage.setItem("mt-path-area", a); } catch (e) { /* ignore */ } drawChips(); draw(); },
+  }, a || "All areas", h("span", { class: "chip-n" }, String(a ? paths.filter((p) => (p.area || "Other") === a).length : paths.length)))));
+
+  const draw = () => {
+    const shown = paths.filter(matches);
+    count.textContent = shown.length === paths.length ? `${paths.length} paths` : `${shown.length} of ${paths.length} paths`;
+    const mine = !query && !area ? paths.filter((p) => p.following) : [];
+    const groups = areas.map((a) => [a, shown.filter((p) => (p.area || "Other") === a)]).filter(([, list]) => list.length);
+    mount(results,
+      mine.length ? h("section", { class: "path-group" }, h("h2", null, "Paths you follow"), h("div", { class: "card-grid" }, mine.map(pathCard))) : null,
+      groups.length ? groups.map(([a, list]) => h("section", { class: "path-group" },
+        h("h2", null, a, h("span", { class: "muted group-n" }, ` ${list.length}`)), h("div", { class: "card-grid" }, list.map((x) => pathCard(x, { byLevel: true })))))
+        : emptyState("No path matches", "Try a shorter word, or choose All areas.",
+            h("button", { type: "button", class: "btn btn-quiet", onclick: () => { query = ""; area = ""; search.value = ""; drawChips(); draw(); } }, "Show all paths")));
+  };
+
+  const search = h("input", { type: "search", class: "path-search", placeholder: "Search paths: cloud, data, security, Android…",
+    "aria-label": "Search paths", oninput: (e) => { query = e.target.value.trim().toLowerCase(); draw(); } });
+
   mount(root, h("div", { class: "page" },
-    h("div", { class: "page-head" },
-      h("h1", null, "Learning paths"),
-      h("p", { class: "lead" }, "Not sure where to start? A path puts courses in the right order for a goal, from your first lesson to your first job.")),
-    mine.length ? h("section", { class: "paths-mine" }, h("h2", null, "Paths you follow"),
-      h("div", { class: "card-grid" }, mine.map(pathCard))) : null,
-    h("section", null, mine.length ? h("h2", null, "All paths") : null,
-      paths.length ? h("div", { class: "card-grid" }, paths.filter((p) => !p.following || !mine.length).map(pathCard))
-        : emptyState("Paths are on the way", "The first learning paths open soon.")),
+    h("div", { class: "page-head paths-head" },
+      h("div", null,
+        h("h1", null, "Learning paths"),
+        h("p", { class: "lead" }, "A path puts courses in the right order for a goal, from your first lesson towards a role. New to tech? Start with ",
+          h("a", { href: "#/path/start-in-tech" }, "Start in tech"), "."))),
+    h("div", { class: "path-tools" }, search, chips, count),
+    results,
     !app.me ? h("p", { class: "muted paths-note" }, "Sign up to follow a path and see your progress on it.") : null));
+  drawChips();
+  draw();
 }
 
 export async function detail(root, [slug], app) {
@@ -139,7 +177,7 @@ export async function detail(root, [slug], app) {
     h("section", { class: "course-hero path-hero", style: { "--line": color } },
       h("div", { class: "page" },
         h("a", { class: "back", href: "#/paths" }, icon("left", 16), "All paths"),
-        h("p", { class: "course-subject" }, p.roles.join(", ")),
+        h("p", { class: "course-subject" }, p.area || p.roles.join(", ")),
         h("h1", null, p.title),
         h("p", { class: "lead" }, p.summary),
         h("ul", { class: "fact-list" },
@@ -165,8 +203,12 @@ export async function detail(root, [slug], app) {
           h("p", { class: "muted outline-note" }, "Take the courses in this order. Each one builds on the ones before it."),
           stops())),
       h("aside", { class: "course-side" },
+        p.entry ? h("section", { class: "side-block" }, h("h2", null, "Before you start"), h("p", null, p.entry)) : null,
         p.audience ? h("section", { class: "side-block" }, h("h2", null, "Who it's for"), h("p", null, p.audience)) : null,
-        skills())));
+        skills(),
+        p.related && p.related.length ? h("section", { class: "side-block" }, h("h2", null, "Related paths"),
+          h("ul", { class: "plain-list" }, p.related.map((r) => h("li", null, h("a", { href: `#/path/${r.slug}` }, r.title))))) : null,
+        h("p", { class: "muted small path-honest" }, "Finishing a path shows you have practised these skills. It doesn't guarantee a job: employers also look at your projects and experience."))));
   draw();
 }
 

@@ -102,51 +102,66 @@ def course_paths(ctx: Ctx, slug: str) -> list[dict]:
 
 # ---- path progress -----------------------------------------------------------------------
 
-def _steps(ctx: Ctx, path_id: int) -> list[dict]:
-    rows = ctx.db.all("SELECT * FROM path_steps WHERE path_id = ? ORDER BY position, id", path_id)
+class _Lookup:
+    """Everything a set of paths needs, loaded in a few queries instead of several per step."""
+
+    def __init__(self, ctx: Ctx, path_ids: list[int]):
+        self.ctx = ctx
+        self.steps: dict[int, list[dict]] = {pid: [] for pid in path_ids}
+        if path_ids:
+            marks = ",".join("?" for _ in path_ids)
+            for st in ctx.db.all(f"SELECT * FROM path_steps WHERE path_id IN ({marks}) ORDER BY path_id, position, id", *path_ids):
+                self.steps[st["path_id"]].append(st)
+        self.courses = {c["slug"]: c for c in ctx.db.all(
+            "SELECT id, slug, title, summary, level, status, duration_min_hours, duration_max_hours, subject_id FROM courses "
+            "WHERE status IN ('planned', 'outline', 'published', 'retired')")}
+        self.colors = {r["id"]: r["color"] for r in ctx.db.all("SELECT id, color FROM subjects")}
+        self.divisions = {r["id"]: {"slug": r["slug"], "name": r["name"]} for r in ctx.db.all("SELECT id, slug, name FROM divisions")}
+        self.enrolled: set[int] = set()
+        self.following: set[int] = set()
+        self.progress: dict[int, dict] = {}
+        if ctx.user:
+            self.enrolled = {r["course_id"] for r in ctx.db.all("SELECT course_id FROM enrollments WHERE user_id = ?", ctx.uid)}
+            self.following = {r["path_id"] for r in ctx.db.all("SELECT path_id FROM path_follows WHERE user_id = ?", ctx.uid)}
+
+    def progress_for(self, course_id: int) -> dict:
+        if course_id not in self.progress:
+            self.progress[course_id] = progress_for(self.ctx, course_id, self.ctx.uid)
+        return self.progress[course_id]
+
+
+def _steps(lk: _Lookup, path_id: int) -> list[dict]:
     out = []
-    for st in rows:
-        course = ctx.db.one("SELECT id, slug, title, summary, level, status, duration_min_hours, duration_max_hours, "
-                            "subject_id FROM courses WHERE slug = ?", st["course_slug"]) if st["course_slug"] else None
-        if course and course["status"] not in ("planned", "outline", "published", "retired"):
-            course = None   # a draft or hidden course shows as "coming soon"
-        division = ctx.db.one("SELECT slug, name FROM divisions WHERE id = ?", st["division_id"]) if st["division_id"] else None
+    for st in lk.steps.get(path_id, []):
+        course = lk.courses.get(st["course_slug"]) if st["course_slug"] else None   # drafts show as "coming soon"
         step = {"position": st["position"], "optional": bool(st["optional"]), "note": st["note"],
                 "title": course["title"] if course else (st["title"] or st["course_slug"]),
-                "division": division, "course": None, "state": "coming"}
+                "division": lk.divisions.get(st["division_id"]) if st["division_id"] else None,
+                "course": None, "state": "coming", "enrolled": False, "progress": None}
         if course:
-            color = ctx.db.value("SELECT color FROM subjects WHERE id = ?", course["subject_id"]) if course["subject_id"] else None
             step["course"] = {k: course[k] for k in ("id", "slug", "title", "summary", "level", "status",
                                                      "duration_min_hours", "duration_max_hours")}
-            step["course"]["color"] = color
+            step["course"]["color"] = lk.colors.get(course["subject_id"])
             step["course"]["enrollable"] = course["status"] in ENROLLABLE
             step["state"] = "open" if course["status"] in ENROLLABLE else "outline"
+            if course["id"] in lk.enrolled:
+                step["enrolled"] = True
+                step["progress"] = lk.progress_for(course["id"])
+                pr = step["progress"]
+                step["state"] = "done" if pr["total"] and pr["done"] >= pr["total"] else "in_progress"
         out.append(step)
     return out
 
 
-def _with_progress(ctx: Ctx, steps: list[dict]) -> dict:
-    """Adds per-step learner state and returns the path summary."""
+def _summary(steps: list[dict]) -> dict:
     required = [s for s in steps if not s["optional"]]
-    pct_sum, done_required = 0, 0
-    next_step = None
-    for s in steps:
-        c = s["course"]
-        s["enrolled"], s["progress"] = False, None
-        if c and ctx.user:
-            s["enrolled"] = bool(ctx.db.one("SELECT 1 AS x FROM enrollments WHERE course_id = ? AND user_id = ?", c["id"], ctx.uid))
-            if s["enrolled"]:
-                s["progress"] = progress_for(ctx, c["id"], ctx.uid)
-                finished = s["progress"]["total"] and s["progress"]["done"] >= s["progress"]["total"]
-                s["state"] = "done" if finished else "in_progress"
-        if not s["optional"]:
-            pct = 100 if s["state"] == "done" else (s["progress"]["percent"] if s["progress"] else 0)
-            pct_sum += pct
-            done_required += s["state"] == "done"
-        if next_step is None and not s["optional"] and s["state"] in ("in_progress", "open"):
-            next_step = s
+    pct_sum, done_required, next_step = 0, 0, None
     hours = [0, 0]
     for s in required:
+        pct_sum += 100 if s["state"] == "done" else (s["progress"]["percent"] if s["progress"] else 0)
+        done_required += s["state"] == "done"
+        if next_step is None and s["state"] in ("in_progress", "open"):
+            next_step = s
         c = s["course"]
         if c and c["duration_min_hours"] is not None:
             hours[0] += c["duration_min_hours"]
@@ -158,18 +173,23 @@ def _with_progress(ctx: Ctx, steps: list[dict]) -> dict:
     }
 
 
-def _path_out(ctx: Ctx, p: dict, full: bool = False) -> dict:
-    steps = _steps(ctx, p["id"])
-    summary = _with_progress(ctx, steps)
+def _path_out(lk: _Lookup, p: dict, full: bool = False) -> dict:
+    ctx = lk.ctx
+    steps = _steps(lk, p["id"])
+    summary = _summary(steps)
     out = {"id": p["id"], "slug": p["slug"], "title": p["title"], "summary": p["summary"], "level": p["level"],
-           "roles": loads(p["roles"], []), **summary,
-           "following": bool(ctx.user and ctx.db.one("SELECT 1 AS x FROM path_follows WHERE user_id = ? AND path_id = ?",
-                                                    ctx.uid, p["id"])),
+           "roles": loads(p["roles"], []), "area": p["area"], "featured": bool(p["featured"]), **summary,
+           "following": p["id"] in lk.following,
            "step_titles": [s["title"] for s in steps if not s["optional"]]}
     nxt = next((s for s in steps if s["position"] == summary["next_step"]), None)
     out["next"] = {"title": nxt["title"], "course_id": nxt["course"]["id"], "state": nxt["state"]} if nxt else None
     if full:
-        out.update(description=p["description"], audience=p["audience"], outcomes=loads(p["outcomes"], []), steps=steps)
+        related = loads(p["related"], [])
+        rel_rows = {r["slug"]: r for r in ctx.db.all(
+            f"SELECT slug, title, summary FROM paths WHERE status = 'published' AND slug IN ({','.join('?' for _ in related)})",
+            *related)} if related else {}
+        out.update(description=p["description"], audience=p["audience"], outcomes=loads(p["outcomes"], []),
+                   entry=p["entry"], steps=steps, related=[rel_rows[s] for s in related if s in rel_rows])
         ids = [s["course"]["id"] for s in steps if s["course"]]
         skills = []
         if ids:
@@ -182,18 +202,23 @@ def _path_out(ctx: Ctx, p: dict, full: bool = False) -> dict:
     return out
 
 
+def _paths_out(ctx: Ctx, rows: list[dict], full: bool = False) -> list[dict]:
+    lk = _Lookup(ctx, [p["id"] for p in rows])
+    return [_path_out(lk, p, full) for p in rows]
+
+
 # ---- routes ------------------------------------------------------------------------------
 
 @r.get("/api/paths")
 def list_paths(ctx: Ctx):
     rows = ctx.db.all("SELECT * FROM paths WHERE status = 'published' ORDER BY position, title")
-    return {"paths": [_path_out(ctx, p) for p in rows]}
+    return {"paths": _paths_out(ctx, rows)}
 
 
 @r.get("/api/paths/{slug}")
 def get_path(ctx: Ctx):
     p = ctx.db.one("SELECT * FROM paths WHERE slug = ? AND status = 'published'", ctx.params["slug"]) or not_found("This path")
-    return _path_out(ctx, p, full=True)
+    return _paths_out(ctx, [p], full=True)[0]
 
 
 @r.post("/api/paths/{slug}/follow", auth="user")
@@ -214,7 +239,7 @@ def unfollow(ctx: Ctx):
 def my_paths(ctx: Ctx) -> list[dict]:
     rows = ctx.db.all("SELECT p.* FROM paths p JOIN path_follows f ON f.path_id = p.id "
                       "WHERE f.user_id = ? AND p.status = 'published' ORDER BY f.followed_at DESC", ctx.uid)
-    return [_path_out(ctx, p) for p in rows]
+    return _paths_out(ctx, rows)
 
 
 def my_skills(ctx: Ctx) -> dict:

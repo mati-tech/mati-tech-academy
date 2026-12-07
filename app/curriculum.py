@@ -155,6 +155,10 @@ class PathRecord(BaseModel):
     level: Level = "beginner"
     outcomes: list[str] = Field(default_factory=list, max_length=12)
     roles: list[str] = Field(default_factory=list, max_length=8)
+    area: str = Field("", max_length=80)               # group on the Paths page
+    entry: str = Field("", max_length=300)             # entry requirements
+    related: list[str] = Field(default_factory=list, max_length=8)   # other path slugs
+    featured: bool = False                             # shown on the home page
     steps: list[PathStep] = Field(min_length=2, max_length=30)
 
     @field_validator("slug")
@@ -229,6 +233,11 @@ def load_paths(root: Path, course_slugs: set[str], div_slugs: set[str],
         paths.append(pr)
     for s in {p.slug for p in paths if [q.slug for q in paths].count(p.slug) > 1}:
         problems.append(f"paths.json: duplicate path slug '{s}'")
+    known = {p.slug for p in paths}
+    for p in paths:
+        for rel in p.related:
+            if rel not in known or rel == p.slug:
+                problems.append(f"paths.json '{p.slug}': related path '{rel}' is not another path in the file")
     return paths, problems
 
 
@@ -468,9 +477,10 @@ def _import_paths(c: Conn, paths: list[PathRecord], div_ids: dict[str, int], for
     for pos, pr in enumerate(paths):
         h = _hash(pr.model_dump())
         fields = dict(title=pr.title, summary=pr.summary, description=pr.description, audience=pr.audience,
-                      outcomes=dumps(pr.outcomes), roles=dumps(pr.roles), level=pr.level, position=pos, source_hash=h)
-        row = c.one("SELECT id, managed, source_hash FROM paths WHERE slug = ?", pr.slug)
-        if row and row["source_hash"] == h:
+                      outcomes=dumps(pr.outcomes), roles=dumps(pr.roles), level=pr.level, position=pos, source_hash=h,
+                      area=pr.area, entry=pr.entry, related=dumps(pr.related), featured=int(pr.featured), status="published")
+        row = c.one("SELECT id, managed, source_hash, status FROM paths WHERE slug = ?", pr.slug)
+        if row and row["source_hash"] == h and row["status"] == "published":
             stats["unchanged"] += 1
             continue
         if row and not (row["managed"] or force):
@@ -482,11 +492,17 @@ def _import_paths(c: Conn, paths: list[PathRecord], div_ids: dict[str, int], for
             c.run("DELETE FROM path_steps WHERE path_id = ?", pid)      # followers are kept: they point at the path
             stats["paths_updated"] += 1
         else:
-            pid = c.insert("paths", slug=pr.slug, status="published", managed=1, **fields)
+            pid = c.insert("paths", slug=pr.slug, managed=1, **fields)
             stats["paths_added"] += 1
         for i, st in enumerate(pr.steps):
             c.insert("path_steps", path_id=pid, position=i, course_slug=st.course, title=st.title,
                      division_id=div_ids.get(st.division) if st.division else None, note=st.note, optional=int(st.optional))
+    # A path removed from paths.json is retired, never deleted: followers keep their record.
+    in_file = {pr.slug for pr in paths}
+    for row in c.all("SELECT id, slug FROM paths WHERE managed = 1 AND status = 'published'"):
+        if row["slug"] not in in_file:
+            c.update("paths", row["id"], status="retired")
+            stats["paths_retired"] = stats.get("paths_retired", 0) + 1
 
 
 def import_catalog(force: bool = False, root: Path = ROOT, verbose: bool = True) -> dict:
@@ -497,7 +513,7 @@ def import_catalog(force: bool = False, root: Path = ROOT, verbose: bool = True)
                           {c.slug: c.prerequisites for c in courses})
     stats = {"divisions_added": 0, "divisions_updated": 0, "divisions_kept": 0,
              "courses_added": 0, "courses_updated": 0, "courses_kept": 0, "lessons_kept": 0, "reimported": 0, "unchanged": 0,
-             "skills_added": 0, "skills_updated": 0, "skill_links_added": 0, "paths_added": 0, "paths_updated": 0, "paths_kept": 0}
+             "skills_added": 0, "skills_updated": 0, "skill_links_added": 0, "paths_added": 0, "paths_updated": 0, "paths_kept": 0, "paths_retired": 0}
 
     def build(c: Conn, cid: int, rec: CourseRecord) -> None:
         if rec.slug in contents:

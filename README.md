@@ -96,7 +96,7 @@ Set `CATALOG_AUTO_IMPORT=false` to stop the import from running on start.
 
 ## Learning paths, skills and prerequisites
 
-**Paths** (menu: **Paths**) put courses in order for a goal such as *Python backend developer* or *Data analyst*. Each path is drawn as one metro line, and every course on it is a station. A step is either a course in the catalogue or a course that isn't built yet, shown as *Coming soon*. Students can **follow** a path: it then appears on **My learning** with its percentage and the next course to take. Progress comes from lesson completion; the only thing stored is which paths a student follows.
+**Paths** (menu: **Paths**) put courses in order for a goal. There are 76: the 75 career paths from the blueprint (section 6), grouped into 12 areas with search, plus *Start in tech* for complete beginners. Each path is drawn as one metro line, and every course on it is a station. A step is either a course in the catalogue or a course that isn't built yet, shown as *Coming soon*. Students can **follow** a path: it then appears on **My learning** with its percentage and the next course to take. Progress comes from lesson completion; the only thing stored is which paths a student follows.
 
 ```json
 {"slug": "data-analyst", "title": "Data analyst", "summary": "...", "level": "beginner",
@@ -109,7 +109,9 @@ Set `CATALOG_AUTO_IMPORT=false` to stop the import from running on start.
  ]}
 ```
 
-`validate` checks that every course exists, that each step is either a course or a title, and that a course's prerequisites come before it in the path.
+Optional fields: `area` (group on the Paths page), `entry` (entry requirements), `related` (other path slugs), `featured` (shown on the home page), `audience`, `description`.
+
+`validate` checks that every course exists, that each step is either a course or a title, that a course's prerequisites come before it in the path and that related paths exist. A path removed from the file is retired (hidden), never deleted. Planned courses use the same title in every path that needs them, so the "Coming soon" titles double as the list of courses to build next.
 
 **Skills** are defined in `skills.json` and attached to courses (`content/<slug>/skills.json`) and lessons (the `skills:` line in each lesson header). A student **earns** a skill by completing every published lesson tagged with it in a course. Skills show on the course page (*Skills you'll build*), the path page and the student's dashboard. The import only adds skill links and never removes them.
 

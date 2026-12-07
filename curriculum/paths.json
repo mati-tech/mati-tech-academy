@@ -1,171 +1,4080 @@
 {
-  "schema": 1,
-  "paths": [
+ "schema": 1,
+ "paths": [
+  {
+   "slug": "start-in-tech",
+   "title": "Start in tech",
+   "area": "Getting started",
+   "level": "orientation",
+   "summary": "Never studied IT before? Learn how computers, the internet and code work, and find the direction you enjoy.",
+   "description": "A short first route for complete beginners. You learn how a computer works, write your first Python programs and build a web page. Then pick any other path.",
+   "outcomes": [
+    "Explain how a computer, its operating system and the internet work",
+    "Write small Python programs that make decisions and repeat work",
+    "Build and publish a simple web page"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "it-support-specialist",
+    "backend-engineer",
+    "frontend-engineer",
+    "data-analyst"
+   ],
+   "roles": [
+    "Any IT direction"
+   ],
+   "featured": true,
+   "steps": [
     {
-      "slug": "start-in-tech",
-      "title": "Start in tech",
-      "summary": "Never studied IT before? Learn how computers, the internet and code work, and finish with your first web page and Python programs.",
-      "description": "This path is for complete beginners. You start with the computer itself, then write your first programs in Python and build a small website. By the end you'll know which direction in tech you enjoy most, and you can continue with any other path.",
-      "audience": "School leavers, students from other fields and anyone changing careers who is starting from zero.",
-      "level": "orientation",
-      "roles": ["Any IT direction"],
-      "outcomes": [
-        "Explain how a computer, its operating system and the internet work",
-        "Write small Python programs that make decisions and repeat work",
-        "Build and publish a simple web page",
-        "Save and share your work with Git"
-      ],
-      "steps": [
-        {"course": "computer-fundamentals", "note": "How a computer, files and the internet work."},
-        {"course": "programming-fundamentals-python", "note": "Your first real programs."},
-        {"course": "web-foundations", "note": "Build a page people can open in a browser."},
-        {"course": "git-development-workflow", "note": "Keep your projects safe and share them on GitHub.", "optional": true}
-      ]
+     "course": "computer-fundamentals"
     },
     {
-      "slug": "python-backend-developer",
-      "title": "Python backend developer",
-      "summary": "Build the server side of web apps: Python, databases, Linux, Git and web APIs, up to a deployed service.",
-      "description": "Backend developers write the code that runs on servers: it stores data, checks who is allowed to do what and answers the requests that apps and websites send. This path takes you from Python basics to databases, the command line and teamwork with Git. The final courses (web APIs and deployment) are being written.",
-      "audience": "Learners who enjoy logic and data more than visual design.",
-      "level": "beginner",
-      "roles": ["Junior backend developer", "Python developer"],
-      "outcomes": [
-        "Write clean, tested Python programs",
-        "Design a relational database and query it with SQL",
-        "Work on a Linux server from the command line",
-        "Collaborate on code with Git branches and pull requests",
-        "Build and deploy a web API"
-      ],
-      "steps": [
-        {"course": "computer-fundamentals"},
-        {"course": "programming-fundamentals-python"},
-        {"course": "git-development-workflow"},
-        {"course": "sql-database-fundamentals"},
-        {"course": "linux-fundamentals"},
-        {"course": "web-foundations", "note": "Enough HTML and HTTP to understand what the browser sends you.", "optional": true},
-        {"title": "Web APIs with Python and FastAPI", "division": "web-engineering", "note": "Coming soon."},
-        {"title": "Docker and deploying your service", "division": "virtualization-containers", "note": "Coming soon."}
-      ]
+     "course": "programming-fundamentals-python"
     },
     {
-      "slug": "frontend-web-developer",
-      "title": "Frontend web developer",
-      "summary": "Build the part of websites people see and use: HTML, CSS, JavaScript, Git, then modern frameworks.",
-      "description": "Frontend developers turn designs into fast, accessible pages that work on every screen. You start with the web's three languages and version control. The framework and accessibility courses are being written.",
-      "audience": "Learners who like seeing results on screen and care about how things look and feel.",
-      "level": "beginner",
-      "roles": ["Junior frontend developer", "Web developer"],
-      "outcomes": [
-        "Build responsive, accessible pages with HTML and CSS",
-        "Add behaviour with JavaScript",
-        "Publish sites and work in a team with Git",
-        "Build an app with a modern frontend framework"
-      ],
-      "steps": [
-        {"course": "computer-fundamentals"},
-        {"course": "web-foundations"},
-        {"course": "git-development-workflow"},
-        {"course": "programming-fundamentals-python", "note": "Strengthens programming logic you'll use in JavaScript.", "optional": true},
-        {"title": "JavaScript in depth", "division": "programming-languages", "note": "Coming soon."},
-        {"title": "Building apps with React", "division": "web-engineering", "note": "Coming soon."}
-      ]
+     "course": "web-foundations"
     },
     {
-      "slug": "data-analyst",
-      "title": "Data analyst",
-      "summary": "Answer real questions with data: SQL, Python and, next, analysis and visualisation.",
-      "description": "Data analysts collect, clean and explore data, then explain what it means to people who make decisions. SQL and Python are the two tools every analyst uses daily, and both courses are open now. The analysis, statistics and visualisation courses are being written.",
-      "audience": "Learners who like numbers, finding patterns and explaining them.",
-      "level": "beginner",
-      "roles": ["Junior data analyst", "Business analyst"],
-      "outcomes": [
-        "Query and summarise data with SQL",
-        "Process data with Python",
-        "Apply basic statistics to real questions",
-        "Present findings with clear charts"
-      ],
-      "steps": [
-        {"course": "computer-fundamentals"},
-        {"course": "sql-database-fundamentals"},
-        {"course": "programming-fundamentals-python"},
-        {"title": "Data analysis with pandas", "division": "data-science-analytics", "note": "Coming soon."},
-        {"title": "Statistics for data analysis", "division": "mathematics-logic-physics", "note": "Coming soon."},
-        {"title": "Data visualisation and dashboards", "division": "data-science-analytics", "note": "Coming soon."}
-      ]
-    },
-    {
-      "slug": "cybersecurity-analyst",
-      "title": "Cybersecurity analyst",
-      "summary": "Learn to defend systems: networks, Linux and security basics first, then monitoring and incident response.",
-      "description": "Security analysts watch for attacks, investigate alerts and help fix weaknesses before someone uses them. You can't protect what you don't understand, so this path starts with networks and Linux before security itself. The security operations courses are being written.",
-      "audience": "Careful, curious learners who like understanding how things break.",
-      "level": "beginner",
-      "roles": ["SOC analyst (tier 1)", "Junior security analyst"],
-      "outcomes": [
-        "Explain how networks carry traffic and where attacks happen",
-        "Investigate a Linux system from the command line",
-        "Apply core security principles and recognise common threats",
-        "Triage alerts and follow an incident response process"
-      ],
-      "steps": [
-        {"course": "computer-fundamentals"},
-        {"course": "networking-fundamentals"},
-        {"course": "linux-fundamentals"},
-        {"course": "introduction-to-cybersecurity"},
-        {"course": "programming-fundamentals-python", "note": "Automate checks and read attack scripts.", "optional": true},
-        {"title": "Network security and monitoring", "division": "cybersecurity", "note": "Coming soon."},
-        {"title": "Security operations and incident response", "division": "cybersecurity", "note": "Coming soon."}
-      ]
-    },
-    {
-      "slug": "devops-cloud-engineer",
-      "title": "DevOps and cloud engineer",
-      "summary": "Keep software running: Linux, networking, Git and scripting, then containers, CI/CD and the cloud.",
-      "description": "DevOps and cloud engineers build the systems that test, ship and run software reliably. Linux, networking, Git and a scripting language are the foundation, and all four are open now. Containers, CI/CD pipelines and cloud platforms are being written.",
-      "audience": "Learners who like systems, automation and making things reliable.",
-      "level": "beginner",
-      "roles": ["Junior DevOps engineer", "Cloud support engineer"],
-      "outcomes": [
-        "Administer Linux servers and write shell scripts",
-        "Configure and troubleshoot networks",
-        "Automate tasks with Python",
-        "Ship code through a CI pipeline",
-        "Run applications in containers and the cloud"
-      ],
-      "steps": [
-        {"course": "computer-fundamentals"},
-        {"course": "linux-fundamentals"},
-        {"course": "networking-fundamentals"},
-        {"course": "git-development-workflow"},
-        {"course": "programming-fundamentals-python"},
-        {"title": "Containers with Docker", "division": "virtualization-containers", "note": "Coming soon."},
-        {"title": "CI/CD pipelines", "division": "devops-sre-platform-engineering", "note": "Coming soon."},
-        {"title": "Cloud fundamentals", "division": "cloud-computing", "note": "Coming soon."}
-      ]
-    },
-    {
-      "slug": "it-support-sysadmin",
-      "title": "IT support and system administrator",
-      "summary": "Help people and keep company computers working: hardware, networks, Linux and security basics.",
-      "description": "IT support specialists and system administrators set up computers, accounts and networks, fix problems and keep everything secure and up to date. It's one of the fastest ways into the industry. The Windows administration and help desk courses are being written.",
-      "audience": "Practical learners who like solving problems for people.",
-      "level": "beginner",
-      "roles": ["IT support specialist", "Junior system administrator"],
-      "outcomes": [
-        "Troubleshoot hardware, software and connection problems",
-        "Set up and fix small networks",
-        "Manage users, permissions and services on Linux",
-        "Protect accounts and devices from common threats"
-      ],
-      "steps": [
-        {"course": "computer-fundamentals"},
-        {"course": "networking-fundamentals"},
-        {"course": "linux-fundamentals"},
-        {"course": "introduction-to-cybersecurity"},
-        {"title": "Windows and Active Directory administration", "division": "it-support-it-administration", "note": "Coming soon."},
-        {"title": "Help desk practice and ITSM", "division": "enterprise-it-itsm", "note": "Coming soon."}
-      ]
+     "course": "git-development-workflow",
+     "optional": true
     }
-  ]
+   ]
+  },
+  {
+   "slug": "it-support-specialist",
+   "title": "IT Support Specialist",
+   "area": "IT support and administration",
+   "level": "beginner",
+   "summary": "Help people and keep company computers working: hardware, networks, operating systems and security basics.",
+   "description": "IT support specialists set up computers and accounts, solve problems for colleagues and keep devices secure and up to date. It is one of the most common first jobs in tech.",
+   "outcomes": [
+    "Troubleshoot hardware, software and connection problems step by step",
+    "Set up and fix small networks",
+    "Manage users and permissions on Windows and Linux",
+    "Protect accounts and devices from common threats"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "help-desk-technician",
+    "desktop-support-technician",
+    "system-administrator"
+   ],
+   "roles": [
+    "IT Support Specialist"
+   ],
+   "featured": true,
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "PC hardware and troubleshooting",
+     "division": "computer-hardware-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Windows and Active Directory administration",
+     "division": "it-support-it-administration",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Help desk practice and ITSM",
+     "division": "enterprise-it-itsm",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "help-desk-technician",
+   "title": "Help Desk Technician",
+   "area": "IT support and administration",
+   "level": "beginner",
+   "summary": "Be the first person colleagues call: solve common problems, log tickets and explain fixes clearly.",
+   "description": "Help desk technicians answer requests by phone, chat and tickets. They fix what they can, escalate what they can't and keep good records.",
+   "outcomes": [
+    "Diagnose common computer and account problems",
+    "Handle tickets with clear notes and priorities",
+    "Explain a fix to a non-technical person"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "it-support-specialist",
+    "desktop-support-technician"
+   ],
+   "roles": [
+    "Help Desk Technician"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Help desk practice and ITSM",
+     "division": "enterprise-it-itsm",
+     "note": "Coming soon."
+    },
+    {
+     "title": "PC hardware and troubleshooting",
+     "division": "computer-hardware-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "desktop-support-technician",
+   "title": "Desktop Support Technician",
+   "area": "IT support and administration",
+   "level": "beginner",
+   "summary": "Install, repair and manage the computers people use every day, in person and remotely.",
+   "description": "Desktop support technicians set up laptops and desktops, replace parts, install software and keep devices managed and patched.",
+   "outcomes": [
+    "Replace and upgrade common computer parts",
+    "Install and update operating systems and software",
+    "Manage many devices with central tools"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "it-support-specialist",
+    "help-desk-technician",
+    "system-administrator"
+   ],
+   "roles": [
+    "Desktop Support Technician"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "title": "PC hardware and troubleshooting",
+     "division": "computer-hardware-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Windows and Active Directory administration",
+     "division": "it-support-it-administration",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Managing devices and endpoints",
+     "division": "it-support-it-administration",
+     "note": "Coming soon."
+    },
+    {
+     "course": "introduction-to-cybersecurity",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "system-administrator",
+   "title": "System Administrator",
+   "area": "IT support and administration",
+   "level": "beginner",
+   "summary": "Run the servers and services a company depends on: Linux, Windows, networks, backups and automation.",
+   "description": "System administrators install, configure and maintain servers, user accounts, backups and updates, and automate repetitive work.",
+   "outcomes": [
+    "Administer Linux and Windows servers",
+    "Automate routine tasks with scripts",
+    "Plan and test backups",
+    "Secure servers against common attacks"
+   ],
+   "entry": "Computer Fundamentals, or IT support experience.",
+   "related": [
+    "linux-administrator",
+    "windows-administrator",
+    "infrastructure-engineer"
+   ],
+   "roles": [
+    "System Administrator"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Windows and Active Directory administration",
+     "division": "it-support-it-administration",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Shell scripting and automation",
+     "division": "operating-systems",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Storage, backup and data centres",
+     "division": "storage-data-centers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Virtualization fundamentals",
+     "division": "virtualization-containers",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "linux-administrator",
+   "title": "Linux Administrator",
+   "area": "IT support and administration",
+   "level": "beginner",
+   "summary": "Specialise in Linux servers: the command line, services, users, security and automation.",
+   "description": "Linux administrators keep Linux servers healthy: they manage packages and services, users and permissions, logs, security updates and scripts.",
+   "outcomes": [
+    "Manage Linux users, permissions, services and packages",
+    "Write shell scripts to automate administration",
+    "Harden and monitor a Linux server"
+   ],
+   "entry": "Computer Fundamentals.",
+   "related": [
+    "system-administrator",
+    "devops-engineer",
+    "site-reliability-engineer"
+   ],
+   "roles": [
+    "Linux Administrator"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "Linux system administration",
+     "division": "operating-systems",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Shell scripting and automation",
+     "division": "operating-systems",
+     "note": "Coming soon."
+    },
+    {
+     "course": "introduction-to-cybersecurity",
+     "optional": true
+    },
+    {
+     "title": "Monitoring and observability",
+     "division": "performance-reliability-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "windows-administrator",
+   "title": "Windows Administrator",
+   "area": "IT support and administration",
+   "level": "beginner",
+   "summary": "Manage Windows servers and company accounts: Active Directory, group policy, updates and security.",
+   "description": "Windows administrators run Windows Server, user directories, file shares and policies, and keep everything patched and backed up.",
+   "outcomes": [
+    "Manage users and computers in Active Directory",
+    "Apply policies and updates across many machines",
+    "Back up and restore Windows servers"
+   ],
+   "entry": "Computer Fundamentals, or IT support experience.",
+   "related": [
+    "system-administrator",
+    "iam-engineer"
+   ],
+   "roles": [
+    "Windows Administrator"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Windows and Active Directory administration",
+     "division": "it-support-it-administration",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Managing devices and endpoints",
+     "division": "it-support-it-administration",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Shell scripting and automation",
+     "division": "operating-systems",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Storage, backup and data centres",
+     "division": "storage-data-centers",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "network-administrator",
+   "title": "Network Administrator",
+   "area": "Networking",
+   "level": "beginner",
+   "summary": "Keep a company's network running: switches, routers, Wi-Fi, addressing and troubleshooting.",
+   "description": "Network administrators configure and monitor the equipment that connects people and servers, and fix problems when traffic stops flowing.",
+   "outcomes": [
+    "Configure IP addressing and core network services",
+    "Troubleshoot connectivity layer by layer",
+    "Monitor and secure a small business network"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "network-engineer",
+    "system-administrator"
+   ],
+   "roles": [
+    "Network Administrator"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "title": "Routing and switching",
+     "division": "networking-telecommunications",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Network services and troubleshooting",
+     "division": "networking-telecommunications",
+     "note": "Coming soon."
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Network security and monitoring",
+     "division": "cybersecurity",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "network-engineer",
+   "title": "Network Engineer",
+   "area": "Networking",
+   "level": "intermediate",
+   "summary": "Design and build networks: routing, switching, network services, security and automation.",
+   "description": "Network engineers plan, build and improve networks, from office LANs to data-centre and cloud links, and automate their configuration.",
+   "outcomes": [
+    "Configure routing and switching for multi-site networks",
+    "Automate network changes with Python",
+    "Secure a network with segmentation and monitoring"
+   ],
+   "entry": "Networking Fundamentals, or network administration experience.",
+   "related": [
+    "network-administrator",
+    "network-architect",
+    "cloud-engineer"
+   ],
+   "roles": [
+    "Network Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "title": "Routing and switching",
+     "division": "networking-telecommunications",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Network services and troubleshooting",
+     "division": "networking-telecommunications",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Network automation with Python",
+     "division": "networking-telecommunications",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Network security and monitoring",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "network-architect",
+   "title": "Network Architect",
+   "area": "Networking",
+   "level": "professional",
+   "summary": "Plan large networks: design for capacity, resilience, security and cloud connectivity.",
+   "description": "Network architects decide how an organisation's networks fit together, write the designs and standards, and guide the engineers who build them.",
+   "outcomes": [
+    "Produce a network design for a multi-site organisation",
+    "Evaluate trade-offs between resilience, cost and security",
+    "Integrate on-premises and cloud networks"
+   ],
+   "entry": "Several years as a network engineer.",
+   "related": [
+    "network-engineer",
+    "cloud-architect",
+    "solutions-architect"
+   ],
+   "roles": [
+    "Network Architect"
+   ],
+   "steps": [
+    {
+     "course": "networking-fundamentals",
+     "optional": true
+    },
+    {
+     "title": "Routing and switching",
+     "division": "networking-telecommunications",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Network design and architecture",
+     "division": "networking-telecommunications",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Network security and monitoring",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Cloud fundamentals",
+     "division": "cloud-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Cloud architecture and design",
+     "division": "cloud-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Security architecture",
+     "division": "cybersecurity",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "cloud-engineer",
+   "title": "Cloud Engineer",
+   "area": "Cloud, DevOps and infrastructure",
+   "level": "intermediate",
+   "summary": "Build and run systems in the cloud: Linux, networking, containers and infrastructure as code.",
+   "description": "Cloud engineers deploy and operate applications on cloud platforms, automate infrastructure and keep costs and security under control.",
+   "outcomes": [
+    "Deploy applications to a cloud platform",
+    "Describe infrastructure as code",
+    "Run containers in production",
+    "Apply cloud security basics"
+   ],
+   "entry": "Computer Fundamentals; Linux and networking help.",
+   "related": [
+    "devops-engineer",
+    "cloud-architect",
+    "infrastructure-engineer"
+   ],
+   "roles": [
+    "Cloud Engineer"
+   ],
+   "featured": true,
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "Cloud fundamentals",
+     "division": "cloud-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Containers with Docker",
+     "division": "virtualization-containers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Infrastructure as code",
+     "division": "devops-sre-platform-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Cloud security",
+     "division": "cybersecurity",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "cloud-architect",
+   "title": "Cloud Architect",
+   "area": "Cloud, DevOps and infrastructure",
+   "level": "professional",
+   "summary": "Design cloud systems that are reliable, secure and affordable, and guide teams that build them.",
+   "description": "Cloud architects choose cloud services and patterns, design for failure and cost, and set the standards engineering teams follow.",
+   "outcomes": [
+    "Design a multi-tier cloud architecture with failure in mind",
+    "Estimate and control cloud costs",
+    "Apply security and compliance controls in the cloud"
+   ],
+   "entry": "Experience as a cloud or infrastructure engineer.",
+   "related": [
+    "cloud-engineer",
+    "solutions-architect",
+    "security-architect"
+   ],
+   "roles": [
+    "Cloud Architect"
+   ],
+   "steps": [
+    {
+     "title": "Cloud fundamentals",
+     "division": "cloud-computing",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "Cloud architecture and design",
+     "division": "cloud-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Kubernetes fundamentals",
+     "division": "virtualization-containers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Infrastructure as code",
+     "division": "devops-sre-platform-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Cloud security",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "System design",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "devops-engineer",
+   "title": "DevOps Engineer",
+   "area": "Cloud, DevOps and infrastructure",
+   "level": "intermediate",
+   "summary": "Keep software shipping: Linux, Git, scripting, containers, CI/CD and monitoring.",
+   "description": "DevOps engineers build the pipelines and tools that test, ship and run software, so developers can release often and safely.",
+   "outcomes": [
+    "Administer Linux servers and write automation scripts",
+    "Build a CI/CD pipeline",
+    "Run applications in containers and Kubernetes",
+    "Monitor services and respond to alerts"
+   ],
+   "entry": "Computer Fundamentals; some Linux helps.",
+   "related": [
+    "cloud-engineer",
+    "platform-engineer",
+    "site-reliability-engineer"
+   ],
+   "roles": [
+    "DevOps Engineer"
+   ],
+   "featured": true,
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "title": "Containers with Docker",
+     "division": "virtualization-containers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "CI/CD pipelines",
+     "division": "devops-sre-platform-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Kubernetes fundamentals",
+     "division": "virtualization-containers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Infrastructure as code",
+     "division": "devops-sre-platform-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Monitoring and observability",
+     "division": "performance-reliability-engineering",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "platform-engineer",
+   "title": "Platform Engineer",
+   "area": "Cloud, DevOps and infrastructure",
+   "level": "advanced",
+   "summary": "Build the internal platform developers use to ship: paved paths, self-service infrastructure and tooling.",
+   "description": "Platform engineers turn infrastructure into products for developers: templates, pipelines and self-service tools that make the right way the easy way.",
+   "outcomes": [
+    "Design self-service infrastructure for developers",
+    "Operate Kubernetes-based platforms",
+    "Measure developer experience and platform reliability"
+   ],
+   "entry": "Experience in DevOps or backend engineering.",
+   "related": [
+    "devops-engineer",
+    "site-reliability-engineer"
+   ],
+   "roles": [
+    "Platform Engineer"
+   ],
+   "steps": [
+    {
+     "course": "linux-fundamentals",
+     "optional": true
+    },
+    {
+     "course": "git-development-workflow",
+     "optional": true
+    },
+    {
+     "title": "Containers with Docker",
+     "division": "virtualization-containers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Kubernetes fundamentals",
+     "division": "virtualization-containers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "CI/CD pipelines",
+     "division": "devops-sre-platform-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Infrastructure as code",
+     "division": "devops-sre-platform-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Building internal developer platforms",
+     "division": "devops-sre-platform-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Monitoring and observability",
+     "division": "performance-reliability-engineering",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "site-reliability-engineer",
+   "title": "Site Reliability Engineer",
+   "area": "Cloud, DevOps and infrastructure",
+   "level": "advanced",
+   "summary": "Keep services fast and available using software: monitoring, incident response and reliability targets.",
+   "description": "SREs apply software engineering to operations: they set reliability targets, build monitoring, lead incident response and remove repetitive work.",
+   "outcomes": [
+    "Define service level objectives and error budgets",
+    "Build monitoring and alerting that finds real problems",
+    "Run incident response and blameless reviews"
+   ],
+   "entry": "Experience in DevOps, system administration or backend development.",
+   "related": [
+    "devops-engineer",
+    "performance-engineer",
+    "platform-engineer"
+   ],
+   "roles": [
+    "Site Reliability Engineer"
+   ],
+   "steps": [
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "Containers with Docker",
+     "division": "virtualization-containers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Kubernetes fundamentals",
+     "division": "virtualization-containers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Monitoring and observability",
+     "division": "performance-reliability-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Site reliability engineering practice",
+     "division": "performance-reliability-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Performance testing and tuning",
+     "division": "performance-reliability-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "infrastructure-engineer",
+   "title": "Infrastructure Engineer",
+   "area": "Cloud, DevOps and infrastructure",
+   "level": "intermediate",
+   "summary": "Build the servers, storage, networks and virtual machines that everything else runs on.",
+   "description": "Infrastructure engineers design and maintain compute, storage and network resources, on-premises and in the cloud, and automate how they are provisioned.",
+   "outcomes": [
+    "Provision servers, storage and networks automatically",
+    "Run virtualised and cloud infrastructure",
+    "Plan capacity, backups and recovery"
+   ],
+   "entry": "Computer Fundamentals; system administration helps.",
+   "related": [
+    "system-administrator",
+    "cloud-engineer",
+    "devops-engineer"
+   ],
+   "roles": [
+    "Infrastructure Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "title": "Virtualization fundamentals",
+     "division": "virtualization-containers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Storage, backup and data centres",
+     "division": "storage-data-centers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Cloud fundamentals",
+     "division": "cloud-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Infrastructure as code",
+     "division": "devops-sre-platform-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Shell scripting and automation",
+     "division": "operating-systems",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "backend-engineer",
+   "title": "Backend Engineer",
+   "area": "Software development",
+   "level": "beginner",
+   "summary": "Build the server side of apps: Python, databases, Linux, Git and web APIs, up to a deployed service.",
+   "description": "Backend engineers write the code that runs on servers: it stores data, checks who is allowed to do what and answers the requests apps and websites send.",
+   "outcomes": [
+    "Write clean, tested Python programs",
+    "Design a relational database and query it with SQL",
+    "Build and deploy a web API",
+    "Work in a team with Git"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "full-stack-engineer",
+    "software-engineer",
+    "database-engineer"
+   ],
+   "roles": [
+    "Backend Engineer"
+   ],
+   "featured": true,
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "web-foundations",
+     "optional": true
+    },
+    {
+     "title": "Web APIs with Python and FastAPI",
+     "division": "web-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Software testing fundamentals",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Containers with Docker",
+     "division": "virtualization-containers",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "frontend-engineer",
+   "title": "Frontend Engineer",
+   "area": "Software development",
+   "level": "beginner",
+   "summary": "Build the part of websites people see and use: HTML, CSS, JavaScript, accessibility and React.",
+   "description": "Frontend engineers turn designs into fast, accessible interfaces that work on every screen and connect them to backend APIs.",
+   "outcomes": [
+    "Build responsive, accessible pages",
+    "Write modern JavaScript and TypeScript",
+    "Build an app with React",
+    "Work in a team with Git"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "full-stack-engineer",
+    "software-engineer"
+   ],
+   "roles": [
+    "Frontend Engineer"
+   ],
+   "featured": true,
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "web-foundations"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "JavaScript in depth",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "TypeScript",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Building apps with React",
+     "division": "web-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Web accessibility in practice",
+     "division": "web-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Software testing fundamentals",
+     "division": "software-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "full-stack-engineer",
+   "title": "Full-Stack Engineer",
+   "area": "Software development",
+   "level": "intermediate",
+   "summary": "Build complete web applications: the interface, the API, the database and the deployment.",
+   "description": "Full-stack engineers work across the whole web application, from the page in the browser to the server and database behind it.",
+   "outcomes": [
+    "Build a web interface and the API behind it",
+    "Model data in a relational database",
+    "Deploy and maintain a complete web app"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "frontend-engineer",
+    "backend-engineer"
+   ],
+   "roles": [
+    "Full-Stack Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "web-foundations"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "title": "JavaScript in depth",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Building apps with React",
+     "division": "web-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Web APIs with Python and FastAPI",
+     "division": "web-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Containers with Docker",
+     "division": "virtualization-containers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Full-stack project: from database to deployment",
+     "division": "web-engineering",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "software-engineer",
+   "title": "Software Engineer",
+   "area": "Software development",
+   "level": "beginner",
+   "summary": "Learn to build software properly: programming, data structures, design, testing and teamwork.",
+   "description": "Software engineers design, write, test and maintain software, and work with others to keep it correct and easy to change.",
+   "outcomes": [
+    "Solve problems with appropriate data structures and algorithms",
+    "Design code that is easy to test and change",
+    "Write automated tests",
+    "Collaborate through code review"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "backend-engineer",
+    "software-architect",
+    "technical-lead"
+   ],
+   "roles": [
+    "Software Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "title": "Data structures and algorithms",
+     "division": "computer-science",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Object-oriented design",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Software testing fundamentals",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "How computers compute: CS foundations",
+     "division": "computer-science",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "Software architecture",
+     "division": "software-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "software-architect",
+   "title": "Software Architect",
+   "area": "Software development",
+   "level": "professional",
+   "summary": "Shape how large systems are built: architecture styles, trade-offs, quality attributes and documentation.",
+   "description": "Software architects make the high-level design decisions for systems, document them and help teams build software that stays reliable and changeable.",
+   "outcomes": [
+    "Compare architecture styles for a given problem",
+    "Document decisions and their trade-offs",
+    "Design for scalability, security and maintainability"
+   ],
+   "entry": "Several years as a software engineer.",
+   "related": [
+    "software-engineer",
+    "solutions-architect",
+    "technical-lead"
+   ],
+   "roles": [
+    "Software Architect"
+   ],
+   "steps": [
+    {
+     "title": "Data structures and algorithms",
+     "division": "computer-science",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "Object-oriented design",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Software architecture",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "System design",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Security architecture",
+     "division": "cybersecurity",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "Cloud architecture and design",
+     "division": "cloud-computing",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "mobile-engineer",
+   "title": "Mobile Engineer",
+   "area": "Mobile, desktop and games",
+   "level": "beginner",
+   "summary": "Build apps for phones: programming, app design, APIs and publishing to app stores.",
+   "description": "Mobile engineers build apps for Android and iOS, often with a cross-platform toolkit, and connect them to backend services.",
+   "outcomes": [
+    "Build a cross-platform mobile app",
+    "Connect an app to a web API",
+    "Publish and update an app"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "android-engineer",
+    "ios-engineer"
+   ],
+   "roles": [
+    "Mobile Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "Cross-platform apps with Flutter",
+     "division": "mobile-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Web APIs with Python and FastAPI",
+     "division": "web-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "Software testing fundamentals",
+     "division": "software-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "android-engineer",
+   "title": "Android Engineer",
+   "area": "Mobile, desktop and games",
+   "level": "beginner",
+   "summary": "Build native Android apps with Kotlin: layouts, data, networking and publishing.",
+   "description": "Android engineers build and maintain apps for Android phones and tablets using Kotlin and Android's own tools.",
+   "outcomes": [
+    "Write Kotlin programs",
+    "Build native Android screens and navigation",
+    "Store data and call APIs from an app"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "mobile-engineer",
+    "ios-engineer"
+   ],
+   "roles": [
+    "Android Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "Kotlin programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Android development",
+     "division": "mobile-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Software testing fundamentals",
+     "division": "software-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "ios-engineer",
+   "title": "iOS Engineer",
+   "area": "Mobile, desktop and games",
+   "level": "beginner",
+   "summary": "Build native iPhone and iPad apps with Swift.",
+   "description": "iOS engineers build and maintain apps for Apple devices using Swift and Apple's frameworks.",
+   "outcomes": [
+    "Write Swift programs",
+    "Build native iOS screens",
+    "Store data and call APIs from an app"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "mobile-engineer",
+    "android-engineer"
+   ],
+   "roles": [
+    "iOS Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "Swift programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "iOS development",
+     "division": "mobile-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Software testing fundamentals",
+     "division": "software-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "desktop-developer",
+   "title": "Desktop Developer",
+   "area": "Mobile, desktop and games",
+   "level": "beginner",
+   "summary": "Build applications that run on Windows, macOS and Linux computers.",
+   "description": "Desktop developers build installable applications for computers, from office tools to creative software.",
+   "outcomes": [
+    "Build a desktop application with a graphical interface",
+    "Package and distribute it",
+    "Store data locally and safely"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "software-engineer",
+    "game-developer"
+   ],
+   "roles": [
+    "Desktop Developer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "C# programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Desktop application development",
+     "division": "desktop-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Object-oriented design",
+     "division": "software-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "game-developer",
+   "title": "Game Developer",
+   "area": "Mobile, desktop and games",
+   "level": "beginner",
+   "summary": "Make games: programming, game engines, maths for games and graphics basics.",
+   "description": "Game developers program gameplay, physics, interfaces and tools, usually inside a game engine.",
+   "outcomes": [
+    "Build a small game in a game engine",
+    "Use vectors and transforms for movement",
+    "Structure game code so it can grow"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "graphics-engineer",
+    "ar-vr-developer"
+   ],
+   "roles": [
+    "Game Developer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "C# programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Linear algebra for computing",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Game development with a game engine",
+     "division": "game-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Computer graphics and rendering",
+     "division": "graphics-rendering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "qa-engineer",
+   "title": "QA Engineer",
+   "area": "Quality and performance",
+   "level": "beginner",
+   "summary": "Find problems before users do: test design, bug reports, web basics and automation.",
+   "description": "QA engineers plan and run tests, report bugs clearly and help teams decide when software is ready to release.",
+   "outcomes": [
+    "Design test cases from requirements",
+    "Write clear, reproducible bug reports",
+    "Automate simple tests"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "test-automation-engineer",
+    "performance-engineer"
+   ],
+   "roles": [
+    "QA Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "web-foundations"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "Software testing fundamentals",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "course": "programming-fundamentals-python",
+     "optional": true
+    },
+    {
+     "title": "Test automation",
+     "division": "software-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "test-automation-engineer",
+   "title": "Test Automation Engineer",
+   "area": "Quality and performance",
+   "level": "intermediate",
+   "summary": "Write code that tests code: test frameworks, browser automation and tests in CI pipelines.",
+   "description": "Test automation engineers build automated test suites and run them in pipelines so every change is checked.",
+   "outcomes": [
+    "Write automated unit, API and browser tests",
+    "Run tests automatically in CI",
+    "Keep test suites fast and reliable"
+   ],
+   "entry": "Basic programming.",
+   "related": [
+    "qa-engineer",
+    "software-engineer"
+   ],
+   "roles": [
+    "Test Automation Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "web-foundations"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "Software testing fundamentals",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Test automation",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "CI/CD pipelines",
+     "division": "devops-sre-platform-engineering",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "performance-engineer",
+   "title": "Performance Engineer",
+   "area": "Quality and performance",
+   "level": "advanced",
+   "summary": "Make systems fast: measure, load-test, find bottlenecks and fix them.",
+   "description": "Performance engineers measure how software behaves under load, find what slows it down and work with teams to fix it.",
+   "outcomes": [
+    "Design and run load tests",
+    "Find bottlenecks with profiling and monitoring",
+    "Recommend and verify fixes"
+   ],
+   "entry": "Programming and Linux experience.",
+   "related": [
+    "site-reliability-engineer",
+    "test-automation-engineer"
+   ],
+   "roles": [
+    "Performance Engineer"
+   ],
+   "steps": [
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "title": "Performance testing and tuning",
+     "division": "performance-reliability-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Monitoring and observability",
+     "division": "performance-reliability-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Advanced database design and performance",
+     "division": "database-systems",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "database-administrator",
+   "title": "Database Administrator",
+   "area": "Data and databases",
+   "level": "beginner",
+   "summary": "Keep databases fast, safe and available: SQL, backups, users, performance and Linux.",
+   "description": "Database administrators install and maintain database servers, manage access, run backups and tune performance.",
+   "outcomes": [
+    "Write and optimise SQL queries",
+    "Back up and restore databases",
+    "Manage users and permissions",
+    "Monitor and tune a PostgreSQL server"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "database-engineer",
+    "data-engineer"
+   ],
+   "roles": [
+    "Database Administrator"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "title": "Database administration with PostgreSQL",
+     "division": "database-systems",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Advanced database design and performance",
+     "division": "database-systems",
+     "note": "Coming soon."
+    },
+    {
+     "course": "introduction-to-cybersecurity",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "database-engineer",
+   "title": "Database Engineer",
+   "area": "Data and databases",
+   "level": "intermediate",
+   "summary": "Design databases and the code around them: modelling, performance, NoSQL and migrations.",
+   "description": "Database engineers design schemas, choose the right database for each job and make data access fast and reliable.",
+   "outcomes": [
+    "Model data for relational and NoSQL databases",
+    "Plan safe schema migrations",
+    "Tune queries and indexes"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "database-administrator",
+    "data-engineer",
+    "backend-engineer"
+   ],
+   "roles": [
+    "Database Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "Advanced database design and performance",
+     "division": "database-systems",
+     "note": "Coming soon."
+    },
+    {
+     "title": "NoSQL databases",
+     "division": "database-systems",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Database administration with PostgreSQL",
+     "division": "database-systems",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "data-engineer",
+   "title": "Data Engineer",
+   "area": "Data and databases",
+   "level": "intermediate",
+   "summary": "Build the pipelines that move and clean data so others can analyse it.",
+   "description": "Data engineers collect data from many sources, clean and transform it, and load it into systems where analysts and scientists can use it.",
+   "outcomes": [
+    "Build an ETL pipeline in Python",
+    "Model data for analytics",
+    "Schedule and monitor data jobs"
+   ],
+   "entry": "Basic SQL and Python help.",
+   "related": [
+    "data-analyst",
+    "ml-engineer",
+    "database-engineer"
+   ],
+   "roles": [
+    "Data Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "Data pipelines and ETL",
+     "division": "data-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Big data processing",
+     "division": "data-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Cloud fundamentals",
+     "division": "cloud-computing",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "Containers with Docker",
+     "division": "virtualization-containers",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "data-analyst",
+   "title": "Data Analyst",
+   "area": "Data and databases",
+   "level": "beginner",
+   "summary": "Answer real questions with data: SQL, Python, statistics and clear charts.",
+   "description": "Data analysts collect, clean and explore data, then explain what it means to people who make decisions.",
+   "outcomes": [
+    "Query and summarise data with SQL",
+    "Process data with Python and pandas",
+    "Apply basic statistics",
+    "Present findings with clear charts"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "bi-developer",
+    "data-scientist",
+    "data-engineer"
+   ],
+   "roles": [
+    "Data Analyst"
+   ],
+   "featured": true,
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "title": "Statistics for data analysis",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Data analysis with pandas",
+     "division": "data-science-analytics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Data visualisation and dashboards",
+     "division": "data-science-analytics",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "bi-developer",
+   "title": "BI Developer",
+   "area": "Data and databases",
+   "level": "intermediate",
+   "summary": "Turn company data into dashboards and reports people use to make decisions.",
+   "description": "BI developers model business data, build dashboards and reports and make sure the numbers are correct.",
+   "outcomes": [
+    "Model data for reporting",
+    "Build interactive dashboards",
+    "Check that reported numbers are correct"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "data-analyst",
+    "data-engineer"
+   ],
+   "roles": [
+    "BI Developer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "title": "Statistics for data analysis",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Business intelligence and data modelling",
+     "division": "data-science-analytics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Data visualisation and dashboards",
+     "division": "data-science-analytics",
+     "note": "Coming soon."
+    },
+    {
+     "course": "programming-fundamentals-python",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "data-scientist",
+   "title": "Data Scientist",
+   "area": "Data and databases",
+   "level": "intermediate",
+   "summary": "Use statistics and machine learning to find patterns and make predictions from data.",
+   "description": "Data scientists frame questions, explore data, build models and explain results honestly, including their limits.",
+   "outcomes": [
+    "Explore and clean data with Python",
+    "Choose and evaluate machine learning models",
+    "Communicate results and their uncertainty"
+   ],
+   "entry": "Basic Python helps.",
+   "related": [
+    "data-analyst",
+    "ml-engineer",
+    "ai-researcher"
+   ],
+   "roles": [
+    "Data Scientist"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "title": "Statistics for data analysis",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Data analysis with pandas",
+     "division": "data-science-analytics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Mathematics for machine learning",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Machine learning foundations",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Data visualisation and dashboards",
+     "division": "data-science-analytics",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "ml-engineer",
+   "title": "ML Engineer",
+   "area": "AI and machine learning",
+   "level": "intermediate",
+   "summary": "Build, deploy and maintain machine learning models in real systems.",
+   "description": "ML engineers turn models into dependable products: they build training pipelines, serve models and monitor them in production.",
+   "outcomes": [
+    "Train and evaluate machine learning models",
+    "Deploy a model behind an API",
+    "Monitor models for drift and errors"
+   ],
+   "entry": "Python programming.",
+   "related": [
+    "data-scientist",
+    "ai-engineer"
+   ],
+   "roles": [
+    "ML Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "Mathematics for machine learning",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Machine learning foundations",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Deep learning",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Containers with Docker",
+     "division": "virtualization-containers",
+     "note": "Coming soon."
+    },
+    {
+     "title": "MLOps: deploying machine learning",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "ai-engineer",
+   "title": "AI Engineer",
+   "area": "AI and machine learning",
+   "level": "intermediate",
+   "summary": "Build AI systems: machine learning foundations, deep learning and language-model applications.",
+   "description": "AI engineers design and build systems that use machine learning and large language models, and evaluate whether they work safely.",
+   "outcomes": [
+    "Explain how modern AI models are trained and used",
+    "Build an application on a language model",
+    "Evaluate AI output for quality and safety"
+   ],
+   "entry": "Python programming.",
+   "related": [
+    "ml-engineer",
+    "ai-application-engineer",
+    "nlp-engineer"
+   ],
+   "roles": [
+    "AI Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "title": "Artificial intelligence foundations",
+     "division": "artificial-intelligence",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Mathematics for machine learning",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Machine learning foundations",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Deep learning",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Building applications with large language models",
+     "division": "artificial-intelligence",
+     "note": "Coming soon."
+    },
+    {
+     "title": "MLOps: deploying machine learning",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "ai-application-engineer",
+   "title": "AI Application Engineer",
+   "area": "AI and machine learning",
+   "level": "beginner",
+   "summary": "Build useful apps on top of AI models: APIs, prompts, retrieval and evaluation.",
+   "description": "AI application engineers connect language models to real products: they design prompts, connect data and tools, and test results.",
+   "outcomes": [
+    "Call AI model APIs from your own code",
+    "Ground model answers in your own data",
+    "Test and evaluate AI features"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "ai-engineer",
+    "backend-engineer"
+   ],
+   "roles": [
+    "AI Application Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "course": "web-foundations",
+     "optional": true
+    },
+    {
+     "title": "Web APIs with Python and FastAPI",
+     "division": "web-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Building applications with large language models",
+     "division": "artificial-intelligence",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Software testing fundamentals",
+     "division": "software-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "ai-researcher",
+   "title": "AI Researcher",
+   "area": "AI and machine learning",
+   "level": "expert",
+   "summary": "Push AI forward: mathematics, deep learning, research methods and reproducible experiments.",
+   "description": "AI researchers study how learning systems work, propose new methods and test them with careful, reproducible experiments.",
+   "outcomes": [
+    "Read and reproduce published results",
+    "Design and run controlled experiments",
+    "Write up research clearly"
+   ],
+   "entry": "Strong programming and mathematics.",
+   "related": [
+    "ml-engineer",
+    "research-software-engineer"
+   ],
+   "roles": [
+    "AI Researcher"
+   ],
+   "steps": [
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "title": "Mathematics for machine learning",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Linear algebra for computing",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Machine learning foundations",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Deep learning",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Research methods and scientific writing",
+     "division": "scientific-research-innovation",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Natural language processing",
+     "division": "artificial-intelligence",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "Computer vision",
+     "division": "computer-vision",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "nlp-engineer",
+   "title": "NLP Engineer",
+   "area": "AI and machine learning",
+   "level": "advanced",
+   "summary": "Build systems that work with human language: text processing, language models and evaluation.",
+   "description": "NLP engineers build software that understands, classifies, searches or generates text, and measure how well it works.",
+   "outcomes": [
+    "Process and represent text for machine learning",
+    "Fine-tune or adapt language models",
+    "Evaluate language systems fairly"
+   ],
+   "entry": "Python and machine learning basics.",
+   "related": [
+    "ai-engineer",
+    "ai-researcher"
+   ],
+   "roles": [
+    "NLP Engineer"
+   ],
+   "steps": [
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "title": "Mathematics for machine learning",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Machine learning foundations",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Deep learning",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Natural language processing",
+     "division": "artificial-intelligence",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Building applications with large language models",
+     "division": "artificial-intelligence",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "computer-vision-engineer",
+   "title": "Computer Vision Engineer",
+   "area": "AI and machine learning",
+   "level": "advanced",
+   "summary": "Build systems that understand images and video.",
+   "description": "Computer vision engineers build software that detects, recognises and tracks things in images and video, from quality control to robotics.",
+   "outcomes": [
+    "Process images with classical techniques",
+    "Train deep learning models for vision tasks",
+    "Deploy a vision model on real data"
+   ],
+   "entry": "Python and machine learning basics.",
+   "related": [
+    "ai-engineer",
+    "robotics-engineer"
+   ],
+   "roles": [
+    "Computer Vision Engineer"
+   ],
+   "steps": [
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "title": "Linear algebra for computing",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Mathematics for machine learning",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Machine learning foundations",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Deep learning",
+     "division": "machine-learning-deep-learning",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Computer vision",
+     "division": "computer-vision",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Robotics fundamentals with ROS 2",
+     "division": "robotics-embedded-systems",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "cybersecurity-analyst",
+   "title": "Cybersecurity Analyst",
+   "area": "Cybersecurity",
+   "level": "beginner",
+   "summary": "Learn to defend systems: networks, Linux and security basics first, then monitoring and incident response.",
+   "description": "Cybersecurity analysts watch for attacks, investigate alerts and help fix weaknesses before someone uses them.",
+   "outcomes": [
+    "Explain how networks carry traffic and where attacks happen",
+    "Investigate a Linux system from the command line",
+    "Triage alerts and follow an incident response process"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "soc-analyst",
+    "security-engineer",
+    "digital-forensics-analyst"
+   ],
+   "roles": [
+    "Cybersecurity Analyst"
+   ],
+   "featured": true,
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "course": "programming-fundamentals-python",
+     "optional": true
+    },
+    {
+     "title": "Network security and monitoring",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Security operations and incident response",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "soc-analyst",
+   "title": "SOC Analyst",
+   "area": "Cybersecurity",
+   "level": "beginner",
+   "summary": "Work in a security operations centre: monitor alerts, investigate incidents and escalate threats.",
+   "description": "SOC analysts watch security tools around the clock, separate real attacks from noise and start the response.",
+   "outcomes": [
+    "Read logs and alerts from security tools",
+    "Investigate and document an incident",
+    "Escalate with clear evidence"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "cybersecurity-analyst",
+    "digital-forensics-analyst"
+   ],
+   "roles": [
+    "SOC Analyst"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Network security and monitoring",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Security operations and incident response",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Digital forensics",
+     "division": "cybersecurity",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "security-engineer",
+   "title": "Security Engineer",
+   "area": "Cybersecurity",
+   "level": "intermediate",
+   "summary": "Build security into systems: hardening, identity, network security, cloud security and automation.",
+   "description": "Security engineers design and run the controls that protect systems: secure configurations, identity, monitoring and automated checks.",
+   "outcomes": [
+    "Harden servers and networks",
+    "Set up identity and access controls",
+    "Automate security checks in pipelines"
+   ],
+   "entry": "Networking and Linux basics.",
+   "related": [
+    "cybersecurity-analyst",
+    "security-architect",
+    "application-security-engineer"
+   ],
+   "roles": [
+    "Security Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Network security and monitoring",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Identity and access management",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Cloud security",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Secure coding and application security",
+     "division": "cybersecurity",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "application-security-engineer",
+   "title": "Application Security Engineer",
+   "area": "Cybersecurity",
+   "level": "intermediate",
+   "summary": "Help developers write secure software: common vulnerabilities, secure code review and testing.",
+   "description": "Application security engineers find and prevent weaknesses in software, review code and teach teams to build securely.",
+   "outcomes": [
+    "Find common web vulnerabilities in code",
+    "Recommend and verify fixes",
+    "Add security testing to development"
+   ],
+   "entry": "Programming and web basics.",
+   "related": [
+    "security-engineer",
+    "penetration-tester"
+   ],
+   "roles": [
+    "Application Security Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "web-foundations"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Secure coding and application security",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Ethical hacking in authorised labs",
+     "division": "cybersecurity",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "penetration-tester",
+   "title": "Penetration Tester (authorised labs)",
+   "area": "Cybersecurity",
+   "level": "intermediate",
+   "summary": "Learn how attackers work so you can find weaknesses first, always with permission and in legal labs.",
+   "description": "Penetration testers are hired to test systems the way an attacker would, with written permission, and report how to fix what they find. All practice in this path uses your own machines or legal practice targets.",
+   "outcomes": [
+    "Plan a test within an agreed, written scope",
+    "Find and explain common vulnerabilities in lab systems",
+    "Write a report with clear fixes"
+   ],
+   "entry": "Networking, Linux and security basics.",
+   "related": [
+    "application-security-engineer",
+    "security-engineer"
+   ],
+   "roles": [
+    "Penetration Tester (authorised labs)"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "web-foundations"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Network security and monitoring",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Secure coding and application security",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Ethical hacking in authorised labs",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "security-architect",
+   "title": "Security Architect",
+   "area": "Cybersecurity",
+   "level": "professional",
+   "summary": "Design security for whole organisations: architecture, identity, cloud and risk.",
+   "description": "Security architects design how an organisation's systems are protected, set security standards and review designs for risk.",
+   "outcomes": [
+    "Design layered security for a system",
+    "Assess and prioritise risks",
+    "Set security standards teams can follow"
+   ],
+   "entry": "Several years in security or infrastructure.",
+   "related": [
+    "security-engineer",
+    "cloud-architect",
+    "enterprise-architect"
+   ],
+   "roles": [
+    "Security Architect"
+   ],
+   "steps": [
+    {
+     "course": "introduction-to-cybersecurity",
+     "optional": true
+    },
+    {
+     "title": "Network security and monitoring",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Identity and access management",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Cloud security",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Security architecture",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Security governance, risk and compliance",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "digital-forensics-analyst",
+   "title": "Digital Forensics Analyst",
+   "area": "Cybersecurity",
+   "level": "intermediate",
+   "summary": "Investigate what happened on a computer after an incident, preserving evidence properly.",
+   "description": "Digital forensics analysts collect and examine evidence from computers, phones and networks, and document findings so they stand up to scrutiny.",
+   "outcomes": [
+    "Collect and preserve digital evidence correctly",
+    "Rebuild a timeline of events from artefacts",
+    "Write a clear forensic report"
+   ],
+   "entry": "Operating system and security basics.",
+   "related": [
+    "soc-analyst",
+    "malware-analyst"
+   ],
+   "roles": [
+    "Digital Forensics Analyst"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Digital forensics",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Security operations and incident response",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Malware analysis in a safe lab",
+     "division": "cybersecurity",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "malware-analyst",
+   "title": "Malware Analyst",
+   "area": "Cybersecurity",
+   "level": "advanced",
+   "summary": "Understand how malicious software works, safely, in an isolated lab, and how to detect it.",
+   "description": "Malware analysts examine malicious programs in isolated labs to understand what they do and write detections that stop them.",
+   "outcomes": [
+    "Set up an isolated analysis lab",
+    "Analyse malware behaviour safely",
+    "Write detection rules from findings"
+   ],
+   "entry": "Security, operating system and programming basics.",
+   "related": [
+    "reverse-engineer",
+    "digital-forensics-analyst"
+   ],
+   "roles": [
+    "Malware Analyst"
+   ],
+   "steps": [
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "C programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Computer architecture and assembly",
+     "division": "computer-hardware-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Malware analysis in a safe lab",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Reverse engineering fundamentals",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "reverse-engineer",
+   "title": "Reverse Engineer",
+   "area": "Cybersecurity",
+   "level": "advanced",
+   "summary": "Work out how compiled software works from the inside: assembly, debuggers and disassemblers.",
+   "description": "Reverse engineers study compiled programs to understand them, for security research, compatibility or malware analysis.",
+   "outcomes": [
+    "Read assembly code",
+    "Use a debugger and a disassembler",
+    "Explain what an unknown program does"
+   ],
+   "entry": "Programming in C helps.",
+   "related": [
+    "malware-analyst",
+    "firmware-engineer"
+   ],
+   "roles": [
+    "Reverse Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "title": "C programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Computer architecture and assembly",
+     "division": "computer-hardware-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Reverse engineering fundamentals",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Malware analysis in a safe lab",
+     "division": "cybersecurity",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "iam-engineer",
+   "title": "IAM Engineer",
+   "area": "Cybersecurity",
+   "level": "intermediate",
+   "summary": "Control who can access what: identity, single sign-on, multi-factor authentication and access reviews.",
+   "description": "IAM engineers run identity systems: accounts, groups, single sign-on, multi-factor authentication and the rules for who gets access.",
+   "outcomes": [
+    "Design roles and access rules",
+    "Set up single sign-on and multi-factor authentication",
+    "Run access reviews"
+   ],
+   "entry": "IT administration or security basics.",
+   "related": [
+    "security-engineer",
+    "windows-administrator"
+   ],
+   "roles": [
+    "IAM Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Windows and Active Directory administration",
+     "division": "it-support-it-administration",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Identity and access management",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Cloud security",
+     "division": "cybersecurity",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "security-grc-specialist",
+   "title": "Security GRC Specialist",
+   "area": "Cybersecurity",
+   "level": "intermediate",
+   "summary": "Manage security governance, risk and compliance: policies, risk assessments and audits.",
+   "description": "GRC specialists turn laws, standards and risks into policies and controls, and check that the organisation follows them.",
+   "outcomes": [
+    "Run a security risk assessment",
+    "Write security policies people can follow",
+    "Prepare for an audit"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "security-architect",
+    "it-consultant"
+   ],
+   "roles": [
+    "Security GRC Specialist"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Security governance, risk and compliance",
+     "division": "cybersecurity",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    },
+    {
+     "title": "IT project management",
+     "division": "project-program-management",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "embedded-engineer",
+   "title": "Embedded Engineer",
+   "area": "Hardware, embedded and emerging tech",
+   "level": "intermediate",
+   "summary": "Program the small computers inside devices: C, electronics and microcontrollers.",
+   "description": "Embedded engineers write software for microcontrollers in devices from thermostats to cars, working close to the hardware.",
+   "outcomes": [
+    "Write C for microcontrollers",
+    "Read datasheets and use hardware peripherals",
+    "Debug software running on a device"
+   ],
+   "entry": "Programming basics.",
+   "related": [
+    "firmware-engineer",
+    "iot-engineer",
+    "robotics-engineer"
+   ],
+   "roles": [
+    "Embedded Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "title": "C programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Digital electronics",
+     "division": "computer-hardware-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Computer architecture and assembly",
+     "division": "computer-hardware-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Embedded systems programming",
+     "division": "robotics-embedded-systems",
+     "note": "Coming soon."
+    },
+    {
+     "course": "git-development-workflow",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "firmware-engineer",
+   "title": "Firmware Engineer",
+   "area": "Hardware, embedded and emerging tech",
+   "level": "advanced",
+   "summary": "Write the low-level software that starts and controls hardware.",
+   "description": "Firmware engineers write the code stored on chips that boots devices and controls their hardware, where reliability and size matter most.",
+   "outcomes": [
+    "Write and debug firmware in C",
+    "Work with bootloaders and hardware drivers",
+    "Update firmware safely in the field"
+   ],
+   "entry": "C and embedded basics.",
+   "related": [
+    "embedded-engineer",
+    "computer-hardware-engineer"
+   ],
+   "roles": [
+    "Firmware Engineer"
+   ],
+   "steps": [
+    {
+     "title": "C programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Digital electronics",
+     "division": "computer-hardware-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Computer architecture and assembly",
+     "division": "computer-hardware-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Embedded systems programming",
+     "division": "robotics-embedded-systems",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Firmware development",
+     "division": "robotics-embedded-systems",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Reverse engineering fundamentals",
+     "division": "cybersecurity",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "iot-engineer",
+   "title": "IoT Engineer",
+   "area": "Hardware, embedded and emerging tech",
+   "level": "intermediate",
+   "summary": "Connect devices to the internet: sensors, networks, cloud services and security.",
+   "description": "IoT engineers build connected devices and the systems that collect and use their data, from sensors to dashboards.",
+   "outcomes": [
+    "Build a connected sensor device",
+    "Send device data to a cloud service",
+    "Secure devices and their data"
+   ],
+   "entry": "Programming basics.",
+   "related": [
+    "embedded-engineer",
+    "industrial-ot-engineer"
+   ],
+   "roles": [
+    "IoT Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "title": "C programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Embedded systems programming",
+     "division": "robotics-embedded-systems",
+     "note": "Coming soon."
+    },
+    {
+     "title": "IoT systems and edge computing",
+     "division": "iot-edge-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Cloud fundamentals",
+     "division": "cloud-computing",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "course": "introduction-to-cybersecurity",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "robotics-engineer",
+   "title": "Robotics Engineer",
+   "area": "Hardware, embedded and emerging tech",
+   "level": "advanced",
+   "summary": "Build robots that sense, plan and act: programming, maths, embedded systems and ROS 2.",
+   "description": "Robotics engineers combine software, electronics and mechanics so machines can perceive their surroundings and act on their own.",
+   "outcomes": [
+    "Program a robot with ROS 2",
+    "Use sensors for localisation and mapping",
+    "Plan and control robot motion"
+   ],
+   "entry": "Programming and maths basics.",
+   "related": [
+    "embedded-engineer",
+    "computer-vision-engineer"
+   ],
+   "roles": [
+    "Robotics Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "title": "C++ programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Linear algebra for computing",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Embedded systems programming",
+     "division": "robotics-embedded-systems",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Robotics fundamentals with ROS 2",
+     "division": "robotics-embedded-systems",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Computer vision",
+     "division": "computer-vision",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "computer-hardware-engineer",
+   "title": "Computer Hardware Engineer",
+   "area": "Hardware, embedded and emerging tech",
+   "level": "advanced",
+   "summary": "Design computer hardware: digital electronics, computer architecture and hardware description languages.",
+   "description": "Computer hardware engineers design processors, boards and devices, and test that they work as intended.",
+   "outcomes": [
+    "Design digital circuits",
+    "Explain how a processor executes instructions",
+    "Describe hardware in an HDL and simulate it"
+   ],
+   "entry": "Maths and programming basics.",
+   "related": [
+    "firmware-engineer",
+    "embedded-engineer"
+   ],
+   "roles": [
+    "Computer Hardware Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "title": "C programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Digital electronics",
+     "division": "computer-hardware-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Computer architecture and assembly",
+     "division": "computer-hardware-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Hardware design with HDLs",
+     "division": "computer-hardware-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Embedded systems programming",
+     "division": "robotics-embedded-systems",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "graphics-engineer",
+   "title": "Graphics Engineer",
+   "area": "Hardware, embedded and emerging tech",
+   "level": "advanced",
+   "summary": "Make images on screen fast: linear algebra, rendering pipelines and GPU programming.",
+   "description": "Graphics engineers write the rendering code behind games, films, design tools and visualisations.",
+   "outcomes": [
+    "Use linear algebra for 3D transforms",
+    "Explain and program a rendering pipeline",
+    "Optimise rendering for real time"
+   ],
+   "entry": "Programming and maths basics.",
+   "related": [
+    "game-developer",
+    "ar-vr-developer"
+   ],
+   "roles": [
+    "Graphics Engineer"
+   ],
+   "steps": [
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "title": "C++ programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Linear algebra for computing",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Computer graphics and rendering",
+     "division": "graphics-rendering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Game development with a game engine",
+     "division": "game-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "ar-vr-developer",
+   "title": "AR/VR Developer",
+   "area": "Hardware, embedded and emerging tech",
+   "level": "intermediate",
+   "summary": "Build augmented and virtual reality experiences.",
+   "description": "AR/VR developers build interactive 3D experiences for headsets and phones, from training simulations to games.",
+   "outcomes": [
+    "Build an interactive 3D scene",
+    "Handle input and movement in VR",
+    "Design for comfort and accessibility"
+   ],
+   "entry": "Programming basics.",
+   "related": [
+    "game-developer",
+    "graphics-engineer"
+   ],
+   "roles": [
+    "AR/VR Developer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "title": "C# programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Linear algebra for computing",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Game development with a game engine",
+     "division": "game-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "AR and VR development",
+     "division": "ar-vr-spatial-computing",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "blockchain-engineer",
+   "title": "Blockchain Engineer",
+   "area": "Hardware, embedded and emerging tech",
+   "level": "intermediate",
+   "summary": "Understand and build on distributed ledgers: cryptography basics, smart contracts and security.",
+   "description": "Blockchain engineers build applications on distributed ledgers and smart-contract platforms, where security mistakes are costly.",
+   "outcomes": [
+    "Explain how a blockchain reaches agreement",
+    "Write and test a simple smart contract",
+    "Recognise common smart-contract vulnerabilities"
+   ],
+   "entry": "Programming basics.",
+   "related": [
+    "backend-engineer",
+    "fintech-engineer"
+   ],
+   "roles": [
+    "Blockchain Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "web-foundations"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "JavaScript in depth",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Blockchain and smart contracts",
+     "division": "blockchain-distributed-ledgers",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "gis-developer",
+   "title": "GIS Developer",
+   "area": "Hardware, embedded and emerging tech",
+   "level": "intermediate",
+   "summary": "Build software for maps and location data.",
+   "description": "GIS developers build tools that store, analyse and display location data, from delivery routing to environmental monitoring.",
+   "outcomes": [
+    "Work with spatial data formats and coordinate systems",
+    "Run spatial queries in a database",
+    "Build an interactive web map"
+   ],
+   "entry": "Programming basics.",
+   "related": [
+    "data-analyst",
+    "backend-engineer"
+   ],
+   "roles": [
+    "GIS Developer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "course": "web-foundations"
+    },
+    {
+     "title": "GIS and spatial data",
+     "division": "gis-geospatial-technology",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Data visualisation and dashboards",
+     "division": "data-science-analytics",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "hpc-engineer",
+   "title": "HPC Engineer",
+   "area": "Hardware, embedded and emerging tech",
+   "level": "advanced",
+   "summary": "Run big computations fast on clusters: Linux, parallel programming and performance.",
+   "description": "HPC engineers build and use computing clusters for science and engineering, and make programs run in parallel efficiently.",
+   "outcomes": [
+    "Run jobs on a Linux cluster",
+    "Write parallel programs",
+    "Measure and improve performance"
+   ],
+   "entry": "Programming and Linux basics.",
+   "related": [
+    "research-software-engineer",
+    "quantum-computing-researcher"
+   ],
+   "roles": [
+    "HPC Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "title": "C programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Scientific computing with Python",
+     "division": "hpc-scientific-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Parallel and high-performance computing",
+     "division": "hpc-scientific-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Performance testing and tuning",
+     "division": "performance-reliability-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "quantum-computing-researcher",
+   "title": "Quantum Computing Researcher",
+   "area": "Hardware, embedded and emerging tech",
+   "level": "expert",
+   "summary": "Study quantum computing: linear algebra, quantum circuits, algorithms and research methods.",
+   "description": "Quantum computing researchers develop and test quantum algorithms and study how to make quantum hardware useful.",
+   "outcomes": [
+    "Describe qubits, gates and measurement with linear algebra",
+    "Build and simulate quantum circuits",
+    "Read and reproduce quantum computing research"
+   ],
+   "entry": "Strong mathematics.",
+   "related": [
+    "hpc-engineer",
+    "ai-researcher"
+   ],
+   "roles": [
+    "Quantum Computing Researcher"
+   ],
+   "steps": [
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "title": "Linear algebra for computing",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Discrete mathematics and logic",
+     "division": "mathematics-logic-physics",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Quantum computing foundations",
+     "division": "quantum-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Research methods and scientific writing",
+     "division": "scientific-research-innovation",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Parallel and high-performance computing",
+     "division": "hpc-scientific-computing",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "fintech-engineer",
+   "title": "FinTech Engineer",
+   "area": "Industry specialisms",
+   "level": "intermediate",
+   "summary": "Build software for money: payments, accounts, security and regulation.",
+   "description": "FinTech engineers build systems that move and record money, where correctness, security and audit trails are essential.",
+   "outcomes": [
+    "Model money and transactions correctly",
+    "Build secure payment-style APIs",
+    "Explain the rules financial software must follow"
+   ],
+   "entry": "Programming basics.",
+   "related": [
+    "backend-engineer",
+    "blockchain-engineer"
+   ],
+   "roles": [
+    "FinTech Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Web APIs with Python and FastAPI",
+     "division": "web-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Building financial software",
+     "division": "fintech",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "healthtech-engineer",
+   "title": "HealthTech Engineer",
+   "area": "Industry specialisms",
+   "level": "intermediate",
+   "summary": "Build software for healthcare, where privacy, safety and interoperability matter.",
+   "description": "HealthTech engineers build systems for clinics, patients and researchers, protecting sensitive data and exchanging it in standard formats.",
+   "outcomes": [
+    "Protect sensitive health data",
+    "Exchange data using healthcare standards",
+    "Design software with patient safety in mind"
+   ],
+   "entry": "Programming basics.",
+   "related": [
+    "backend-engineer",
+    "data-engineer"
+   ],
+   "roles": [
+    "HealthTech Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "course": "web-foundations"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Web APIs with Python and FastAPI",
+     "division": "web-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Software for healthcare",
+     "division": "healthtech",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "industrial-ot-engineer",
+   "title": "Industrial/OT Engineer",
+   "area": "Industry specialisms",
+   "level": "intermediate",
+   "summary": "Work with the computers that run factories and utilities: control systems, networks and OT security.",
+   "description": "Industrial and OT engineers keep control systems in factories, power and water plants running safely and securely.",
+   "outcomes": [
+    "Explain how industrial control systems work",
+    "Segment and monitor OT networks",
+    "Apply safety-first security practices"
+   ],
+   "entry": "Networking basics.",
+   "related": [
+    "iot-engineer",
+    "security-engineer"
+   ],
+   "roles": [
+    "Industrial/OT Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Embedded systems programming",
+     "division": "robotics-embedded-systems",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "IoT systems and edge computing",
+     "division": "iot-edge-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Industrial control systems and OT security",
+     "division": "industrial-manufacturing-technology",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "automotive-software-engineer",
+   "title": "Automotive Software Engineer",
+   "area": "Industry specialisms",
+   "level": "advanced",
+   "summary": "Write software for vehicles: embedded C and C++, real-time systems and safety standards.",
+   "description": "Automotive software engineers build the software inside cars, from engine control to driver assistance, under strict safety rules.",
+   "outcomes": [
+    "Write embedded C/C++ for vehicle systems",
+    "Explain vehicle networks and real-time constraints",
+    "Follow safety-focused development practices"
+   ],
+   "entry": "Programming basics.",
+   "related": [
+    "embedded-engineer",
+    "robotics-engineer"
+   ],
+   "roles": [
+    "Automotive Software Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "title": "C programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "C++ programming",
+     "division": "programming-languages",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Embedded systems programming",
+     "division": "robotics-embedded-systems",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Automotive software systems",
+     "division": "automotive-mobility-technology",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Software testing fundamentals",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "technical-product-manager",
+   "title": "Technical Product Manager",
+   "area": "Product, management and leadership",
+   "level": "intermediate",
+   "summary": "Decide what to build and why, working closely with engineers.",
+   "description": "Technical product managers understand users and technology well enough to choose the right problems, set priorities and guide a team to good outcomes.",
+   "outcomes": [
+    "Turn user problems into a clear product plan",
+    "Write requirements engineers can build from",
+    "Measure whether a product works"
+   ],
+   "entry": "Some technical background helps.",
+   "related": [
+    "it-project-manager",
+    "technology-entrepreneur"
+   ],
+   "roles": [
+    "Technical Product Manager"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "web-foundations"
+    },
+    {
+     "course": "sql-database-fundamentals"
+    },
+    {
+     "title": "Technology product management",
+     "division": "technology-product-management",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Agile and Scrum in practice",
+     "division": "project-program-management",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "it-project-manager",
+   "title": "IT Project Manager",
+   "area": "Product, management and leadership",
+   "level": "intermediate",
+   "summary": "Deliver IT projects on time: planning, risks, budgets, teams and agile methods.",
+   "description": "IT project managers plan and run technology projects, coordinate people, manage risks and keep stakeholders informed.",
+   "outcomes": [
+    "Plan a project with scope, schedule and budget",
+    "Run an agile team",
+    "Manage risks and stakeholders"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "technical-product-manager",
+    "engineering-manager"
+   ],
+   "roles": [
+    "IT Project Manager"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "title": "IT project management",
+     "division": "project-program-management",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Agile and Scrum in practice",
+     "division": "project-program-management",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    },
+    {
+     "course": "networking-fundamentals",
+     "optional": true
+    },
+    {
+     "course": "introduction-to-cybersecurity",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "it-consultant",
+   "title": "IT Consultant",
+   "area": "Product, management and leadership",
+   "level": "advanced",
+   "summary": "Advise organisations on technology: analyse problems, recommend solutions and guide change.",
+   "description": "IT consultants study how organisations use technology, recommend improvements and help put them in place.",
+   "outcomes": [
+    "Analyse an organisation's technology needs",
+    "Recommend options with costs and risks",
+    "Present recommendations clearly"
+   ],
+   "entry": "Experience in an IT role.",
+   "related": [
+    "solutions-architect",
+    "enterprise-architect"
+   ],
+   "roles": [
+    "IT Consultant"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "networking-fundamentals"
+    },
+    {
+     "course": "introduction-to-cybersecurity"
+    },
+    {
+     "title": "Cloud fundamentals",
+     "division": "cloud-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "IT consulting practice",
+     "division": "it-consulting",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    },
+    {
+     "title": "IT project management",
+     "division": "project-program-management",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "slug": "solutions-architect",
+   "title": "Solutions Architect",
+   "area": "Product, management and leadership",
+   "level": "professional",
+   "summary": "Design technology solutions for business problems and explain them to engineers and customers.",
+   "description": "Solutions architects turn business requirements into technical designs, choose components and stay with the project until it works.",
+   "outcomes": [
+    "Translate requirements into a solution design",
+    "Compare build, buy and cloud options",
+    "Present designs to technical and business audiences"
+   ],
+   "entry": "Several years as an engineer.",
+   "related": [
+    "cloud-architect",
+    "software-architect",
+    "enterprise-architect"
+   ],
+   "roles": [
+    "Solutions Architect"
+   ],
+   "steps": [
+    {
+     "title": "Cloud fundamentals",
+     "division": "cloud-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "System design",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Solutions architecture",
+     "division": "enterprise-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Cloud architecture and design",
+     "division": "cloud-computing",
+     "note": "Coming soon."
+    },
+    {
+     "course": "introduction-to-cybersecurity",
+     "optional": true
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "enterprise-architect",
+   "title": "Enterprise Architect",
+   "area": "Product, management and leadership",
+   "level": "professional",
+   "summary": "Align an organisation's technology with its strategy: capabilities, roadmaps and standards.",
+   "description": "Enterprise architects map how business capabilities, applications, data and infrastructure fit together, and plan how they should change.",
+   "outcomes": [
+    "Map business capabilities to systems",
+    "Build a technology roadmap",
+    "Set and govern architecture standards"
+   ],
+   "entry": "Senior experience in architecture.",
+   "related": [
+    "solutions-architect",
+    "security-architect"
+   ],
+   "roles": [
+    "Enterprise Architect"
+   ],
+   "steps": [
+    {
+     "title": "Solutions architecture",
+     "division": "enterprise-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Enterprise architecture",
+     "division": "enterprise-architecture",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Security architecture",
+     "division": "cybersecurity",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "Cloud architecture and design",
+     "division": "cloud-computing",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "technical-lead",
+   "title": "Technical Lead",
+   "area": "Product, management and leadership",
+   "level": "professional",
+   "summary": "Lead a team's technical work: design decisions, code review, mentoring and delivery.",
+   "description": "Technical leads guide how a team builds software: they make design calls, review code, mentor others and keep delivery on track.",
+   "outcomes": [
+    "Make and explain technical decisions for a team",
+    "Run effective code reviews",
+    "Mentor other engineers"
+   ],
+   "entry": "Several years as an engineer.",
+   "related": [
+    "engineering-manager",
+    "software-architect"
+   ],
+   "roles": [
+    "Technical Lead"
+   ],
+   "steps": [
+    {
+     "course": "git-development-workflow",
+     "optional": true
+    },
+    {
+     "title": "Software testing fundamentals",
+     "division": "software-engineering",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "title": "Software architecture",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "System design",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Technical leadership",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "engineering-manager",
+   "title": "Engineering Manager",
+   "area": "Product, management and leadership",
+   "level": "professional",
+   "summary": "Lead engineers as people: hiring, growth, feedback, planning and team health.",
+   "description": "Engineering managers help engineers do their best work: they hire, coach, plan with product partners and keep the team healthy.",
+   "outcomes": [
+    "Run effective one-to-ones and feedback",
+    "Plan work with product and stakeholders",
+    "Build a healthy, productive team"
+   ],
+   "entry": "Experience as an engineer or technical lead.",
+   "related": [
+    "technical-lead",
+    "it-project-manager"
+   ],
+   "roles": [
+    "Engineering Manager"
+   ],
+   "steps": [
+    {
+     "title": "Agile and Scrum in practice",
+     "division": "project-program-management",
+     "note": "Coming soon."
+    },
+    {
+     "title": "IT project management",
+     "division": "project-program-management",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Technical leadership",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Engineering management",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "technology-entrepreneur",
+   "title": "Technology Entrepreneur",
+   "area": "Product, management and leadership",
+   "level": "beginner",
+   "summary": "Start a technology business: find a real problem, build a first product and find customers.",
+   "description": "Technology entrepreneurs build companies around products: they test ideas with customers, build lean first versions and grow from there.",
+   "outcomes": [
+    "Test a business idea with real customers",
+    "Build a simple first version of a product",
+    "Plan how the business makes money"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "technical-product-manager",
+    "it-consultant"
+   ],
+   "roles": [
+    "Technology Entrepreneur"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "web-foundations"
+    },
+    {
+     "course": "programming-fundamentals-python",
+     "optional": true
+    },
+    {
+     "title": "Technology product management",
+     "division": "technology-product-management",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Building a technology startup",
+     "division": "technology-entrepreneurship",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Communication and teamwork for engineers",
+     "division": "professional-skills-ethics-leadership",
+     "note": "Coming soon."
+    }
+   ]
+  },
+  {
+   "slug": "research-software-engineer",
+   "title": "Research Software Engineer",
+   "area": "Product, management and leadership",
+   "level": "intermediate",
+   "summary": "Write reliable software for research: scientific Python, data, testing and reproducibility.",
+   "description": "Research software engineers build and maintain the software scientists use, so results are correct and can be reproduced.",
+   "outcomes": [
+    "Write tested, documented scientific code",
+    "Make analyses reproducible",
+    "Process large research datasets"
+   ],
+   "entry": "Programming basics.",
+   "related": [
+    "hpc-engineer",
+    "data-scientist",
+    "ai-researcher"
+   ],
+   "roles": [
+    "Research Software Engineer"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "programming-fundamentals-python"
+    },
+    {
+     "course": "git-development-workflow"
+    },
+    {
+     "course": "linux-fundamentals"
+    },
+    {
+     "course": "sql-database-fundamentals",
+     "optional": true
+    },
+    {
+     "title": "Software testing fundamentals",
+     "division": "software-engineering",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Scientific computing with Python",
+     "division": "hpc-scientific-computing",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Research methods and scientific writing",
+     "division": "scientific-research-innovation",
+     "note": "Coming soon."
+    },
+    {
+     "title": "Parallel and high-performance computing",
+     "division": "hpc-scientific-computing",
+     "note": "Coming soon.",
+     "optional": true
+    }
+   ]
+  }
+ ]
 }

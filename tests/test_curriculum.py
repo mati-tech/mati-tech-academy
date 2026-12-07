@@ -291,3 +291,37 @@ def test_find_cycle():
     assert find_cycle({"a": ["b"], "b": ["c"], "c": []}) is None
     cyc = find_cycle({"a": ["b"], "b": ["c"], "c": ["a"]})
     assert cyc[0] == cyc[-1] and set(cyc) == {"a", "b", "c"}
+
+
+def test_related_paths_must_exist(tmp_path):
+    def bad(paths):
+        paths[1]["related"] = ["no-such-path"]
+    assert "related path 'no-such-path'" in _paths_problems(tmp_path, bad)
+
+
+def test_blueprint_paths_are_all_present():
+    from app.curriculum import ROOT, load_paths
+    divisions, courses, _, _ = load_all()
+    paths, problems = load_paths(ROOT, {c.slug for c in courses}, {d.slug for d in divisions},
+                                 {c.slug: c.prerequisites for c in courses})
+    assert not problems
+    assert len(paths) == 76 and all(p.area and p.entry for p in paths)   # 75 career paths + "Start in tech"
+
+
+def test_removed_path_is_retired_not_deleted(tmp_path):
+    cat = copy_catalog(tmp_path)
+    data_dir = tmp_path / "data"
+    data_dir.mkdir()
+    setup = ("from pathlib import Path; from app.db import db; from app.curriculum import import_catalog; db.migrate(); "
+             f"root = Path({str(cat)!r}); ")
+    run_py(setup + "import_catalog(root=root, verbose=False)", data_dir)
+    f = cat / "paths.json"
+    data = json.loads(f.read_text())
+    data["paths"] = [p for p in data["paths"] if p["slug"] != "gis-developer"]
+    for p in data["paths"]:
+        p["related"] = [r for r in p["related"] if r != "gis-developer"]
+    f.write_text(json.dumps(data))
+    out = run_py(setup + "import json; print(json.dumps(import_catalog(root=root, verbose=False)))", data_dir)
+    assert json.loads(out.strip().splitlines()[-1])["paths_retired"] == 1
+    status = run_py(setup + "\nwith db.connect() as c: print(c.value(\"SELECT status FROM paths WHERE slug = 'gis-developer'\"))", data_dir)
+    assert status.strip() == "retired"
