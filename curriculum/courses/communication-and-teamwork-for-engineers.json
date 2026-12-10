@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "slug": "communication-and-teamwork-for-engineers",
+  "title": "Communication and Teamwork for Engineers",
+  "division": "professional-skills-ethics-leadership",
+  "level": "beginner",
+  "summary": "Write messages, bug reports and documents people act on, give and take code review feedback, run useful meetings, explain technical ideas to anyone and handle disagreement and incidents calmly.",
+  "audience": "Anyone working, or about to work, in a technical team: students, developers, IT and security staff, and future team leads. No programming is required, though examples come from software teams.",
+  "outcomes": [
+    "Write clear, plain-English messages and documents, including in English as a second language",
+    "Ask for help and report bugs so that others can act straight away",
+    "Write READMEs, pull request descriptions and design documents that people read",
+    "Give and receive code review feedback that improves the work and keeps trust",
+    "Run focused meetings and work well across time zones and cultures",
+    "Explain technical work to non-technical people and present it with confidence",
+    "Handle disagreement, incidents and difficult requests honestly and calmly"
+  ],
+  "tools": [
+    "A text editor or Google Docs",
+    "A GitHub account (free)",
+    "A screen recorder for the presentation task (any free one)"
+  ],
+  "tags": [
+    "communication",
+    "teamwork",
+    "technical writing",
+    "code review",
+    "documentation",
+    "meetings",
+    "presentations",
+    "soft skills"
+  ],
+  "duration_hours": [
+    20,
+    30
+  ],
+  "prerequisites": [],
+  "sources": [
+    {
+      "title": "Google: Technical Writing One",
+      "url": "https://developers.google.com/tech-writing/one"
+    },
+    {
+      "title": "Google Engineering Practices: Code Review",
+      "url": "https://google.github.io/eng-practices/review/"
+    },
+    {
+      "title": "Google SRE book: Postmortem Culture: Learning from Failure",
+      "url": "https://sre.google/sre-book/postmortem-culture/"
+    },
+    {
+      "title": "GitLab Handbook: Asynchronous communication",
+      "url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/asynchronous/"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Communication is part of the job",
+      "description": "Why it matters, how to listen and ask, and how to write clearly.",
+      "lessons": [
+        {
+          "title": "Why communication is an engineering skill",
+          "objectives": [
+            "Explain how unclear communication causes real engineering problems",
+            "Identify the audience and purpose of a message"
+          ],
+          "minutes": 20
+        },
+        {
+          "title": "Listening and asking good questions",
+          "objectives": [
+            "Use active listening and clarifying questions",
+            "Ask for help with context, attempts and expected results"
+          ],
+          "minutes": 25
+        },
+        {
+          "title": "Writing clearly",
+          "objectives": [
+            "Put the main point first and write short, active sentences",
+            "Write plain English that non-native speakers understand"
+          ],
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "title": "Everyday technical writing",
+      "description": "Messages, bug reports, tickets and documentation.",
+      "lessons": [
+        {
+          "title": "Messages that get answers",
+          "objectives": [
+            "Write emails and chat messages that can be answered in one reply",
+            "Choose between asynchronous and live communication"
+          ],
+          "minutes": 25
+        },
+        {
+          "title": "Bug reports and tickets",
+          "objectives": [
+            "Write a bug report with steps to reproduce, expected and actual results",
+            "Write a ticket with clear acceptance criteria"
+          ],
+          "minutes": 25
+        },
+        {
+          "title": "Documentation and READMEs",
+          "objectives": [
+            "Choose the right kind of documentation for a reader's need",
+            "Write a README and a pull request description"
+          ],
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "title": "Working in a team",
+      "description": "Code review, meetings, and teams spread across cultures and time zones.",
+      "lessons": [
+        {
+          "title": "Code review: giving and receiving feedback",
+          "objectives": [
+            "Write review comments that are kind, specific and labelled",
+            "Respond to feedback on your own work"
+          ],
+          "minutes": 30
+        },
+        {
+          "title": "Meetings that are worth it",
+          "objectives": [
+            "Decide whether a meeting is needed",
+            "Run a meeting with an agenda, notes, decisions and action items"
+          ],
+          "minutes": 25
+        },
+        {
+          "title": "Working across cultures, languages and time zones",
+          "objectives": [
+            "Write for a global audience",
+            "Hand work over across time zones"
+          ],
+          "minutes": 25
+        }
+      ]
+    },
+    {
+      "title": "Explaining and persuading",
+      "description": "Explain to non-technical people, present, and write design documents.",
+      "lessons": [
+        {
+          "title": "Explaining technical ideas to non-technical people",
+          "objectives": [
+            "Lead with what the listener needs to decide or do",
+            "Explain with plain words, examples and numbers in context"
+          ],
+          "minutes": 25
+        },
+        {
+          "title": "Presentations and demos",
+          "objectives": [
+            "Structure a short technical presentation",
+            "Prepare a demo that survives failure"
+          ],
+          "minutes": 25
+        },
+        {
+          "title": "Design documents and decision records",
+          "objectives": [
+            "Write a short design document with alternatives",
+            "Record a decision in an architecture decision record"
+          ],
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "title": "When things get difficult",
+      "description": "Disagreement, incidents and difficult requests.",
+      "lessons": [
+        {
+          "title": "Disagreement and psychological safety",
+          "objectives": [
+            "Disagree about ideas without attacking people",
+            "Explain why psychological safety helps teams learn"
+          ],
+          "minutes": 30
+        },
+        {
+          "title": "Incidents and blameless postmortems",
+          "objectives": [
+            "Communicate clearly during an incident",
+            "Write a blameless postmortem"
+          ],
+          "minutes": 30
+        },
+        {
+          "title": "Estimates, saying no and managing expectations",
+          "objectives": [
+            "Give honest estimates as ranges with assumptions",
+            "Say no or not yet while offering options"
+          ],
+          "minutes": 25
+        }
+      ]
+    },
+    {
+      "title": "Final check",
+      "description": "Review the course and test yourself.",
+      "lessons": [
+        {
+          "title": "Final check",
+          "objectives": [
+            "Review the main ideas of the course",
+            "Show the course outcomes in a final quiz"
+          ],
+          "minutes": 30
+        }
+      ]
+    }
+  ],
+  "status": "outline",
+  "language": "en"
+}

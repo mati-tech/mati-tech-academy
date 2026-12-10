@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: explaining to non-technical people",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should come first when explaining a technical problem to a manager?", "options": ["How the system works internally", "The impact on them and what you need from them", "A history of the project", "The names of the technologies involved"], "correct": 1,
+     "explanation": "Lead with what's happening, what it means for them and what you're asking for; details come later or on request."},
+    {"type": "single", "prompt": "Which is the clearest way to present \"Error rate is 2%\" to a non-technical audience?", "options": ["Error rate is 2%", "About 1 in 50 payments fails, roughly 40 customers a day", "The p95 error metric is elevated", "Errors are higher than usual"], "correct": 1,
+     "explanation": "Relating the number to something familiar (1 in 50, 40 customers) gives it meaning."},
+    {"type": "single", "prompt": "Roughly how much downtime per year does 99.9% uptime allow?", "options": ["About 9 minutes", "About 9 hours", "About 9 days", "None"], "correct": 1,
+     "explanation": "0.1% of the 8,760 hours in a year is about 8.8 hours."},
+    {"type": "single", "prompt": "Which estimate is the most honest?", "options": ["It'll take two weeks.", "No idea.", "Probably two to three weeks; it depends on the bank's API, and I'll know which by Wednesday.", "It'll be done soon."], "correct": 2,
+     "explanation": "A range with the main uncertainty and a date for a better answer helps people plan."},
+    {"type": "truefalse", "prompt": "When using an analogy, it helps to say where the comparison stops being accurate.", "correct": true,
+     "explanation": "Analogies give a first idea but can create wrong beliefs; saying where they break prevents that."},
+    {"type": "multiple", "prompt": "What should a good list of options for a decision-maker include?", "options": ["The cost or effort of each option", "The risks of each option", "Your recommendation", "Only the option you prefer"], "correct": [0, 1, 2],
+     "explanation": "Offer two or three real options with costs and risks, plus a recommendation, so they can decide on business grounds."},
+    {"type": "single", "prompt": "Which phrase belongs in a customer update about an outage?", "options": ["A misconfigured ingress caused 502s", "No payment information was exposed", "It was the database team's fault", "Nothing happened"], "correct": 1,
+     "explanation": "Customers most want to know what wasn't affected and what you did; internal jargon and blame don't help them."}
+  ]
+}

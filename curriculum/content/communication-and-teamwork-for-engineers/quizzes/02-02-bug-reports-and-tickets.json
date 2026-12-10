@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: bug reports and tickets",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which part of a bug report does Mozilla call the most important?", "options": ["The summary", "The steps to reproduce", "The screenshot", "The priority"], "correct": 1,
+     "explanation": "If a developer can follow precise steps and see the bug, they're halfway to fixing it."},
+    {"type": "single", "prompt": "Which is the best bug summary?", "options": ["Search broken!!!", "Add escaping to search function", "Search returns no results when the query contains an apostrophe", "Problem with website"], "correct": 2,
+     "explanation": "It's specific, uses words people would search for, and describes the problem rather than a proposed fix."},
+    {"type": "single", "prompt": "A typo in the company name on the home page is best described as:", "options": ["High severity, low priority", "Low severity, possibly high priority", "Critical severity", "Not a bug"], "correct": 1,
+     "explanation": "The effect is small (low severity), but it's very visible, so the team may fix it soon (high priority)."},
+    {"type": "multiple", "prompt": "Which habits make bug reports better?", "options": ["One bug per report", "Search for duplicates first", "Keep facts separate from guesses about the cause", "Paste the production database password so developers can test"], "correct": [0, 1, 2],
+     "explanation": "Never paste passwords, personal data or secret keys; use test accounts."},
+    {"type": "single", "prompt": "What does the \"so that\" part of a user story give the team?", "options": ["A deadline", "The reason for the feature, which guides decisions about details", "The name of the developer", "The test data"], "correct": 1,
+     "explanation": "Knowing why lets the team choose better solutions and fill gaps sensibly."},
+    {"type": "single", "prompt": "In Given / When / Then acceptance criteria, what does \"Then\" describe?", "options": ["The starting situation", "The user's action", "The result that can be checked", "The developer's name"], "correct": 2,
+     "explanation": "Given sets up the situation, When is the action, and Then is the checkable outcome."},
+    {"type": "truefalse", "prompt": "Stating what is out of scope in a ticket helps stop the work from growing silently.", "correct": true,
+     "explanation": "An explicit out-of-scope line prevents misunderstandings about what the ticket includes."}
+  ]
+}

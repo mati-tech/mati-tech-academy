@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: code review",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which review comment follows the guidelines best?", "options": ["Why would you do it like this?", "This is obviously wrong.", "This queries the database once per order, which will be slow for large carts. Could we load them in one query?", "Just fix it."], "correct": 2,
+     "explanation": "It's about the code, explains the effect and why it matters, and invites a solution."},
+    {"type": "single", "prompt": "What does the label \"Nit\" tell the author?", "options": ["The change must be rejected", "It's a minor point, good to fix but not essential", "The reviewer is angry", "There's a security problem"], "correct": 1,
+     "explanation": "Nits are small, non-essential improvements. Labels help authors prioritise."},
+    {"type": "multiple", "prompt": "Which are labels suggested by Conventional Comments?", "options": ["praise", "issue", "question", "insult"], "correct": [0, 1, 2],
+     "explanation": "Others include nitpick, suggestion, todo, thought, chore and note, with decorations like (blocking)."},
+    {"type": "single", "prompt": "A reviewer says they don't understand part of your code. What's usually the best response?", "options": ["Explain it only in the review thread", "Make the code clearer (names or a comment), because others won't understand it either", "Ignore the comment", "Ask a different reviewer"], "correct": 1,
+     "explanation": "If a reviewer is confused, future readers will be too. Fix the code, not just the conversation."},
+    {"type": "truefalse", "prompt": "Praising good parts of a change is unnecessary decoration in a code review.", "correct": false,
+     "explanation": "Praise tells the author what to keep doing and makes criticism easier to accept; Google's guidelines encourage it."},
+    {"type": "single", "prompt": "A review thread has gone back and forth three times without agreement. What should happen next?", "options": ["Keep replying until someone gives up", "Have a short call, then write the outcome in the thread", "Merge without approval", "Close the pull request"], "correct": 1,
+     "explanation": "Talking resolves stuck threads faster; writing down the outcome keeps a record."},
+    {"type": "single", "prompt": "Why are small pull requests kinder to reviewers?", "options": ["They are always correct", "They can be reviewed carefully, while huge ones tend to get rushed", "They don't need descriptions", "Git can't handle large ones"], "correct": 1,
+     "explanation": "A focused change of 50 lines gets a careful review; 2,000 lines rarely does."}
+  ]
+}

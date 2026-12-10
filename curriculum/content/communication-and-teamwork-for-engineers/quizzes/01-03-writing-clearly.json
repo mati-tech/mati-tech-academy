@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: writing clearly",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which sentence is in the active voice?", "options": ["The report was generated overnight.", "The nightly job generates the report.", "Mistakes were made.", "The file is being uploaded."], "correct": 1,
+     "explanation": "In the active voice the subject (the nightly job) performs the action (generates)."},
+    {"type": "single", "prompt": "Why does \"The bug will be fixed\" give the reader less than \"Aziz will fix the bug by Thursday\"?", "options": ["It's too long", "The passive version hides who will act and when", "It uses the wrong tense", "It's impolite"], "correct": 1,
+     "explanation": "Who and when are exactly what a reader usually needs. The active, specific version gives both."},
+    {"type": "single", "prompt": "Where should the main point of a message go?", "options": ["At the end, as a conclusion", "In the first sentence", "In an attachment", "In the subject line only"], "correct": 1,
+     "explanation": "Readers often decide from the first sentence whether to read on, so lead with the point."},
+    {"type": "single", "prompt": "Which is the best replacement for \"Let's touch base EOD to circle back on the ballpark\" in an international team?", "options": ["Let's sync up later re: the numbers", "Let's talk at 17:00 today about the rough estimate", "Touch base EOD pls", "Let's circle back on this"], "correct": 1,
+     "explanation": "Idioms and abbreviations confuse non-native readers and translation tools; literal words and a specific time don't."},
+    {"type": "truefalse", "prompt": "Using \"dashboard\", \"admin panel\" and \"control page\" for the same screen makes a document more interesting and therefore clearer.", "correct": false,
+     "explanation": "Different terms suggest different things. Use one term per idea and keep it."},
+    {"type": "single", "prompt": "GOV.UK suggests splitting sentences longer than about how many words?", "options": ["10", "25", "50", "100"], "correct": 1,
+     "explanation": "GOV.UK's guidance suggests splitting sentences over 25 words."},
+    {"type": "multiple", "prompt": "Which changes make \"The app is slow sometimes\" more useful?", "options": ["Say which screen", "Give a time in seconds", "Say when it happens", "Add more adjectives like \"very\""], "correct": [0, 1, 2],
+     "explanation": "Specific places, numbers and times can be checked. More adjectives add nothing."}
+  ]
+}

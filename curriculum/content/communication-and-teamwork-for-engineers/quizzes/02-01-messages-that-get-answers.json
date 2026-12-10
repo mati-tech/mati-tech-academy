@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: messages that get answers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In what order should a good work message present its parts?", "options": ["Context, apologies, request, point", "Point, context, request, timing", "Timing, context, greeting, point", "Request only"], "correct": 1,
+     "explanation": "Lead with the point, give only the needed context, make the request explicit, then say when you need it."},
+    {"type": "single", "prompt": "Why is a chat message that only says \"Hi, are you there?\" unhelpful?", "options": ["It's rude", "The reader has to reply and wait before learning what you need", "Chat tools block greetings", "It should be sent by email"], "correct": 1,
+     "explanation": "Put the greeting and the real question in one message so the reader can answer straight away, even hours later."},
+    {"type": "single", "prompt": "Which status update line is usually most valuable to a manager?", "options": ["A list of every meeting you attended", "A risk raised early, with its consequence and a date", "\"Everything is fine\"", "The number of commits you made"], "correct": 1,
+     "explanation": "Early warning of a risk gives people time to react. Late surprises damage trust."},
+    {"type": "single", "prompt": "A chat thread has gone back and forth seven times without agreement. What should you do?", "options": ["Keep writing longer messages", "Suggest a short call, then post a summary of what you agreed", "Stop replying", "Escalate to the CEO"], "correct": 1,
+     "explanation": "Live conversation is better when an async discussion has stalled, but write down the outcome afterwards."},
+    {"type": "multiple", "prompt": "Which situations usually suit asynchronous (written) communication?", "options": ["Sharing information the reader can act on alone", "Colleagues in different time zones", "A production outage happening right now", "Decisions you want a record of"], "correct": [0, 1, 3],
+     "explanation": "Urgent situations like an outage need live communication. The others work well in writing."},
+    {"type": "truefalse", "prompt": "Ending a request with \"If I don't hear back by 15:00, I'll go with option B\" helps work continue.", "correct": true,
+     "explanation": "A stated default lets you move forward and lets the other person correct you with a short reply."},
+    {"type": "single", "prompt": "Which email subject line is best?", "options": ["Question", "Help", "Approval needed: €400 for load-testing tool by Friday", "Hi"], "correct": 2,
+     "explanation": "It summarises the request, the amount and the deadline, and it's easy to find later."}
+  ]
+}

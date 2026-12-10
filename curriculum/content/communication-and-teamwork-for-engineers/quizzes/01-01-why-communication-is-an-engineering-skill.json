@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: why communication matters",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which two questions should you answer before writing a message?", "options": ["How long and how formal should it be?", "Who is the audience, and what is the purpose?", "Which tool and which language?", "Who is my manager, and what time is it?"], "correct": 1,
+     "explanation": "Knowing the audience tells you what words and detail to use; knowing the purpose tells you what to put first."},
+    {"type": "single", "prompt": "A ticket says \"make the export faster\". What is the main problem?", "options": ["It's too short to be polite", "It has no measurable goal, so people may optimise the wrong thing", "Tickets should never mention speed", "It should be sent by email instead"], "correct": 1,
+     "explanation": "Without a target or the real problem (here, a timeout on large files), engineers can't tell when they're done or whether they're solving the right thing."},
+    {"type": "single", "prompt": "Why put the purpose of a message at the top?", "options": ["It's a legal requirement", "Busy readers who stop early still get the point", "It makes the message longer", "It hides bad news"], "correct": 1,
+     "explanation": "Many readers skim. Leading with the purpose means even a two-sentence read gets the key information."},
+    {"type": "multiple", "prompt": "Which of these are purposes a message can have, as described in the lesson?", "options": ["Inform", "Ask", "Decide", "Record"], "correct": [0, 1, 2, 3],
+     "explanation": "Messages inform, ask for something, ask for a decision, or record something for the future."},
+    {"type": "truefalse", "prompt": "You need to be outgoing and a native English speaker to communicate well at work.", "correct": false,
+     "explanation": "Clear technical communication follows learnable patterns, such as putting the point first and giving context."},
+    {"type": "single", "prompt": "Which version of a help request is better, and why? A: \"the report thing isn't working\" B: \"The November sales report export shows Error 500 since this morning; October works; I need it by 14:00.\"", "options": ["A, because it's shorter", "B, because it answers what, since when, what still works and how urgent", "A, because helpers prefer to ask questions", "They're equally good"], "correct": 1,
+     "explanation": "B gives the helper everything needed to start working without a round of follow-up questions."},
+    {"type": "single", "prompt": "Why is writing especially important in teams spread across time zones?", "options": ["Meetings are illegal across time zones", "People can find answers in writing without waiting for someone to be online", "Writing is always faster than talking", "Chat tools don't work across countries"], "correct": 1,
+     "explanation": "Written, documented answers let people keep working while colleagues are asleep or offline."}
+  ]
+}
