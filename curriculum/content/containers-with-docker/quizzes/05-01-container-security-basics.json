@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: container security basics",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which Dockerfile instruction makes the app run as a non-root user?", "options": ["WORKDIR", "USER", "RUN su", "EXPOSE"], "correct": 1,
+     "explanation": "Create the user first, then switch with USER."},
+    {"type": "single", "prompt": "A Dockerfile copies a key file in one RUN and deletes it in the next. Is the key safe?", "options": ["Yes, it was deleted", "No, it is still in the earlier layer", "Only if the image is private", "Yes, if you use --rm"], "correct": 1,
+     "explanation": "Layers are additive; use secret mounts for build-time secrets."},
+    {"type": "single", "prompt": "How should a build that needs a private token get it?", "options": ["ENV TOKEN=...", "ARG TOKEN with a default", "A BuildKit secret mount (RUN --mount=type=secret)", "Commit it to Git"], "correct": 2,
+     "explanation": "Secret mounts aren't stored in image layers."},
+    {"type": "single", "prompt": "Why is mounting /var/run/docker.sock into a container dangerous?", "options": ["It is slow", "Whoever controls the container can control Docker, effectively root on the host", "It deletes images", "It publishes all ports"], "correct": 1,
+     "explanation": "Only do it for trusted tools, and know the risk."},
+    {"type": "multiple", "prompt": "Which options reduce what a container can do? (Choose all that apply.)", "options": ["--cap-drop ALL", "--read-only", "--privileged", "--security-opt no-new-privileges"], "correct": [0, 1, 3],
+     "explanation": "--privileged does the opposite."},
+    {"type": "truefalse", "prompt": "Scanning an image once at release time is enough, because its vulnerabilities never change.", "correct": false,
+     "explanation": "New CVEs are found in existing software constantly; rebuild and rescan regularly."}
+  ]
+}

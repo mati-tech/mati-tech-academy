@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: images and registries",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What full name does Docker use for the image nginx?", "options": ["nginx:stable", "docker.io/library/nginx:latest", "ghcr.io/nginx:latest", "nginx:1"], "correct": 1,
+     "explanation": "Default registry is Docker Hub, default tag is latest."},
+    {"type": "single", "prompt": "Why is the latest tag risky in production?", "options": ["It is always broken", "It moves to new versions, so rebuilds can change without warning", "It is slower to download", "It can't be pulled"], "correct": 1,
+     "explanation": "Pin versions and upgrade deliberately."},
+    {"type": "single", "prompt": "What identifies one exact image content that never changes?", "options": ["The tag", "The digest (sha256:...)", "The container name", "The repository"], "correct": 1,
+     "explanation": "Tags can be moved; digests can't."},
+    {"type": "single", "prompt": "What happens to files a container writes into its writable layer when the container is removed?", "options": ["They are saved into the image", "They are lost", "They are uploaded to Docker Hub", "They move to the host's home folder"], "correct": 1,
+     "explanation": "Use volumes to keep data (lesson 2.3)."},
+    {"type": "multiple", "prompt": "Which are good signs that an image is trustworthy? (Choose all that apply.)", "options": ["It is a Docker Official Image or from a Verified Publisher", "It is recently maintained with a public Dockerfile", "Its name is a near-copy of a popular image", "It has no documentation"], "correct": [0, 1],
+     "explanation": "Look-alike names are a known attack."},
+    {"type": "truefalse", "prompt": "You can remove an image while a stopped container still uses it.", "correct": false,
+     "explanation": "Remove the container first (or force, which is rarely what you want)."}
+  ]
+}

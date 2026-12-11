@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: installing and first containers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "docker version shows the client but \"Cannot connect to the Docker daemon\". What's wrong?", "options": ["The image is missing", "The Docker daemon (engine) isn't running", "You need a new terminal font", "Docker Hub is down"], "correct": 1,
+     "explanation": "Start Docker Desktop or the docker service."},
+    {"type": "single", "prompt": "What does docker run hello-world do the first time?", "options": ["Fails because the image isn't installed", "Pulls the image from a registry, creates a container and runs it", "Opens a website", "Installs Docker"], "correct": 1,
+     "explanation": "Images are downloaded automatically when missing."},
+    {"type": "single", "prompt": "What does --rm do in docker run --rm alpine echo hi?", "options": ["Removes the image", "Deletes the container automatically when it exits", "Runs as root", "Restarts the container"], "correct": 1,
+     "explanation": "Useful for one-off containers."},
+    {"type": "single", "prompt": "Which command lists stopped containers as well as running ones?", "options": ["docker ps", "docker ps -a", "docker images", "docker run -a"], "correct": 1,
+     "explanation": "docker ps shows only running containers."},
+    {"type": "single", "prompt": "A company has 300 employees. Under Docker's licence, can it use Docker Desktop for free?", "options": ["Yes, always", "No, it needs a paid subscription", "Only on Linux", "Only on weekends"], "correct": 1,
+     "explanation": "Free use for businesses requires fewer than 250 employees and less than $10 million revenue."},
+    {"type": "truefalse", "prompt": "Pulling images from an untrusted mirror is safe because images are just data.", "correct": false,
+     "explanation": "Images contain programs that run on your machine; only use trusted sources."}
+  ]
+}

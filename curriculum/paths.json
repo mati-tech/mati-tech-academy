@@ -569,9 +569,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Containers with Docker",
-     "division": "virtualization-containers",
-     "note": "Coming soon."
+     "course": "containers-with-docker"
     },
     {
      "title": "Infrastructure as code",
@@ -684,9 +682,7 @@
      "course": "programming-fundamentals-python"
     },
     {
-     "title": "Containers with Docker",
-     "division": "virtualization-containers",
-     "note": "Coming soon."
+     "course": "containers-with-docker"
     },
     {
      "title": "CI/CD pipelines",
@@ -740,9 +736,7 @@
      "optional": true
     },
     {
-     "title": "Containers with Docker",
-     "division": "virtualization-containers",
-     "note": "Coming soon."
+     "course": "containers-with-docker"
     },
     {
      "title": "Kubernetes fundamentals",
@@ -806,9 +800,7 @@
      "course": "git-development-workflow"
     },
     {
-     "title": "Containers with Docker",
-     "division": "virtualization-containers",
-     "note": "Coming soon."
+     "course": "containers-with-docker"
     },
     {
      "title": "Kubernetes fundamentals",
@@ -943,9 +935,7 @@
      "course": "software-testing-fundamentals"
     },
     {
-     "title": "Containers with Docker",
-     "division": "virtualization-containers",
-     "note": "Coming soon."
+     "course": "containers-with-docker"
     }
    ]
   },
@@ -1059,9 +1049,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Containers with Docker",
-     "division": "virtualization-containers",
-     "note": "Coming soon."
+     "course": "containers-with-docker"
     },
     {
      "title": "Full-stack project: from database to deployment",
@@ -1729,9 +1717,7 @@
      "optional": true
     },
     {
-     "title": "Containers with Docker",
-     "division": "virtualization-containers",
-     "note": "Coming soon.",
+     "course": "containers-with-docker",
      "optional": true
     }
    ]
@@ -1937,9 +1923,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Containers with Docker",
-     "division": "virtualization-containers",
-     "note": "Coming soon."
+     "course": "containers-with-docker"
     },
     {
      "title": "MLOps: deploying machine learning",

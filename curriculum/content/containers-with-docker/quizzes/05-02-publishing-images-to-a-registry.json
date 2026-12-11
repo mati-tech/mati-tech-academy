@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: publishing images",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why use --password-stdin with docker login?", "options": ["It's faster", "It keeps the token out of shell history and the process list", "It's required for Docker Hub", "It creates a token"], "correct": 1,
+     "explanation": "Pipe the token in from a variable or secret store."},
+    {"type": "single", "prompt": "Which image name pushes to GitHub Container Registry for the user mati-tech?", "options": ["mati-tech/app:1.0", "ghcr.io/mati-tech/app:1.0", "github.com/mati-tech/app:1.0", "docker.io/ghcr/app:1.0"], "correct": 1,
+     "explanation": "Without a registry part, Docker pushes to Docker Hub."},
+    {"type": "single", "prompt": "Which tag should a production deployment use?", "options": ["latest", "An exact version or commit tag (or digest)", "dev", "Any tag"], "correct": 1,
+     "explanation": "So you know what runs and can roll back."},
+    {"type": "single", "prompt": "A server shows exec format error for an image built on an Apple silicon Mac. What's the fix?", "options": ["Use --privileged", "Build for the server's platform, for example with --platform linux/amd64,linux/arm64", "Rename the image", "Use a bigger server"], "correct": 1,
+     "explanation": "The image's architecture doesn't match the server's."},
+    {"type": "truefalse", "prompt": "Reusing the tag 1.4.2 for a new, different build is good practice.", "correct": false,
+     "explanation": "Exact version tags should be treated as immutable."},
+    {"type": "single", "prompt": "Why is a second push of a slightly changed image usually quick?", "options": ["Docker compresses better the second time", "Layers the registry already has aren't uploaded again", "Registries cache your laptop", "It skips the push"], "correct": 1,
+     "explanation": "Only new layers are uploaded."}
+  ]
+}

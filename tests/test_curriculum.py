@@ -157,6 +157,9 @@ def test_real_content_is_valid():
         course = contents[slug]
         assert len(course.lessons) == 18 and all(l.quiz for l in course.lessons) and course.capstone
         assert sum(1 for l in course.lessons if l.practice) == 7
+    docker = contents["containers-with-docker"]
+    assert len(docker.lessons) == 18 and all(l.quiz for l in docker.lessons) and docker.capstone
+    assert sum(1 for l in docker.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

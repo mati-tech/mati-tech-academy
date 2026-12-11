@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: layers, caching and .dockerignore",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "One instruction in the middle of a Dockerfile changes. What is rebuilt?", "options": ["Only that instruction", "That instruction and every instruction after it", "The whole Dockerfile from FROM", "Nothing, the cache is used"], "correct": 1,
+     "explanation": "Earlier layers are still reused."},
+    {"type": "single", "prompt": "Why copy requirements.txt and install packages before COPY . .?", "options": ["pip needs it", "So code changes don't force reinstalling dependencies", "It makes the image more secure", "Docker requires that order"], "correct": 1,
+     "explanation": "Rarely changing steps first."},
+    {"type": "multiple", "prompt": "Why use a .dockerignore file? (Choose all that apply.)", "options": ["Keep secrets such as .env out of the image", "Make the build context smaller and builds faster", "Avoid cache invalidation from irrelevant files", "Make the container start as root"], "correct": [0, 1, 2],
+     "explanation": "It controls what's sent to the builder."},
+    {"type": "single", "prompt": "Why combine apt-get update and apt-get install in one RUN?", "options": ["It's required by apt", "Separate lines can reuse an old cached update and install outdated or missing packages", "It runs faster on Windows", "It removes the need for a base image"], "correct": 1,
+     "explanation": "Also clean up the lists in the same RUN."},
+    {"type": "truefalse", "prompt": "Deleting a large file in a later RUN makes the image smaller.", "correct": false,
+     "explanation": "The earlier layer still contains the file."},
+    {"type": "single", "prompt": "Which command shows each layer of an image and its size?", "options": ["docker ps", "docker history", "docker logs", "docker port"], "correct": 1,
+     "explanation": "docker history lists layers and the instructions that created them."}
+  ]
+}

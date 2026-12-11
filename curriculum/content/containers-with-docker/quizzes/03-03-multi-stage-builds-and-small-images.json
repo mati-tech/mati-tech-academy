@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: multi-stage builds",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In a multi-stage Dockerfile, which stage becomes the image by default?", "options": ["The first", "The last", "The largest", "All of them combined"], "correct": 1,
+     "explanation": "Use --target to choose another."},
+    {"type": "single", "prompt": "What does COPY --from=build /src/dist /usr/share/nginx/html do?", "options": ["Downloads dist from Docker Hub", "Copies /src/dist from the stage named build into this stage", "Copies from the host's build folder", "Deletes the build stage"], "correct": 1,
+     "explanation": "Only the built files move to the final stage."},
+    {"type": "multiple", "prompt": "Why are small final images better? (Choose all that apply.)", "options": ["Faster to push and pull", "Less software that could contain vulnerabilities", "They always run faster code", "Quicker to deploy"], "correct": [0, 1, 3],
+     "explanation": "Image size doesn't change how fast your code itself runs."},
+    {"type": "single", "prompt": "Which command builds only the stage named test?", "options": ["docker build --stage test .", "docker build --target test .", "docker run test", "docker build -t test ."], "correct": 1,
+     "explanation": "-t sets the tag, not the stage."},
+    {"type": "single", "prompt": "Why should the build and final stages use the same base image when copying a Python virtual environment?", "options": ["Docker requires it", "So the Python version, paths and system libraries match", "To make the image larger", "It doesn't matter"], "correct": 1,
+     "explanation": "A venv built for another Python or C library may not run."},
+    {"type": "truefalse", "prompt": "The smallest possible base image is always the best choice.", "correct": false,
+     "explanation": "Pick the smallest base that runs and can be debugged reliably."}
+  ]
+}

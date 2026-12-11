@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Compose for real projects",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does ${POSTGRES_PASSWORD:?missing} do in compose.yaml?", "options": ["Uses the word missing as the password", "Stops with the message missing if the variable isn't set", "Generates a random password", "Reads the password from Docker Hub"], "correct": 1,
+     "explanation": ":? fails loudly; :- supplies a default."},
+    {"type": "single", "prompt": "Which file does Compose merge in automatically for development settings?", "options": ["compose.dev.yaml", "compose.override.yaml", "docker-compose.prod.yml", "Dockerfile.dev"], "correct": 1,
+     "explanation": "Other files must be passed with -f."},
+    {"type": "single", "prompt": "A service has profiles: [tools]. When does it start?", "options": ["Always", "Only when you run with --profile tools", "Never", "Only in production"], "correct": 1,
+     "explanation": "Profiles keep optional services out of the default start."},
+    {"type": "single", "prompt": "What does a watch rule with action: rebuild on requirements.txt do?", "options": ["Deletes the image", "Rebuilds and restarts the service when requirements.txt changes", "Syncs the file only", "Nothing"], "correct": 1,
+     "explanation": "Code files can be synced; dependency changes need a rebuild."},
+    {"type": "truefalse", "prompt": "Values in the project's .env file are automatically passed into every container.", "correct": false,
+     "explanation": ".env feeds interpolation in the Compose file; use environment or env_file for containers."},
+    {"type": "single", "prompt": "Which command runs the tests once in a fresh container for the api service?", "options": ["docker compose exec api pytest", "docker compose run --rm api pytest", "docker compose up pytest", "docker run api pytest"], "correct": 1,
+     "explanation": "run starts a one-off container; exec needs it already running."}
+  ]
+}

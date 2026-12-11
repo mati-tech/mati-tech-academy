@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: what containers are",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a container package?", "options": ["Only the source code", "An application together with everything it needs to run", "A full operating system with its own kernel", "Only the database"], "correct": 1,
+     "explanation": "Language version, libraries, tools and settings travel with the app."},
+    {"type": "single", "prompt": "What do all containers on a Linux host share?", "options": ["Their filesystems", "The host's kernel", "Their network ports", "Nothing"], "correct": 1,
+     "explanation": "That's why they're light, and why their isolation is weaker than a VM's."},
+    {"type": "single", "prompt": "Compared with a virtual machine, a container usually:", "options": ["Is larger and slower to start", "Is smaller and starts much faster", "Has stronger isolation", "Can run any operating system"], "correct": 1,
+     "explanation": "No guest operating system to boot."},
+    {"type": "single", "prompt": "How does Docker Desktop run Linux containers on Windows or macOS?", "options": ["They run natively on Windows", "It runs a small Linux virtual machine behind the scenes", "It converts them to Windows programs", "It can't"], "correct": 1,
+     "explanation": "Linux containers need a Linux kernel."},
+    {"type": "single", "prompt": "What is the relationship between an image and a container?", "options": ["They are the same thing", "A container is a running instance of an image", "An image is a running container", "An image is a virtual machine"], "correct": 1,
+     "explanation": "Like a program file and a running program."},
+    {"type": "truefalse", "prompt": "Containers are meant to be replaced with a new one from an updated image, rather than repaired by hand.", "correct": true,
+     "explanation": "Change the image and start a new container; don't patch running containers."}
+  ]
+}

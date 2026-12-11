@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: CI and deployment",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why does the workflow build but not push on pull requests?", "options": ["Pushing is slow", "To check the Dockerfile works without publishing untrusted or unreviewed code", "GitHub forbids building on pull requests", "Tags don't exist yet"], "correct": 1,
+     "explanation": "Publish only from main and release tags."},
+    {"type": "single", "prompt": "What lets the workflow push to ghcr.io without a stored personal token?", "options": ["docker login with your password", "The automatic GITHUB_TOKEN with packages: write permission", "A public repository", "Docker Hub"], "correct": 1,
+     "explanation": "It's created for each run and expires afterwards."},
+    {"type": "single", "prompt": "What is the purpose of cache-from and cache-to with type=gha?", "options": ["Store images in GitHub", "Reuse unchanged layers between CI runs to speed up builds", "Cache test results", "Encrypt the image"], "correct": 1,
+     "explanation": "Without it, every CI run starts with an empty cache."},
+    {"type": "single", "prompt": "How do you roll back a bad deployment?", "options": ["Edit files in the running container", "Deploy the previous image tag", "Delete the registry", "Rebuild latest"], "correct": 1,
+     "explanation": "Immutable tags make rollback a redeploy."},
+    {"type": "single", "prompt": "Where should database migrations run when deploying a new version?", "options": ["In every replica's start command", "As a separate one-off step before the new version takes traffic", "Never", "In the Dockerfile's RUN"], "correct": 1,
+     "explanation": "Several replicas migrating at once can conflict."},
+    {"type": "truefalse", "prompt": "If the test stage fails in CI, the image should still be pushed so people can try it.", "correct": false,
+     "explanation": "Failing tests should stop the pipeline."}
+  ]
+}

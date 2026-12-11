@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: container networks",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "On a user-defined network, how does the api container reach a database container named db?", "options": ["localhost:5432", "db:5432", "The host's IP only", "It can't"], "correct": 1,
+     "explanation": "Docker's DNS resolves container names on user-defined networks."},
+    {"type": "single", "prompt": "Inside a container, what does localhost refer to?", "options": ["Your laptop", "The container itself", "The database container", "Docker Hub"], "correct": 1,
+     "explanation": "That's why localhost:5432 fails when the database is in another container."},
+    {"type": "single", "prompt": "The API and database share a network. Does the database need -p 5432:5432 for the API to reach it?", "options": ["Yes, always", "No, containers on the same network reach each other's ports directly", "Only on Windows", "Only with Compose"], "correct": 1,
+     "explanation": "Publishing is only for access from outside Docker."},
+    {"type": "single", "prompt": "Why avoid the default bridge network for multi-container apps?", "options": ["It's slower", "Containers can't find each other by name there", "It can't publish ports", "It's deprecated"], "correct": 1,
+     "explanation": "Create a network with docker network create."},
+    {"type": "single", "prompt": "Which name reaches a service running on the host from a container on Docker Desktop?", "options": ["localhost", "host.docker.internal", "docker0", "gateway"], "correct": 1,
+     "explanation": "On Linux, add it with --add-host=host.docker.internal:host-gateway."},
+    {"type": "truefalse", "prompt": "Putting the proxy and the database on different networks, with only the API on both, stops the proxy from reaching the database.", "correct": true,
+     "explanation": "Networks separate tiers."}
+  ]
+}

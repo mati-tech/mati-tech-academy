@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: volumes and bind mounts",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "You remove a PostgreSQL container that had no volume. What happens to its data?", "options": ["It is kept in the image", "It is deleted with the container", "It moves to a volume automatically", "It is backed up to Docker Hub"], "correct": 1,
+     "explanation": "It lived in the container's writable layer."},
+    {"type": "single", "prompt": "What does -v pgdata:/var/lib/postgresql/data do?", "options": ["Copies the host folder pgdata", "Mounts the named volume pgdata at PostgreSQL's data folder", "Deletes the data folder", "Publishes a port"], "correct": 1,
+     "explanation": "pgdata has no slash, so it's a volume name."},
+    {"type": "single", "prompt": "Which is the best choice for website files you're editing on your laptop?", "options": ["A named volume", "A bind mount", "The writable layer", "An environment variable"], "correct": 1,
+     "explanation": "Changes on the host appear in the container immediately."},
+    {"type": "single", "prompt": "What does :ro at the end of a mount mean?", "options": ["Run once", "Read-only for the container", "Root owner", "Remove on exit"], "correct": 1,
+     "explanation": "The container can read but not change the files."},
+    {"type": "single", "prompt": "Why should you name volumes you care about?", "options": ["Unnamed volumes are slower", "Anonymous volumes get random names and are easy to lose or delete", "Docker refuses unnamed volumes", "Names make them public"], "correct": 1,
+     "explanation": "Name them so you can find, reuse and back them up."},
+    {"type": "truefalse", "prompt": "docker volume prune is a safe command to run any time because it only removes empty volumes.", "correct": false,
+     "explanation": "It removes unused volumes, including ones full of data that no container currently uses."}
+  ]
+}

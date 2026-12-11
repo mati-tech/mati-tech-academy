@@ -523,5 +523,33 @@
   "school": "machine-learning-deep-learning",
   "description": "Recognises bias, leakage and misuse risks in machine learning, documents models honestly, and keeps experiments reproducible.",
   "evidence": "Writes a short model card describing data, metrics, limitations and risks of a trained model."
+ },
+ {
+  "slug": "docker-containers",
+  "name": "Running containers",
+  "school": "virtualization-containers",
+  "description": "Runs, inspects and manages containers with Docker: ports, environment variables, volumes, networks and logs.",
+  "evidence": "Runs a database and a web server in containers with persistent data and explains each flag used."
+ },
+ {
+  "slug": "container-images",
+  "name": "Building container images",
+  "school": "virtualization-containers",
+  "description": "Writes Dockerfiles that build small, cache-friendly, reproducible images, including multi-stage builds, and publishes them to a registry.",
+  "evidence": "Containerises a Python web app with a multi-stage Dockerfile and a .dockerignore, and pushes the image with a version tag."
+ },
+ {
+  "slug": "docker-compose",
+  "name": "Multi-container apps with Compose",
+  "school": "virtualization-containers",
+  "description": "Describes multi-container applications in compose.yaml with networks, volumes, environment files, health checks and start-up order.",
+  "evidence": "Starts a web app and PostgreSQL with one command, with data that survives restarts and no secrets in the file."
+ },
+ {
+  "slug": "container-security",
+  "name": "Container security basics",
+  "school": "virtualization-containers",
+  "description": "Applies container security basics: non-root users, minimal images, no secrets in images, pinned versions and vulnerability scanning.",
+  "evidence": "Reviews a Dockerfile, fixes its security problems and explains each change."
  }
 ]

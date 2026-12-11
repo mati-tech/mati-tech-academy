@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: orchestration and Kubernetes",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What problem does an orchestrator solve that Compose on one server doesn't?", "options": ["Building images", "Running and healing containers across many machines", "Writing Dockerfiles", "Editing YAML"], "correct": 1,
+     "explanation": "Compose manages one host."},
+    {"type": "single", "prompt": "In Kubernetes, what keeps 3 identical pods running and performs rolling updates?", "options": ["Service", "Deployment", "ConfigMap", "Node"], "correct": 1,
+     "explanation": "A Service gives them a stable name; the Deployment manages them."},
+    {"type": "single", "prompt": "How does a Kubernetes Service find the pods it sends traffic to?", "options": ["By pod IP addresses you type in", "By matching labels with its selector", "By image name", "Randomly"], "correct": 1,
+     "explanation": "selector app: shop-api matches pods labelled app: shop-api."},
+    {"type": "single", "prompt": "What does a readiness probe do?", "options": ["Builds the image", "Sends traffic to a pod only when its check passes", "Deletes old pods", "Scans for vulnerabilities"], "correct": 1,
+     "explanation": "It prevents traffic reaching pods that aren't ready."},
+    {"type": "single", "prompt": "A small team runs one app with low traffic. What's usually the best fit?", "options": ["A self-managed Kubernetes cluster", "A container platform or one server with Compose", "Docker Swarm across ten servers", "Bare metal without containers"], "correct": 1,
+     "explanation": "Use the simplest option that meets the needs."},
+    {"type": "truefalse", "prompt": "Pods are long-lived and should be repaired by hand when they break.", "correct": false,
+     "explanation": "Pods are disposable; the Deployment replaces them."}
+  ]
+}

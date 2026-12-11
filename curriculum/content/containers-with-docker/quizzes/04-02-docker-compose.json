@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Docker Compose",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In compose.yaml, how does the api service reach the db service?", "options": ["localhost", "By the service name db", "Only by IP address", "Through a published port"], "correct": 1,
+     "explanation": "Compose creates a network where service names resolve."},
+    {"type": "single", "prompt": "What does depends_on with condition: service_healthy add compared with plain depends_on?", "options": ["Nothing", "It waits until db's healthcheck passes before starting api", "It restarts db automatically", "It publishes db's port"], "correct": 1,
+     "explanation": "Plain depends_on only controls start order."},
+    {"type": "single", "prompt": "Which command stops the app and deletes its named volumes?", "options": ["docker compose stop", "docker compose down", "docker compose down -v", "docker compose rm"], "correct": 2,
+     "explanation": "down keeps volumes; -v deletes them, and the data with them."},
+    {"type": "single", "prompt": "You changed your code. Which command rebuilds and restarts the changed service?", "options": ["docker compose start", "docker compose up -d --build", "docker compose ps", "docker compose logs"], "correct": 1,
+     "explanation": "Without --build, the existing image may be reused."},
+    {"type": "single", "prompt": "What should you do with a version: \"3.8\" line in a new compose.yaml?", "options": ["Keep it, it's required", "Leave it out; it's obsolete", "Change it to 4", "Put it under services"], "correct": 1,
+     "explanation": "Current Compose ignores it and warns."},
+    {"type": "truefalse", "prompt": "docker compose config is useful for checking YAML mistakes.", "correct": true,
+     "explanation": "It validates and prints the resolved configuration."}
+  ]
+}

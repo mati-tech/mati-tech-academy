@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "containers-with-docker",
+  "title": "Containers with Docker",
+  "division": "virtualization-containers",
+  "level": "beginner",
+  "summary": "Package any application with everything it needs and run it the same way everywhere: Docker containers, images, Dockerfiles, volumes, networks, Compose, security and CI.",
+  "audience": "Developers, students and administrators who are comfortable with the command line. Our Linux Fundamentals and Git courses help, and you should be able to read a little Python.",
+  "outcomes": [
+    "Explain what containers are, how they differ from virtual machines, and when to use them",
+    "Run, inspect and manage containers, with ports, environment variables and persistent data",
+    "Write Dockerfiles that build small, fast, reproducible images",
+    "Run multi-container applications with Docker Compose",
+    "Apply container security basics and publish images to a registry",
+    "Build images automatically in CI and understand where orchestration such as Kubernetes fits"
+  ],
+  "tools": [
+    "Docker Desktop (Windows, macOS) or Docker Engine (Linux)",
+    "A terminal",
+    "A code editor such as VS Code",
+    "A GitHub account (for the registry and CI lessons)"
+  ],
+  "tags": ["docker", "containers", "devops", "dockerfile", "docker compose", "deployment", "linux", "ci/cd"],
+  "duration_hours": [25, 40],
+  "prerequisites": [],
+  "sources": [
+    {"title": "Docker documentation: Get started", "url": "https://docs.docker.com/get-started/"},
+    {"title": "Docker documentation: Dockerfile reference", "url": "https://docs.docker.com/reference/dockerfile/"},
+    {"title": "Docker documentation: Building best practices", "url": "https://docs.docker.com/build/building/best-practices/"},
+    {"title": "Docker documentation: Compose file reference", "url": "https://docs.docker.com/reference/compose-file/"}
+  ],
+  "modules": [
+    {"title": "Why containers", "description": "The problem containers solve, installing Docker, and the core vocabulary.", "lessons": [
+      {"title": "What containers are and why they matter", "objectives": ["Explain the problem containers solve", "Compare containers with virtual machines"], "minutes": 20},
+      {"title": "Installing Docker and your first container", "objectives": ["Install Docker", "Run and remove a first container"], "minutes": 25},
+      {"title": "Images, containers and registries", "objectives": ["Tell images from containers", "Read image names, tags and digests"], "minutes": 25}
+    ]},
+    {"title": "Running containers", "description": "Managing containers, connecting them to the outside, and keeping data.", "lessons": [
+      {"title": "Running and managing containers", "objectives": ["Use run, ps, logs, stop, rm and exec", "Choose the right run options"], "minutes": 25},
+      {"title": "Ports and environment variables", "objectives": ["Publish ports", "Configure containers with environment variables"], "minutes": 20},
+      {"title": "Keeping data: volumes and bind mounts", "objectives": ["Persist data with volumes", "Share files with bind mounts"], "minutes": 25}
+    ]},
+    {"title": "Building images", "description": "Dockerfiles, caching and small images.", "lessons": [
+      {"title": "Your first Dockerfile", "objectives": ["Write a Dockerfile for a Python app", "Build, tag and run the image"], "minutes": 30},
+      {"title": "Layers, caching and .dockerignore", "objectives": ["Order instructions for fast rebuilds", "Keep unwanted files out of images"], "minutes": 25},
+      {"title": "Multi-stage builds and small images", "objectives": ["Separate build and runtime stages", "Choose small base images"], "minutes": 25}
+    ]},
+    {"title": "Multi-container applications", "description": "Networks and Docker Compose.", "lessons": [
+      {"title": "Container networks", "objectives": ["Connect containers on a user-defined network", "Reach containers by name"], "minutes": 20},
+      {"title": "Docker Compose", "objectives": ["Describe an app and its database in compose.yaml", "Start, stop and inspect it"], "minutes": 30},
+      {"title": "Compose for real projects", "objectives": ["Use env files, health checks and start-up order", "Adapt Compose for development"], "minutes": 25}
+    ]},
+    {"title": "Safe and shareable images", "description": "Security, registries and debugging.", "lessons": [
+      {"title": "Container security basics", "objectives": ["Run as a non-root user and keep secrets out of images", "Scan and update images"], "minutes": 25},
+      {"title": "Publishing images to a registry", "objectives": ["Tag images with versions", "Push to Docker Hub or GitHub Container Registry"], "minutes": 20},
+      {"title": "Debugging containers", "objectives": ["Diagnose common failures", "Use logs, exec, inspect and stats"], "minutes": 25}
+    ]},
+    {"title": "Containers in practice", "description": "CI, deployment, orchestration and the final check.", "lessons": [
+      {"title": "Building images in CI and deploying", "objectives": ["Build and push images with GitHub Actions", "Deploy a container to a hosting platform"], "minutes": 25},
+      {"title": "Beyond one machine: orchestration and Kubernetes", "objectives": ["Explain what orchestrators do", "Place Docker, OCI, Podman and Kubernetes in context"], "minutes": 20},
+      {"title": "Final check", "objectives": ["Review the whole course", "Show the course outcomes in a final quiz"], "minutes": 30}
+    ]}
+  ],
+  "status": "outline",
+  "language": "en"
+}

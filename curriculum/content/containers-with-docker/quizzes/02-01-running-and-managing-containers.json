@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: running and managing containers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which flag runs a container in the background?", "options": ["-it", "-d", "--rm", "-p"], "correct": 1,
+     "explanation": "Detached mode."},
+    {"type": "single", "prompt": "A container started with docker run alpine echo hi stops right away. Why?", "options": ["Alpine is broken", "Its main process (echo) finished, so the container stops", "It needs --restart always", "It ran out of memory"], "correct": 1,
+     "explanation": "A container lives as long as its main process."},
+    {"type": "single", "prompt": "Where should a containerised app write its logs so docker logs can show them?", "options": ["To /var/log inside the container", "To standard output and standard error", "To a database", "Nowhere"], "correct": 1,
+     "explanation": "Docker captures stdout and stderr."},
+    {"type": "single", "prompt": "What does docker exec -it web sh do?", "options": ["Starts a new container from the web image", "Opens an extra shell process inside the running container named web", "Restarts web", "Deletes web"], "correct": 1,
+     "explanation": "Exiting the shell doesn't stop the container."},
+    {"type": "single", "prompt": "Which restart policy restarts after crashes and reboots, but not after you stopped the container yourself?", "options": ["no", "on-failure", "always", "unless-stopped"], "correct": 3,
+     "explanation": "always would bring it back even after a manual stop once the daemon restarts."},
+    {"type": "truefalse", "prompt": "Fixing a bug by editing files inside a running container is a lasting fix.", "correct": false,
+     "explanation": "The change is lost when the container is replaced; change the image."}
+  ]
+}

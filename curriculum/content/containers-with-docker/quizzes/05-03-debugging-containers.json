@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: debugging containers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should usually be your first two steps when a container misbehaves?", "options": ["Rebuild and restart", "Check its state with docker ps -a, then read docker logs", "Delete all volumes", "Reinstall Docker"], "correct": 1,
+     "explanation": "State and logs answer most questions."},
+    {"type": "single", "prompt": "A container exited with code 127. What's the most likely cause?", "options": ["Out of memory", "The command in CMD wasn't found", "A normal stop", "A network error"], "correct": 1,
+     "explanation": "127 means command not found."},
+    {"type": "single", "prompt": "A container exited with code 137 and OOMKilled is true. What happened?", "options": ["It finished normally", "It used more memory than allowed and was killed", "Its image was deleted", "Its port was in use"], "correct": 1,
+     "explanation": "Raise the limit or reduce memory use."},
+    {"type": "single", "prompt": "A container exits immediately so you can't exec into it. How do you look inside the image?", "options": ["docker logs -f", "docker run --rm -it --entrypoint sh IMAGE", "docker push", "docker network ls"], "correct": 1,
+     "explanation": "Start it with a shell instead of the failing command."},
+    {"type": "single", "prompt": "The API logs Connection refused to localhost:5432 while the database runs in a service called db. What's the fix?", "options": ["Publish the database port", "Use db as the host name", "Restart Docker", "Use --privileged"], "correct": 1,
+     "explanation": "localhost is the API container itself."},
+    {"type": "truefalse", "prompt": "docker system prune removes named volumes by default.", "correct": false,
+     "explanation": "Volumes are only removed with --volumes; still be careful with prune."}
+  ]
+}

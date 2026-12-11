@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: your first Dockerfile",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "When does a RUN instruction execute?", "options": ["Every time a container starts", "Once, while the image is being built", "Only when you call docker exec", "Never"], "correct": 1,
+     "explanation": "Its result is saved in the image."},
+    {"type": "single", "prompt": "What does the final dot in docker build -t app:1.0 . mean?", "options": ["Build the latest version", "The build context is the current folder", "Tag is empty", "Nothing"], "correct": 1,
+     "explanation": "COPY can only use files from the build context."},
+    {"type": "single", "prompt": "Why prefer CMD [\"gunicorn\", ...] over CMD gunicorn ...?", "options": ["It's shorter", "Exec form runs the program directly so it receives stop signals and can shut down cleanly", "Shell form doesn't work on Linux", "Exec form is faster to build"], "correct": 1,
+     "explanation": "With shell form, /bin/sh is the main process."},
+    {"type": "single", "prompt": "docker run --rm myimage python -c \"print(1)\" — what happens to the image's CMD?", "options": ["It runs first", "It is replaced by the given command", "It runs afterwards", "The run fails"], "correct": 1,
+     "explanation": "Arguments after the image name replace CMD."},
+    {"type": "single", "prompt": "Which instruction should you use instead of RUN cd /app?", "options": ["ENV", "WORKDIR /app", "EXPOSE", "COPY"], "correct": 1,
+     "explanation": "Each RUN starts in the working directory; cd doesn't persist."},
+    {"type": "truefalse", "prompt": "After editing app.py, an existing image automatically contains the change.", "correct": false,
+     "explanation": "Rebuild the image."}
+  ]
+}
