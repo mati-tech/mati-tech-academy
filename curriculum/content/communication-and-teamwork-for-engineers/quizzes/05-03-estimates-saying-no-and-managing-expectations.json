@@ -1,0 +1,22 @@
+{
+  "title": "Check yourself: estimates and saying no",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "According to the cone of uncertainty, how far off can an estimate be at the very first idea stage?", "options": ["About 10% either way", "Up to four times too high or four times too low", "It's always exact", "Up to one day"], "correct": 1,
+     "explanation": "At the initial idea stage the range is roughly 0.25x to 4x, and it narrows only as decisions are made."},
+    {"type": "single", "prompt": "What makes the cone of uncertainty narrow?", "options": ["Time passing", "Decisions being made, such as agreeing requirements and design", "Working longer hours", "Asking for the estimate again"], "correct": 1,
+     "explanation": "If requirements stay vague, the uncertainty stays, however much time passes."},
+    {"type": "single", "prompt": "What is the planning fallacy?", "options": ["Planning too many meetings", "The tendency to underestimate how long our own tasks will take", "Refusing to plan", "Overestimating every task"], "correct": 1,
+     "explanation": "In Buehler, Griffin and Ross's study, students expected their thesis to take about 34 days; it took about 56."},
+    {"type": "single", "prompt": "Which estimate is most useful?", "options": ["\"Two weeks.\"", "\"23 days exactly.\"", "\"Two to four weeks, depending on the old billing code. I'll know more by Wednesday.\"", "\"Hard to say.\""], "correct": 2,
+     "explanation": "A range, the main uncertainty, and when a better estimate will come."},
+    {"type": "single", "prompt": "Your work needs 6 days, but half your time goes to support and meetings. Roughly how long will it take?", "options": ["3 working days", "6 working days", "About 12 working days", "1 working day"], "correct": 2,
+     "explanation": "Days of work aren't calendar days: at half time, 6 days of work takes about 12 working days."},
+    {"type": "single", "prompt": "Your manager says your two-week estimate is too long and asks for one week. What's the honest response?", "options": ["Agree to one week and work weekends", "Agree and hope it works out", "Keep the estimate and offer trade-offs: less scope, a later date or more help", "Refuse to discuss it"], "correct": 2,
+     "explanation": "Pressure doesn't change the work. Scope, date and resources can change; quality shouldn't."},
+    {"type": "multiple", "prompt": "Which belong in a good \"no\" or \"not yet\"?", "options": ["Acknowledging the request", "Explaining the conflict in terms of priorities", "Offering options such as later, smaller or someone else", "Saying yes and quietly not doing it"], "correct": [0, 1, 2],
+     "explanation": "A good no is about priorities and options, not about being unhelpful."},
+    {"type": "truefalse", "prompt": "If a task is going to be late, it's best to wait until the deadline to say so, in case you catch up.", "correct": false,
+     "explanation": "Report delays as soon as you know, with options. Early bad news can be managed; late bad news is a crisis."}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Check yourself: disagreement and psychological safety",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How did Amy Edmondson define team psychological safety?", "options": ["A team where nobody ever disagrees", "A shared belief that the team is safe for interpersonal risk taking", "A rule that managers can't criticise work", "Job security guaranteed by contract"], "correct": 1,
+     "explanation": "It's the belief that you won't be embarrassed or punished for asking, admitting a mistake or raising a concern."},
+    {"type": "single", "prompt": "In Google's Project Aristotle, which factor mattered most for team effectiveness?", "options": ["Team size", "Psychological safety", "Having the most senior engineers", "Working in the same office"], "correct": 1,
+     "explanation": "Psychological safety came first, followed by dependability, structure and clarity, meaning, and impact."},
+    {"type": "truefalse", "prompt": "Psychological safety means keeping standards low so nobody feels pressure.", "correct": false,
+     "explanation": "A team can expect excellent work and still make it safe to say \"I'm stuck\" or \"I made a mistake\"."},
+    {"type": "single", "prompt": "A colleague tells you they accidentally deleted a test database. Which response builds psychological safety?", "options": ["\"How could you do that?\"", "\"Thanks for telling us quickly. What do we need to do?\"", "Saying nothing and telling the manager later", "\"This always happens with you.\""], "correct": 1,
+     "explanation": "How people react to bad news decides whether it gets reported next time."},
+    {"type": "single", "prompt": "Which comment disagrees with the idea rather than the person?", "options": ["\"You clearly don't understand caching.\"", "\"That's a stupid design.\"", "\"I think this cache could return stale prices. Here's the case I'm worried about.\"", "\"You always overcomplicate things.\""], "correct": 2,
+     "explanation": "It names a specific concern about the work and offers a concrete case."},
+    {"type": "multiple", "prompt": "Which habits help you disagree well?", "options": ["Checking you understand their position first", "Bringing evidence such as logs or test results", "Agreeing on the criteria for \"better\"", "Raising your voice so you're heard"], "correct": [0, 1, 2],
+     "explanation": "Understanding, evidence and shared criteria turn arguments into decisions."},
+    {"type": "single", "prompt": "A written discussion has gone back and forth five times and is getting tense. What should you do?", "options": ["Write a longer reply", "Suggest a short call, then write down what was decided", "Stop replying", "Add more people to the thread"], "correct": 1,
+     "explanation": "Text loses tone; a short conversation resolves it faster, and a written record keeps everyone informed."},
+    {"type": "single", "prompt": "You argued against a decision, but the team chose it. What does \"disagree and commit\" mean now?", "options": ["Build it half-heartedly to prove you were right", "Reopen the argument at every meeting", "Make it succeed, and revisit only if new information appears", "Complain to other teams"], "correct": 2,
+     "explanation": "Commit fully. New evidence is a good reason to revisit; still disliking it is not."}
+  ]
+}

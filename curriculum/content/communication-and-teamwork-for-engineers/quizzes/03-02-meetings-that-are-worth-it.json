@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: meetings",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "You need to share a project update that needs no discussion. What's best?", "options": ["A one-hour meeting with everyone", "A written update or short recorded video", "A phone call to each person", "Nothing"], "correct": 1,
+     "explanation": "Information that needs no discussion is faster to read than to sit through."},
+    {"type": "single", "prompt": "Which is a well-formed action item?", "options": ["We should look into performance", "Someone will check the logs", "Aziz: benchmark both databases with last month's data by Tuesday", "Performance – TBD"], "correct": 2,
+     "explanation": "An action item needs one owner, a clear task and a date."},
+    {"type": "single", "prompt": "What does GitLab's rule \"No agenda, no attenda\" mean?", "options": ["Agendas are optional", "Don't attend meetings that have no agenda", "Only managers write agendas", "Meetings should have no breaks"], "correct": 1,
+     "explanation": "A meeting without an agenda usually lacks a clear goal; asking for one improves the meeting or replaces it with writing."},
+    {"type": "single", "prompt": "During a stand-up, two people start debugging a problem in detail. What should happen?", "options": ["Everyone waits until they finish", "Agree that they'll discuss it right after the stand-up", "Cancel the stand-up", "Vote on the solution"], "correct": 1,
+     "explanation": "Stand-ups are for progress and blockers; problem-solving happens afterwards with the people involved."},
+    {"type": "single", "prompt": "In Scrum, how long is the Daily Scrum?", "options": ["5 minutes", "15 minutes", "1 hour", "As long as needed"], "correct": 1,
+     "explanation": "The Daily Scrum is a 15-minute event for the developers to inspect progress toward the sprint goal."},
+    {"type": "multiple", "prompt": "What should meeting notes record?", "options": ["Decisions and briefly why", "Action items with owners and dates", "Open questions", "Every joke that was told"], "correct": [0, 1, 2],
+     "explanation": "Decisions, action items and open questions are what make notes useful to people who weren't there."},
+    {"type": "truefalse", "prompt": "A good facilitator restarts the meeting from the beginning whenever someone joins late.", "correct": false,
+     "explanation": "Start and end on time; latecomers can catch up from the notes."}
+  ]
+}

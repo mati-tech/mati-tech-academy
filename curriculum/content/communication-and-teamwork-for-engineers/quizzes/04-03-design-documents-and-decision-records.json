@@ -1,0 +1,22 @@
+{
+  "title": "Check yourself: design documents and ADRs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "When is a design document most worth writing?", "options": ["For every bug fix", "When the right solution isn't obvious and there are trade-offs to discuss", "Only after the code is finished", "Only when a manager asks"], "correct": 1,
+     "explanation": "Design docs make trade-offs visible early. For obvious, simple changes they add little."},
+    {"type": "single", "prompt": "What is a non-goal?", "options": ["A goal the team failed to reach", "Something that could reasonably be a goal but is deliberately excluded", "A bug", "A goal for next year"], "correct": 1,
+     "explanation": "Stating non-goals prevents scope arguments, for example \"Non-goal: offline mode in this version\"."},
+    {"type": "single", "prompt": "Why is the \"alternatives considered\" section valuable?", "options": ["It makes the document longer", "It shows your reasoning and answers \"Why didn't you just...?\" before anyone asks", "It lists features for the next version", "It replaces the design section"], "correct": 1,
+     "explanation": "Fairly described alternatives show reviewers you've weighed the options."},
+    {"type": "multiple", "prompt": "Which are the parts of an ADR in Michael Nygard's format?", "options": ["Title", "Context", "Decision", "Consequences", "Status", "A full project budget"], "correct": [0, 1, 2, 3, 4],
+     "explanation": "Title, status, context, decision and consequences, in one or two pages."},
+    {"type": "single", "prompt": "Your team reverses an accepted decision. What should happen to the old ADR?", "options": ["Delete it", "Edit it to say the new decision", "Mark it superseded and write a new ADR that replaces it", "Nothing; ignore it"], "correct": 2,
+     "explanation": "The history stays readable: anyone can see what was decided, when, and why it changed."},
+    {"type": "truefalse", "prompt": "The consequences section of an ADR should include downsides, not only benefits.", "correct": true,
+     "explanation": "Honest consequences help future readers understand the trade-off that was accepted."},
+    {"type": "single", "prompt": "Where are ADRs usually kept?", "options": ["In one person's notebook", "In the code repository, as numbered text files", "In chat messages", "In the bug tracker only"], "correct": 1,
+     "explanation": "Kept with the code (for example docs/adr/0007-use-postgresql.md), they're versioned and easy to find."},
+    {"type": "single", "prompt": "Which is a useful design review question?", "options": ["Why didn't you use my favourite language?", "What happens when this part fails or is slow?", "Can you add more pages?", "Who approved this?"], "correct": 1,
+     "explanation": "Asking about failure, cost, simpler alternatives and whether the goals are met improves the design."}
+  ]
+}

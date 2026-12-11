@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: listening and asking",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A manager explains a task. What is the best way to check that you've understood?", "options": ["Nod and start coding", "Summarise it back in your own words and ask about gaps", "Ask them to send it again by email", "Wait until the code review"], "correct": 1,
+     "explanation": "Summarising back brings misunderstandings out while they're still cheap to fix."},
+    {"type": "single", "prompt": "Which is the most useful clarifying question?", "options": ["Any details?", "Can you tell me more?", "Should the export include deleted users, and is CSV enough?", "Is this important?"], "correct": 2,
+     "explanation": "Specific questions get specific answers that you can act on."},
+    {"type": "multiple", "prompt": "Which of these belong in a good help request?", "options": ["The goal you're trying to achieve", "The exact error message", "What you've already tried", "Only the words \"it doesn't work\""], "correct": [0, 1, 2],
+     "explanation": "Also include what you expected and the context. \"It doesn't work\" gives a helper nothing to start from."},
+    {"type": "single", "prompt": "Why is making a minimal example worthwhile?", "options": ["It makes the question longer", "Helpers can run it, and cutting code down often reveals the cause yourself", "It's required by law", "It hides your real code"], "correct": 1,
+     "explanation": "A small runnable example is easy to test, and making one often shows you which part causes the problem."},
+    {"type": "single", "prompt": "Someone asks \"How do I get the last three characters of a file name?\" when they really want to know if a file is a PDF. What is this called?", "options": ["Active listening", "The XY problem", "A minimal example", "Scope creep"], "correct": 1,
+     "explanation": "They asked about their attempted solution (Y) instead of their goal (X). Mentioning the goal lets helpers suggest a better approach."},
+    {"type": "truefalse", "prompt": "\"The page takes 8 seconds with 10,000 rows\" is more useful in a help request than \"the page is slow\".", "correct": true,
+     "explanation": "Numbers can be checked and compared; adjectives can't."},
+    {"type": "single", "prompt": "Why end a list of questions with \"My assumption if I don't hear back: ...\"?", "options": ["To pressure the other person", "So work can continue and the other person can correct you quickly", "Because questions must always end that way", "To avoid getting answers"], "correct": 1,
+     "explanation": "Stated assumptions keep you moving and make corrections a one-word reply."}
+  ]
+}

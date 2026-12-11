@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: documentation and READMEs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A page lists every configuration option with its type and default value. Which Diátaxis kind is it?", "options": ["Tutorial", "How-to guide", "Reference", "Explanation"], "correct": 2,
+     "explanation": "Reference documentation gives accurate, complete facts for looking things up."},
+    {"type": "single", "prompt": "\"Your first project: build a to-do app step by step\" is which kind of documentation?", "options": ["Tutorial", "How-to guide", "Reference", "Explanation"], "correct": 0,
+     "explanation": "A tutorial teaches a learner by guiding them through doing something."},
+    {"type": "multiple", "prompt": "According to GitHub's documentation, what does a README typically tell people?", "options": ["What the project does", "How to get started", "Where to get help", "The author's favourite programming language"], "correct": [0, 1, 2],
+     "explanation": "It also says why the project is useful and who maintains it."},
+    {"type": "single", "prompt": "What is the most common way READMEs fail?", "options": ["They are too colourful", "The getting-started steps miss something the author's computer didn't need", "They use Markdown", "They include a licence"], "correct": 1,
+     "explanation": "Test the setup steps on a clean machine or folder to find missing steps."},
+    {"type": "single", "prompt": "Which is the best first line for a pull request description?", "options": ["some fixes", "Fixing stuff in the invoice code", "Fix invoice download for orders placed before 2026", "PR #2"], "correct": 2,
+     "explanation": "It's short, specific and written as a command, as Google's guidance recommends."},
+    {"type": "truefalse", "prompt": "Good code comments mostly repeat what each line does.", "correct": false,
+     "explanation": "Code shows what happens; comments should explain why, when the reason isn't obvious."},
+    {"type": "single", "prompt": "Why update documentation in the same pull request as the code change?", "options": ["It makes the pull request bigger", "Reviewers can check code and docs together, so docs stay correct", "Git requires it", "Documentation can't be changed later"], "correct": 1,
+     "explanation": "Changing docs with the code keeps them in sync, which is the idea behind docs as code."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: cultures, languages and time zones",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which is the best way to check that a colleague understood a plan?", "options": ["Ask \"Do you understand?\"", "Ask them what they think the first step should be, or summarise and ask if it's right", "Repeat the plan louder", "Assume silence means yes"], "correct": 1,
+     "explanation": "Many people answer \"yes\" to \"Do you understand?\" out of politeness. A summary or an open question shows real understanding."},
+    {"type": "single", "prompt": "How should 3 April 2026 be written in ISO 8601 format?", "options": ["03/04/2026", "04/03/2026", "2026-04-03", "3.4.26"], "correct": 2,
+     "explanation": "ISO 8601 uses year-month-day, which can't be confused between countries."},
+    {"type": "single", "prompt": "Which meeting time is clearest for an international team?", "options": ["At 3 o'clock", "Tomorrow afternoon", "Wednesday 10 June, 15:00 Moscow time (12:00 UTC)", "Usual time"], "correct": 2,
+     "explanation": "A full date, the 24-hour clock and a time zone (or two) leave no room for misreading."},
+    {"type": "truefalse", "prompt": "Knowing that communication styles vary between cultures means you can predict how any individual from that culture will behave.", "correct": false,
+     "explanation": "Individuals vary enormously. Use awareness of differences to interpret behaviour, never to stereotype people."},
+    {"type": "multiple", "prompt": "What should a good handover note at the end of your day include?", "options": ["What's done", "What's in progress", "What the next person needs to know or do", "Your opinion of the client"], "correct": [0, 1, 2],
+     "explanation": "Done, in progress, things to watch out for and requests let the next person continue without waiting for you."},
+    {"type": "single", "prompt": "Nobody objects to a proposal in a meeting. What's the safest conclusion?", "options": ["Everyone agrees", "Silence may not mean agreement; ask people directly or invite written comments", "The proposal is perfect", "People weren't listening"], "correct": 1,
+     "explanation": "In some styles silence means doubt or discomfort. Ask explicitly."},
+    {"type": "single", "prompt": "What is a team working agreement?", "options": ["An employment contract", "A written agreement about how the team communicates and works together", "A list of salaries", "A meeting agenda"], "correct": 1,
+     "explanation": "It makes implicit expectations explicit: feedback, reply times, urgency and how decisions are made."}
+  ]
+}

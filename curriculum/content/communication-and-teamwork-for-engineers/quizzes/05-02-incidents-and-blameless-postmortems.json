@@ -1,0 +1,22 @@
+{
+  "title": "Check yourself: incidents and postmortems",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "multiple", "prompt": "According to Google's SRE book, which are good reasons to declare an incident?", "options": ["A second team is needed to fix the problem", "Customers can see the outage", "The problem is unsolved after an hour of focused work", "Someone has a question about the code style"], "correct": [0, 1, 2],
+     "explanation": "Any one of the first three is enough. Declaring early is better than starting the process hours into a growing problem."},
+    {"type": "single", "prompt": "What is the incident commander's main job?", "options": ["Making all the technical changes personally", "Leading the response, keeping the overall picture and assigning tasks", "Writing the press release", "Finding out who caused the problem"], "correct": 1,
+     "explanation": "The commander coordinates; the operations people change the system."},
+    {"type": "single", "prompt": "Why should ideally only the operations people change the system during an incident?", "options": ["To keep others from learning", "So changes don't conflict with each other", "Because it's faster to type", "It's a legal requirement"], "correct": 1,
+     "explanation": "Several people changing things at once can make the problem worse and confuse the investigation."},
+    {"type": "single", "prompt": "Which internal status update is best?", "options": ["\"Working on it.\"", "\"About 20% of checkouts failing since 14:10. Rolled back at 14:32, failures falling. Next update 14:50.\"", "\"It's Oleg's release that broke it.\"", "No update until it's fixed"], "correct": 1,
+     "explanation": "Impact, action and the time of the next update: people can plan without interrupting the responders."},
+    {"type": "truefalse", "prompt": "In a customer update, it's good to guess the cause early so customers feel informed.", "correct": false,
+     "explanation": "Say what's affected, what isn't and when they'll hear more. A wrong public guess damages trust."},
+    {"type": "single", "prompt": "What does \"blameless\" mean in a postmortem?", "options": ["Nobody made any mistakes", "Causes are looked for in systems and processes, assuming people acted in good faith with the information they had", "The postmortem is kept secret", "Managers write it instead of engineers"], "correct": 1,
+     "explanation": "You can fix systems and processes; blaming people only makes them hide mistakes."},
+    {"type": "single", "prompt": "Which is the strongest action item?", "options": ["Be more careful with releases", "Improve monitoring", "Add an automatic config check to the release pipeline. Owner: Dina. OPS-412, due 30 June.", "Oleg should apologise"], "correct": 2,
+     "explanation": "Specific, owned and trackable. \"Be more careful\" depends on people never making mistakes."},
+    {"type": "single", "prompt": "Why does a postmortem include \"where we got lucky\"?", "options": ["To make it entertaining", "It reveals weaknesses that didn't cause harm this time but could next time", "It's required by law", "To praise the team"], "correct": 1,
+     "explanation": "For example, an incident at 14:00 instead of 03:00 may hide the fact that night alerts reach nobody."}
+  ]
+}

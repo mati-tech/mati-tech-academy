@@ -1,0 +1,22 @@
+{
+  "title": "Check yourself: presentations and demos",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you decide before making any slides?", "options": ["The colour scheme", "The one message the audience should take away", "How many animations to use", "The font"], "correct": 1,
+     "explanation": "Everything in the talk should support one message about what the audience will know, believe or do afterwards."},
+    {"type": "single", "prompt": "In the four-part structure for a short technical talk, what comes first?", "options": ["The demo", "The technical details", "The problem and why it matters", "Questions"], "correct": 2,
+     "explanation": "Problem, what you did, proof, what's next. People pay attention to how something works only once they know why it matters."},
+    {"type": "single", "prompt": "Roughly how many slides suit a 10-minute talk?", "options": ["2", "5–10", "30", "50"], "correct": 1,
+     "explanation": "Plan about one to two minutes per slide, and leave time for questions."},
+    {"type": "single", "prompt": "Which slide title is best?", "options": ["Results", "Slide 4", "Exports now take 4 seconds, not 20 minutes", "Performance"], "correct": 2,
+     "explanation": "A title that states the point tells the audience what to remember even if they read nothing else."},
+    {"type": "multiple", "prompt": "Which steps make a live demo more likely to survive problems?", "options": ["A written script of every click", "Test data already in the right state", "A backup recording", "Improvising so it looks natural"], "correct": [0, 1, 2],
+     "explanation": "Scripted steps, prepared test data and a backup recording all reduce risk; improvising increases it."},
+    {"type": "single", "prompt": "Your live demo fails in front of the audience. What's the best response?", "options": ["Debug it live until it works", "Stay calm, say what happened and switch to your backup recording", "Pretend it worked", "End the presentation"], "correct": 1,
+     "explanation": "An honest, calm recovery keeps the talk on track and often impresses more than a perfect demo."},
+    {"type": "truefalse", "prompt": "If you don't know the answer to a question, it's better to guess confidently than to say \"I don't know\".", "correct": false,
+     "explanation": "Say you don't know and offer to find out, then follow up. A confident wrong answer damages trust."},
+    {"type": "single", "prompt": "According to the Scrum Guide, what is the Sprint Review for?", "options": ["Assigning blame for missed work", "Inspecting the outcome of the sprint and deciding what to adapt next", "Planning holidays", "Writing documentation"], "correct": 1,
+     "explanation": "It's a working session for feedback on what was built, not a performance."}
+  ]
+}

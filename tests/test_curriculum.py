@@ -147,6 +147,9 @@ def test_real_content_is_valid():
     c = contents["c-programming"]
     assert len(c.lessons) == 18 and all(l.quiz for l in c.lessons) and c.capstone
     assert sum(1 for l in c.lessons if l.practice) == 8
+    comms = contents["communication-and-teamwork-for-engineers"]
+    assert len(comms.lessons) == 16 and all(l.quiz for l in comms.lessons) and comms.capstone
+    assert sum(1 for l in comms.lessons if l.practice) == 10
 
 
 def test_content_validation_errors(tmp_path):
