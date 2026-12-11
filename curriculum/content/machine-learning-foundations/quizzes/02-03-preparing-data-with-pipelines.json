@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: preparing data",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does SimpleImputer(strategy=\"median\") do?", "options": ["Removes rows with missing values", "Fills missing values with the column's median", "Scales the data", "Encodes categories"], "correct": 1,
+     "explanation": "Imputation fills gaps with a sensible value learned from training data."},
+    {"type": "single", "prompt": "After StandardScaler, what are each feature's mean and standard deviation (on the training data)?", "options": ["0 and 1", "1 and 0", "Unchanged", "0 and 100"], "correct": 0,
+     "explanation": "Standardisation centres each feature and scales it to unit spread."},
+    {"type": "single", "prompt": "Why is one-hot encoding usually better than replacing \"basic\", \"standard\", \"premium\" with 0, 1, 2 for a linear model?", "options": ["It uses less memory", "0, 1, 2 invents an order and equal spacing that may not exist", "Linear models can't use integers", "One-hot is always more accurate"], "correct": 1,
+     "explanation": "One 0/1 column per category avoids false assumptions."},
+    {"type": "single", "prompt": "When should a scaler be fitted?", "options": ["On the whole dataset before splitting", "On the training data only, then applied to test data", "On the test data only", "Never"], "correct": 1,
+     "explanation": "Fitting on all data leaks test information into training."},
+    {"type": "single", "prompt": "What is the main benefit of putting preparation steps and the model in one Pipeline?", "options": ["It makes models more complex", "Every step is fitted on training data only and the whole thing is applied consistently to new data", "It removes the need for test data", "It speeds up NumPy"], "correct": 1,
+     "explanation": "Pipelines prevent leakage and keep training and prediction identical."},
+    {"type": "single", "prompt": "What does OneHotEncoder(handle_unknown=\"ignore\") do with a category it never saw in training?", "options": ["Crashes", "Encodes it as all zeros", "Adds a new column", "Uses the most frequent category"], "correct": 1,
+     "explanation": "This keeps the model working when new categories appear in real data."},
+    {"type": "truefalse", "prompt": "Decision trees need features to be scaled to work well.", "correct": false,
+     "explanation": "Trees split on thresholds of one feature at a time, so scale doesn't matter; it rarely hurts, though."}
+  ]
+}

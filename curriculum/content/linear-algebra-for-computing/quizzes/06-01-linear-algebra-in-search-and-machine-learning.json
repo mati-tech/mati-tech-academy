@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: search and machine learning",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Documents are rows of a word-count matrix docs and the query is a vector q. What does docs @ q compute?", "options": ["The number of documents", "The dot product of each document with the query", "The query's length", "A new document"], "correct": 1,
+     "explanation": "Each row is dotted with q, giving one score per document."},
+    {"type": "single", "prompt": "Why divide those scores by the norms?", "options": ["To make them bigger", "So long documents don't win just by being long (cosine similarity)", "To sort them", "It's required by NumPy"], "correct": 1,
+     "explanation": "Normalising compares direction, i.e. the pattern of words."},
+    {"type": "single", "prompt": "What is an embedding?", "options": ["A compressed file", "A learned vector in which similar items are close together", "A list of keywords", "A neural network layer"], "correct": 1,
+     "explanation": "Models map words, sentences or images to vectors whose geometry reflects meaning."},
+    {"type": "single", "prompt": "A layer turns 3 inputs into 2 outputs. What is the shape of its weight matrix W in z = W x + b?", "options": ["3 × 2", "2 × 3", "2 × 2", "3 × 3"], "correct": 1,
+     "explanation": "(2 × 3) @ (3,) gives 2 outputs."},
+    {"type": "single", "prompt": "What does ReLU do to the vector [-0.42, 0.75]?", "options": ["[0.42, 0.75]", "[0, 0.75]", "[-0.42, 0]", "[0, 0]"], "correct": 1,
+     "explanation": "ReLU replaces negative components with 0."},
+    {"type": "single", "prompt": "Which course topic is linear regression built on?", "options": ["Determinants", "Least squares", "Rotation matrices", "Homogeneous coordinates"], "correct": 1,
+     "explanation": "Fitting a linear model to data is a least squares problem."},
+    {"type": "truefalse", "prompt": "Embedding vectors from two different models can be compared directly with cosine similarity.", "correct": false,
+     "explanation": "Each model has its own vector space; compare vectors from the same model only."}
+  ]
+}

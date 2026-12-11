@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: training and test data",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why must a model be evaluated on data it didn't train on?", "options": ["Training data is too small", "A model can memorise training data, so only new data shows whether it generalises", "scikit-learn requires it", "Test data is cleaner"], "correct": 1,
+     "explanation": "Training scores measure memory as well as learning."},
+    {"type": "single", "prompt": "A model scores 1.0 on training data and 0.90 on test data. What does the gap suggest?", "options": ["Underfitting", "Overfitting", "A perfect model", "A bug in scikit-learn"], "correct": 1,
+     "explanation": "Much better training than test performance is the sign of overfitting."},
+    {"type": "single", "prompt": "A classifier scores 0.60 on training data and 0.58 on test data, on a problem where experts reach 0.95. What is the likely problem?", "options": ["Overfitting", "Underfitting: the model is too simple or missing information", "Data leakage", "Too much data"], "correct": 1,
+     "explanation": "Poor on both sets means the model can't capture the pattern."},
+    {"type": "single", "prompt": "What does stratify=y do in train_test_split?", "options": ["Sorts the data", "Keeps class proportions the same in the training and test sets", "Removes rare classes", "Scales the features"], "correct": 1,
+     "explanation": "It prevents unlucky splits, especially with rare classes."},
+    {"type": "single", "prompt": "When should you use the test set?", "options": ["Repeatedly, to choose the best settings", "Once, at the end, for the final performance estimate", "Before training", "To fit the scaler"], "correct": 1,
+     "explanation": "Using it for decisions makes its score optimistic."},
+    {"type": "single", "prompt": "You predict next week's demand from two years of daily data. How should you split?", "options": ["Randomly", "By time: train on earlier dates, test on later ones", "Alphabetically", "Use all data for training and testing"], "correct": 1,
+     "explanation": "A random split would let the model see the future."},
+    {"type": "truefalse", "prompt": "If several rows come from the same patient, putting some of them in training and others in the test set gives a fair estimate.", "correct": false,
+     "explanation": "The model can recognise the patient; keep each group on one side."}
+  ]
+}

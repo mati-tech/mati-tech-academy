@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: logistic regression",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Is logistic regression used for regression or classification?", "options": ["Regression", "Classification", "Clustering", "Dimensionality reduction"], "correct": 1,
+     "explanation": "Despite the name, it predicts classes (with probabilities)."},
+    {"type": "single", "prompt": "What probability does the sigmoid give for a score of z = 0?", "options": ["0", "0.5", "1", "It depends on the data"], "correct": 1,
+     "explanation": "1 / (1 + e⁰) = 1/2."},
+    {"type": "single", "prompt": "A model's predict_proba for a sample is [0.004, 0.996]. What does that mean?", "options": ["Two separate predictions", "A 0.4% probability of class 0 and 99.6% of class 1", "The model is unsure", "The features of the sample"], "correct": 1,
+     "explanation": "One column per class, in the order of model.classes_."},
+    {"type": "single", "prompt": "In a cancer screening tool, missing a cancer is far worse than an extra test. How might you change the decision threshold for \"malignant\"?", "options": ["Raise it from 0.5 to 0.9", "Lower it, e.g. from 0.5 to 0.1", "Remove it", "Keep it at exactly 0.5"], "correct": 1,
+     "explanation": "A lower threshold flags more cases, catching more cancers at the cost of more false alarms."},
+    {"type": "single", "prompt": "Why put StandardScaler before LogisticRegression in a pipeline?", "options": ["It's required to load the data", "Training is more reliable and regularisation treats features fairly on similar scales", "It increases the number of features", "It changes the labels"], "correct": 1,
+     "explanation": "Unscaled features can cause slow training or convergence warnings."},
+    {"type": "single", "prompt": "What does it mean that a model's probabilities are calibrated?", "options": ["They add up to 1", "When it says 70%, it's right about 70% of the time", "They are always above 0.5", "They were computed on the test set"], "correct": 1,
+     "explanation": "Calibration matters when you act on the probability values."},
+    {"type": "truefalse", "prompt": "In scikit-learn's breast cancer dataset, label 1 means malignant.", "correct": false,
+     "explanation": "0 is malignant and 1 is benign there, which is why you should always check target_names."}
+  ]
+}

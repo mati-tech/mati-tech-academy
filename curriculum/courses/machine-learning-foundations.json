@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "machine-learning-foundations",
+  "title": "Machine Learning Foundations",
+  "division": "machine-learning-deep-learning",
+  "level": "beginner",
+  "summary": "Learn how machines learn from data, hands-on with Python and scikit-learn: regression, classification, honest evaluation, cross-validation, clustering, PCA and responsible use.",
+  "audience": "Learners who can program in Python (for example after our Python course). Our Linear Algebra for Computing course helps a lot but isn't required: the ideas you need are explained as they come up.",
+  "outcomes": [
+    "Explain what machine learning is, its main types, and when it is (and isn't) the right tool",
+    "Prepare data and build scikit-learn pipelines that handle missing values, scaling and categories",
+    "Train and interpret regression and classification models",
+    "Evaluate models honestly with train/test splits, cross-validation and the right metrics",
+    "Find structure in unlabelled data with clustering and PCA",
+    "Recognise overfitting, data leakage and bias, and document a model responsibly"
+  ],
+  "tools": [
+    "Python 3.10 or newer",
+    "scikit-learn, pandas, NumPy and matplotlib (free, installed with pip)",
+    "Jupyter notebooks or VS Code"
+  ],
+  "tags": [
+    "machine learning",
+    "scikit-learn",
+    "python",
+    "data science",
+    "regression",
+    "classification",
+    "ai",
+    "pandas"
+  ],
+  "duration_hours": [
+    35,
+    50
+  ],
+  "prerequisites": [
+    "programming-fundamentals-python"
+  ],
+  "sources": [
+    {
+      "title": "scikit-learn User Guide",
+      "url": "https://scikit-learn.org/stable/user_guide.html"
+    },
+    {
+      "title": "scikit-learn: Getting started",
+      "url": "https://scikit-learn.org/stable/getting_started.html"
+    },
+    {
+      "title": "Google Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course"
+    },
+    {
+      "title": "Mitchell et al. (2019): Model Cards for Model Reporting",
+      "url": "https://arxiv.org/abs/1810.03993"
+    }
+  ],
+  "modules": [
+    {
+      "title": "What machine learning is",
+      "description": "The idea, the main types, and a first working model.",
+      "lessons": [
+        {"title": "What machine learning is, and isn't", "objectives": ["Explain learning from examples", "Decide when machine learning is a good fit"], "minutes": 20},
+        {"title": "Types of machine learning", "objectives": ["Tell supervised, unsupervised and reinforcement learning apart", "Tell regression from classification"], "minutes": 20},
+        {"title": "Your first model with scikit-learn", "objectives": ["Train and test a classifier", "Compare it with a baseline"], "minutes": 30}
+      ]
+    },
+    {
+      "title": "Data",
+      "description": "Features and labels, honest splits, and preparing data.",
+      "lessons": [
+        {"title": "Data, features and labels", "objectives": ["Load and explore a dataset with pandas", "Separate features from the label"], "minutes": 25},
+        {"title": "Training and test data", "objectives": ["Split data correctly", "Recognise overfitting from train and test scores"], "minutes": 25},
+        {"title": "Preparing data with pipelines", "objectives": ["Handle missing values, scaling and categories", "Build a scikit-learn pipeline"], "minutes": 30}
+      ]
+    },
+    {
+      "title": "Regression",
+      "description": "Predicting numbers, measuring errors, and controlling complexity.",
+      "lessons": [
+        {"title": "Linear regression", "objectives": ["Fit and interpret a linear model", "Make predictions"], "minutes": 25},
+        {"title": "Measuring regression models", "objectives": ["Use MAE, RMSE and R²", "Compare with a baseline"], "minutes": 25},
+        {"title": "Overfitting, underfitting and regularisation", "objectives": ["Recognise both failure modes", "Use regularisation to control complexity"], "minutes": 30}
+      ]
+    },
+    {
+      "title": "Classification",
+      "description": "Predicting categories and measuring the right things.",
+      "lessons": [
+        {"title": "Logistic regression and probabilities", "objectives": ["Train a logistic regression", "Use predicted probabilities"], "minutes": 25},
+        {"title": "Measuring classifiers", "objectives": ["Read a confusion matrix", "Choose between accuracy, precision, recall and F1"], "minutes": 30},
+        {"title": "Decision trees, random forests and nearest neighbours", "objectives": ["Train and read a decision tree", "Compare tree-based and distance-based models"], "minutes": 30}
+      ]
+    },
+    {
+      "title": "Model selection and unsupervised learning",
+      "description": "Choosing models fairly, and learning without labels.",
+      "lessons": [
+        {"title": "Cross-validation and hyperparameter search", "objectives": ["Estimate performance with cross-validation", "Tune hyperparameters without touching the test set"], "minutes": 30},
+        {"title": "Clustering with k-means", "objectives": ["Group unlabelled data", "Choose the number of clusters with evidence"], "minutes": 25},
+        {"title": "Dimensionality reduction with PCA", "objectives": ["Reduce many features to a few", "Use PCA inside a pipeline"], "minutes": 25}
+      ]
+    },
+    {
+      "title": "Machine learning in practice",
+      "description": "Leakage, bias, reproducibility, deployment basics and the final check.",
+      "lessons": [
+        {"title": "Data leakage, bias and responsible machine learning", "objectives": ["Find and prevent data leakage", "Check a model for unequal performance across groups"], "minutes": 30},
+        {"title": "From experiment to project", "objectives": ["Save and load models", "Make experiments reproducible and document them"], "minutes": 25},
+        {"title": "Final check", "objectives": ["Review the whole course", "Show the course outcomes in a final quiz"], "minutes": 30}
+      ]
+    }
+  ],
+  "status": "outline",
+  "language": "en"
+}

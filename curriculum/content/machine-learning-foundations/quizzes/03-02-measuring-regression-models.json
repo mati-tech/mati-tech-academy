@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: regression metrics",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Actual values 10, 20, 30; predictions 12, 18, 36. What is the MAE?", "options": ["About 3.33", "About 3.83", "10", "14.67"], "correct": 0,
+     "explanation": "Absolute errors 2, 2, 6; their average is 10/3 ≈ 3.33."},
+    {"type": "single", "prompt": "Why is RMSE often larger than MAE?", "options": ["It uses more data", "Squaring gives big errors more weight", "It's measured in different units", "It includes the intercept"], "correct": 1,
+     "explanation": "RMSE punishes large errors more than MAE."},
+    {"type": "single", "prompt": "A model has R² = 0 on test data. What does that mean?", "options": ["It's perfect", "It's no better than always predicting the mean", "It's worse than the mean", "It has no errors"], "correct": 1,
+     "explanation": "R² compares the model's squared error with that of predicting the mean."},
+    {"type": "single", "prompt": "What does a negative R² on test data mean?", "options": ["The model is very good", "The model is worse than always predicting the mean", "The data has negative values", "It's impossible"], "correct": 1,
+     "explanation": "Its squared error is larger than the mean-predictor's."},
+    {"type": "single", "prompt": "Large prediction errors in electricity demand can cause blackouts, while small ones don't matter much. Which metric fits best?", "options": ["MAE", "RMSE", "Accuracy", "Number of features"], "correct": 1,
+     "explanation": "RMSE weights large errors more heavily."},
+    {"type": "single", "prompt": "Which model is the standard baseline for regression?", "options": ["A deep neural network", "Always predicting the training mean (DummyRegressor)", "A random forest", "k-means"], "correct": 1,
+     "explanation": "A useful model must beat this simple guess."},
+    {"type": "truefalse", "prompt": "An MSE of 3,424 on one dataset and 50 on another shows the second model is better.", "correct": false,
+     "explanation": "MSE depends on the scale of the label, so it can't be compared across different datasets."}
+  ]
+}

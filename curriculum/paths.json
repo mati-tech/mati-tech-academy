@@ -1415,9 +1415,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Linear algebra for computing",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "linear-algebra-for-computing"
     },
     {
      "title": "Game development with a game engine",
@@ -1883,9 +1881,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Machine learning foundations",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon."
+     "course": "machine-learning-foundations"
     },
     {
      "title": "Data visualisation and dashboards",
@@ -1933,9 +1929,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Machine learning foundations",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon."
+     "course": "machine-learning-foundations"
     },
     {
      "title": "Deep learning",
@@ -1996,9 +1990,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Machine learning foundations",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon."
+     "course": "machine-learning-foundations"
     },
     {
      "title": "Deep learning",
@@ -2098,14 +2090,10 @@
      "note": "Coming soon."
     },
     {
-     "title": "Linear algebra for computing",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "linear-algebra-for-computing"
     },
     {
-     "title": "Machine learning foundations",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon."
+     "course": "machine-learning-foundations"
     },
     {
      "title": "Deep learning",
@@ -2161,9 +2149,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Machine learning foundations",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon."
+     "course": "machine-learning-foundations"
     },
     {
      "title": "Deep learning",
@@ -2207,9 +2193,7 @@
      "course": "programming-fundamentals-python"
     },
     {
-     "title": "Linear algebra for computing",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "linear-algebra-for-computing"
     },
     {
      "title": "Mathematics for machine learning",
@@ -2217,9 +2201,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Machine learning foundations",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon."
+     "course": "machine-learning-foundations"
     },
     {
      "title": "Deep learning",
@@ -3006,9 +2988,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Linear algebra for computing",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "linear-algebra-for-computing"
     },
     {
      "title": "Embedded systems programming",
@@ -3108,9 +3088,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Linear algebra for computing",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "linear-algebra-for-computing"
     },
     {
      "title": "Computer graphics and rendering",
@@ -3158,9 +3136,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Linear algebra for computing",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "linear-algebra-for-computing"
     },
     {
      "title": "Game development with a game engine",
@@ -3344,9 +3320,7 @@
      "course": "programming-fundamentals-python"
     },
     {
-     "title": "Linear algebra for computing",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "linear-algebra-for-computing"
     },
     {
      "title": "Discrete mathematics and logic",

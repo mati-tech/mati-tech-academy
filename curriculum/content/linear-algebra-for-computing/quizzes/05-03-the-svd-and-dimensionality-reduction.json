@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: SVD and PCA",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which matrices have a singular value decomposition?", "options": ["Only square matrices", "Only symmetric matrices", "Every matrix", "Only invertible matrices"], "correct": 2,
+     "explanation": "The SVD exists for any m × n matrix."},
+    {"type": "single", "prompt": "What do the singular values measure?", "options": ["The entries of the matrix", "How much the matrix stretches along each direction, i.e. each direction's importance", "The number of rows", "The determinant"], "correct": 1,
+     "explanation": "They're sorted from largest to smallest, so the first directions matter most."},
+    {"type": "single", "prompt": "A matrix's singular values are [9, 4, 0, 0]. What is its rank?", "options": ["4", "2", "9", "0"], "correct": 1,
+     "explanation": "The rank equals the number of non-zero singular values."},
+    {"type": "single", "prompt": "How many numbers does a rank-10 SVD approximation of a 60 × 80 matrix store?", "options": ["4,800", "1,410", "600", "140"], "correct": 1,
+     "explanation": "10 × (60 + 80 + 1) = 1,410: ten columns of U, ten rows of Vᵀ and ten singular values."},
+    {"type": "single", "prompt": "What must you do to the data before PCA?", "options": ["Sort it", "Centre it by subtracting each column's mean", "Square it", "Invert it"], "correct": 1,
+     "explanation": "Without centring, the first component mostly points towards the mean instead of the spread."},
+    {"type": "single", "prompt": "PCA explained ratios are 0.70, 0.20, 0.06, 0.04. How many components keep at least 90% of the variation?", "options": ["1", "2", "3", "4"], "correct": 1,
+     "explanation": "0.70 + 0.20 = 0.90."},
+    {"type": "truefalse", "prompt": "In np.linalg.svd, s is returned as a diagonal matrix.", "correct": false,
+     "explanation": "s is a 1D array of singular values; rebuild with np.diag(s)."}
+  ]
+}

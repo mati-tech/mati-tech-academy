@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: numerical care",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How should you check that A @ np.linalg.inv(A) is the identity in code?", "options": ["(A @ np.linalg.inv(A)) == np.eye(2)", "np.allclose(A @ np.linalg.inv(A), np.eye(2))", "Print it and look", "Check the determinant is 1"], "correct": 1,
+     "explanation": "Rounding leaves tiny errors such as 8.9e-16, so compare with a tolerance."},
+    {"type": "single", "prompt": "Changing one entry of b by 0.0001 moves the solution of Ax = b from (1, 1) to (0, 2). What is A?", "options": ["Singular", "Ill-conditioned", "The identity", "Diagonal"], "correct": 1,
+     "explanation": "Its rows are almost the same (nearly parallel lines), so small input changes cause large output changes."},
+    {"type": "single", "prompt": "A matrix has condition number about 10⁸. Roughly how many digits of accuracy might you lose?", "options": ["About 1", "About 8", "About 16", "None"], "correct": 1,
+     "explanation": "Rule of thumb: condition number 10ᵏ, lose about k digits."},
+    {"type": "single", "prompt": "Why avoid solving least squares with the normal equations on real data?", "options": ["They give a different answer", "Forming AᵀA squares the condition number, losing accuracy", "They only work for square A", "They're illegal in NumPy"], "correct": 1,
+     "explanation": "lstsq uses a more stable method."},
+    {"type": "single", "prompt": "Which is the vectorised version of a loop summing (x[i] - y[i])²?", "options": ["np.sum((x - y) ** 2)", "for i in range(len(x)): ...", "x ** 2 - y ** 2", "np.dot(x, y)"], "correct": 0,
+     "explanation": "Whole-array operations run in compiled code and are much faster."},
+    {"type": "multiple", "prompt": "Which habits make numerical code more reliable?", "options": ["Using solve instead of inv(A) @ b", "Scaling features to similar sizes", "Checking the residual A @ x - b", "Comparing floats with =="], "correct": [0, 1, 2],
+     "explanation": "== on floats is the one habit to avoid."},
+    {"type": "truefalse", "prompt": "If NumPy returns an answer without an error or warning, the answer is always accurate.", "correct": false,
+     "explanation": "Ill-conditioned problems can give silently inaccurate answers; check the condition number and residuals."}
+  ]
+}

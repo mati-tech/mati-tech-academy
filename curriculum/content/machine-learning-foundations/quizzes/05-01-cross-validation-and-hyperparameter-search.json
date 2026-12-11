@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: cross-validation and tuning",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In 5-fold cross-validation, how many times is the model trained and tested?", "options": ["Once", "5 times", "25 times", "It depends on the data size"], "correct": 1,
+     "explanation": "Each of the 5 folds serves as the test fold once."},
+    {"type": "single", "prompt": "Why is cross-validation more reliable than a single train/test split?", "options": ["It uses more features", "It averages over several splits, so one lucky or unlucky split matters less", "It makes the model more accurate", "It needs no test data"], "correct": 1,
+     "explanation": "The mean and spread of fold scores give a better picture."},
+    {"type": "single", "prompt": "Why should scaling be inside a pipeline when you cross-validate?", "options": ["It's faster", "So the scaler is fitted on each training fold only, with no leakage from the test fold", "Scaling must happen after training", "It isn't needed"], "correct": 1,
+     "explanation": "Preparation fitted on all data leaks test-fold information."},
+    {"type": "single", "prompt": "On which data should GridSearchCV be fitted?", "options": ["The test set", "The training set", "All data, including the test set", "The best fold"], "correct": 1,
+     "explanation": "Tune on training data with CV; keep the test set for the final check."},
+    {"type": "single", "prompt": "A grid tries 3 values of one parameter and 4 of another with 5-fold CV. How many models are trained before the final refit?", "options": ["12", "60", "7", "35"], "correct": 1,
+     "explanation": "3 × 4 combinations × 5 folds = 60."},
+    {"type": "single", "prompt": "The best CV score was 0.974 and the test score is 0.951. Which should you report as the expected performance?", "options": ["0.974", "0.951", "Their average", "Neither"], "correct": 1,
+     "explanation": "The best CV score is slightly optimistic because it was selected; the untouched test score is honest."},
+    {"type": "truefalse", "prompt": "For time-ordered data, random k-fold cross-validation gives a fair estimate.", "correct": false,
+     "explanation": "Use TimeSeriesSplit so the model never trains on the future."}
+  ]
+}

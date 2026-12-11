@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: why linear algebra",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which of these is a vector?", "options": ["The list of a user's ratings [5, 1, 4]", "The word \"film\"", "A single number with no order", "A Python function"], "correct": 0,
+     "explanation": "A vector is an ordered list of numbers."},
+    {"type": "single", "prompt": "What is the dot product of [5, 1, 4] and [4, 2, 5]?", "options": ["9", "42", "[20, 2, 20]", "13"], "correct": 1,
+     "explanation": "5×4 + 1×2 + 4×5 = 20 + 2 + 20 = 42."},
+    {"type": "single", "prompt": "Which operation is linear?", "options": ["Squaring a number", "Converting rubles to euros at a fixed rate", "Adding a fixed 100-ruble fee", "Taking a square root"], "correct": 1,
+     "explanation": "Doubling the amount doubles the result, and sums convert to sums. A fixed fee and powers break those rules."},
+    {"type": "multiple", "prompt": "Which systems rely on linear algebra?", "options": ["Film recommendations", "3D graphics in games", "Training machine learning models", "Search engines"], "correct": [0, 1, 2, 3],
+     "explanation": "All of them work with vectors and matrices of numbers."},
+    {"type": "single", "prompt": "Why use NumPy arrays instead of Python lists for this maths?", "options": ["Lists can't hold numbers", "NumPy does arithmetic element by element and runs it fast in compiled code", "NumPy is the only way to print numbers", "Lists are always wrong"], "correct": 1,
+     "explanation": "Lists concatenate with + and repeat with *, and Python loops are slow; NumPy does vector arithmetic directly."},
+    {"type": "truefalse", "prompt": "To use linear algebra in programming, the most important thing is understanding what each operation means, not memorising formulas.", "correct": true,
+     "explanation": "NumPy handles the arithmetic; you need to choose the right operation and recognise wrong results."}
+  ]
+}

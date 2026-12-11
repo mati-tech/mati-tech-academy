@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: projections and least squares",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the projection of [4, 2] onto [1, 0]?", "options": ["[4, 0]", "[0, 2]", "[4, 2]", "[2, 0]"], "correct": 0,
+     "explanation": "(b·a)/(a·a) × a = 4/1 × [1, 0]; projecting onto the x-axis keeps only the x part."},
+    {"type": "single", "prompt": "What is special about the error b - proj when b is projected onto a?", "options": ["It is zero", "It is perpendicular to a", "It is parallel to a", "It has length 1"], "correct": 1,
+     "explanation": "The closest point is where the error meets the line at a right angle."},
+    {"type": "single", "prompt": "What are the normal equations for least squares?", "options": ["Ax = b", "AᵀA x = Aᵀb", "A⁻¹b = x", "xᵀx = 1"], "correct": 1,
+     "explanation": "They express that the error is perpendicular to every column of A."},
+    {"type": "single", "prompt": "To fit rent ≈ c + m × size, what columns does the matrix X need?", "options": ["Only size", "A column of 1s and a column of sizes", "A column of rents", "Size and rent"], "correct": 1,
+     "explanation": "The 1s multiply the intercept c; without them the line must pass through the origin."},
+    {"type": "single", "prompt": "A fitted slope is 0.849 (rent in thousand rubles, size in m²). What does it mean?", "options": ["Rent is 849 rubles in total", "Each extra square metre adds about 849 rubles of monthly rent", "The fit is 84.9% accurate", "Rent decreases with size"], "correct": 1,
+     "explanation": "The slope is the change in rent per unit of size: 0.849 thousand rubles per m²."},
+    {"type": "single", "prompt": "Residuals are all positive in the middle of the data and negative at both ends. What does that suggest?", "options": ["A perfect fit", "The true relationship is curved, so a straight line misses something", "Too much data", "The intercept is zero"], "correct": 1,
+     "explanation": "A pattern in residuals means the model is missing structure."},
+    {"type": "truefalse", "prompt": "A line fitted to flats of 30–75 m² gives a reliable prediction for a 300 m² flat.", "correct": false,
+     "explanation": "Extrapolating far outside the data range is unreliable."}
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "linear-algebra-for-computing",
+  "title": "Linear Algebra for Computing",
+  "division": "mathematics-logic-physics",
+  "level": "beginner",
+  "summary": "The mathematics behind graphics, search, data science and machine learning, taught with Python and NumPy: vectors, matrices, linear systems, transformations, eigenvectors, least squares and SVD.",
+  "audience": "Programmers who know basic Python (for example from our Python course) and school algebra, and want the maths needed for data science, machine learning, graphics, robotics or games. No university mathematics is assumed.",
+  "outcomes": [
+    "Work with vectors and matrices by hand and in NumPy, and explain what each operation means",
+    "Measure length, distance and similarity, and use cosine similarity for search and recommendations",
+    "Solve systems of linear equations and recognise when they have no unique solution",
+    "Use matrices to rotate, scale and move shapes, and combine transformations",
+    "Explain eigenvectors, least squares and the SVD, and apply them to fitting lines, steady states and compression",
+    "Write fast, numerically careful linear algebra code with NumPy"
+  ],
+  "tools": [
+    "Python 3.10 or newer",
+    "NumPy (free, installed with pip)",
+    "A code editor such as VS Code, or Jupyter notebooks",
+    "Paper and pencil for the small examples worked by hand"
+  ],
+  "tags": [
+    "linear algebra",
+    "mathematics",
+    "numpy",
+    "vectors",
+    "matrices",
+    "machine learning",
+    "graphics",
+    "data science"
+  ],
+  "duration_hours": [
+    30,
+    45
+  ],
+  "prerequisites": [
+    "programming-fundamentals-python"
+  ],
+  "sources": [
+    {
+      "title": "Stephen Boyd and Lieven Vandenberghe: Introduction to Applied Linear Algebra (free online)",
+      "url": "https://web.stanford.edu/~boyd/vmls/"
+    },
+    {
+      "title": "MIT OpenCourseWare 18.06 Linear Algebra (Gilbert Strang)",
+      "url": "https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/pages/syllabus/"
+    },
+    {
+      "title": "NumPy documentation: Linear algebra (numpy.linalg)",
+      "url": "https://numpy.org/doc/stable/reference/routines.linalg"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Vectors",
+      "description": "What vectors are, how to combine them, and how to measure them.",
+      "lessons": [
+        {"title": "Why linear algebra powers computing", "objectives": ["Name everyday systems built on linear algebra", "Set up NumPy"], "minutes": 20},
+        {"title": "Vectors and vector arithmetic", "objectives": ["Add, subtract and scale vectors", "Use NumPy arrays as vectors"], "minutes": 25},
+        {"title": "Length, distance and the dot product", "objectives": ["Compute norms and distances", "Use the dot product and cosine similarity"], "minutes": 30}
+      ]
+    },
+    {
+      "title": "Matrices",
+      "description": "Tables of numbers that store data and transform vectors.",
+      "lessons": [
+        {"title": "Matrices as data", "objectives": ["Read shapes, rows and columns", "Index and summarise matrices in NumPy"], "minutes": 25},
+        {"title": "Matrix multiplication", "objectives": ["Multiply matrices and vectors by hand and with @", "Check shapes before multiplying"], "minutes": 30},
+        {"title": "Identity, transpose and special matrices", "objectives": ["Use the identity, transpose and diagonal matrices", "Recognise symmetric matrices"], "minutes": 20}
+      ]
+    },
+    {
+      "title": "Systems of linear equations",
+      "description": "Solving many equations at once, and when you can't.",
+      "lessons": [
+        {"title": "Systems of linear equations", "objectives": ["Write a system as Ax = b", "Solve small systems by elimination and with NumPy"], "minutes": 30},
+        {"title": "When there is no unique solution", "objectives": ["Recognise singular systems with rank", "Use least squares for systems with no exact solution"], "minutes": 25},
+        {"title": "Inverse and determinant", "objectives": ["Explain the inverse and determinant", "Prefer solve over inv in code"], "minutes": 25}
+      ]
+    },
+    {
+      "title": "Transformations and spaces",
+      "description": "Matrices as geometry: rotations, scaling, graphics and bases.",
+      "lessons": [
+        {"title": "Matrices as transformations", "objectives": ["Scale, rotate, shear and reflect with matrices", "Read a matrix from where it sends the basis vectors"], "minutes": 25},
+        {"title": "Combining transformations", "objectives": ["Compose transformations in the right order", "Move shapes with homogeneous coordinates"], "minutes": 25},
+        {"title": "Span, basis and linear independence", "objectives": ["Test vectors for independence with rank", "Express a vector in another basis"], "minutes": 25}
+      ]
+    },
+    {
+      "title": "Eigenvectors and decompositions",
+      "description": "The tools behind steady states, fitting and compression.",
+      "lessons": [
+        {"title": "Eigenvectors and eigenvalues", "objectives": ["Explain what an eigenvector is", "Use eigenvectors to find a long-run steady state"], "minutes": 30},
+        {"title": "Projections and least squares", "objectives": ["Project one vector onto another", "Fit a line to data with least squares"], "minutes": 30},
+        {"title": "The SVD and dimensionality reduction", "objectives": ["Explain the singular value decomposition", "Compress data and find main directions (PCA)"], "minutes": 30}
+      ]
+    },
+    {
+      "title": "Linear algebra in practice",
+      "description": "Applications, numerical care and the final check.",
+      "lessons": [
+        {"title": "Linear algebra in search and machine learning", "objectives": ["Rank documents by cosine similarity", "Read a neural network layer as a matrix operation"], "minutes": 25},
+        {"title": "Numerical care and speed", "objectives": ["Compare floating-point results safely", "Recognise ill-conditioned problems and vectorise code"], "minutes": 25},
+        {"title": "Final check", "objectives": ["Review the whole course", "Show the course outcomes in a final quiz"], "minutes": 30}
+      ]
+    }
+  ],
+  "status": "outline",
+  "language": "en"
+}

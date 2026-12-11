@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: eigenvectors",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does it mean that v is an eigenvector of A with eigenvalue 3?", "options": ["A v = v + 3", "A v = 3 v", "v has length 3", "A has 3 rows"], "correct": 1,
+     "explanation": "A only scales an eigenvector, here by 3."},
+    {"type": "single", "prompt": "For A = [[2, 1], [1, 2]], which vector is an eigenvector?", "options": ["[1, 0]", "[1, 1]", "[0, 2]", "[2, 1]"], "correct": 1,
+     "explanation": "A @ [1, 1] = [3, 3] = 3 × [1, 1]."},
+    {"type": "single", "prompt": "In values, vectors = np.linalg.eigh(A), where are the eigenvectors?", "options": ["In the rows of vectors", "In the columns of vectors", "In values", "They aren't returned"], "correct": 1,
+     "explanation": "vectors[:, i] is the eigenvector for values[i]."},
+    {"type": "single", "prompt": "When should you use np.linalg.eigh instead of eig?", "options": ["For any matrix", "For symmetric matrices", "For non-square matrices", "Never"], "correct": 1,
+     "explanation": "eigh is faster for symmetric matrices, gives real results and sorts the eigenvalues."},
+    {"type": "single", "prompt": "What are the eigenvalues of [[4, 0], [0, -1]]?", "options": ["4 and -1", "3 and 0", "1 and 1", "4 and 0"], "correct": 0,
+     "explanation": "A diagonal matrix's eigenvalues are its diagonal entries."},
+    {"type": "single", "prompt": "For a population transition matrix, what does the eigenvector with eigenvalue 1 give?", "options": ["The starting population", "The long-run steady state", "The fastest-growing group", "Nothing useful"], "correct": 1,
+     "explanation": "A state with M v = v doesn't change from year to year."},
+    {"type": "truefalse", "prompt": "If NumPy returns [-0.71, 0.71] on one computer and [0.71, -0.71] on another for the same eigenvalue, one of them is wrong.", "correct": false,
+     "explanation": "Eigenvectors are only defined up to sign (and scale); both are correct."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: combining transformations",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "R @ S @ p means which order of operations on the point p?", "options": ["R first, then S", "S first, then R", "Both at the same time", "The order doesn't matter"], "correct": 1,
+     "explanation": "The matrix nearest the vector acts first; read right to left."},
+    {"type": "single", "prompt": "Why combine R and S into one matrix M = R @ S?", "options": ["It changes the result", "Applying one matrix to many points is faster than applying two", "It's required by NumPy", "It removes rounding errors"], "correct": 1,
+     "explanation": "Combine once, then apply the single matrix to every point."},
+    {"type": "single", "prompt": "How is the point (4, 7) written in homogeneous coordinates?", "options": ["(4, 7, 0)", "(4, 7, 1)", "(1, 4, 7)", "(4, 7, 4)"], "correct": 1,
+     "explanation": "Add a third coordinate equal to 1."},
+    {"type": "single", "prompt": "Which 3 × 3 matrix translates points by (3, 2)?", "options": ["[[3, 0, 0], [0, 2, 0], [0, 0, 1]]", "[[1, 0, 3], [0, 1, 2], [0, 0, 1]]", "[[1, 3, 0], [2, 1, 0], [0, 0, 1]]", "[[0, 0, 3], [0, 0, 2], [1, 1, 1]]"], "correct": 1,
+     "explanation": "The translation goes in the last column; the first one is a scaling."},
+    {"type": "single", "prompt": "To rotate a shape around its centre c, which product do you use?", "options": ["rotate(θ)", "translate(c) @ rotate(θ) @ translate(-c)", "translate(-c) @ rotate(θ) @ translate(c)", "rotate(θ) @ translate(c)"], "correct": 1,
+     "explanation": "First move c to the origin, then rotate, then move back; written right to left."},
+    {"type": "single", "prompt": "Rotating (1, 1) by 90° then scaling x by 2 gives (-2, 1), but scaling then rotating gives (-1, 2). What does this show?", "options": ["NumPy has a bug", "The order of transformations matters", "Rotations don't work on (1, 1)", "Scaling isn't linear"], "correct": 1,
+     "explanation": "Matrix multiplication isn't commutative, so the order of transformations changes the result."},
+    {"type": "truefalse", "prompt": "3D graphics usually uses 4 × 4 matrices so that translations can be combined with rotations and scaling.", "correct": true,
+     "explanation": "Homogeneous coordinates add one dimension: (x, y, z, 1)."}
+  ]
+}

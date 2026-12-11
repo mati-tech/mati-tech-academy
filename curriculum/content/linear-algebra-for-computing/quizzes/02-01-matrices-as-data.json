@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: matrices as data",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A matrix has shape (4, 3). What does that mean?", "options": ["4 columns and 3 rows", "4 rows and 3 columns", "12 rows", "A 4-dimensional vector"], "correct": 1,
+     "explanation": "Shape is always (rows, columns)."},
+    {"type": "single", "prompt": "In NumPy, what does scores[1, 2] refer to?", "options": ["Row 1, column 2 counting from 1", "The second row, third column (counting from 0)", "The first two rows", "The entry 1.2"], "correct": 1,
+     "explanation": "NumPy indexes from 0, so index 1 is the second row and index 2 the third column."},
+    {"type": "single", "prompt": "Which code selects the first column of a matrix A?", "options": ["A[0]", "A[:, 0]", "A[0, :]", "A[1]"], "correct": 1,
+     "explanation": ": means all rows; 0 is the first column. A[0] is the first row."},
+    {"type": "single", "prompt": "scores has one row per student and one column per subject. What does scores.mean(axis=0) give?", "options": ["One average per student", "One average per subject", "A single average", "The first row"], "correct": 1,
+     "explanation": "axis=0 works down the rows and leaves one result per column."},
+    {"type": "single", "prompt": "For A = [[1, 2], [3, 4]] and B = [[10, 20], [30, 40]], what is A * B in NumPy?", "options": ["[[70, 100], [150, 220]]", "[[10, 40], [90, 160]]", "[[11, 22], [33, 44]]", "An error"], "correct": 1,
+     "explanation": "* multiplies element by element. Matrix multiplication is A @ B."},
+    {"type": "single", "prompt": "A greyscale image has pixel values from 0 to 255. What does 255 - img produce?", "options": ["A brighter image", "A negative (inverted) image", "A rotated image", "An error"], "correct": 1,
+     "explanation": "Black (0) becomes white (255) and vice versa."},
+    {"type": "truefalse", "prompt": "Two matrices must have the same shape to be added.", "correct": true,
+     "explanation": "Addition is entry by entry, so every entry needs a partner."}
+  ]
+}

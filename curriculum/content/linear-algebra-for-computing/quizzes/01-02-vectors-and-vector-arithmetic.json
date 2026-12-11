@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: vectors",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is [2, 3] + [4, -1]?", "options": ["[6, 2]", "[8, -3]", "[2, 3, 4, -1]", "[6, 4]"], "correct": 0,
+     "explanation": "Add component by component: 2 + 4 = 6 and 3 + (-1) = 2."},
+    {"type": "single", "prompt": "What is 3 × [2, -1]?", "options": ["[5, 2]", "[6, -3]", "[2, -1, 2, -1, 2, -1]", "[6, 3]"], "correct": 1,
+     "explanation": "Scalar multiplication multiplies every component."},
+    {"type": "single", "prompt": "With Python lists a = [2, 3] and b = [4, -1], what does a + b give?", "options": ["[6, 2]", "[2, 3, 4, -1]", "An error", "5"], "correct": 1,
+     "explanation": "For lists, + joins them. Use NumPy arrays for vector arithmetic."},
+    {"type": "single", "prompt": "A robot at [2, 5] must reach [7, 1]. Which vector is the move?", "options": ["[9, 6]", "[5, -4]", "[-5, 4]", "[7, 1]"], "correct": 1,
+     "explanation": "Destination minus start: [7 - 2, 1 - 5] = [5, -4]."},
+    {"type": "single", "prompt": "For NumPy arrays a = [2, 3] and b = [4, -1], what is a * b?", "options": ["5", "[8, -3]", "[6, 2]", "An error"], "correct": 1,
+     "explanation": "* multiplies component by component; the dot product (a @ b) would be 5."},
+    {"type": "single", "prompt": "Which linear combination of u = [1, 0] and v = [0, 1] gives [3, 2]?", "options": ["2u + 3v", "3u + 2v", "u + v", "6u"], "correct": 1,
+     "explanation": "3·[1, 0] + 2·[0, 1] = [3, 2]."},
+    {"type": "truefalse", "prompt": "You can add a 2-dimensional vector to a 3-dimensional vector.", "correct": false,
+     "explanation": "Vectors must have the same dimension to be added or subtracted."}
+  ]
+}

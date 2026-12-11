@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: no unique solution",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does LinAlgError: Singular matrix from np.linalg.solve mean?", "options": ["NumPy is broken", "The equations are dependent: there's no unique solution", "The matrix is too large", "The answer is zero"], "correct": 1,
+     "explanation": "A singular matrix has dependent rows, so the system has no solution or infinitely many."},
+    {"type": "single", "prompt": "What is the rank of [[1, 2], [2, 4]]?", "options": ["0", "1", "2", "4"], "correct": 1,
+     "explanation": "The second row is twice the first, so only one row is independent."},
+    {"type": "single", "prompt": "The 3 × 3 matrix [[1, 2, 3], [4, 5, 6], [7, 8, 9]] has rank 2. Why?", "options": ["It has a zero row", "Row 3 equals 2 × row 2 − row 1", "All entries are positive", "It's symmetric"], "correct": 1,
+     "explanation": "A hidden dependency like this is why you compute rank instead of guessing."},
+    {"type": "single", "prompt": "When does an n × n system Ax = b have exactly one solution for every b?", "options": ["When A has rank n", "When A is symmetric", "When b is positive", "Always"], "correct": 0,
+     "explanation": "Full rank means all n equations carry independent information."},
+    {"type": "single", "prompt": "You have 100 noisy measurements and a model with 2 unknown parameters. What should you use?", "options": ["np.linalg.solve", "np.linalg.lstsq", "np.linalg.inv on the 100 × 2 matrix", "np.linalg.det"], "correct": 1,
+     "explanation": "Least squares finds the best fit to more equations than unknowns."},
+    {"type": "single", "prompt": "What does least squares minimise?", "options": ["The number of unknowns", "The sum of the squared differences between the measurements and the model", "The largest measurement", "The rank"], "correct": 1,
+     "explanation": "It chooses the parameters that make the total squared error as small as possible."},
+    {"type": "truefalse", "prompt": "A system with fewer equations than unknowns usually has infinitely many solutions.", "correct": true,
+     "explanation": "There isn't enough information to pin down every unknown; extra conditions are needed."}
+  ]
+}

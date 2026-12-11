@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: overfitting and regularisation",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A degree-15 polynomial has train MSE 0.007 and test MSE 0.917; degree 4 has 0.011 and 0.061. What's happening with degree 15?", "options": ["Underfitting", "Overfitting", "A perfect fit", "Data leakage"], "correct": 1,
+     "explanation": "Excellent on training data, poor on new data."},
+    {"type": "single", "prompt": "A straight line fitted to clearly curved data is bad on both training and test data. This is:", "options": ["Overfitting", "Underfitting", "Regularisation", "Cross-validation"], "correct": 1,
+     "explanation": "The model is too simple to capture the pattern."},
+    {"type": "single", "prompt": "As model complexity increases, what usually happens to training and test error?", "options": ["Both fall forever", "Training error falls; test error falls then rises", "Both rise", "Test error falls; training error rises"], "correct": 1,
+     "explanation": "That U-shaped test error is the bias-variance trade-off."},
+    {"type": "single", "prompt": "What does Ridge regularisation do?", "options": ["Removes rows", "Penalises large coefficients so the model prefers smoother solutions", "Adds more features", "Splits the data"], "correct": 1,
+     "explanation": "The penalty strength is set by alpha."},
+    {"type": "single", "prompt": "Your Ridge model overfits. What should you do with alpha?", "options": ["Increase it", "Decrease it", "Set it to 0", "Nothing"], "correct": 0,
+     "explanation": "A larger alpha means a stronger penalty and a simpler model."},
+    {"type": "single", "prompt": "In scikit-learn's LogisticRegression, what does a smaller C mean?", "options": ["Weaker regularisation", "Stronger regularisation", "More features", "No effect"], "correct": 1,
+     "explanation": "C is the inverse of regularisation strength."},
+    {"type": "multiple", "prompt": "Which help against overfitting?", "options": ["More training data", "A simpler model", "Regularisation", "Choosing the model with the best training score"], "correct": [0, 1, 2],
+     "explanation": "Picking by training score rewards overfitting."}
+  ]
+}

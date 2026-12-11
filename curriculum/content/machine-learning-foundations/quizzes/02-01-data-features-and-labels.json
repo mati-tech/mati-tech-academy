@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: data, features and labels",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which pandas method gives the mean, standard deviation, minimum, quartiles and maximum of each column?", "options": ["df.head()", "df.describe()", "df.shape", "df.value_counts()"], "correct": 1,
+     "explanation": "describe() summarises numerical columns."},
+    {"type": "single", "prompt": "How do you separate features from the label column \"target\"?", "options": ["X = df; y = df", "X = df.drop(columns=\"target\"); y = df[\"target\"]", "X = df[\"target\"]; y = df", "X = df.describe()"], "correct": 1,
+     "explanation": "The label must not stay inside X."},
+    {"type": "single", "prompt": "A dataset has a \"customer_id\" column. What should you usually do with it?", "options": ["Use it as the most important feature", "Remove it from the features", "Scale it", "Use it as the label"], "correct": 1,
+     "explanation": "IDs carry no real meaning, and models can find false patterns in them."},
+    {"type": "single", "prompt": "Which is a categorical feature?", "options": ["Age in years", "Monthly price", "Subscription plan: basic, standard or premium", "Alcohol percentage"], "correct": 2,
+     "explanation": "Its values are names of categories, which need encoding as numbers."},
+    {"type": "single", "prompt": "Why does it matter that proline ranges from 278 to 1,680 while alcohol ranges from 11 to 15?", "options": ["It doesn't", "Distance-based models would be dominated by proline unless features are scaled", "It means proline is more important", "It means the data is wrong"], "correct": 1,
+     "explanation": "Large-scale features swamp small-scale ones in distances."},
+    {"type": "single", "prompt": "You want to predict whether an order will be refunded. Which column must not be a feature?", "options": ["Order total", "Product category", "\"Refund issued\"", "Delivery distance"], "correct": 2,
+     "explanation": "It's only known after the event, so using it is data leakage."},
+    {"type": "truefalse", "prompt": "Exploring data (missing values, impossible values, duplicates) is a waste of time if you have a good model.", "correct": false,
+     "explanation": "Models learn whatever is in the data, including errors; exploration catches problems early."}
+  ]
+}

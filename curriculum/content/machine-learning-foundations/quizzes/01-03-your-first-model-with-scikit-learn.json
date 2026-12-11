@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: your first model",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the usual order of steps with a scikit-learn model?", "options": ["predict, fit, score", "fit on training data, then predict and score on test data", "score, fit, predict", "fit on test data, predict on training data"], "correct": 1,
+     "explanation": "Learn from the training set, evaluate on data the model hasn't seen."},
+    {"type": "single", "prompt": "In the iris example, X has shape (150, 4). What does that mean?", "options": ["150 features and 4 flowers", "150 flowers, each with 4 measurements", "4 classes", "150 labels"], "correct": 1,
+     "explanation": "Rows are examples, columns are features."},
+    {"type": "single", "prompt": "How does k-nearest neighbours classify a new example?", "options": ["It draws a straight line", "It takes a vote among the k most similar training examples", "It picks a random class", "It uses the average of all labels"], "correct": 1,
+     "explanation": "Similarity is measured by distance between feature vectors."},
+    {"type": "single", "prompt": "What does random_state=42 in train_test_split do?", "options": ["Uses 42% of the data for testing", "Makes the random split the same every time", "Sets k to 42", "Shuffles the labels"], "correct": 1,
+     "explanation": "A fixed random state makes results reproducible and comparisons fair."},
+    {"type": "single", "prompt": "Which is a hyperparameter?", "options": ["The labels y", "n_neighbors=5", "The test accuracy", "The flower measurements"], "correct": 1,
+     "explanation": "You choose hyperparameters before training; parameters are learned."},
+    {"type": "single", "prompt": "A model gets 97% test accuracy, and always predicting the most common class gets 31.6%. What can you conclude?", "options": ["The model is clearly better than the baseline", "The baseline is better", "Accuracy can't be compared", "The model memorised the test set"], "correct": 0,
+     "explanation": "Comparing with a baseline shows the model adds real value."},
+    {"type": "truefalse", "prompt": "To predict one new example, you can pass model.predict([5.0, 3.4, 1.5, 0.2]) as a flat list.", "correct": false,
+     "explanation": "predict expects a 2D input, one row per example: [[5.0, 3.4, 1.5, 0.2]]."}
+  ]
+}

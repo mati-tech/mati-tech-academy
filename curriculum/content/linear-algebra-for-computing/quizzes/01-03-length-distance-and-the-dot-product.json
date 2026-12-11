@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: length, distance and dot product",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the length (norm) of [3, 4]?", "options": ["7", "5", "25", "12"], "correct": 1,
+     "explanation": "√(3² + 4²) = √25 = 5."},
+    {"type": "single", "prompt": "What is the distance between the points [1, 1] and [4, 5]?", "options": ["5", "7", "25", "3"], "correct": 0,
+     "explanation": "The difference is [3, 4], whose length is 5."},
+    {"type": "single", "prompt": "What is [1, 2, 3] · [4, -5, 6]?", "options": ["12", "[4, -10, 18]", "32", "0"], "correct": 0,
+     "explanation": "4 - 10 + 18 = 12."},
+    {"type": "single", "prompt": "The dot product of two non-zero vectors is 0. What does that mean?", "options": ["They are equal", "They are perpendicular (orthogonal)", "One of them is longer", "They point the same way"], "correct": 1,
+     "explanation": "a · b = ‖a‖‖b‖cos θ, and cos 90° = 0."},
+    {"type": "single", "prompt": "What does normalising the vector [3, 4] give?", "options": ["[1, 1]", "[0.6, 0.8]", "[3, 4]", "[0.75, 1]"], "correct": 1,
+     "explanation": "Divide by the length 5 to get a unit vector in the same direction."},
+    {"type": "single", "prompt": "Why is cosine similarity good for comparing documents of different lengths?", "options": ["It ignores length and compares only direction (the pattern of word counts)", "It counts words", "It always returns 1", "It measures file size"], "correct": 0,
+     "explanation": "A long and a short document on the same topic point the same way, so their cosine is close to 1."},
+    {"type": "single", "prompt": "Customers are described by [age in years, income in rubles]. What's the problem with Euclidean distance on these raw numbers?", "options": ["None", "Income is so much larger that it dominates the distance", "Age can't be negative", "Distance only works in 3D"], "correct": 1,
+     "explanation": "Features on very different scales should be rescaled before computing distances."}
+  ]
+}

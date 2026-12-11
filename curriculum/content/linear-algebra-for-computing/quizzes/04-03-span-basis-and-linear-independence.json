@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: span, basis and independence",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the span of [1, 2] and [2, 4]?", "options": ["The whole plane", "A line through the origin", "Just the two points", "Nothing"], "correct": 1,
+     "explanation": "[2, 4] is a multiple of [1, 2], so together they only reach one direction."},
+    {"type": "single", "prompt": "How do you test whether k vectors are linearly independent with NumPy?", "options": ["Check that they're all positive", "Put them as columns and check that the rank equals k", "Compute their sum", "Check that they're unit vectors"], "correct": 1,
+     "explanation": "Independent vectors give a matrix of full column rank."},
+    {"type": "single", "prompt": "Vectors a = [1, 2, 3], b = [2, 4, 6] and c = [0, 1, 1] give a matrix of rank 2. Which statement is true?", "options": ["All three are independent", "They're dependent, and their span is a plane", "Their span is all of 3D space", "Their span is a line"], "correct": 1,
+     "explanation": "Rank 2 with 3 vectors means one is redundant; the span is 2-dimensional."},
+    {"type": "single", "prompt": "Which set is a basis of the plane?", "options": ["[1, 0] only", "[1, 1] and [1, -1]", "[1, 2] and [2, 4]", "[1, 0], [0, 1] and [1, 1]"], "correct": 1,
+     "explanation": "A basis needs exactly 2 independent vectors in 2D; [1, 1] and [1, -1] qualify."},
+    {"type": "single", "prompt": "What are the coordinates of [5, 1] in the basis [1, 1], [1, -1]?", "options": ["[5, 1]", "[3, 2]", "[2, 3]", "[6, 4]"], "correct": 1,
+     "explanation": "3·[1, 1] + 2·[1, -1] = [5, 1]."},
+    {"type": "single", "prompt": "How many vectors does every basis of 3D space contain?", "options": ["2", "3", "4", "It depends on the basis"], "correct": 1,
+     "explanation": "All bases of a space have the same size: its dimension."},
+    {"type": "truefalse", "prompt": "Four vectors in 3D space can be linearly independent.", "correct": false,
+     "explanation": "More than n vectors in n-dimensional space are always dependent."}
+  ]
+}

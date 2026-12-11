@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: from experiment to project",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you save for deployment?", "options": ["Only the final model step", "The whole fitted pipeline, including preparation steps", "Only the training data", "The notebook"], "correct": 1,
+     "explanation": "Then new data is prepared exactly as in training."},
+    {"type": "single", "prompt": "Why is loading a .joblib file from an unknown source dangerous?", "options": ["It might be too large", "Loading it can run arbitrary code", "It will be inaccurate", "It's illegal"], "correct": 1,
+     "explanation": "Treat model files like programs; only load files you trust."},
+    {"type": "single", "prompt": "Which practice helps others reproduce your results?", "options": ["Leaving random_state unset", "Recording package versions in requirements.txt and fixing random_state", "Editing cells in different orders", "Keeping results in your head"], "correct": 1,
+     "explanation": "Fixed seeds, recorded versions, identified data and runnable code."},
+    {"type": "single", "prompt": "What is data drift?", "options": ["A bug in pandas", "Input data changing over time compared with the training data", "Moving files between folders", "Random noise in labels"], "correct": 1,
+     "explanation": "Drift is a main reason models degrade after deployment."},
+    {"type": "single", "prompt": "A model saved with one scikit-learn version is loaded with a much newer one. What's the risk?", "options": ["None", "It may fail to load or behave differently", "It will be faster", "It will retrain automatically"], "correct": 1,
+     "explanation": "Record versions and load with the same ones."},
+    {"type": "single", "prompt": "A loan model refuses everyone in a group, so you never learn whether they would have repaid. What is this called?", "options": ["Overfitting", "A feedback loop", "Cross-validation", "Regularisation"], "correct": 1,
+     "explanation": "The model's decisions shape the data it later learns from."},
+    {"type": "truefalse", "prompt": "Once a model passes its test set evaluation, it doesn't need monitoring.", "correct": false,
+     "explanation": "The world changes; monitor performance and inputs, and retrain when needed."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: inverse and determinant",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the determinant of [[4, 7], [2, 6]]?", "options": ["10", "38", "-10", "24"], "correct": 0,
+     "explanation": "ad - bc = 4×6 - 7×2 = 24 - 14 = 10."},
+    {"type": "single", "prompt": "What is the inverse of [[2, 1], [5, 3]]?", "options": ["[[3, -1], [-5, 2]]", "[[3, 1], [5, 2]]", "[[0.5, 1], [0.2, 0.33]]", "It has none"], "correct": 0,
+     "explanation": "det = 6 - 5 = 1, so swap the diagonal, negate the others and divide by 1."},
+    {"type": "single", "prompt": "det(A) = 0. What does that tell you?", "options": ["A is the identity", "A is singular: it has no inverse and Ax = b has no unique solution", "A doubles areas", "A is symmetric"], "correct": 1,
+     "explanation": "A zero determinant means the matrix squashes space flat."},
+    {"type": "single", "prompt": "A transformation has determinant 3. What happens to a shape of area 5?", "options": ["Its area becomes 8", "Its area becomes 15", "Its area stays 5", "It disappears"], "correct": 1,
+     "explanation": "|det| is the area scale factor: 5 × 3 = 15."},
+    {"type": "single", "prompt": "What does a negative determinant mean?", "options": ["The matrix is singular", "Orientation is flipped, as in a mirror image", "Areas get smaller", "The inverse is negative"], "correct": 1,
+     "explanation": "The absolute value scales area; the sign shows whether orientation is reversed."},
+    {"type": "single", "prompt": "Which is the better way to solve Ax = b in NumPy?", "options": ["np.linalg.inv(A) @ b", "np.linalg.solve(A, b)", "b / A", "np.linalg.det(A) * b"], "correct": 1,
+     "explanation": "solve is faster and usually more accurate than computing the inverse."},
+    {"type": "truefalse", "prompt": "NumPy's det of [[4, 7], [2, 6]] might print 10.000000000000002 because of floating-point rounding.", "correct": true,
+     "explanation": "Computed results carry tiny rounding errors; compare with np.isclose."}
+  ]
+}

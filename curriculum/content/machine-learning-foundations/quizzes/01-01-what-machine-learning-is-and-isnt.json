@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: what ML is",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the main difference between traditional programming and machine learning?", "options": ["ML programs run faster", "In ML, an algorithm finds the rule from examples with answers, instead of a person writing it", "ML doesn't use data", "Traditional programs can't make predictions"], "correct": 1,
+     "explanation": "ML learns a model from examples; traditional programming applies rules people write."},
+    {"type": "single", "prompt": "In a dataset of flats, \"size in m²\" is a column used to predict the rent. What is it called?", "options": ["A label", "A feature", "A parameter", "A model"], "correct": 1,
+     "explanation": "Features are input properties; the rent is the label."},
+    {"type": "single", "prompt": "In the model rent = c + m × size, what are c and m?", "options": ["Features", "Labels", "Parameters adjusted during training", "Test data"], "correct": 2,
+     "explanation": "Training finds the parameter values that fit the examples best."},
+    {"type": "single", "prompt": "Which task is the best fit for machine learning?", "options": ["Converting kilometres to miles", "Calculating VAT on an invoice", "Recognising handwritten digits", "Applying \"free delivery over 3,000 rubles\""], "correct": 2,
+     "explanation": "Rules for handwriting are hard to write, but labelled examples are easy to collect. The others have exact rules."},
+    {"type": "single", "prompt": "A model was trained on historical hiring decisions that favoured one group. What is the risk?", "options": ["None, the model is objective", "The model can learn and repeat the same unfairness", "The model will refuse to train", "The model becomes more accurate"], "correct": 1,
+     "explanation": "Models learn the patterns in their data, including biased ones."},
+    {"type": "single", "prompt": "How do you find out whether a model really learned, rather than memorised?", "options": ["Check its accuracy on the training data", "Evaluate it on data it didn't train on", "Train it longer", "Make it bigger"], "correct": 1,
+     "explanation": "Only unseen data shows whether the model generalises."},
+    {"type": "truefalse", "prompt": "If simple, exact rules solve a problem well, they're usually a better choice than a machine learning model.", "correct": true,
+     "explanation": "Rules are cheaper, exact and easier to explain."}
+  ]
+}

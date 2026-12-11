@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: classification metrics",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A fraud detector flags a normal payment as fraud. What kind of error is this (fraud = positive)?", "options": ["True positive", "False positive", "False negative", "True negative"], "correct": 1,
+     "explanation": "A negative wrongly predicted as positive is a false alarm."},
+    {"type": "single", "prompt": "What does recall measure?", "options": ["Of everything flagged, how much was really positive", "Of all real positives, how many were caught", "The share of all predictions that were right", "How fast the model is"], "correct": 1,
+     "explanation": "Recall = TP / (TP + FN)."},
+    {"type": "single", "prompt": "A model flags 30 emails as spam; 25 really are. What is its precision?", "options": ["0.625", "about 0.833", "0.25", "1.0"], "correct": 1,
+     "explanation": "Precision = TP / (TP + FP) = 25 / 30."},
+    {"type": "single", "prompt": "In scikit-learn's confusion_matrix output [[90, 0], [2, 51]] (positive class = 1), how many positives were missed?", "options": ["0", "2", "51", "90"], "correct": 1,
+     "explanation": "Rows are actual classes: the second row is actual positives, and 2 were predicted negative."},
+    {"type": "single", "prompt": "Only 1% of payments are fraud. A model that never flags fraud has 99% accuracy. What's wrong?", "options": ["Nothing, 99% is excellent", "Accuracy is dominated by the common class; recall for fraud is 0", "The data is wrong", "Accuracy can't be above 95%"], "correct": 1,
+     "explanation": "With imbalanced classes, use precision, recall or F1."},
+    {"type": "single", "prompt": "What usually happens when you lower the decision threshold for the positive class?", "options": ["Recall rises and precision falls", "Precision rises and recall falls", "Both rise", "Nothing changes"], "correct": 0,
+     "explanation": "More examples are flagged: more positives caught, but more false alarms."},
+    {"type": "single", "prompt": "For a spam filter, users hate losing real emails. Which metric matters most?", "options": ["Recall for spam", "Precision for spam", "Training accuracy", "Number of features"], "correct": 1,
+     "explanation": "High precision means few real emails are wrongly flagged."}
+  ]
+}

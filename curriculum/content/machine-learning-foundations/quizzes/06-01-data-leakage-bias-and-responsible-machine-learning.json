@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: leakage and responsible ML",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Selecting the 20 best features using all the data, then cross-validating, gave 85% accuracy on pure noise. Why?", "options": ["The model found real patterns", "Feature selection saw the test folds' labels, which leaked information", "Logistic regression is very strong", "There were too few features"], "correct": 1,
+     "explanation": "Inside a pipeline, the honest result was about 50%."},
+    {"type": "single", "prompt": "Which feature would leak information when predicting whether an order will be returned?", "options": ["The product price", "The delivery region", "Whether a return label was printed", "The day of the week the order was placed"], "correct": 2,
+     "explanation": "It's only known after the decision to return, so it wouldn't exist at prediction time."},
+    {"type": "single", "prompt": "Your model reaches 99.8% accuracy on a hard problem on the first try. What should you do first?", "options": ["Deploy it", "Look for leakage, because results that seem too good often are", "Add more features", "Publish the result"], "correct": 1,
+     "explanation": "Investigate features, splits and preparation before celebrating."},
+    {"type": "single", "prompt": "A model has recall 0.8 for group A and 0.4 for group B. What does that mean?", "options": ["It's fair", "It misses far more real cases in group B", "Group B has fewer features", "Recall can't be compared"], "correct": 1,
+     "explanation": "Overall metrics hide such gaps; always break metrics down by group."},
+    {"type": "single", "prompt": "A hiring model is trained on past hiring decisions. What kind of bias is the main risk?", "options": ["Measurement noise in salaries", "Historical bias: past unfair decisions become the labels", "Rounding errors", "Too much data"], "correct": 1,
+     "explanation": "The model learns to repeat whatever patterns past decisions contained."},
+    {"type": "multiple", "prompt": "What belongs in a model card?", "options": ["Intended use and uses to avoid", "Training data and its gaps", "Evaluation results, including by group", "The developer's salary"], "correct": [0, 1, 2],
+     "explanation": "Also limitations, risks and maintenance."},
+    {"type": "truefalse", "prompt": "If a model is trained on real historical data, its decisions are automatically fair and objective.", "correct": false,
+     "explanation": "Data reflects how it was collected and past decisions, including their biases."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: k-means",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which two steps does k-means repeat?", "options": ["Split and test", "Assign examples to the nearest centroid, then move centroids to the mean of their examples", "Add and remove features", "Train and predict"], "correct": 1,
+     "explanation": "It repeats until assignments stop changing."},
+    {"type": "single", "prompt": "Why scale features before k-means?", "options": ["k-means needs integers", "It uses distances, so large-scale features would dominate", "It makes more clusters", "It removes outliers"], "correct": 1,
+     "explanation": "Same reason as for k-NN."},
+    {"type": "single", "prompt": "What does n_init=10 do in KMeans?", "options": ["Makes 10 clusters", "Runs the algorithm from 10 random starts and keeps the best result", "Uses 10 features", "Runs for 10 seconds"], "correct": 1,
+     "explanation": "A single start can get stuck in a poor solution."},
+    {"type": "single", "prompt": "Why can't you choose k simply by minimising inertia?", "options": ["Inertia can't be computed", "Inertia always decreases as k grows, reaching 0 with one cluster per example", "Inertia increases with k", "Inertia is only for regression"], "correct": 1,
+     "explanation": "Look for an elbow, use the silhouette score, and consider usefulness."},
+    {"type": "single", "prompt": "Silhouette scores for k = 2, 3, 4, 5 are 0.58, 0.70, 0.62, 0.59. Which k do they suggest?", "options": ["2", "3", "4", "5"], "correct": 1,
+     "explanation": "The highest silhouette score indicates the best-separated clusters."},
+    {"type": "single", "prompt": "k-means puts a customer in cluster 2. What does the number 2 mean?", "options": ["The customer's rank", "Nothing by itself; you interpret clusters by examining their members", "Second-best customers", "Two purchases"], "correct": 1,
+     "explanation": "Cluster numbers are arbitrary labels."},
+    {"type": "truefalse", "prompt": "If k-means finds 4 clusters, the data must contain 4 real groups.", "correct": false,
+     "explanation": "k-means always returns k groups, even for random data; check stability and meaning."}
+  ]
+}

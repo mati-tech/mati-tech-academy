@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: linear regression",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does training a linear regression find?", "options": ["The best features", "The intercept and coefficients that minimise the sum of squared errors on the training data", "The test accuracy", "The number of rows"], "correct": 1,
+     "explanation": "That's the least squares method."},
+    {"type": "single", "prompt": "A fitted model is rent = 12.31 + 0.849 × size (thousand rubles, m²). What does 0.849 mean?", "options": ["The average rent", "About 849 rubles more monthly rent per extra square metre", "84.9% accuracy", "The rent of a 0 m² flat"], "correct": 1,
+     "explanation": "A coefficient is the change in prediction per unit of its feature."},
+    {"type": "single", "prompt": "What does the same model predict for a 50 m² flat (to the nearest thousand)?", "options": ["About 42", "About 55", "About 62", "About 12"], "correct": 1,
+     "explanation": "12.31 + 0.849 × 50 = 54.76, about 55 thousand rubles."},
+    {"type": "single", "prompt": "Why does LinearRegression().fit(np.array([30, 45, 50]), y) fail?", "options": ["Too few rows", "X must be 2D (one column per feature), e.g. [[30], [45], [50]]", "y must be 2D", "Linear regression needs scaling"], "correct": 1,
+     "explanation": "scikit-learn expects a 2D feature matrix even for one feature."},
+    {"type": "single", "prompt": "A coefficient for \"hours of TV per day\" in a model predicting test scores is negative. What can you conclude?", "options": ["Watching TV causes lower scores", "In this data, more TV is associated with lower scores when the other features are held fixed", "The model is wrong", "TV has no effect"], "correct": 1,
+     "explanation": "Coefficients describe associations, not proven causes."},
+    {"type": "single", "prompt": "When is it reasonable to compare the sizes of two coefficients?", "options": ["Always", "When the features are on the same scale, for example after standardising", "Never", "Only for the intercept"], "correct": 1,
+     "explanation": "A coefficient depends on its feature's units."},
+    {"type": "truefalse", "prompt": "Linear regression can fit any curved relationship without changes to the features.", "correct": false,
+     "explanation": "It fits straight-line effects; curves need transformed features or other models."}
+  ]
+}

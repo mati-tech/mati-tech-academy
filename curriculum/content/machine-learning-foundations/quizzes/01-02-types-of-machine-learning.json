@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: types of ML",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Predicting how many minutes a taxi ride will take is:", "options": ["Classification", "Regression", "Clustering", "Reinforcement learning"], "correct": 1,
+     "explanation": "The answer is a number, so it's regression."},
+    {"type": "single", "prompt": "Deciding whether an email is spam, from emails already marked spam or not, is:", "options": ["Unsupervised clustering", "Supervised binary classification", "Regression", "Dimensionality reduction"], "correct": 1,
+     "explanation": "Labelled examples, two categories."},
+    {"type": "single", "prompt": "What makes learning \"unsupervised\"?", "options": ["No computer is involved", "There are no labels; the algorithm looks for structure in the features", "The model is very small", "Nobody checks the results"], "correct": 1,
+     "explanation": "Clustering and dimensionality reduction work without known answers."},
+    {"type": "single", "prompt": "A program learns to play a game by trying moves and receiving points for winning. Which type is this?", "options": ["Supervised learning", "Unsupervised learning", "Reinforcement learning", "Regression"], "correct": 2,
+     "explanation": "It learns from rewards, not from labelled correct moves."},
+    {"type": "single", "prompt": "Recognising which digit 0-9 is in an image is:", "options": ["Binary classification", "Multiclass classification", "Regression", "Clustering"], "correct": 1,
+     "explanation": "There are ten possible categories."},
+    {"type": "single", "prompt": "What is deep learning?", "options": ["A fourth type of task, separate from the others", "A family of many-layered neural network models usable for different types of learning", "Another name for clustering", "Learning without data"], "correct": 1,
+     "explanation": "Deep learning describes the kind of model, not the kind of task."},
+    {"type": "truefalse", "prompt": "A clustering algorithm will only find groups when meaningful groups really exist in the data.", "correct": false,
+     "explanation": "It always returns some groups; you must check whether they mean anything."}
+  ]
+}

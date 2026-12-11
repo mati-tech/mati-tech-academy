@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: trees, forests and k-NN",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How does a decision tree make a prediction?", "options": ["By a weighted sum of features", "By following a sequence of yes/no questions about features down to a leaf", "By averaging all training labels", "By finding the nearest neighbours"], "correct": 1,
+     "explanation": "Each node asks whether a feature is above a threshold."},
+    {"type": "single", "prompt": "What is the main risk of a decision tree with unlimited depth?", "options": ["Underfitting", "Overfitting", "It needs scaling", "It can't do classification"], "correct": 1,
+     "explanation": "A deep tree can memorise the training data; limit depth or use a forest."},
+    {"type": "single", "prompt": "Why does a random forest usually beat a single tree?", "options": ["It uses only the best feature", "Many randomised trees vote, so their individual errors partly cancel out", "It doesn't need training data", "It is always smaller"], "correct": 1,
+     "explanation": "Averaging reduces the variance of individual trees."},
+    {"type": "single", "prompt": "A forest's feature importance for \"proline\" is the highest. What can you conclude?", "options": ["Proline causes the wine's grower", "The model relies on proline more than on other features", "Proline is the only useful feature", "The other features should be deleted"], "correct": 1,
+     "explanation": "Importances describe the model, not causes."},
+    {"type": "single", "prompt": "k-NN on the wine data scores 0.648 without scaling and 0.926 with it. Why?", "options": ["Scaling adds features", "Without scaling, the large-valued proline feature dominates the distances", "k-NN needs more data", "Scaling changes the labels"], "correct": 1,
+     "explanation": "Distance-based models need features on similar scales."},
+    {"type": "single", "prompt": "Which model does NOT need feature scaling?", "options": ["k-nearest neighbours", "Logistic regression", "Random forest", "Ridge regression"], "correct": 2,
+     "explanation": "Trees split one feature at a time, so scale doesn't matter."},
+    {"type": "truefalse", "prompt": "A small decision tree's rules can be shown to experts to check that they make sense.", "correct": true,
+     "explanation": "Readability is one of the main strengths of shallow trees."}
+  ]
+}

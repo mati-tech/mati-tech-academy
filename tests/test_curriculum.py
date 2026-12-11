@@ -153,6 +153,10 @@ def test_real_content_is_valid():
     testing = contents["software-testing-fundamentals"]
     assert len(testing.lessons) == 18 and all(l.quiz for l in testing.lessons) and testing.capstone
     assert sum(1 for l in testing.lessons if l.practice) == 8
+    for slug in ("linear-algebra-for-computing", "machine-learning-foundations"):
+        course = contents[slug]
+        assert len(course.lessons) == 18 and all(l.quiz for l in course.lessons) and course.capstone
+        assert sum(1 for l in course.lessons if l.practice) == 7
 
 
 def test_content_validation_errors(tmp_path):

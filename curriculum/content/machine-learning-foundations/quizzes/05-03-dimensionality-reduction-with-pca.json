@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: PCA",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the first principal component?", "options": ["The first column of the data", "The direction along which the data varies most", "The most important label", "The average of all features"], "correct": 1,
+     "explanation": "Later components capture the most remaining variation, at right angles to earlier ones."},
+    {"type": "single", "prompt": "Cumulative explained variance for the first 3 components is 0.60, 0.85, 0.93. How many components keep at least 90%?", "options": ["1", "2", "3", "All of them"], "correct": 2,
+     "explanation": "The third component brings the total to 93%."},
+    {"type": "single", "prompt": "What does PCA(n_components=0.9) do?", "options": ["Keeps 90% of the rows", "Keeps the smallest number of components that explain at least 90% of the variation", "Keeps 9 components", "Removes 90% of the features"], "correct": 1,
+     "explanation": "A float between 0 and 1 is read as a target share of variance."},
+    {"type": "single", "prompt": "Why standardise features before PCA when they have different units?", "options": ["PCA needs integers", "PCA is driven by variance, so large-scale features would dominate", "It increases the number of components", "It isn't needed"], "correct": 1,
+     "explanation": "Same scale problem as with distances."},
+    {"type": "single", "prompt": "What is a main drawback of using PCA components as features?", "options": ["They can't be computed", "They're mixtures of all original features, so hard to interpret", "They always lower accuracy a lot", "They need labels"], "correct": 1,
+     "explanation": "Interpretability suffers."},
+    {"type": "single", "prompt": "On the digits data, 64 features give 92.0% CV accuracy and 20 PCA components give 89.9%. What can you conclude?", "options": ["PCA always hurts", "Here PCA trades a little accuracy for far fewer features; whether it's worth it depends on the situation", "The 20-component model is better", "PCA is broken"], "correct": 1,
+     "explanation": "Measure the trade-off rather than assuming."},
+    {"type": "truefalse", "prompt": "PCA uses the labels to find directions that best separate the classes.", "correct": false,
+     "explanation": "PCA is unsupervised; it only looks at variation in the features."}
+  ]
+}

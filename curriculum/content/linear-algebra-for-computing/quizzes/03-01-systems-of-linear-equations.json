@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: linear systems",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How is the system 2x + 3y = 220, x + y = 90 written as Ax = b?", "options": ["A = [[2, 3], [1, 1]], b = [220, 90]", "A = [[2, 1], [3, 1]], b = [220, 90]", "A = [[220, 90]], b = [2, 3]", "A = [[2, 3, 220], [1, 1, 90]]"], "correct": 0,
+     "explanation": "Each row of A holds one equation's coefficients, in the same order of unknowns."},
+    {"type": "single", "prompt": "What is the solution of 2x + 3y = 220 and x + y = 90?", "options": ["x = 40, y = 50", "x = 50, y = 40", "x = 45, y = 45", "x = 110, y = 0"], "correct": 1,
+     "explanation": "x = 90 - y, so 180 + y = 220 and y = 40, x = 50."},
+    {"type": "single", "prompt": "How do you check a solution x returned by np.linalg.solve(A, b)?", "options": ["Print x twice", "Compute A @ x and compare it with b", "Compute x @ x", "Check that x is positive"], "correct": 1,
+     "explanation": "If Ax equals b (use np.allclose for floats), the solution is right."},
+    {"type": "single", "prompt": "Two equations in two unknowns describe parallel lines that never meet. How many solutions does the system have?", "options": ["One", "None", "Infinitely many", "Two"], "correct": 1,
+     "explanation": "The equations contradict each other."},
+    {"type": "single", "prompt": "The second equation is exactly twice the first. How many solutions?", "options": ["One", "None", "Infinitely many", "Exactly two"], "correct": 2,
+     "explanation": "Both equations describe the same line, so every point on it is a solution."},
+    {"type": "single", "prompt": "In elimination, what is the purpose of subtracting a multiple of one equation from another?", "options": ["To make the numbers bigger", "To remove one unknown from that equation", "To change the solution", "To check the answer"], "correct": 1,
+     "explanation": "Removing unknowns one at a time leaves an equation in one unknown, then you back-substitute."},
+    {"type": "truefalse", "prompt": "np.linalg.solve can solve a system with 3 equations and 2 unknowns.", "correct": false,
+     "explanation": "solve needs a square matrix with a unique solution; non-square systems need least squares (lesson 3.2)."}
+  ]
+}

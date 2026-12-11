@@ -460,5 +460,68 @@
   "school": "software-engineering",
   "description": "Explores software in time-boxed, chartered sessions, writes reproducible bug reports with severity and priority, and protects fixes with regression tests.",
   "evidence": "Runs a 45-minute exploratory session, reports a reproducible bug and adds a regression test that fails before the fix and passes after."
+ },
+ {
+  "slug": "vectors-matrices",
+  "name": "Vectors and matrices",
+  "school": "mathematics-logic-physics",
+  "description": "Works with vectors and matrices by hand and in NumPy: arithmetic, norms, dot products, cosine similarity and matrix multiplication, and explains what each means.",
+  "evidence": "Computes distances and similarities between data points and multiplies matrices by hand, then checks the results with NumPy."
+ },
+ {
+  "slug": "linear-systems",
+  "name": "Linear systems",
+  "school": "mathematics-logic-physics",
+  "description": "Writes problems as Ax = b, solves them, recognises singular systems with rank, and uses least squares when no exact solution exists.",
+  "evidence": "Solves a small system by elimination, then with NumPy, and explains why another system has no unique solution."
+ },
+ {
+  "slug": "linear-transformations",
+  "name": "Linear transformations",
+  "school": "mathematics-logic-physics",
+  "description": "Uses matrices to scale, rotate, shear, reflect and move shapes, composes them in the right order, and reasons about span, basis and independence.",
+  "evidence": "Builds a matrix that rotates and moves a 2D shape and predicts the result before running it."
+ },
+ {
+  "slug": "matrix-decompositions",
+  "name": "Eigenvectors and matrix decompositions",
+  "school": "mathematics-logic-physics",
+  "description": "Explains and applies eigenvectors, projections, least squares and the singular value decomposition to steady states, line fitting, compression and PCA.",
+  "evidence": "Fits a line with least squares and compresses an image with a truncated SVD, reporting the error."
+ },
+ {
+  "slug": "ml-supervised-learning",
+  "name": "Supervised machine learning",
+  "school": "machine-learning-deep-learning",
+  "description": "Trains and compares regression and classification models (linear and logistic regression, k-nearest neighbours, decision trees, random forests) with scikit-learn.",
+  "evidence": "Trains two models for the same problem and explains which is better and why."
+ },
+ {
+  "slug": "ml-model-evaluation",
+  "name": "Model evaluation",
+  "school": "machine-learning-deep-learning",
+  "description": "Evaluates models with train/test splits, cross-validation and the right metrics (MAE, RMSE, R², precision, recall, F1), and detects overfitting and data leakage.",
+  "evidence": "Reports cross-validated scores and a confusion matrix, and explains what they mean for users."
+ },
+ {
+  "slug": "ml-data-preparation",
+  "name": "Data preparation for machine learning",
+  "school": "machine-learning-deep-learning",
+  "description": "Prepares data for models: missing values, scaling and encoding inside scikit-learn pipelines, without leaking test data.",
+  "evidence": "Builds a pipeline that imputes, scales and encodes mixed data and trains a model on it."
+ },
+ {
+  "slug": "ml-unsupervised-learning",
+  "name": "Unsupervised machine learning",
+  "school": "machine-learning-deep-learning",
+  "description": "Finds structure in unlabelled data with k-means clustering and PCA, and judges the results critically.",
+  "evidence": "Clusters a dataset, chooses the number of clusters with evidence, and reduces dimensions with PCA."
+ },
+ {
+  "slug": "responsible-ml",
+  "name": "Responsible machine learning",
+  "school": "machine-learning-deep-learning",
+  "description": "Recognises bias, leakage and misuse risks in machine learning, documents models honestly, and keeps experiments reproducible.",
+  "evidence": "Writes a short model card describing data, metrics, limitations and risks of a trained model."
  }
 ]
