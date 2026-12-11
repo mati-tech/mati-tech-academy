@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: gradient descent",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the gradient descent update?", "options": ["θ ← θ + η·∇L", "θ ← θ − η·∇L", "θ ← η·L", "θ ← ∇L"], "correct": 1,
+     "explanation": "Step against the gradient."},
+    {"type": "single", "prompt": "The loss grows to inf after a few steps. What is the most likely cause?", "options": ["Learning rate too small", "Learning rate too large", "Too few features", "The loss is convex"], "correct": 1,
+     "explanation": "Each step overshoots the minimum."},
+    {"type": "single", "prompt": "What happens with a very small learning rate?", "options": ["It diverges", "It makes progress very slowly", "It finds a different minimum", "It stops immediately"], "correct": 1,
+     "explanation": "Safe but slow."},
+    {"type": "single", "prompt": "Why does feature scaling help gradient descent?", "options": ["It reduces the number of parameters", "It makes the loss surface less stretched, so descent doesn't zig-zag", "It removes the need for a learning rate", "It makes the loss non-convex"], "correct": 1,
+     "explanation": "Very different feature ranges create long, narrow valleys."},
+    {"type": "single", "prompt": "Why is linear regression with MSE easy for gradient descent?", "options": ["It has no parameters", "Its loss is convex with a single minimum", "It needs no data", "It uses softmax"], "correct": 1,
+     "explanation": "No local minima to get stuck in."},
+    {"type": "truefalse", "prompt": "You should compute the gradients for all parameters before updating any of them.", "correct": true,
+     "explanation": "Otherwise later gradients use partly updated parameters."}
+  ]
+}

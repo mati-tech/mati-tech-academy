@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: loss functions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which regression loss is most affected by a single very large error?", "options": ["MAE", "MSE", "Huber", "They are equally affected"], "correct": 1,
+     "explanation": "Squaring makes large errors dominate."},
+    {"type": "single", "prompt": "The true label is 1 and the model predicts p = 0.01. Binary cross-entropy is about:", "options": ["0.01", "4.6", "0.99", "1"], "correct": 1,
+     "explanation": "−ln(0.01) ≈ 4.6: confident and wrong is expensive."},
+    {"type": "single", "prompt": "Why is accuracy a poor training loss?", "options": ["It's too slow to compute", "It changes in jumps, so its gradient is zero almost everywhere", "It's always 100%", "It needs labels"], "correct": 1,
+     "explanation": "Use it as a metric, not a loss."},
+    {"type": "single", "prompt": "For categorical cross-entropy, which predicted probability matters?", "options": ["The largest one", "The probability given to the true class", "All of them equally", "The smallest one"], "correct": 1,
+     "explanation": "L = −ln(p_true)."},
+    {"type": "single", "prompt": "Which constant prediction minimises the MAE of a dataset?", "options": ["The mean", "The median", "The mode", "Zero"], "correct": 1,
+     "explanation": "The mean minimises MSE."},
+    {"type": "truefalse", "prompt": "Libraries clip predicted probabilities slightly away from 0 and 1 to avoid ln(0).", "correct": true,
+     "explanation": "Otherwise the loss would be infinite."}
+  ]
+}

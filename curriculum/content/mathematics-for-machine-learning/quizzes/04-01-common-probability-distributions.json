@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: distributions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which distribution describes the number of successes in 10 independent yes/no trials?", "options": ["Poisson", "Binomial", "Uniform", "Normal"], "correct": 1,
+     "explanation": "Parameters n and p."},
+    {"type": "single", "prompt": "Which distribution suits the number of calls arriving per hour?", "options": ["Bernoulli", "Poisson", "Uniform", "Binomial with n = 1"], "correct": 1,
+     "explanation": "Counts at a constant average rate."},
+    {"type": "single", "prompt": "About what share of normally distributed values lie within 2 standard deviations of the mean?", "options": ["68%", "95%", "99.7%", "50%"], "correct": 1,
+     "explanation": "68–95–99.7 rule."},
+    {"type": "single", "prompt": "What does stats.norm.cdf(x, loc, scale) return?", "options": ["P(X = x)", "P(X ≤ x)", "P(X > x)", "The density at x"], "correct": 1,
+     "explanation": "Use 1 − cdf for P(X > x)."},
+    {"type": "single", "prompt": "In scipy.stats.norm, what is the scale parameter?", "options": ["The variance", "The standard deviation", "The mean", "The sample size"], "correct": 1,
+     "explanation": "A common mix-up."},
+    {"type": "truefalse", "prompt": "A probability density function value can be greater than 1.", "correct": true,
+     "explanation": "Probabilities are areas under the density, not its height."}
+  ]
+}

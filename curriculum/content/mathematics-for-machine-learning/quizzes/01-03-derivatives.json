@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: derivatives",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does the derivative f′(x) describe?", "options": ["The area under f", "The slope of f at the point x", "The largest value of f", "The average of f"], "correct": 1,
+     "explanation": "It's the instantaneous rate of change."},
+    {"type": "single", "prompt": "The derivative of the loss with respect to w is negative. To decrease the loss you should:", "options": ["Decrease w", "Increase w", "Leave w unchanged", "Set w to 0"], "correct": 1,
+     "explanation": "Move opposite to the sign of the derivative."},
+    {"type": "single", "prompt": "What is the derivative of x³?", "options": ["x²", "3x²", "3x", "x³/3"], "correct": 1,
+     "explanation": "n·xⁿ⁻¹ with n = 3."},
+    {"type": "single", "prompt": "Which numerical formula is the central difference?", "options": ["(f(x+h) − f(x)) / h", "(f(x+h) − f(x−h)) / (2h)", "f(x) / h", "(f(x) − f(0)) / x"], "correct": 1,
+     "explanation": "It's more accurate than the one-sided version."},
+    {"type": "single", "prompt": "f′(x) = 0 at some point. What can you conclude?", "options": ["It's definitely a minimum", "It's a flat point: a minimum, maximum or plateau", "f is constant everywhere", "f is not differentiable"], "correct": 1,
+     "explanation": "Check further to know which."},
+    {"type": "truefalse", "prompt": "Making h as small as possible (like 1e-15) always gives the most accurate numerical derivative.", "correct": false,
+     "explanation": "Rounding errors dominate for very small h."}
+  ]
+}

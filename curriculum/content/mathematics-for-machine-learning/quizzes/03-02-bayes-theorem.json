@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Bayes' theorem",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In Bayes' theorem, what is the prior?", "options": ["P(evidence | hypothesis)", "The probability of the hypothesis before seeing the evidence", "The probability after the evidence", "P(evidence)"], "correct": 1,
+     "explanation": "The posterior is the updated value."},
+    {"type": "single", "prompt": "A disease affects 1% of people; the test has 99% sensitivity and a 5% false positive rate. After one positive test, P(disease) is about:", "options": ["99%", "95%", "17%", "1%"], "correct": 2,
+     "explanation": "0.0099 / 0.0594 ≈ 0.167."},
+    {"type": "single", "prompt": "What is the base-rate fallacy?", "options": ["Using too much data", "Ignoring how common the condition is when interpreting evidence", "Using log-probabilities", "Rounding errors"], "correct": 1,
+     "explanation": "Rare conditions produce many false positives."},
+    {"type": "single", "prompt": "After a second independent positive test, what should you use as the prior?", "options": ["The original 1%", "The posterior from the first test", "50%", "The sensitivity"], "correct": 1,
+     "explanation": "Evidence accumulates."},
+    {"type": "single", "prompt": "What does Naive Bayes assume?", "options": ["Classes are equally likely", "Features are independent given the class", "Data is normally distributed", "There are only two words"], "correct": 1,
+     "explanation": "Usually false, but often works well."},
+    {"type": "truefalse", "prompt": "P(positive | disease) and P(disease | positive) are always equal.", "correct": false,
+     "explanation": "Bayes' theorem shows how they differ through the prior."}
+  ]
+}

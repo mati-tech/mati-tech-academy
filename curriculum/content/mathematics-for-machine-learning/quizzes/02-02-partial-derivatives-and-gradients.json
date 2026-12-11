@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: partial derivatives and gradients",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "For f(x, y) = x²y + 3y, what is ∂f/∂x?", "options": ["2x", "2xy", "x² + 3", "2xy + 3"], "correct": 1,
+     "explanation": "Treat y as a constant."},
+    {"type": "single", "prompt": "In which direction does the gradient point?", "options": ["Steepest decrease", "Steepest increase", "Towards the origin", "Along the x-axis"], "correct": 1,
+     "explanation": "Training moves along −∇L."},
+    {"type": "single", "prompt": "What is ∇f at a minimum of a smooth function?", "options": ["Very large", "The zero vector", "Negative", "Undefined"], "correct": 1,
+     "explanation": "It's a flat point."},
+    {"type": "single", "prompt": "For L = mean((w·x + b − y)²), what is ∂L/∂b?", "options": ["mean(2e·x)", "mean(2e)", "mean(e²)", "2b"], "correct": 1,
+     "explanation": "e = w·x + b − y; the inner derivative with respect to b is 1."},
+    {"type": "single", "prompt": "Why vectorise gradient computations with NumPy?", "options": ["It changes the result", "It's much faster than Python loops over examples", "Loops are not allowed", "It avoids the chain rule"], "correct": 1,
+     "explanation": "Same maths, far less time."},
+    {"type": "truefalse", "prompt": "A model with 1,000 weights has a gradient with 1,000 partial derivatives for those weights.", "correct": true,
+     "explanation": "One per parameter."}
+  ]
+}

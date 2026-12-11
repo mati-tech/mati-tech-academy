@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: exp, log, sigmoid and softmax",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is ln(a × b) equal to?", "options": ["ln(a) × ln(b)", "ln(a) + ln(b)", "ln(a) − ln(b)", "a × ln(b)"], "correct": 1,
+     "explanation": "Logs turn products into sums."},
+    {"type": "single", "prompt": "Why do ML libraries add log-probabilities instead of multiplying probabilities?", "options": ["Logs are more accurate for large numbers only", "Products of many small probabilities underflow to 0", "Multiplication is not allowed", "Logs make probabilities positive"], "correct": 1,
+     "explanation": "1,000 probabilities of 0.01 multiply to 0.0 in floating point."},
+    {"type": "single", "prompt": "What is sigmoid(0)?", "options": ["0", "0.5", "1", "e"], "correct": 1,
+     "explanation": "1 / (1 + e^0) = 1/2."},
+    {"type": "single", "prompt": "What do softmax outputs always add up to?", "options": ["0", "1", "The number of classes", "The largest score"], "correct": 1,
+     "explanation": "They form a probability distribution."},
+    {"type": "single", "prompt": "Why subtract the maximum score before computing softmax?", "options": ["To change the result", "To avoid overflow in exp without changing the result", "To make outputs negative", "It's required by NumPy"], "correct": 1,
+     "explanation": "The common factor cancels in the fraction."},
+    {"type": "truefalse", "prompt": "ln(x) is defined for negative x.", "correct": false,
+     "explanation": "Only for x > 0; np.log of a negative number gives nan."}
+  ]
+}

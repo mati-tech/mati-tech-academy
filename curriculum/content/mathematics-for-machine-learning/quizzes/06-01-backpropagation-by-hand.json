@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: backpropagation",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which rule of calculus is backpropagation based on?", "options": ["The product rule only", "The chain rule", "The quotient rule", "Integration by parts"], "correct": 1,
+     "explanation": "Local derivatives are multiplied backwards through the graph."},
+    {"type": "single", "prompt": "Why does the forward pass store intermediate values?", "options": ["For logging", "The backward pass needs them to compute local derivatives", "To save memory", "They are the gradients"], "correct": 1,
+     "explanation": "For example h is needed for dL/dw2 and h(1 − h)."},
+    {"type": "single", "prompt": "For ŷ = w2·h + b2, what is dL/dw2?", "options": ["dL/dŷ · w2", "dL/dŷ · h", "dL/dŷ", "h · w2"], "correct": 1,
+     "explanation": "The local derivative of ŷ with respect to w2 is h."},
+    {"type": "single", "prompt": "Why can deep networks with sigmoid activations suffer vanishing gradients?", "options": ["Sigmoids are too slow", "The gradient is a product of many derivatives at most 0.25", "Sigmoids have no derivative", "The loss is convex"], "correct": 1,
+     "explanation": "ReLU and other remedies help."},
+    {"type": "single", "prompt": "What does loss.backward() do in PyTorch?", "options": ["Trains the model for one epoch", "Computes gradients of the loss with automatic differentiation", "Reverses the dataset", "Deletes the graph without computing anything"], "correct": 1,
+     "explanation": "An optimiser then uses the gradients to update parameters."},
+    {"type": "truefalse", "prompt": "One backward pass computes the gradients for all parameters.", "correct": true,
+     "explanation": "That's what makes backpropagation efficient."}
+  ]
+}

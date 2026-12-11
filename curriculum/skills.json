@@ -579,5 +579,26 @@
   "school": "cybersecurity",
   "description": "Collects and centralises logs, builds baselines and triages alerts in a SIEM-style workflow.",
   "evidence": "Investigates an alert from logs to a written conclusion: true or false positive, scope and next steps."
+ },
+ {
+  "slug": "calculus-for-ml",
+  "name": "Calculus for machine learning",
+  "school": "mathematics-logic-physics",
+  "description": "Computes derivatives, partial derivatives and gradients, applies the chain rule, and explains how gradients drive learning.",
+  "evidence": "Derives the gradient of a simple loss by hand and checks it numerically in Python."
+ },
+ {
+  "slug": "probability-for-ml",
+  "name": "Probability and statistics for machine learning",
+  "school": "mathematics-logic-physics",
+  "description": "Works with conditional probability, Bayes' theorem, random variables, distributions, expectation, variance and sampling.",
+  "evidence": "Solves a Bayes' theorem problem and confirms it with a simulation."
+ },
+ {
+  "slug": "optimisation-for-ml",
+  "name": "Optimisation for machine learning",
+  "school": "mathematics-logic-physics",
+  "description": "Explains losses, maximum likelihood, cross-entropy and gradient-based optimisation, and implements gradient descent.",
+  "evidence": "Trains a small model with hand-written gradient descent and explains the effect of the learning rate."
  }
 ]

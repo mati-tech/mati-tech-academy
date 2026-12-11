@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: sampling and confidence",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does the central limit theorem say about sample means?", "options": ["They equal the population mean exactly", "They are approximately normal for large enough samples, even for non-normal data", "They are uniformly distributed", "They have the same spread as the data"], "correct": 1,
+     "explanation": "With standard error σ/√n."},
+    {"type": "single", "prompt": "To halve the standard error of a mean, how much more data do you need?", "options": ["Twice as much", "Four times as much", "Half as much", "Ten times as much"], "correct": 1,
+     "explanation": "SE shrinks with √n."},
+    {"type": "single", "prompt": "What is the standard error of an accuracy of 0.9 measured on 100 examples?", "options": ["0.09", "0.03", "0.9", "0.01"], "correct": 1,
+     "explanation": "√(0.9·0.1/100) = 0.03."},
+    {"type": "single", "prompt": "What does the bootstrap do?", "options": ["Trains a model faster", "Resamples the data with replacement to estimate uncertainty", "Removes outliers", "Normalises features"], "correct": 1,
+     "explanation": "Useful when no simple formula exists."},
+    {"type": "single", "prompt": "Model A scores 87% and model B 84% on the same 200 examples. What's the best conclusion?", "options": ["A is clearly better", "The difference may be due to chance; more data or a proper test is needed", "B is better", "Both are useless"], "correct": 1,
+     "explanation": "The confidence intervals overlap heavily."},
+    {"type": "truefalse", "prompt": "A very large sample always gives a correct estimate, even if it is biased.", "correct": false,
+     "explanation": "More data reduces variance, not bias."}
+  ]
+}

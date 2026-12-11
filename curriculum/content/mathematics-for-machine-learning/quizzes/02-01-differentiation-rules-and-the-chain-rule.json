@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: rules and the chain rule",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the derivative of (3x + 1)²?", "options": ["2(3x + 1)", "6(3x + 1)", "9x²", "3(3x + 1)²"], "correct": 1,
+     "explanation": "Outside derivative 2u times inside derivative 3."},
+    {"type": "single", "prompt": "What is the derivative of e^(−2x)?", "options": ["e^(−2x)", "−2e^(−2x)", "2e^(−2x)", "−2x·e^(−2x−1)"], "correct": 1,
+     "explanation": "Inside derivative is −2."},
+    {"type": "single", "prompt": "For L = (w·x − y)², what is dL/dw?", "options": ["2(w·x − y)", "2(w·x − y)·x", "(w·x − y)·x", "2w·x"], "correct": 1,
+     "explanation": "Chain rule: inside derivative with respect to w is x."},
+    {"type": "single", "prompt": "Which is the product rule?", "options": ["(f·g)′ = f′·g′", "(f·g)′ = f′·g + f·g′", "(f·g)′ = f′/g′", "(f·g)′ = f·g"], "correct": 1,
+     "explanation": "A common mistake is multiplying the derivatives."},
+    {"type": "single", "prompt": "Why does the sigmoid cause vanishing gradients?", "options": ["Its output is negative", "For large |z|, σ(z)(1 − σ(z)) is close to 0", "It has no derivative", "It's linear"], "correct": 1,
+     "explanation": "Flat regions give tiny gradients."},
+    {"type": "truefalse", "prompt": "Comparing an analytic derivative with a numerical one is a good way to catch mistakes.", "correct": true,
+     "explanation": "That's gradient checking."}
+  ]
+}

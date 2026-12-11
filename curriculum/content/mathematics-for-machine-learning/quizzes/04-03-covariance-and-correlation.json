@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: covariance and correlation",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What range can the Pearson correlation take?", "options": ["0 to 1", "−1 to 1", "Any number", "0 to 100"], "correct": 1,
+     "explanation": "It's standardised covariance."},
+    {"type": "single", "prompt": "y = x² for x from −3 to 3. What is Pearson's r between x and y?", "options": ["1", "About 0", "−1", "0.5"], "correct": 1,
+     "explanation": "The relationship is strong but not linear."},
+    {"type": "single", "prompt": "Why is covariance hard to interpret on its own?", "options": ["It's always positive", "Its size depends on the units of the variables", "It can't be computed", "It ignores means"], "correct": 1,
+     "explanation": "Correlation removes the units."},
+    {"type": "single", "prompt": "Var(X) = 1, Var(Y) = 1, Cov(X, Y) = 0.5. What is Var(X + Y)?", "options": ["2", "2.5", "3", "1.5"], "correct": 2,
+     "explanation": "1 + 1 + 2·0.5."},
+    {"type": "single", "prompt": "Ice-cream sales and drownings are correlated. The best explanation:", "options": ["Ice cream causes drowning", "A confounder, hot weather, increases both", "Drowning causes ice-cream sales", "It's impossible"], "correct": 1,
+     "explanation": "Correlation does not imply causation."},
+    {"type": "truefalse", "prompt": "Two features with correlation 0.98 can make linear-model coefficients unstable.", "correct": true,
+     "explanation": "That's multicollinearity."}
+  ]
+}

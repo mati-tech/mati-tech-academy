@@ -1856,9 +1856,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Mathematics for machine learning",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "mathematics-for-machine-learning"
     },
     {
      "course": "machine-learning-foundations"
@@ -1904,9 +1902,7 @@
      "course": "git-development-workflow"
     },
     {
-     "title": "Mathematics for machine learning",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "mathematics-for-machine-learning"
     },
     {
      "course": "machine-learning-foundations"
@@ -1963,9 +1959,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Mathematics for machine learning",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "mathematics-for-machine-learning"
     },
     {
      "course": "machine-learning-foundations"
@@ -2063,9 +2057,7 @@
      "course": "programming-fundamentals-python"
     },
     {
-     "title": "Mathematics for machine learning",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "mathematics-for-machine-learning"
     },
     {
      "course": "linear-algebra-for-computing"
@@ -2122,9 +2114,7 @@
      "course": "programming-fundamentals-python"
     },
     {
-     "title": "Mathematics for machine learning",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "mathematics-for-machine-learning"
     },
     {
      "course": "machine-learning-foundations"
@@ -2174,9 +2164,7 @@
      "course": "linear-algebra-for-computing"
     },
     {
-     "title": "Mathematics for machine learning",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "mathematics-for-machine-learning"
     },
     {
      "course": "machine-learning-foundations"

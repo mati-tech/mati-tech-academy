@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: optimisation in practice",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is an epoch?", "options": ["One gradient step", "One pass over the whole training set", "One mini-batch", "One learning-rate change"], "correct": 1,
+     "explanation": "An epoch contains many mini-batch steps."},
+    {"type": "single", "prompt": "Why use mini-batches instead of the full dataset for each step?", "options": ["They give exact gradients", "Each step is much cheaper, and the noisy estimate works well", "They avoid the need for a loss", "They prevent overfitting completely"], "correct": 1,
+     "explanation": "The mini-batch gradient is an average over a sample."},
+    {"type": "single", "prompt": "What does momentum do?", "options": ["Resets gradients each step", "Accumulates past gradients so consistent directions speed up and oscillations cancel", "Increases the batch size", "Removes the learning rate"], "correct": 1,
+     "explanation": "A running average of gradients acts as velocity."},
+    {"type": "single", "prompt": "What is special about Adam?", "options": ["It uses no gradients", "It adapts the step size for each parameter using running averages of gradients and squared gradients", "It only works for linear models", "It requires the full dataset"], "correct": 1,
+     "explanation": "It's a common default for deep learning."},
+    {"type": "single", "prompt": "Training loss keeps falling but validation loss starts rising. What is happening?", "options": ["Learning rate too low", "Overfitting", "Underfitting", "A bug in the data loader only"], "correct": 1,
+     "explanation": "Try regularisation, more data or early stopping."},
+    {"type": "truefalse", "prompt": "A loss that suddenly becomes nan often means the learning rate is too high.", "correct": true,
+     "explanation": "Lower it or clip gradients."}
+  ]
+}

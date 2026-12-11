@@ -163,6 +163,9 @@ def test_real_content_is_valid():
     netsec = contents["network-security-and-monitoring"]
     assert len(netsec.lessons) == 18 and all(l.quiz for l in netsec.lessons) and netsec.capstone
     assert sum(1 for l in netsec.lessons if l.practice) == 6
+    mathml = contents["mathematics-for-machine-learning"]
+    assert len(mathml.lessons) == 18 and all(l.quiz for l in mathml.lessons) and mathml.capstone
+    assert sum(1 for l in mathml.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

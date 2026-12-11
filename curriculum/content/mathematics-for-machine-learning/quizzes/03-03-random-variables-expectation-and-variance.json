@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: expectation and variance",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the expected value of a fair six-sided die?", "options": ["3", "3.5", "4", "6"], "correct": 1,
+     "explanation": "(1 + 2 + … + 6)/6 = 3.5."},
+    {"type": "single", "prompt": "E[X] = 5. What is E[2X + 3]?", "options": ["10", "13", "8", "16"], "correct": 1,
+     "explanation": "2·5 + 3."},
+    {"type": "single", "prompt": "Var(X) = 4. What is Var(2X + 3)?", "options": ["8", "11", "16", "19"], "correct": 2,
+     "explanation": "Scaling by a multiplies variance by a²; shifting doesn't change it."},
+    {"type": "single", "prompt": "X and Y are independent with variances 9 and 16. What is the standard deviation of X + Y?", "options": ["7", "5", "25", "12"], "correct": 1,
+     "explanation": "Var = 25, so the standard deviation is 5."},
+    {"type": "single", "prompt": "What does np.var(x, ddof=1) compute?", "options": ["The population variance dividing by n", "The sample variance dividing by n − 1", "The standard deviation", "The mean"], "correct": 1,
+     "explanation": "It's the unbiased estimate from a sample."},
+    {"type": "truefalse", "prompt": "Averaging many independent estimates reduces variance.", "correct": true,
+     "explanation": "That's why ensembles like random forests work."}
+  ]
+}

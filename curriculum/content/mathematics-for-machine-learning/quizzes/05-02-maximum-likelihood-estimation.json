@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: maximum likelihood",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A coin shows 7 heads in 10 flips. What is the maximum likelihood estimate of P(heads)?", "options": ["0.5", "0.7", "0.3", "1"], "correct": 1,
+     "explanation": "The MLE is the observed proportion."},
+    {"type": "single", "prompt": "Why maximise the log-likelihood instead of the likelihood?", "options": ["It gives a different answer", "Logs turn products into sums, avoid underflow, and keep the same maximum", "It's required by law", "Likelihoods are negative"], "correct": 1,
+     "explanation": "The maximum is at the same parameter values."},
+    {"type": "single", "prompt": "Minimising which loss is the same as maximum likelihood for Bernoulli outcomes?", "options": ["MSE", "Binary cross-entropy", "MAE", "Hinge loss"], "correct": 1,
+     "explanation": "The negative log of p^y(1 − p)^(1−y)."},
+    {"type": "single", "prompt": "Assuming normal noise around predictions leads to which loss?", "options": ["Cross-entropy", "Mean squared error", "MAE", "Accuracy"], "correct": 1,
+     "explanation": "The negative log of the normal density is a squared error plus a constant."},
+    {"type": "single", "prompt": "3 heads in 3 flips gives an MLE of 1. How can you get a more sensible estimate?", "options": ["Use MSE", "Add a prior or pseudo-counts (MAP or smoothing)", "Flip fewer times", "Take the log"], "correct": 1,
+     "explanation": "MLE is extreme with very little data."},
+    {"type": "truefalse", "prompt": "The likelihood L(θ) is a probability distribution over θ that sums to 1.", "correct": false,
+     "explanation": "It's the probability of the data as a function of θ."}
+  ]
+}

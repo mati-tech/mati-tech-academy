@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: entropy and KL divergence",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which distribution has the highest entropy?", "options": ["[1.0, 0.0]", "[0.9, 0.1]", "[0.5, 0.5]", "[0.99, 0.01]"], "correct": 2,
+     "explanation": "Equally likely outcomes are the most uncertain."},
+    {"type": "single", "prompt": "What is the entropy of a fair coin in bits?", "options": ["0", "0.5", "1", "2"], "correct": 2,
+     "explanation": "−2·0.5·log₂0.5 = 1."},
+    {"type": "single", "prompt": "With a one-hot true label, cross-entropy H(P, Q) equals:", "options": ["The entropy of Q", "−log of the probability Q gives to the true class", "KL(Q‖P)", "Zero"], "correct": 1,
+     "explanation": "That's the classification loss."},
+    {"type": "single", "prompt": "How are cross-entropy, entropy and KL divergence related?", "options": ["H(P,Q) = H(P) − KL", "H(P,Q) = H(P) + KL(P‖Q)", "KL = H(P) · H(Q)", "They are unrelated"], "correct": 1,
+     "explanation": "So minimising cross-entropy minimises KL."},
+    {"type": "single", "prompt": "Which statement about KL divergence is true?", "options": ["It's symmetric", "It's always at least 0 and is 0 only when the distributions are equal", "It can be negative", "It's measured in metres"], "correct": 1,
+     "explanation": "KL(P‖Q) generally differs from KL(Q‖P)."},
+    {"type": "truefalse", "prompt": "Decision trees can choose splits by how much they reduce label entropy.", "correct": true,
+     "explanation": "That reduction is the information gain."}
+  ]
+}

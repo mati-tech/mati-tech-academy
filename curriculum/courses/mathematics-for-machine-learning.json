@@ -1,0 +1,243 @@
+{
+ "schema": 1,
+ "slug": "mathematics-for-machine-learning",
+ "title": "Mathematics for Machine Learning",
+ "division": "mathematics-logic-physics",
+ "level": "beginner",
+ "summary": "The calculus, probability, statistics and optimisation behind machine learning, explained with intuition and checked in Python: derivatives, gradients, gradient descent, Bayes' theorem, distributions, loss functions, maximum likelihood, entropy and backpropagation.",
+ "audience": "Learners who want to understand how machine learning works inside, not just call libraries: students, developers and analysts. You should be comfortable with school algebra and basic Python. Our Linear Algebra for Computing course is a good companion.",
+ "outcomes": [
+  "Use functions, exponentials and logarithms as they appear in machine learning",
+  "Compute derivatives, partial derivatives and gradients and apply the chain rule",
+  "Implement gradient descent and explain learning rates and convergence",
+  "Reason with probability, Bayes' theorem, random variables and common distributions",
+  "Explain sampling, the central limit theorem, covariance and correlation",
+  "Derive loss functions from maximum likelihood, use entropy and cross-entropy, and backpropagate through a small network by hand"
+ ],
+ "tools": [
+  "Python 3 with NumPy and Matplotlib",
+  "Jupyter Notebook or another Python editor",
+  "Paper and pen"
+ ],
+ "tags": [
+  "mathematics",
+  "calculus",
+  "probability",
+  "statistics",
+  "optimisation",
+  "gradient descent",
+  "machine learning",
+  "numpy",
+  "bayes",
+  "backpropagation"
+ ],
+ "duration_hours": [
+  30,
+  45
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python"
+ ],
+ "sources": [
+  {
+   "title": "Deisenroth, Faisal and Ong: Mathematics for Machine Learning (free online book)",
+   "url": "https://mml-book.github.io/"
+  },
+  {
+   "title": "Goodfellow, Bengio and Courville: Deep Learning, Part I (free online)",
+   "url": "https://www.deeplearningbook.org/"
+  },
+  {
+   "title": "OpenStax: Calculus Volume 1",
+   "url": "https://openstax.org/details/books/calculus-volume-1"
+  },
+  {
+   "title": "OpenStax: Introductory Statistics",
+   "url": "https://openstax.org/details/books/introductory-statistics-2e"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Functions and change",
+   "description": "Why the maths matters, the functions ML uses, and derivatives.",
+   "lessons": [
+    {
+     "title": "Why machine learning needs mathematics",
+     "objectives": [
+      "See where calculus, probability and optimisation appear in ML",
+      "Set up the Python tools"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Functions, exponentials and logarithms",
+     "objectives": [
+      "Use exponential, logarithm and sigmoid functions",
+      "Apply log rules"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Derivatives",
+     "objectives": [
+      "Explain a derivative as a rate of change",
+      "Estimate derivatives numerically"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Calculus for learning",
+   "description": "Differentiation rules, gradients and gradient descent.",
+   "lessons": [
+    {
+     "title": "Differentiation rules and the chain rule",
+     "objectives": [
+      "Differentiate common functions",
+      "Apply the chain rule"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Partial derivatives and gradients",
+     "objectives": [
+      "Compute partial derivatives",
+      "Interpret the gradient"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Gradient descent",
+     "objectives": [
+      "Implement gradient descent",
+      "Choose a learning rate"
+     ],
+     "minutes": 35
+    }
+   ]
+  },
+  {
+   "title": "Probability",
+   "description": "Probability rules, Bayes' theorem and random variables.",
+   "lessons": [
+    {
+     "title": "Probability basics and conditional probability",
+     "objectives": [
+      "Use the rules of probability",
+      "Compute conditional probabilities"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Bayes' theorem",
+     "objectives": [
+      "Apply Bayes' theorem",
+      "Avoid the base-rate fallacy"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Random variables, expectation and variance",
+     "objectives": [
+      "Compute expectation and variance",
+      "Simulate random variables"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Distributions and statistics",
+   "description": "Common distributions, sampling and relationships between variables.",
+   "lessons": [
+    {
+     "title": "Common probability distributions",
+     "objectives": [
+      "Use Bernoulli, binomial, uniform and normal distributions",
+      "Choose a distribution for a situation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Sampling and the central limit theorem",
+     "objectives": [
+      "Explain sampling variability",
+      "Build a confidence interval"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Covariance and correlation",
+     "objectives": [
+      "Compute covariance and correlation",
+      "Avoid confusing correlation with causation"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Learning as optimisation",
+   "description": "Losses, likelihood and information.",
+   "lessons": [
+    {
+     "title": "Loss functions",
+     "objectives": [
+      "Compute MSE, MAE and cross-entropy",
+      "Choose a loss for a task"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Maximum likelihood estimation",
+     "objectives": [
+      "Explain likelihood",
+      "Derive estimates and losses from it"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Entropy, cross-entropy and KL divergence",
+     "objectives": [
+      "Compute entropy",
+      "Explain cross-entropy and KL divergence"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "description": "Backpropagation, optimisers and the final check.",
+   "lessons": [
+    {
+     "title": "Backpropagation by hand",
+     "objectives": [
+      "Build a computational graph",
+      "Backpropagate gradients through a tiny network"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Optimisation in practice",
+     "objectives": [
+      "Use mini-batches, momentum and Adam",
+      "Recognise optimisation problems"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Pass the final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

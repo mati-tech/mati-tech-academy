@@ -1,0 +1,16 @@
+{
+  "title": "Check yourself: why ML needs maths",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In prediction = w × x + b, what are w and b?", "options": ["Data", "Parameters learned from data", "Loss functions", "Labels"], "correct": 1,
+     "explanation": "Training adjusts them."},
+    {"type": "single", "prompt": "What does a loss function measure?", "options": ["Training speed", "How wrong the model's predictions are", "The number of parameters", "Memory use"], "correct": 1,
+     "explanation": "Training tries to make it small."},
+    {"type": "single", "prompt": "Which branch of mathematics tells the optimiser which direction to change parameters?", "options": ["Geometry", "Calculus (derivatives and gradients)", "Number theory", "Logic"], "correct": 1,
+     "explanation": "Gradients point uphill; we step the other way."},
+    {"type": "single", "prompt": "Where do probability and Bayes' theorem appear in ML?", "options": ["Nowhere", "Classifiers that output probabilities and reasoning under uncertainty", "Only in databases", "Only in plotting"], "correct": 1,
+     "explanation": "Spam filters and diagnostic tests are classic examples."},
+    {"type": "truefalse", "prompt": "Small examples you can compute by hand are a good way to understand formulas before scaling up.", "correct": true,
+     "explanation": "Then check them in Python."}
+  ]
+}
