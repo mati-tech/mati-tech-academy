@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: your first pytest test",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which file name will pytest NOT collect by default?", "options": ["test_math.py", "math_test.py", "test_orders.py", "mathtests.py"], "correct": 3,
+     "explanation": "pytest collects test_*.py and *_test.py. mathtests.py matches neither pattern."},
+    {"type": "single", "prompt": "In the output line test_calculator.py .F, what happened?", "options": ["Both tests passed", "The first test passed and the second failed", "The file has a syntax error", "Two files were found"], "correct": 1,
+     "explanation": "Each character is one test: a dot is a pass, F is a failure."},
+    {"type": "single", "prompt": "A test fails with E assert 7 == 12 and E + where 7 = multiply(3, 4). What does that tell you?", "options": ["The test expected 7 but got 12", "multiply(3, 4) returned 7, but the test expected 12", "pytest is broken", "The test file is missing"], "correct": 1,
+     "explanation": "The left side is the actual value from multiply(3, 4); the right side is what the test expected."},
+    {"type": "single", "prompt": "Why should you watch a new test fail at least once?", "options": ["To make the test run faster", "To be sure the test really checks something", "Because pytest requires it", "To create a log file"], "correct": 1,
+     "explanation": "A test that can never fail is useless. Seeing it fail on wrong code proves it detects problems."},
+    {"type": "single", "prompt": "You run pytest and see \"collected 0 items\". What is the most likely cause?", "options": ["Your code has no bugs", "You're in the wrong folder, or files or functions aren't named test_...", "pytest needs to be reinstalled", "Python is too old"], "correct": 1,
+     "explanation": "pytest found nothing to run; check the folder and the naming rules."},
+    {"type": "single", "prompt": "What is a virtual environment for?", "options": ["Running tests in a virtual machine", "Keeping a project's installed packages separate from other projects", "Making Python faster", "Hiding files from Git"], "correct": 1,
+     "explanation": "Each project gets its own packages, so installing or upgrading one can't break another."},
+    {"type": "truefalse", "prompt": "In pytest you need special methods such as assertEqual to get a helpful failure message.", "correct": false,
+     "explanation": "pytest rewrites plain assert statements and shows the values involved, so assert is all you need."}
+  ]
+}

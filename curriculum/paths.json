@@ -940,9 +940,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Software testing fundamentals",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "software-testing-fundamentals"
     },
     {
      "title": "Containers with Docker",
@@ -1004,9 +1002,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Software testing fundamentals",
-     "division": "software-engineering",
-     "note": "Coming soon.",
+     "course": "software-testing-fundamentals",
      "optional": true
     }
    ]
@@ -1120,9 +1116,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Software testing fundamentals",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "software-testing-fundamentals"
     },
     {
      "title": "How computers compute: CS foundations",
@@ -1240,9 +1234,7 @@
      "optional": true
     },
     {
-     "title": "Software testing fundamentals",
-     "division": "software-engineering",
-     "note": "Coming soon.",
+     "course": "software-testing-fundamentals",
      "optional": true
     }
    ]
@@ -1288,9 +1280,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Software testing fundamentals",
-     "division": "software-engineering",
-     "note": "Coming soon.",
+     "course": "software-testing-fundamentals",
      "optional": true
     }
    ]
@@ -1336,9 +1326,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Software testing fundamentals",
-     "division": "software-engineering",
-     "note": "Coming soon.",
+     "course": "software-testing-fundamentals",
      "optional": true
     }
    ]
@@ -1478,13 +1466,10 @@
      "course": "git-development-workflow"
     },
     {
-     "title": "Software testing fundamentals",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "programming-fundamentals-python"
     },
     {
-     "course": "programming-fundamentals-python",
-     "optional": true
+     "course": "software-testing-fundamentals"
     },
     {
      "title": "Test automation",
@@ -1528,9 +1513,7 @@
      "course": "git-development-workflow"
     },
     {
-     "title": "Software testing fundamentals",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "software-testing-fundamentals"
     },
     {
      "title": "Test automation",
@@ -2080,9 +2063,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Software testing fundamentals",
-     "division": "software-engineering",
-     "note": "Coming soon.",
+     "course": "software-testing-fundamentals",
      "optional": true
     }
    ]
@@ -3580,9 +3561,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Software testing fundamentals",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "software-testing-fundamentals"
     }
    ]
   },
@@ -3854,9 +3833,7 @@
      "optional": true
     },
     {
-     "title": "Software testing fundamentals",
-     "division": "software-engineering",
-     "note": "Coming soon.",
+     "course": "software-testing-fundamentals",
      "optional": true
     },
     {
@@ -4010,9 +3987,7 @@
      "optional": true
     },
     {
-     "title": "Software testing fundamentals",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "software-testing-fundamentals"
     },
     {
      "title": "Scientific computing with Python",

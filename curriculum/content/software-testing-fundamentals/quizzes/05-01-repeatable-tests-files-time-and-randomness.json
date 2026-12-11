@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: repeatable tests",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a flaky test?", "options": ["A test that is very slow", "A test that passes or fails without any change to the code", "A test with no assertions", "A test that is skipped"], "correct": 1,
+     "explanation": "Flaky results come from hidden dependencies and make people ignore real failures."},
+    {"type": "single", "prompt": "test_read_file passes in the full suite but fails when run alone. What is the most likely cause?", "options": ["pytest has a bug", "It depends on another test having run first, for example to create a file", "The test is too fast", "The code is correct"], "correct": 1,
+     "explanation": "Order dependence: the test relies on state another test leaves behind."},
+    {"type": "single", "prompt": "What does the tmp_path fixture give a test?", "options": ["The project folder", "A fresh, empty temporary folder unique to that test, as a pathlib.Path", "A list of temporary files", "The path to pytest"], "correct": 1,
+     "explanation": "Each test gets its own folder, so tests can't see each other's files and nothing lands in your project."},
+    {"type": "single", "prompt": "A test asserts that date.today().year == 2026. What's wrong?", "options": ["Nothing", "It will fail from 1 January 2027: it depends on the current date", "datetime can't be used in tests", "It should use ==="], "correct": 1,
+     "explanation": "Pass dates into the code so tests can choose fixed ones."},
+    {"type": "single", "prompt": "How can you test code that uses random numbers repeatably?", "options": ["Run it many times until it passes", "Pass in a seeded generator such as random.Random(42), or test properties that are always true", "Avoid testing it", "Use time.sleep"], "correct": 1,
+     "explanation": "A seeded generator produces the same sequence every time."},
+    {"type": "single", "prompt": "Which design is easiest to test?", "options": ["A function that always reads \"data.txt\" from the current folder", "A function that takes the file path as a parameter", "A function that reads a path from a global variable", "A function that asks the user for a file name"], "correct": 1,
+     "explanation": "Tests can pass a path inside tmp_path; the real program passes the real file."},
+    {"type": "truefalse", "prompt": "If a flaky test passes on the second try, it's fine to just re-run it.", "correct": false,
+     "explanation": "Find the hidden dependency. Flakiness can even reveal real bugs such as race conditions."}
+  ]
+}

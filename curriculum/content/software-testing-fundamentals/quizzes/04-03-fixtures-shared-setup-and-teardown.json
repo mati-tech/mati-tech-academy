@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: fixtures",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How does a test use a fixture called sample_user?", "options": ["By calling sample_user() inside the test", "By naming sample_user as a parameter of the test function", "By importing it from conftest.py", "By adding it to a list at the top of the file"], "correct": 1,
+     "explanation": "pytest matches parameter names to fixtures and passes in the fixture's value."},
+    {"type": "single", "prompt": "One test appends to a list it got from a default (function-scoped) fixture. What does the next test receive?", "options": ["The changed list", "A fresh list, because the fixture runs again for each test", "Nothing", "An error"], "correct": 1,
+     "explanation": "Function scope creates a new value per test, so tests can't leak changes."},
+    {"type": "single", "prompt": "In a fixture, what runs after yield?", "options": ["Nothing", "Teardown code, after the test finishes", "The test itself", "Setup code, before the test"], "correct": 1,
+     "explanation": "Code before yield is setup; code after yield is teardown."},
+    {"type": "single", "prompt": "Does teardown after yield run if the test fails?", "options": ["No, only after passing tests", "Yes, it runs whether the test passes or fails", "Only if you catch the exception", "Only with -s"], "correct": 1,
+     "explanation": "That's the main advantage over cleanup code written at the end of the test."},
+    {"type": "single", "prompt": "Where should you put a fixture that tests in several files need?", "options": ["In each test file", "In conftest.py in the tests folder", "In a file called fixtures.txt", "In pytest.ini"], "correct": 1,
+     "explanation": "Fixtures in conftest.py are available to all tests in that folder and its subfolders, with no import."},
+    {"type": "single", "prompt": "What is the default fixture scope?", "options": ["session", "module", "class", "function"], "correct": 3,
+     "explanation": "By default a fixture is created once per test."},
+    {"type": "single", "prompt": "What is the main risk of giving a fixture scope=\"session\"?", "options": ["It runs too often", "All tests share one object, so one test's changes can affect others", "It can't use yield", "pytest ignores it"], "correct": 1,
+     "explanation": "Wider scopes save time but share state; use them only for things tests don't change."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: exploring and reporting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is exploratory testing?", "options": ["Clicking randomly without a goal", "Designing, running and evaluating tests at the same time while learning about the software", "Running the automated suite", "Reading the code"], "correct": 1,
+     "explanation": "Each experiment is guided by what the previous one revealed, ideally within a charter."},
+    {"type": "single", "prompt": "Which is a well-formed charter?", "options": ["Test the app", "Explore checkout with the Back button and a second tab to discover orders paid twice or lost", "Find all bugs", "Click every button"], "correct": 1,
+     "explanation": "It names a target, the resources or approach, and the information sought."},
+    {"type": "single", "prompt": "Which bug title is best?", "options": ["Delivery broken", "Bug!!!", "Orders of exactly 3000 rubles are charged 300 rubles delivery", "Please fix checkout"], "correct": 2,
+     "explanation": "It says what's wrong and under what condition, so it's understandable without opening the report."},
+    {"type": "single", "prompt": "The company name is misspelled on the home page. How would you typically rate it?", "options": ["High severity, low priority", "Low severity, high priority", "High severity, high priority", "Not a bug"], "correct": 1,
+     "explanation": "The impact on function is small, but it's visible to everyone and cheap to fix, so it should be fixed soon."},
+    {"type": "multiple", "prompt": "Which belong in a bug report?", "options": ["Steps to reproduce", "Expected and actual results", "The environment (version, browser, system)", "Who you think is to blame"], "correct": [0, 1, 2],
+     "explanation": "Steps, results, environment and evidence help the developer reproduce it; blame doesn't."},
+    {"type": "single", "prompt": "When fixing a reported bug, when should you write the regression test?", "options": ["Before the fix: watch it fail, then fix and watch it pass", "After the fix, if there's time", "Never; the bug report is enough", "Only for high-priority bugs"], "correct": 0,
+     "explanation": "Seeing it fail proves it captures the bug; afterwards it stops the bug returning."},
+    {"type": "truefalse", "prompt": "Testing a neighbouring value (such as 3001 after finding a bug at 3000) and noting the result in the report helps the developer.", "correct": true,
+     "explanation": "It narrows the problem down, here to the boundary comparison."}
+  ]
+}

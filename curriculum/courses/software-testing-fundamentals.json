@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "software-testing-fundamentals",
+  "title": "Software Testing Fundamentals",
+  "division": "software-engineering",
+  "level": "beginner",
+  "summary": "Learn how professionals test software: design test cases that find bugs, automate them with Python and pytest, isolate them with fixtures and mocks, run them in CI, and explore and report what automation misses.",
+  "audience": "Learners who can write small Python programs (for example after our Python course) and want to become developers or QA engineers who ship reliable software.",
+  "outcomes": [
+    "Explain what testing can and can't prove, and the main test levels and types",
+    "Design test cases with equivalence partitioning and boundary value analysis",
+    "Write, run and read automated tests with pytest, including exceptions and parametrized tests",
+    "Keep tests repeatable and isolated with fixtures, temporary files, monkeypatch and mocks",
+    "Measure coverage and run tests automatically with continuous integration",
+    "Explore software, report bugs clearly and protect fixes with regression tests"
+  ],
+  "tools": [
+    "Python 3.10 or newer",
+    "pytest (free, installed with pip)",
+    "VS Code or another code editor",
+    "A terminal",
+    "Git and a GitHub account (for the CI lesson and the capstone)"
+  ],
+  "tags": [
+    "testing",
+    "qa",
+    "pytest",
+    "python",
+    "test design",
+    "test automation",
+    "tdd",
+    "continuous integration"
+  ],
+  "duration_hours": [
+    30,
+    45
+  ],
+  "prerequisites": [
+    "programming-fundamentals-python"
+  ],
+  "sources": [
+    {
+      "title": "pytest documentation",
+      "url": "https://docs.pytest.org/en/stable/"
+    },
+    {
+      "title": "ISTQB Certified Tester Foundation Level (CTFL) v4.0",
+      "url": "https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/"
+    },
+    {
+      "title": "Python docs: unittest.mock",
+      "url": "https://docs.python.org/3/library/unittest.mock.html"
+    },
+    {
+      "title": "Martin Fowler: Test Pyramid",
+      "url": "https://martinfowler.com/bliki/TestPyramid.html"
+    },
+    {
+      "title": "Coverage.py documentation",
+      "url": "https://coverage.readthedocs.io/en/latest/"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Why test, and your first tests",
+      "description": "What testing is for, installing pytest, and reading its reports.",
+      "lessons": [
+        {"title": "Why software testing matters", "objectives": ["Explain what testing can and can't prove", "Describe the seven testing principles"], "minutes": 20},
+        {"title": "Your first pytest test", "objectives": ["Install pytest and write a test", "Run tests and see them pass and fail"], "minutes": 25},
+        {"title": "Reading a pytest failure report", "objectives": ["Find the failing test, line and values", "Tell an assertion failure from an error"], "minutes": 20}
+      ]
+    },
+    {
+      "title": "Testing functions",
+      "description": "Return values, exceptions and many inputs.",
+      "lessons": [
+        {"title": "Testing return values", "objectives": ["Test numbers, strings, collections and floats", "Read pytest's diffs"], "minutes": 25},
+        {"title": "Testing exceptions", "objectives": ["Use pytest.raises and match", "Recognise DID NOT RAISE and wrong-exception failures"], "minutes": 25},
+        {"title": "Testing many inputs with parametrize", "objectives": ["Run one test with many inputs", "Name cases with ids"], "minutes": 25}
+      ]
+    },
+    {
+      "title": "Designing good tests",
+      "description": "Choosing test cases, writing clear tests, and test-driven development.",
+      "lessons": [
+        {"title": "Equivalence partitions and boundary values", "objectives": ["Divide inputs into partitions", "Test at the boundaries where bugs hide"], "minutes": 30},
+        {"title": "One behaviour per test, and clear assertions", "objectives": ["Split tests by behaviour", "Write assertions and messages that explain failures"], "minutes": 25},
+        {"title": "Test-driven development", "objectives": ["Work in red, green, refactor steps", "Explain when TDD helps"], "minutes": 25}
+      ]
+    },
+    {
+      "title": "Organising and running tests",
+      "description": "Discovery rules, project layout, running what you need, and fixtures.",
+      "lessons": [
+        {"title": "Test files, functions and classes", "objectives": ["Follow pytest's discovery rules", "Lay out a project with a tests folder"], "minutes": 25},
+        {"title": "Running the tests you need", "objectives": ["Select tests by file, name and keyword", "Re-run failures and stop early"], "minutes": 20},
+        {"title": "Fixtures: shared setup and teardown", "objectives": ["Write fixtures with yield teardown", "Share fixtures with conftest.py and choose a scope"], "minutes": 30}
+      ]
+    },
+    {
+      "title": "Isolation and test doubles",
+      "description": "Repeatable tests, fakes and mocks, and test levels.",
+      "lessons": [
+        {"title": "Repeatable tests: files, time and randomness", "objectives": ["Find hidden dependencies between tests", "Use tmp_path, fixed dates and seeds"], "minutes": 25},
+        {"title": "Test doubles: monkeypatch and mocks", "objectives": ["Replace input, environment and services in tests", "Check calls with unittest.mock"], "minutes": 30},
+        {"title": "Test levels: unit, integration, system and acceptance", "objectives": ["Describe the test levels and the test pyramid", "Separate fast and slow tests with markers"], "minutes": 25}
+      ]
+    },
+    {
+      "title": "Testing in a team",
+      "description": "Coverage, CI, exploratory testing, bug reports and the final check.",
+      "lessons": [
+        {"title": "Coverage and continuous integration", "objectives": ["Measure statement and branch coverage", "Run tests on every push with GitHub Actions"], "minutes": 25},
+        {"title": "Exploratory testing, bug reports and regression tests", "objectives": ["Run a chartered exploratory session", "Report a bug and protect the fix with a regression test"], "minutes": 25},
+        {"title": "Final check", "objectives": ["Review the whole course", "Show the course outcomes in a final quiz"], "minutes": 30}
+      ]
+    }
+  ],
+  "status": "outline",
+  "language": "en"
+}

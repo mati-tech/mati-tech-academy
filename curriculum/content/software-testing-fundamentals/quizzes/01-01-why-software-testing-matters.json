@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: why testing matters",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is software testing?", "options": ["Proving that software has no bugs", "Checking what software does against what it should do, and looking for differences", "Making software run faster", "Writing documentation"], "correct": 1,
+     "explanation": "Testing compares actual behaviour with expected behaviour. It finds problems; it can't prove there are none."},
+    {"type": "single", "prompt": "All 200 tests pass. What can you conclude?", "options": ["The software has no bugs", "The cases you tested behaved as expected", "Testing is finished forever", "The tests are wrong"], "correct": 1,
+     "explanation": "Testing shows the presence, not the absence, of defects. Passing tests are evidence only for the cases you tried."},
+    {"type": "single", "prompt": "A developer types > instead of >=, and customers who order exactly 100 get no discount. What is the wrong discount on the screen?", "options": ["The error", "The defect", "The failure", "The test"], "correct": 2,
+     "explanation": "The person's mistake is the error, the wrong comparison in the code is the defect, and the visible wrong result is the failure."},
+    {"type": "single", "prompt": "Why is exhaustive testing impossible?", "options": ["Testing tools are too expensive", "There are far too many possible inputs and paths to try them all", "Developers refuse to write tests", "Computers can't run tests"], "correct": 1,
+     "explanation": "Even simple functions have astronomically many input combinations, so testers must choose tests using techniques and risk."},
+    {"type": "single", "prompt": "You've found several bugs in the payment module. According to the testing principles, what should you do?", "options": ["Move on; that module is done", "Test the payment module more carefully, because defects cluster together", "Stop testing completely", "Only test other modules now"], "correct": 1,
+     "explanation": "A few components usually contain most defects, so an area with bugs deserves more attention."},
+    {"type": "multiple", "prompt": "Which are advantages of automated tests?", "options": ["They run in seconds", "They can be repeated exactly, as often as needed", "They can run on every change automatically", "They notice everything a human would"], "correct": [0, 1, 2],
+     "explanation": "Automated tests are fast and repeatable; people are still better at noticing the unexpected, which is why exploratory testing exists."},
+    {"type": "truefalse", "prompt": "Software that passes all its tests can still be useless if it doesn't do what users need.", "correct": true,
+     "explanation": "That's the absence-of-defects fallacy: passing tests don't guarantee the right thing was built."}
+  ]
+}

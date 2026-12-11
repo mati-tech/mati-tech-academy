@@ -1,0 +1,22 @@
+{
+  "title": "Check yourself: running tests",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command runs only test_add in test_math.py?", "options": ["pytest test_math.py.test_add", "pytest test_math.py::test_add", "pytest test_add", "pytest --test test_add"], "correct": 1,
+     "explanation": "Node IDs use :: between the file, the class and the test."},
+    {"type": "single", "prompt": "What does pytest -k \"login and not admin\" run?", "options": ["Tests whose names contain both login and admin", "Tests whose names contain login but not admin", "Only the file login.py", "Nothing"], "correct": 1,
+     "explanation": "-k matches names by substring and supports and, or and not."},
+    {"type": "single", "prompt": "Is -k matching case-sensitive?", "options": ["Yes", "No, it's case-insensitive", "Only for class names", "Only on Windows"], "correct": 1,
+     "explanation": "pytest -k LOGIN selects test_login_ok too."},
+    {"type": "single", "prompt": "What does pytest --lf do?", "options": ["Lists all files", "Runs only the tests that failed in the previous run", "Deletes failed tests", "Runs tests in reverse order"], "correct": 1,
+     "explanation": "pytest stores the last failures in .pytest_cache and --last-failed re-runs them."},
+    {"type": "single", "prompt": "Which option stops the run at the first failure?", "options": ["-v", "-q", "-x", "-k"], "correct": 2,
+     "explanation": "-x exits on the first failure; --maxfail=N allows N failures."},
+    {"type": "single", "prompt": "How can you see which tests pytest would run, without running them?", "options": ["pytest --collect-only -q", "pytest -x", "pytest --lf", "pytest -s"], "correct": 0,
+     "explanation": "--collect-only lists the collected node IDs."},
+    {"type": "single", "prompt": "You print() inside a test but see nothing. Which option shows the output?", "options": ["-q", "-s", "-x", "--lf"], "correct": 1,
+     "explanation": "pytest captures output by default; -s turns capturing off."},
+    {"type": "truefalse", "prompt": "Once your selected tests pass, there's no need to run the full suite before committing.", "correct": false,
+     "explanation": "A change can break tests elsewhere. Run everything before committing; CI will too."}
+  ]
+}

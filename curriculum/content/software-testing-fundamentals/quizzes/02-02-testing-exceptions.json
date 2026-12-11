@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: testing exceptions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "safe_divide(10, 0) is designed to raise ValueError. What happens with the test assert safe_divide(10, 0) == 0?", "options": ["It passes", "It fails because the ValueError escapes from the test", "pytest skips it", "It returns 0"], "correct": 1,
+     "explanation": "The exception is raised before any comparison, so the test errors out. Use pytest.raises instead."},
+    {"type": "single", "prompt": "When does a with pytest.raises(ValueError): block pass?", "options": ["When the code inside raises ValueError (or a subclass)", "When the code inside raises any exception", "When the code inside raises nothing", "Always"], "correct": 0,
+     "explanation": "Only the expected exception type, or a subclass of it, is caught."},
+    {"type": "single", "prompt": "A test fails with Failed: DID NOT RAISE ValueError. What does that mean?", "options": ["The wrong exception was raised", "The code inside the block finished without raising", "The message didn't match", "pytest crashed"], "correct": 1,
+     "explanation": "Either the code doesn't raise as it should, or the test's input doesn't trigger the error."},
+    {"type": "single", "prompt": "The test expects ValueError, but the code raises ZeroDivisionError. What happens?", "options": ["The test passes", "The ZeroDivisionError escapes and the test fails", "pytest converts it to ValueError", "The test is skipped"], "correct": 1,
+     "explanation": "pytest.raises doesn't catch other exception types; they fail the test with a normal traceback."},
+    {"type": "single", "prompt": "How does match=\"Cannot divide\" check the message?", "options": ["Exact, whole-message equality", "A regular-expression search, so part of the message is enough", "It ignores case", "It checks the exception's class name"], "correct": 1,
+     "explanation": "match uses re.search: the pattern must be found somewhere in the message, and it's case-sensitive."},
+    {"type": "single", "prompt": "Why keep only the call under test inside the with pytest.raises block?", "options": ["It runs faster", "Other code inside could raise the same exception and make the test pass by accident", "pytest allows only one line", "It's just a style preference"], "correct": 1,
+     "explanation": "Setup code that raises the same exception would hide the real result."},
+    {"type": "single", "prompt": "Which is the weakest exception test?", "options": ["with pytest.raises(ValueError, match=\"positive\"):", "with pytest.raises(ValueError):", "with pytest.raises(Exception):", "with pytest.raises(ValueError) as excinfo: ... then checking excinfo.value"], "correct": 2,
+     "explanation": "Exception matches almost any crash, even a typo raising NameError, so the test can pass for the wrong reason."}
+  ]
+}

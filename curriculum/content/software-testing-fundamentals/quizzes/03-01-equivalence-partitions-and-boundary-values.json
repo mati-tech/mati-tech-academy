@@ -1,0 +1,22 @@
+{
+  "title": "Check yourself: partitions and boundaries",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is an equivalence partition?", "options": ["A test that runs twice", "A group of inputs the software should treat the same way", "Two tests that give the same result", "A part of the database"], "correct": 1,
+     "explanation": "If one value in the partition works, the others very likely do too, so at least one test per partition is needed."},
+    {"type": "single", "prompt": "A field accepts ages 18 to 65. Which set covers all equivalence partitions?", "options": ["30", "20, 40, 60", "10, 30, 70", "18, 65"], "correct": 2,
+     "explanation": "There are three partitions: below 18 (invalid), 18-65 (valid), above 65 (invalid). 10, 30 and 70 cover one each."},
+    {"type": "single", "prompt": "Using 2-value boundary value analysis, which values test the lower boundary of the range 18-65?", "options": ["17 and 18", "18 and 19", "0 and 18", "18 only"], "correct": 0,
+     "explanation": "The boundary value (18) and its closest neighbour in the next partition (17)."},
+    {"type": "single", "prompt": "3-value BVA for the upper boundary 65 of the range 18-65 tests which values?", "options": ["64, 65, 66", "65, 66", "60, 65, 70", "65 only"], "correct": 0,
+     "explanation": "The boundary value and both its neighbours."},
+    {"type": "single", "prompt": "Why do tests of typical middle values often miss bugs?", "options": ["They run too fast", "Most mistakes are at the edges, such as < instead of <=", "pytest ignores them", "Middle values are invalid"], "correct": 1,
+     "explanation": "Off-by-one errors only show at or next to a boundary."},
+    {"type": "single", "prompt": "A username must be 3 to 20 characters. Which is an invalid partition that's easy to forget?", "options": ["Usernames of 10 characters", "The empty string", "Usernames of exactly 3 characters", "Usernames of 20 characters"], "correct": 1,
+     "explanation": "Empty input belongs to the too-short invalid partition and often causes crashes."},
+    {"type": "single", "prompt": "The requirement says \"discount for orders over 100\". You're unsure whether exactly 100 gets it. What should you do?", "options": ["Guess", "Skip testing 100", "Ask, because the ambiguity is itself a finding", "Test only 200"], "correct": 2,
+     "explanation": "Unclear boundaries cause real bugs. Clarify the requirement, then write the test."},
+    {"type": "single", "prompt": "Designing tests from experience of typical mistakes (empty input, zero, very long text) is called:", "options": ["Error guessing", "Regression testing", "Load testing", "Refactoring"], "correct": 0,
+     "explanation": "Error guessing complements systematic techniques like partitioning and BVA."}
+  ]
+}

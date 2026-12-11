@@ -1,0 +1,22 @@
+{
+  "title": "Check yourself: test doubles",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a test double?", "options": ["A test that runs twice", "A stand-in that replaces a real part, such as a service, during a test", "Two assertions in one test", "A copy of the test file"], "correct": 1,
+     "explanation": "Like a stunt double, it takes the place of something hard to use in a test."},
+    {"type": "single", "prompt": "A function that always returns an exchange rate of 90.5 in tests is a:", "options": ["Stub", "Mock", "Fixture scope", "Boundary value"], "correct": 0,
+     "explanation": "A stub gives fixed answers; a mock also records calls for checking."},
+    {"type": "single", "prompt": "What does monkeypatch.setattr(\"builtins.input\", lambda prompt: \"1\") do?", "options": ["Permanently replaces input for all programs", "Replaces input with a function returning \"1\" for this test only", "Deletes input", "Types 1 on the keyboard"], "correct": 1,
+     "explanation": "monkeypatch undoes every change when the test finishes."},
+    {"type": "single", "prompt": "to_rubles in the module rates calls fetch_rate. Where should a test replace fetch_rate?", "options": ["In the test module", "In the rates module: monkeypatch.setattr(rates, \"fetch_rate\", ...)", "In builtins", "In conftest.py only"], "correct": 1,
+     "explanation": "Patch the name where the code under test looks it up."},
+    {"type": "single", "prompt": "How do you check what a function printed?", "options": ["Use the capsys fixture and capsys.readouterr().out", "Run pytest with -x", "Read the terminal by hand", "Use tmp_path"], "correct": 0,
+     "explanation": "capsys captures standard output and error during the test."},
+    {"type": "single", "prompt": "payments is a Mock. Which line checks that charge was called exactly once with (\"C-7\", 1200)?", "options": ["assert payments.charge(\"C-7\", 1200)", "payments.charge.assert_called_once_with(\"C-7\", 1200)", "payments.charge.return_value = (\"C-7\", 1200)", "assert payments.called"], "correct": 1,
+     "explanation": "assert_called_once_with fails if the call count isn't one or the arguments differ."},
+    {"type": "single", "prompt": "Why shouldn't unit tests call a real online service?", "options": ["It's illegal", "They become slow and flaky, failing when the service is down even if your code is right", "pytest blocks the network", "Services don't accept tests"], "correct": 1,
+     "explanation": "Results would depend on something outside your code. Use a double, and keep a few separate integration tests."},
+    {"type": "truefalse", "prompt": "The more you mock, the better your tests.", "correct": false,
+     "explanation": "Over-mocking tests your assumptions, not your code. Double the edges and keep some tests with real parts."}
+  ]
+}

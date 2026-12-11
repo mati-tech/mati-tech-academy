@@ -432,5 +432,33 @@
   "school": "professional-skills-ethics-leadership",
   "description": "Disagrees respectfully, supports psychological safety, communicates during incidents, writes blameless postmortems, gives honest estimates and says no with options.",
   "evidence": "Writes a blameless postmortem whose actions address causes, not people."
+ },
+ {
+  "slug": "pytest-automation",
+  "name": "Automated testing with pytest",
+  "school": "software-engineering",
+  "description": "Writes, organises and runs automated tests with pytest: assertions, exceptions, parametrized tests, fixtures and test selection, and reads failure reports.",
+  "evidence": "Writes a pytest suite for a small module that passes, then catches a deliberately introduced bug with a clear failure report."
+ },
+ {
+  "slug": "test-design",
+  "name": "Test case design",
+  "school": "software-engineering",
+  "description": "Chooses test cases with equivalence partitioning and boundary value analysis, keeps one behaviour per test and can work test-first.",
+  "evidence": "Turns a written rule into a table of partitions and boundary values and a parametrized test that finds an off-by-one bug."
+ },
+ {
+  "slug": "test-isolation-doubles",
+  "name": "Test isolation and test doubles",
+  "school": "software-engineering",
+  "description": "Keeps tests repeatable and independent by controlling files, time, randomness, input, environment and external services with fixtures, monkeypatch and mocks.",
+  "evidence": "Tests code that reads input and calls an online service without typing anything or using the network."
+ },
+ {
+  "slug": "exploratory-testing",
+  "name": "Exploratory testing and bug reporting",
+  "school": "software-engineering",
+  "description": "Explores software in time-boxed, chartered sessions, writes reproducible bug reports with severity and priority, and protects fixes with regression tests.",
+  "evidence": "Runs a 45-minute exploratory session, reports a reproducible bug and adds a regression test that fails before the fix and passes after."
  }
 ]

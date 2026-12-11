@@ -150,6 +150,9 @@ def test_real_content_is_valid():
     comms = contents["communication-and-teamwork-for-engineers"]
     assert len(comms.lessons) == 16 and all(l.quiz for l in comms.lessons) and comms.capstone
     assert sum(1 for l in comms.lessons if l.practice) == 10
+    testing = contents["software-testing-fundamentals"]
+    assert len(testing.lessons) == 18 and all(l.quiz for l in testing.lessons) and testing.capstone
+    assert sum(1 for l in testing.lessons if l.practice) == 8
 
 
 def test_content_validation_errors(tmp_path):

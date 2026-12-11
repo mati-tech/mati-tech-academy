@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: test-driven development",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What are the three steps of TDD, in order?", "options": ["Green, red, refactor", "Red, green, refactor", "Refactor, red, green", "Code, test, deploy"], "correct": 1,
+     "explanation": "Write a failing test, make it pass simply, then clean up."},
+    {"type": "single", "prompt": "In the red step, what should happen?", "options": ["The new test passes immediately", "The new test fails, for the reason you expect", "The code is refactored", "The test is deleted"], "correct": 1,
+     "explanation": "Seeing it fail proves the test runs and can detect the missing behaviour."},
+    {"type": "single", "prompt": "In the green step, what code should you write?", "options": ["The most complete, future-proof solution", "The simplest code that makes the tests pass", "Nothing", "Code for the next three features"], "correct": 1,
+     "explanation": "Only what the current tests need; the next test will demand more."},
+    {"type": "single", "prompt": "What does refactoring mean?", "options": ["Adding new features", "Changing code's structure without changing its behaviour", "Deleting tests", "Fixing a failing test by changing its expected value"], "correct": 1,
+     "explanation": "Behaviour stays the same, which the tests confirm by staying green."},
+    {"type": "single", "prompt": "Why is refactoring safe in TDD?", "options": ["Because refactoring can't introduce bugs", "Because the tests show immediately if behaviour changed", "Because the code is already perfect", "Because pytest refactors for you"], "correct": 1,
+     "explanation": "The test suite is a safety net for structural changes."},
+    {"type": "single", "prompt": "In which situation is TDD hardest to apply?", "options": ["A function that calculates delivery costs", "A validator for usernames", "Early exploratory work where the desired behaviour is still unknown", "A parser for dates"], "correct": 2,
+     "explanation": "You can't write a test for behaviour you haven't decided yet; many developers prototype first."},
+    {"type": "truefalse", "prompt": "Even without full TDD, it's good practice to write a failing test that reproduces a bug before fixing it.", "correct": true,
+     "explanation": "The test proves the bug exists, proves the fix works, and stops the bug from coming back."}
+  ]
+}

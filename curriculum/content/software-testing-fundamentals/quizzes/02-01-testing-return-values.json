@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: testing return values",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What are the three steps of a typical test?", "options": ["Arrange, act, assert", "Install, run, delete", "Read, write, close", "Plan, code, deploy"], "correct": 0,
+     "explanation": "Prepare the input, call the code, check the result."},
+    {"type": "single", "prompt": "Why does assert 0.1 + 0.2 == 0.3 fail?", "options": ["Python has a bug", "Most decimal fractions can't be stored exactly in binary, so the sum is 0.30000000000000004", "pytest doesn't support floats", "The numbers are too big"], "correct": 1,
+     "explanation": "Floating-point rounding leaves tiny differences. Compare calculated floats with pytest.approx."},
+    {"type": "single", "prompt": "Which assertion is right for a calculated float?", "options": ["assert x == 3.14", "assert x == pytest.approx(3.14)", "assert x is 3.14", "assert x"], "correct": 1,
+     "explanation": "pytest.approx allows a tiny tolerance (by default a relative difference of one millionth)."},
+    {"type": "single", "prompt": "A function should return exactly True, but it returns the string \"yes\". Which assertion catches this?", "options": ["assert result", "assert result is True", "assert result is not None", "assert len(result) > 0"], "correct": 1,
+     "explanation": "\"yes\" is truthy, so assert result passes; is True checks for the actual True object."},
+    {"type": "single", "prompt": "What is wrong with assert celsius_to_fahrenheit == 32?", "options": ["Nothing", "It compares the function object with 32 instead of calling the function", "It should use is", "32 must be a float"], "correct": 1,
+     "explanation": "Without parentheses and an argument, the function isn't called."},
+    {"type": "single", "prompt": "pytest reports Differing items: {'total': 600} != {'total': 500} for an order of 2 × 250 and 1 × 100. Which is wrong?", "options": ["The code", "The test's expected value", "pytest", "Both are right"], "correct": 1,
+     "explanation": "2 × 250 + 1 × 100 = 600, so the code is right and the test's expected 500 is a mistake."},
+    {"type": "truefalse", "prompt": "Writing assert area(3) == area(3) is a good way to test area.", "correct": false,
+     "explanation": "It compares the code with itself and always passes. Expected values must be worked out independently."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: test levels",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A test checks that ticket_price(17) returns 150, with nothing else involved. Which level is it?", "options": ["Acceptance testing", "Component (unit) testing", "System testing", "System integration testing"], "correct": 1,
+     "explanation": "It tests one function in isolation."},
+    {"type": "single", "prompt": "A test saves a note through your code into a real SQLite database and reads it back. Which level?", "options": ["Component integration testing", "Acceptance testing", "Unit testing with a mock", "Non-functional testing"], "correct": 0,
+     "explanation": "It checks your code and the database working together."},
+    {"type": "single", "prompt": "What is acceptance testing mainly for?", "options": ["Finding typos in code", "Checking that the system meets users' and business needs", "Measuring code coverage", "Testing one function"], "correct": 1,
+     "explanation": "It guards against building the wrong thing, even if it works."},
+    {"type": "single", "prompt": "According to the test pyramid, which tests should you have most of?", "options": ["End-to-end UI tests", "Manual tests", "Unit tests", "Load tests"], "correct": 2,
+     "explanation": "Unit tests are fast, precise and cheap; UI tests are slow and brittle, so have few."},
+    {"type": "single", "prompt": "Checking that the system responds within 2 seconds under 1000 users is:", "options": ["Functional testing", "Non-functional (performance) testing", "Confirmation testing", "Unit testing"], "correct": 1,
+     "explanation": "Non-functional testing checks how well the system works: speed, security, usability and so on."},
+    {"type": "single", "prompt": "What is the difference between confirmation testing and regression testing?", "options": ["They are the same", "Confirmation checks a fix works; regression checks nothing else broke", "Regression is manual; confirmation is automated", "Confirmation is done by users only"], "correct": 1,
+     "explanation": "Both are needed after every fix."},
+    {"type": "single", "prompt": "How do you run all tests except those marked @pytest.mark.integration?", "options": ["pytest -k integration", "pytest -m \"not integration\"", "pytest --lf", "pytest -x integration"], "correct": 1,
+     "explanation": "-m selects by marker expression; register markers in pytest.ini."}
+  ]
+}

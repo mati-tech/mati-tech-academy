@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: clear tests",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the main benefit of checking one behaviour per test?", "options": ["Tests run faster", "A failing test's name tells you what broke, and other checks still run", "You need fewer tests", "pytest requires it"], "correct": 1,
+     "explanation": "Separate tests give separate results; a big test stops at its first failed assert."},
+    {"type": "single", "prompt": "A test has four asserts and the second one fails. What happens to the third and fourth?", "options": ["They still run", "They don't run, because the test stops at the first failed assert", "They are retried", "They pass automatically"], "correct": 1,
+     "explanation": "A failed assert raises AssertionError and ends the test function."},
+    {"type": "single", "prompt": "When are several asserts in one test fine?", "options": ["Never", "When together they check one behaviour, such as the fields of one returned record", "Whenever you want to save typing", "Only in parametrized tests"], "correct": 1,
+     "explanation": "\"One behaviour\" isn't \"one assert\". The name should still describe everything the test checks."},
+    {"type": "single", "prompt": "Which test name is best?", "options": ["test_1", "test_cart", "test_total_after_removing_item", "test_function_works"], "correct": 2,
+     "explanation": "It names the behaviour, so a failure in the summary explains itself."},
+    {"type": "single", "prompt": "parse_settings(\"a=1,b=2\") wrongly returns {'a': '1'}. Which assertion catches it?", "options": ["assert parse_settings(\"a=1,b=2\")", "assert parse_settings(\"a=1,b=2\") is not None", "assert parse_settings(\"a=1,b=2\") == {\"a\": \"1\", \"b\": \"2\"}", "assert len(parse_settings(\"a=1,b=2\")) > 0"], "correct": 2,
+     "explanation": "Only the exact comparison fails; the others accept any non-empty result."},
+    {"type": "single", "prompt": "What is a good use of a custom assertion message?", "options": ["Repeating the values pytest already shows", "Explaining the rule behind the expectation, such as \"items that have run out must be reordered\"", "Making the test longer", "Hiding the values"], "correct": 1,
+     "explanation": "pytest shows the values; the message should add the reason."},
+    {"type": "truefalse", "prompt": "In a split cart test suite, \"count after removing\" fails but \"total after removing\" passes. This helps narrow down the bug.", "correct": true,
+     "explanation": "The pattern of passes and failures suggests remove keeps the item with price 0 rather than deleting it."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: reading failure reports",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In a pytest failure report, what does the > character mark?", "options": ["The line that should be deleted", "The line that was running when the failure happened", "The fastest test", "The line where pytest was installed"], "correct": 1,
+     "explanation": "pytest marks the executing line with >. In a traceback there can be one > per function in the chain."},
+    {"type": "single", "prompt": "A report ends with test_failures.py:2: ZeroDivisionError and shows a traceback into divide(). What happened?", "options": ["The function returned a wrong value", "The function raised an exception before any value was compared", "The test passed", "pytest crashed"], "correct": 1,
+     "explanation": "An exception name and a traceback into your code mean an error, not an assertion failure."},
+    {"type": "single", "prompt": "What does E + where 2.5 = divide(10, 4) mean?", "options": ["divide(10, 4) should return 2.5", "The value 2.5 in the comparison came from calling divide(10, 4)", "The test file is called divide", "pytest suggests changing the test to 2.5"], "correct": 1,
+     "explanation": "The + where line shows where each value in the failed assert came from."},
+    {"type": "single", "prompt": "A test fails with assert 2.5 == 2 for divide(10, 4). The requirement says divide returns the exact result. What should you change?", "options": ["The code", "The test's expected value", "Nothing; delete the test", "Install a newer pytest"], "correct": 1,
+     "explanation": "10 / 4 is 2.5, which matches the requirement, so the test's expectation is wrong."},
+    {"type": "single", "prompt": "What should you do first when a test fails?", "options": ["Copy the actual value into the test", "Read the whole report: which test, which line, which values, assertion or error", "Delete the test", "Rewrite the function"], "correct": 1,
+     "explanation": "Reading the report first tells you what happened; the requirement tells you what to fix."},
+    {"type": "single", "prompt": "What does the short test summary at the end contain?", "options": ["The full source of every test", "One line per failure: file, test name and reason", "Installation instructions", "Your Python version"], "correct": 1,
+     "explanation": "It lists FAILED file::test - reason for each failure, which is handy when many tests fail."}
+  ]
+}

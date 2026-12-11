@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: coverage and CI",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does code coverage measure?", "options": ["How many bugs the code has", "Which parts of the code ran while the tests ran", "How fast the tests are", "How many tests exist"], "correct": 1,
+     "explanation": "Coverage shows executed and unexecuted code, which reveals untested areas."},
+    {"type": "single", "prompt": "In a coverage report, what does the Missing column show?", "options": ["Missing test files", "Line numbers that never ran during the tests", "Missing imports", "Tests that failed"], "correct": 1,
+     "explanation": "Those lines are untested; coverage report -m adds this column."},
+    {"type": "single", "prompt": "Why can 100% statement coverage still miss a bug in if x: y = 10 followed by return y?", "options": ["It can't", "The tests may never run the case where the if is false, which crashes", "Coverage tools ignore if statements", "return statements aren't counted"], "correct": 1,
+     "explanation": "Branch coverage (coverage run --branch) checks that every decision went both ways."},
+    {"type": "single", "prompt": "Which statement about coverage is true?", "options": ["100% coverage proves the code is correct", "A test with no asserts can still raise coverage", "Coverage finds requirements nobody implemented", "Coverage replaces test design"], "correct": 1,
+     "explanation": "Coverage shows code ran, not that it was checked. Use it to find gaps, then design real tests."},
+    {"type": "single", "prompt": "What is continuous integration?", "options": ["Writing code continuously", "Automatically building and testing every change pushed to a shared repository", "Merging without review", "Running tests only before a release"], "correct": 1,
+     "explanation": "CI runs the full suite on a clean machine for every push or pull request."},
+    {"type": "single", "prompt": "Where do GitHub Actions workflow files go?", "options": ["In the project root as ci.txt", "In .github/workflows/ as YAML files", "In tests/", "In pytest.ini"], "correct": 1,
+     "explanation": "GitHub reads workflow definitions from .github/workflows/*.yml."},
+    {"type": "single", "prompt": "Which repository setting stops a pull request with failing tests from being merged?", "options": ["Branch protection requiring status checks to pass", "A .gitignore file", "A bigger coverage report", "Deleting the tests"], "correct": 0,
+     "explanation": "Branch protection rules can require passing CI checks before merging."}
+  ]
+}

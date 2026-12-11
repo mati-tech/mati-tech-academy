@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: files, functions and classes",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which file will pytest search for tests by default?", "options": ["tests.py", "mytests.py", "checkout_test.py", "testing.py"], "correct": 2,
+     "explanation": "Only test_*.py and *_test.py are collected; checkout_test.py matches the second pattern."},
+    {"type": "single", "prompt": "In test_math.py, which function will pytest NOT collect?", "options": ["def test_add():", "def testAdd():", "def test():", "def check_add():"], "correct": 3,
+     "explanation": "Functions are collected if their names start with test; check_add doesn't."},
+    {"type": "single", "prompt": "Which class's test methods will pytest collect?", "options": ["class CalculatorTests:", "class TestCalculator: (with no __init__)", "class testCalculator:", "class TestCalculator: (with an __init__ method)"], "correct": 1,
+     "explanation": "The class name must start with Test and the class must not have an __init__ method."},
+    {"type": "single", "prompt": "Your tests are in tests/ and import string_utils from the project folder. pytest reports ModuleNotFoundError. What's the cleanest fix?", "options": ["Move all code into tests/", "Add pytest.ini with pythonpath = . in the project folder", "Rename the module", "Reinstall Python"], "correct": 1,
+     "explanation": "By default pytest adds the test file's folder to the import path; pythonpath = . adds the project folder."},
+    {"type": "single", "prompt": "What does testpaths = tests in pytest.ini do?", "options": ["Renames the folder", "Tells pytest where to look for tests when run without arguments", "Skips the tests folder", "Deletes old tests"], "correct": 1,
+     "explanation": "It sets the default starting folder(s) for test collection."},
+    {"type": "single", "prompt": "A test method stores self.value = 1. What does the next test method in the class see?", "options": ["self.value is 1", "No value attribute, because each test gets a fresh instance", "An error", "The value 0"], "correct": 1,
+     "explanation": "pytest creates a new instance for every test, which keeps tests independent."},
+    {"type": "truefalse", "prompt": "If a test file is named wrongly, pytest prints an error so you notice.", "correct": false,
+     "explanation": "It's silently ignored. Check what was collected with pytest --collect-only -q."}
+  ]
+}

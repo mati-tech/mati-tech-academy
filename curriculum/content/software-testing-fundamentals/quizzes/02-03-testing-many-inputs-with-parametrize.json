@@ -1,0 +1,20 @@
+{
+  "title": "Check yourself: parametrize",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does @pytest.mark.parametrize do?", "options": ["Skips failing tests", "Runs one test function once for each set of inputs, as separate tests", "Generates random inputs", "Runs tests in parallel"], "correct": 1,
+     "explanation": "Each case becomes its own test with its own result."},
+    {"type": "single", "prompt": "In @pytest.mark.parametrize(\"a, b, expected\", [(1, 2, 3), (4, 5, 9)]), how many tests run?", "options": ["1", "2", "3", "6"], "correct": 1,
+     "explanation": "There are two tuples, so two cases: a=1, b=2, expected=3 and a=4, b=5, expected=9."},
+    {"type": "single", "prompt": "A parametrized test fails with the ID test_is_valid_email[user@.com-False]. What does the ID tell you?", "options": ["The file is called user@.com", "The failing case had email='user@.com' and expected=False", "The test was skipped", "pytest couldn't read the email"], "correct": 1,
+     "explanation": "pytest builds IDs from the parameter values, so you see exactly which input failed."},
+    {"type": "single", "prompt": "If one parametrized case fails, what happens to the others?", "options": ["They are skipped", "They still run and report their own results", "They all fail too", "pytest stops immediately"], "correct": 1,
+     "explanation": "Every case is a separate test, so one failure doesn't stop the rest."},
+    {"type": "single", "prompt": "How do you give a case a readable name?", "options": ["Add a comment", "pytest.param(\"user@example\", False, id=\"no-dot-in-domain\")", "Rename the test function", "Use print()"], "correct": 1,
+     "explanation": "pytest.param with id sets the name shown in square brackets."},
+    {"type": "single", "prompt": "Which values list is correct for two parameters and three cases?", "options": ["[1, 2, 3, 4, 5, 6]", "[(1, 2), (3, 4), (5, 6)]", "\"1, 2, 3\"", "{1: 2, 3: 4, 5: 6}"], "correct": 1,
+     "explanation": "With several parameters, each case is a tuple with one value per name."},
+    {"type": "truefalse", "prompt": "A parametrized test containing if expected: ... else: ... is a sign that it should probably be split into two tests.", "correct": true,
+     "explanation": "Branching on the expected result means two behaviours are being tested; separate tests are clearer."}
+  ]
+}
