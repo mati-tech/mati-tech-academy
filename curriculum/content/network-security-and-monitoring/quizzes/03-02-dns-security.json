@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: DNS security",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does DNSSEC protect?", "options": ["The privacy of queries", "The integrity of DNS answers", "Web traffic", "Email content"], "correct": 1,
+     "explanation": "DoT and DoH protect privacy."},
+    {"type": "single", "prompt": "Which pattern suggests DNS tunnelling?", "options": ["One query for www.google.com", "Many very long, random-looking subdomains of one domain", "An MX lookup", "A reverse lookup"], "correct": 1,
+     "explanation": "Data is encoded into the query names."},
+    {"type": "single", "prompt": "Hundreds of failed lookups for random short domains in a minute most likely indicate:", "options": ["A slow resolver", "Malware using a domain generation algorithm", "DNSSEC errors", "A new browser"], "correct": 1,
+     "explanation": "DGAs generate many names; only a few are registered by the attacker."},
+    {"type": "single", "prompt": "What best protects against domain hijacking at the registrar?", "options": ["DoH", "MFA and registrar lock on the domain account", "A longer TTL", "Blocking port 53"], "correct": 1,
+     "explanation": "One stolen password could move the domain otherwise."},
+    {"type": "single", "prompt": "Why might a company block outbound DNS to resolvers other than its own?", "options": ["To make DNS faster", "To keep DNS logging and filtering effective", "DNSSEC requires it", "To save money"], "correct": 1,
+     "explanation": "Malware or devices using other resolvers bypass visibility."},
+    {"type": "truefalse", "prompt": "Protective DNS can block access to known malicious domains.", "correct": true,
+     "explanation": "And its logs show which devices tried."}
+  ]
+}

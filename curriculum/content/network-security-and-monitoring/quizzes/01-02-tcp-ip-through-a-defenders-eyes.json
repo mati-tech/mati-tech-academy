@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: TCP/IP for defenders",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A scanner sends SYN to a port and receives RST. What does that usually mean?", "options": ["Open", "Closed", "Filtered by a firewall", "Encrypted"], "correct": 1,
+     "explanation": "SYN-ACK means open; silence often means filtered."},
+    {"type": "single", "prompt": "In ss output, a service listens on 127.0.0.1:5432. Who can connect?", "options": ["Anyone on the internet", "Only programs on the same machine", "Only the local network", "Nobody"], "correct": 1,
+     "explanation": "0.0.0.0 would mean every interface."},
+    {"type": "single", "prompt": "Why is UDP often abused for amplification attacks?", "options": ["It is encrypted", "It has no handshake, so source addresses can be forged", "It only uses port 53", "It is slower"], "correct": 1,
+     "explanation": "The large reply goes to the forged victim address."},
+    {"type": "single", "prompt": "Which is the secure replacement for Telnet?", "options": ["FTP", "SSH", "SNMPv2c", "HTTP"], "correct": 1,
+     "explanation": "Telnet sends everything in clear text."},
+    {"type": "truefalse", "prompt": "Traffic on port 443 is always genuine HTTPS.", "correct": false,
+     "explanation": "Ports are conventions; malware can use any port."},
+    {"type": "single", "prompt": "Which command lists listening TCP and UDP ports with their processes on Linux?", "options": ["ping -a", "ss -tulpn", "ip route", "dig"], "correct": 1,
+     "explanation": "Run it with sudo to see all process names."}
+  ]
+}

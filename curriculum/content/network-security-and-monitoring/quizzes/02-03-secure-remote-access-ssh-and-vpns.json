@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: SSH and VPNs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Where does the SSH public key go?", "options": ["Only on your laptop", "In ~/.ssh/authorized_keys on the server", "In sshd_config", "In a public GitHub repository"], "correct": 1,
+     "explanation": "The private key never leaves your computer."},
+    {"type": "single", "prompt": "What should you do before setting PasswordAuthentication no?", "options": ["Reboot the server", "Confirm that key login works, and keep the current session open", "Delete authorized_keys", "Open port 23"], "correct": 1,
+     "explanation": "Otherwise you can lock yourself out."},
+    {"type": "single", "prompt": "Which command checks sshd_config for errors?", "options": ["ssh -t", "sshd -t", "systemctl status", "ssh-keygen -c"], "correct": 1,
+     "explanation": "No output means the syntax is OK."},
+    {"type": "single", "prompt": "Which protects SSH best?", "options": ["Moving it to port 2222", "Allowing port 22 only from the management subnet or VPN, with key authentication", "Long banner messages", "Disabling logs"], "correct": 1,
+     "explanation": "A different port only hides it from the laziest scanners."},
+    {"type": "single", "prompt": "In a WireGuard client config, what does AllowedIPs under [Peer] decide?", "options": ["Who may log in", "Which destination networks are sent through the tunnel", "The client's own address", "The DNS server"], "correct": 1,
+     "explanation": "On the server, it also limits which source addresses a peer may use."},
+    {"type": "truefalse", "prompt": "Several administrators sharing one SSH key is fine if the key has a passphrase.", "correct": false,
+     "explanation": "You can't tell who did what or revoke access for one person."}
+  ]
+}

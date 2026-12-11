@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: logs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why send logs to a central server?", "options": ["To save disk space only", "So they survive a compromised host and can be searched together", "Because local logs are encrypted", "To speed up the host"], "correct": 1,
+     "explanation": "Attackers often clear local logs."},
+    {"type": "single", "prompt": "Which Windows event ID records a failed logon?", "options": ["4624", "4625", "4720", "1102"], "correct": 1,
+     "explanation": "4624 is a successful logon."},
+    {"type": "single", "prompt": "In rsyslog, what does *.* @@logs:514 mean?", "options": ["Forward everything over UDP", "Forward everything over TCP", "Delete all logs", "Read logs from logs:514"], "correct": 1,
+     "explanation": "A single @ means UDP."},
+    {"type": "single", "prompt": "Why does time synchronisation matter for security logs?", "options": ["It makes logs smaller", "Events from different machines can only be correlated if clocks agree", "It encrypts logs", "Syslog requires it to start"], "correct": 1,
+     "explanation": "Use NTP everywhere and UTC centrally."},
+    {"type": "single", "prompt": "Which log pattern suggests a guessed password?", "options": ["One successful key login", "Several failures followed by a success from the same address", "A sudo command by an admin", "A service restart"], "correct": 1,
+     "explanation": "Especially for accounts that should use keys only."},
+    {"type": "truefalse", "prompt": "Windows event 1102 (audit log cleared) is worth alerting on.", "correct": true,
+     "explanation": "Clearing logs is a common attacker step."}
+  ]
+}

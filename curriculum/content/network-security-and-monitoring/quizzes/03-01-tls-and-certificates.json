@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: TLS and certificates",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "multiple", "prompt": "What does TLS provide? (Choose all that apply.)", "options": ["Encryption", "Integrity", "Server authentication", "Proof that a website is not a phishing site"], "correct": [0, 1, 2],
+     "explanation": "Phishing sites can have valid certificates."},
+    {"type": "single", "prompt": "A site works in browsers but a script reports it can't verify the certificate. A likely cause?", "options": ["TLS 1.3", "The server doesn't send its intermediate certificate", "HSTS", "Port 443"], "correct": 1,
+     "explanation": "Browsers sometimes fill in missing intermediates; other clients don't."},
+    {"type": "single", "prompt": "Why automate certificate renewal?", "options": ["Certificates never expire", "Lifetimes are short and getting shorter; manual renewal causes outages", "It's faster encryption", "It hides the server's IP"], "correct": 1,
+     "explanation": "Use ACME clients and monitor expiry."},
+    {"type": "single", "prompt": "Which TLS versions should a server accept today?", "options": ["SSL 3 and TLS 1.0", "TLS 1.0 to 1.3", "TLS 1.2 and 1.3", "Any"], "correct": 2,
+     "explanation": "Older versions are deprecated."},
+    {"type": "single", "prompt": "What does the HSTS header do?", "options": ["Encrypts cookies", "Tells browsers to use only HTTPS for the site", "Renews certificates", "Blocks bots"], "correct": 1,
+     "explanation": "It prevents downgrade to plain HTTP."},
+    {"type": "truefalse", "prompt": "Using verify=False in a script is an acceptable permanent fix for a certificate error.", "correct": false,
+     "explanation": "It allows impersonation; fix the chain or trust the correct CA."}
+  ]
+}

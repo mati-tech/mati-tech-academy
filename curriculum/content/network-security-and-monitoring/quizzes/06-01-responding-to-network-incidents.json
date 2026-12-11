@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: incident response",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which phase includes writing playbooks and practising exercises?", "options": ["Preparation", "Detection and analysis", "Eradication", "Post-incident activity"], "correct": 0,
+     "explanation": "Preparation happens before any incident."},
+    {"type": "single", "prompt": "Why isolate a compromised machine instead of switching it off?", "options": ["It's faster", "Switching off destroys memory evidence such as processes and connections", "Isolation repairs it", "Users prefer it"], "correct": 1,
+     "explanation": "Keep it running but disconnected."},
+    {"type": "single", "prompt": "What does a chain of custody record?", "options": ["The attacker's route", "Who handled evidence and when", "Firewall rule order", "Backup schedules"], "correct": 1,
+     "explanation": "Important if legal action is possible."},
+    {"type": "single", "prompt": "Why calculate a hash of a saved capture file?", "options": ["To compress it", "To show later that it hasn't changed", "To encrypt it", "To speed up Wireshark"], "correct": 1,
+     "explanation": "A matching hash proves integrity."},
+    {"type": "single", "prompt": "What is the purpose of a blameless lessons-learned meeting?", "options": ["To find someone to punish", "To understand root causes and agree concrete improvements", "To close the ticket", "To inform customers"], "correct": 1,
+     "explanation": "Blame makes people hide problems."},
+    {"type": "truefalse", "prompt": "If email may be compromised, the response team should coordinate through a separate, trusted channel.", "correct": true,
+     "explanation": "Don't let the attacker read the response plan."}
+  ]
+}

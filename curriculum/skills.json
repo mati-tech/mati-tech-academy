@@ -551,5 +551,33 @@
   "school": "virtualization-containers",
   "description": "Applies container security basics: non-root users, minimal images, no secrets in images, pinned versions and vulnerability scanning.",
   "evidence": "Reviews a Dockerfile, fixes its security problems and explains each change."
+ },
+ {
+  "slug": "firewall-configuration",
+  "name": "Firewall configuration",
+  "school": "cybersecurity",
+  "description": "Designs segmented networks and writes default-deny firewall rules on hosts and network devices, and secures remote access with SSH and VPNs.",
+  "evidence": "Produces a working nftables or ufw ruleset that allows only the required services and is tested from another machine."
+ },
+ {
+  "slug": "network-traffic-analysis",
+  "name": "Network traffic analysis",
+  "school": "cybersecurity",
+  "description": "Captures and analyses traffic with tcpdump, Wireshark and flow data, and scans networks responsibly with Nmap.",
+  "evidence": "Explains what happened in a packet capture: hosts, protocols, suspicious connections, with filters and evidence."
+ },
+ {
+  "slug": "intrusion-detection",
+  "name": "Intrusion detection",
+  "school": "cybersecurity",
+  "description": "Runs network intrusion detection, reads alerts and writes and tests simple detection rules.",
+  "evidence": "Writes a Suricata rule that fires on test traffic and explains how to tune it to avoid false positives."
+ },
+ {
+  "slug": "security-monitoring",
+  "name": "Security monitoring",
+  "school": "cybersecurity",
+  "description": "Collects and centralises logs, builds baselines and triages alerts in a SIEM-style workflow.",
+  "evidence": "Investigates an alert from logs to a written conclusion: true or false positive, scope and next steps."
  }
 ]

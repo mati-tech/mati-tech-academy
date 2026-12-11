@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Nmap",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does nmap -sn 10.0.0.0/24 do?", "options": ["Scans all ports", "Finds live hosts without scanning ports", "Scans UDP only", "Shows service versions"], "correct": 1,
+     "explanation": "-sn is host discovery only."},
+    {"type": "single", "prompt": "A port is reported as filtered. What does that usually mean?", "options": ["A service is listening", "Nothing listens and the host answered with RST", "A firewall drops or rejects the probes", "The port is encrypted"], "correct": 2,
+     "explanation": "Closed means reachable with nothing listening."},
+    {"type": "single", "prompt": "Which option identifies the software and version on open ports?", "options": ["-sn", "-sV", "-Pn", "-oA"], "correct": 1,
+     "explanation": "Version detection probes open ports."},
+    {"type": "single", "prompt": "Why save scans with -oA and compare them over time?", "options": ["To make scans faster", "To notice new exposures quickly", "Nmap requires it", "To hide from IDS"], "correct": 1,
+     "explanation": "ndiff shows what changed between scans."},
+    {"type": "single", "prompt": "Your scan finds port 3306 (MySQL) open on a web server that should expose only 443. What next?", "options": ["Ignore it", "Find the service with ss on the host, then remove or firewall it", "Publish it on the website", "Scan again with UDP"], "correct": 1,
+     "explanation": "Unexpected exposure must be fixed."},
+    {"type": "truefalse", "prompt": "Scanning your employer's network without approval is fine if you're trying to help.", "correct": false,
+     "explanation": "Get written permission first."}
+  ]
+}

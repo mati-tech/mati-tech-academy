@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: packet capture",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a capture filter decide?", "options": ["Which recorded packets are shown", "Which packets are recorded", "Which packets are blocked", "Which files are exported"], "correct": 1,
+     "explanation": "Display filters decide what's shown."},
+    {"type": "single", "prompt": "Which is a valid Wireshark display filter for traffic to or from 10.0.0.5?", "options": ["host 10.0.0.5", "ip.addr == 10.0.0.5", "src 10.0.0.5", "-i 10.0.0.5"], "correct": 1,
+     "explanation": "host 10.0.0.5 is capture (BPF) syntax."},
+    {"type": "single", "prompt": "Which tcpdump option saves packets to a file?", "options": ["-r", "-w", "-nn", "-D"], "correct": 1,
+     "explanation": "-r reads a saved file."},
+    {"type": "single", "prompt": "Which Wireshark feature shows who talked to whom and how much?", "options": ["Follow TCP Stream", "Statistics → Conversations", "Export Objects", "Coloring rules"], "correct": 1,
+     "explanation": "Sort by bytes to find big transfers."},
+    {"type": "single", "prompt": "You capture on your laptop connected to a switch, but see only your own traffic. Why?", "options": ["Wireshark is broken", "Switches send each device only its own traffic; use a SPAN port or tap", "Your filter is wrong", "Traffic is encrypted"], "correct": 1,
+     "explanation": "Mirror or tap the traffic you need to see."},
+    {"type": "truefalse", "prompt": "Packet captures can contain personal data and passwords, so they must be stored and shared carefully.", "correct": true,
+     "explanation": "Capture only where authorised and protect the files."}
+  ]
+}

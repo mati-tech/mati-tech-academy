@@ -160,6 +160,9 @@ def test_real_content_is_valid():
     docker = contents["containers-with-docker"]
     assert len(docker.lessons) == 18 and all(l.quiz for l in docker.lessons) and docker.capstone
     assert sum(1 for l in docker.lessons if l.practice) == 6
+    netsec = contents["network-security-and-monitoring"]
+    assert len(netsec.lessons) == 18 and all(l.quiz for l in netsec.lessons) and netsec.capstone
+    assert sum(1 for l in netsec.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

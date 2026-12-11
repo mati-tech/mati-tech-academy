@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: firewalls and rules",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a stateful firewall do that a stateless one doesn't?", "options": ["Encrypts traffic", "Tracks connections and allows their replies automatically", "Blocks all UDP", "Scans for viruses"], "correct": 1,
+     "explanation": "Established and related traffic is recognised."},
+    {"type": "single", "prompt": "Rule 1 allows HTTPS from any. Rule 2 denies HTTPS from 198.51.100.0/24. With first match wins, is 198.51.100.7 blocked?", "options": ["Yes", "No, rule 1 already matched", "Only for UDP", "It depends on the default policy"], "correct": 1,
+     "explanation": "Put specific rules above general ones."},
+    {"type": "single", "prompt": "Which default policy is recommended for inbound traffic?", "options": ["Allow all", "Default deny", "Log only", "Allow from private addresses"], "correct": 1,
+     "explanation": "Allow only what's needed."},
+    {"type": "single", "prompt": "Why filter outbound traffic from servers?", "options": ["To save bandwidth only", "To block malware command-and-control and data theft", "It's required by TCP", "To speed up DNS"], "correct": 1,
+     "explanation": "Servers rarely need arbitrary internet access."},
+    {"type": "multiple", "prompt": "Which are good rule hygiene practices? (Choose all that apply.)", "options": ["Owner, reason and date for each rule", "Regular reviews removing unexplained rules", "Any-any rules for convenience", "Testing changes from outside"], "correct": [0, 1, 3],
+     "explanation": "Any-any rules defeat the firewall."},
+    {"type": "truefalse", "prompt": "When changing a remote server's firewall to default deny, you should first allow your SSH access.", "correct": true,
+     "explanation": "Otherwise you lock yourself out."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: segmentation and zero trust",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why are flat networks dangerous?", "options": ["They are slow", "Any compromised device can reach every other device", "They can't use IPv6", "They need more switches"], "correct": 1,
+     "explanation": "Segmentation limits how far an attacker can move."},
+    {"type": "single", "prompt": "Two VLANs are routed with no firewall rules between them. Are they protected from each other?", "options": ["Yes, VLANs block all traffic", "No, routing allows traffic unless filtering rules restrict it", "Only for UDP", "Only for guests"], "correct": 1,
+     "explanation": "VLANs need filtering to control access."},
+    {"type": "single", "prompt": "Where should a public web server go?", "options": ["The user zone", "The management zone", "A DMZ", "The guest Wi-Fi"], "correct": 2,
+     "explanation": "If it's compromised, the attacker is contained there."},
+    {"type": "single", "prompt": "Which rule defeats the purpose of a DMZ?", "options": ["Internet to DMZ: HTTPS", "DMZ to internal: any", "DMZ web server to one database port", "Admin VPN to DMZ: SSH"], "correct": 1,
+     "explanation": "Inbound access from the DMZ must be minimal."},
+    {"type": "multiple", "prompt": "Which are zero trust ideas? (Choose all that apply.)", "options": ["Verify every request", "Trust anything on the office network", "Least privilege per application", "Assume breach"], "correct": [0, 2, 3],
+     "explanation": "Location alone grants nothing in zero trust."},
+    {"type": "truefalse", "prompt": "Zero trust is a single product you can buy and install.", "correct": false,
+     "explanation": "It's a security model built from several practices."}
+  ]
+}

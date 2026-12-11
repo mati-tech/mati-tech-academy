@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Suricata",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the main difference between an IDS and an IPS?", "options": ["An IDS is faster", "An IPS sits inline and can block traffic; an IDS only alerts", "An IDS encrypts traffic", "There is no difference"], "correct": 1,
+     "explanation": "That's why IPS false positives hurt users."},
+    {"type": "single", "prompt": "Which Suricata file contains one JSON event per line, used by SIEMs?", "options": ["fast.log", "eve.json", "suricata.yaml", "local.rules"], "correct": 1,
+     "explanation": "It includes alerts and protocol records."},
+    {"type": "single", "prompt": "Which sid range should you use for your own rules?", "options": ["1–100", "1000000–1999999", "2100000–2200000", "Any number"], "correct": 1,
+     "explanation": "Avoid clashes with published rulesets."},
+    {"type": "single", "prompt": "In a rule, what does http.user_agent; content:\"sqlmap\"; do?", "options": ["Blocks sqlmap", "Matches sqlmap inside the HTTP User-Agent header only", "Matches sqlmap anywhere in the packet", "Renames the user agent"], "correct": 1,
+     "explanation": "http.user_agent is a sticky buffer."},
+    {"type": "single", "prompt": "Your vulnerability scanner causes hundreds of alerts every week. What's the best approach?", "options": ["Turn off the IDS", "Suppress alerts for the scanner's address while keeping the rules", "Delete all rules", "Ignore all alerts"], "correct": 1,
+     "explanation": "Suppression removes known-good noise without blinding you."},
+    {"type": "truefalse", "prompt": "After writing a rule, you should trigger it on purpose in a lab to confirm it works.", "correct": true,
+     "explanation": "Untested detection is a guess."}
+  ]
+}

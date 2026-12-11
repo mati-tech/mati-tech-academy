@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: SIEM and triage",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does normalisation in a SIEM mean?", "options": ["Deleting old logs", "Mapping logs from different sources into common fields", "Encrypting logs", "Sorting alerts by time"], "correct": 1,
+     "explanation": "So events from different systems can be compared and correlated."},
+    {"type": "single", "prompt": "The rule worked correctly, but the activity was an authorised admin test. What is it?", "options": ["False positive", "Benign true positive", "True positive needing incident response", "False negative"], "correct": 1,
+     "explanation": "Document it and consider tuning."},
+    {"type": "single", "prompt": "Which is a good correlation rule for a guessed password?", "options": ["Any successful login", "A successful login after many failures from the same source", "Any password change", "Any VPN connection"], "correct": 1,
+     "explanation": "Combining events gives a much stronger signal."},
+    {"type": "single", "prompt": "What is alert fatigue?", "options": ["Too few alerts", "Analysts missing real alerts because of too much noise", "A slow SIEM", "An expired licence"], "correct": 1,
+     "explanation": "Tune, enrich and prioritise to fight it."},
+    {"type": "single", "prompt": "What must every closed alert have?", "options": ["A screenshot", "Notes on what was checked, found and decided", "A new rule", "Manager approval"], "correct": 1,
+     "explanation": "Another analyst should be able to follow it."},
+    {"type": "truefalse", "prompt": "A SIEM that collects every log but has no defined use cases is mostly an expensive archive.", "correct": true,
+     "explanation": "Detection needs use cases and rules."}
+  ]
+}

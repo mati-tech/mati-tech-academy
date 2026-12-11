@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "slug": "network-security-and-monitoring",
+ "title": "Network Security and Monitoring",
+ "division": "cybersecurity",
+ "level": "beginner",
+ "summary": "Protect and watch a network like a defender: segmentation, firewalls, secure remote access, TLS and DNS security, traffic analysis, intrusion detection, logging and incident response.",
+ "audience": "IT support staff, junior administrators, students and future SOC analysts who know networking basics (IP addresses, ports, TCP and UDP). Our Networking Fundamentals and Linux Fundamentals courses are ideal preparation.",
+ "outcomes": [
+  "Explain common network threats and design a segmented network with defence in depth",
+  "Write and test default-deny firewall rules and secure remote access with SSH and VPNs",
+  "Check TLS, DNS and wireless configurations and recognise common LAN attacks",
+  "Scan, capture and analyse network traffic with Nmap, tcpdump, Wireshark and flow data",
+  "Collect logs, run intrusion detection with Suricata and triage alerts",
+  "Respond to a network incident and run a basic vulnerability management process"
+ ],
+ "tools": [
+  "A Linux virtual machine (Ubuntu or Debian) or WSL",
+  "Wireshark",
+  "Nmap",
+  "A second virtual machine or device for testing (recommended)",
+  "VirtualBox, VMware or another hypervisor"
+ ],
+ "tags": [
+  "network security",
+  "firewall",
+  "nftables",
+  "ssh",
+  "vpn",
+  "tls",
+  "wireshark",
+  "tcpdump",
+  "nmap",
+  "suricata",
+  "ids",
+  "siem",
+  "logging",
+  "incident response",
+  "soc"
+ ],
+ "duration_hours": [
+  30,
+  45
+ ],
+ "prerequisites": [
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "NIST SP 800-41 Rev. 1: Guidelines on Firewalls and Firewall Policy",
+   "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
+  },
+  {
+   "title": "NIST SP 800-61 Rev. 3: Incident Response Recommendations",
+   "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+  },
+  {
+   "title": "Wireshark User's Guide",
+   "url": "https://www.wireshark.org/docs/wsug_html_chunked/"
+  },
+  {
+   "title": "Suricata documentation",
+   "url": "https://docs.suricata.io/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Defending a network",
+   "description": "Threats, the protocols attackers use, and segmentation.",
+   "lessons": [
+    {
+     "title": "Network threats and defence in depth",
+     "objectives": [
+      "Name common network threats",
+      "Explain defence in depth"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "TCP/IP through a defender's eyes",
+     "objectives": [
+      "Read connections, ports and handshakes",
+      "Know which protocols are risky"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Segmentation, zones and zero trust",
+     "objectives": [
+      "Design network zones and a DMZ",
+      "Explain zero trust"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Controlling traffic",
+   "description": "Firewalls and secure remote access.",
+   "lessons": [
+    {
+     "title": "Firewalls and filtering rules",
+     "objectives": [
+      "Explain stateful filtering",
+      "Write default-deny policies"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Host firewalls with nftables and ufw",
+     "objectives": [
+      "Write an nftables ruleset",
+      "Manage ufw and Windows Defender Firewall"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Secure remote access: SSH and VPNs",
+     "objectives": [
+      "Harden SSH",
+      "Set up a WireGuard VPN"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Secure protocols",
+   "description": "TLS, DNS, wireless and local network attacks.",
+   "lessons": [
+    {
+     "title": "TLS and certificates",
+     "objectives": [
+      "Check a server's TLS setup",
+      "Explain certificate chains and lifetimes"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "DNS security",
+     "objectives": [
+      "Recognise DNS attacks",
+      "Use DNSSEC, DoT and DoH appropriately"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Wireless and LAN attacks",
+     "objectives": [
+      "Choose Wi-Fi security settings",
+      "Recognise and prevent ARP and DHCP attacks"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Seeing the traffic",
+   "description": "Scanning, packet capture and flow data.",
+   "lessons": [
+    {
+     "title": "Scanning your own network with Nmap",
+     "objectives": [
+      "Discover hosts and services",
+      "Scan legally and responsibly"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Packet capture with tcpdump and Wireshark",
+     "objectives": [
+      "Capture traffic with filters",
+      "Analyse a capture in Wireshark"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Flow data, Zeek and baselines",
+     "objectives": [
+      "Use flow records and Zeek logs",
+      "Spot deviations from a baseline"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Detection and monitoring",
+   "description": "Logs, intrusion detection and SIEM.",
+   "lessons": [
+    {
+     "title": "Logs and centralised logging",
+     "objectives": [
+      "Find and read security logs",
+      "Forward logs to a central server"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Intrusion detection with Suricata",
+     "objectives": [
+      "Run Suricata and read alerts",
+      "Write and test a rule"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "SIEM basics and alert triage",
+     "objectives": [
+      "Explain what a SIEM does",
+      "Triage an alert step by step"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Response and resilience",
+   "description": "Incident response, vulnerability management and the final check.",
+   "lessons": [
+    {
+     "title": "Responding to network incidents",
+     "objectives": [
+      "Follow the incident response life cycle",
+      "Contain an incident and preserve evidence"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Hardening and vulnerability management",
+     "objectives": [
+      "Prioritise vulnerabilities",
+      "Apply hardening baselines"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Pass the final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

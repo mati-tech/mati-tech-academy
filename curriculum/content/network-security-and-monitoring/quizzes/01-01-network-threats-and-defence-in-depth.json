@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: threats and defence in depth",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "An attacker floods a web server so customers can't reach it. Which part of the CIA triad is affected?", "options": ["Confidentiality", "Integrity", "Availability", "None"], "correct": 2,
+     "explanation": "Denial of service attacks availability."},
+    {"type": "single", "prompt": "What is lateral movement?", "options": ["Scanning from the internet", "Moving from one compromised system to others inside the network", "Copying data out", "Changing DNS answers"], "correct": 1,
+     "explanation": "Segmentation makes it harder."},
+    {"type": "single", "prompt": "What does defence in depth mean?", "options": ["One very strong firewall", "Several independent layers of controls so one failure isn't a breach", "Encrypting everything twice", "Deep packet inspection only"], "correct": 1,
+     "explanation": "No single control is perfect."},
+    {"type": "single", "prompt": "Which principle says to block everything that isn't explicitly allowed?", "options": ["Default allow", "Default deny", "Zero knowledge", "Open by design"], "correct": 1,
+     "explanation": "Together with least privilege, it guides every rule."},
+    {"type": "single", "prompt": "Which control mainly helps you notice attacks that got through?", "options": ["Patching", "Monitoring and detection", "Perimeter firewall", "Password policy"], "correct": 1,
+     "explanation": "Detection shortens how long an attacker stays unnoticed."},
+    {"type": "truefalse", "prompt": "Scanning a neighbour's network is fine as long as you don't change anything.", "correct": false,
+     "explanation": "Only test systems you own or have written permission to test."}
+  ]
+}

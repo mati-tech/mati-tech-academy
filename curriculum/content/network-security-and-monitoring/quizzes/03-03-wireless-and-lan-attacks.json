@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: wireless and LAN attacks",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why use WPA3-Enterprise (802.1X) in a company?", "options": ["It's faster", "Each user logs in individually, so access can be removed per person", "It needs no server", "It hides the SSID"], "correct": 1,
+     "explanation": "No shared password to change when someone leaves."},
+    {"type": "single", "prompt": "What is an evil twin?", "options": ["A backup router", "A fake access point using the same name as a real network", "A duplicate VLAN", "A mirrored switch port"], "correct": 1,
+     "explanation": "It lures devices to connect to the attacker."},
+    {"type": "single", "prompt": "Why does ARP spoofing work?", "options": ["ARP is encrypted", "ARP has no authentication, so forged replies are accepted", "Switches forward everything", "DNS is slow"], "correct": 1,
+     "explanation": "Victims send traffic to the attacker's MAC address."},
+    {"type": "single", "prompt": "Which switch feature stops a rogue DHCP server on a user port?", "options": ["Port mirroring", "DHCP snooping", "Spanning tree", "Jumbo frames"], "correct": 1,
+     "explanation": "Only trusted ports may send DHCP offers."},
+    {"type": "single", "prompt": "Which Wi-Fi feature should be turned off?", "options": ["WPA3", "WPS", "802.1X", "Guest VLAN"], "correct": 1,
+     "explanation": "WPS PIN mode is easy to attack."},
+    {"type": "truefalse", "prompt": "Encrypting traffic with TLS or SSH limits what a man-in-the-middle on the LAN can read.", "correct": true,
+     "explanation": "Encryption protects data even when the path is compromised."}
+  ]
+}

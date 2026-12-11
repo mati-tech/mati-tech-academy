@@ -399,9 +399,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Network security and monitoring",
-     "division": "cybersecurity",
-     "note": "Coming soon.",
+     "course": "network-security-and-monitoring",
      "optional": true
     }
    ]
@@ -456,9 +454,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Network security and monitoring",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "network-security-and-monitoring"
     }
    ]
   },
@@ -499,9 +495,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Network security and monitoring",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "network-security-and-monitoring"
     },
     {
      "title": "Cloud fundamentals",
@@ -2245,9 +2239,7 @@
      "optional": true
     },
     {
-     "title": "Network security and monitoring",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "network-security-and-monitoring"
     },
     {
      "title": "Security operations and incident response",
@@ -2290,9 +2282,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Network security and monitoring",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "network-security-and-monitoring"
     },
     {
      "title": "Security operations and incident response",
@@ -2345,9 +2335,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Network security and monitoring",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "network-security-and-monitoring"
     },
     {
      "title": "Identity and access management",
@@ -2462,9 +2450,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Network security and monitoring",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "network-security-and-monitoring"
     },
     {
      "title": "Secure coding and application security",
@@ -2505,9 +2491,7 @@
      "optional": true
     },
     {
-     "title": "Network security and monitoring",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "network-security-and-monitoring"
     },
     {
      "title": "Identity and access management",

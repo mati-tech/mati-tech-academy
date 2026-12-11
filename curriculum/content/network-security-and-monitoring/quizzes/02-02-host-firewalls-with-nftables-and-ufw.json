@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: host firewalls",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why use table inet in nftables?", "options": ["It's faster", "It filters IPv4 and IPv6 with one ruleset", "It only filters the internet", "It's required for logging"], "correct": 1,
+     "explanation": "Forgetting IPv6 is a common hole."},
+    {"type": "single", "prompt": "What does policy drop on the input chain do?", "options": ["Drops all outgoing traffic", "Drops incoming packets that no rule accepted", "Deletes the ruleset", "Logs everything"], "correct": 1,
+     "explanation": "That's default deny."},
+    {"type": "single", "prompt": "Which command only checks an nftables file for errors?", "options": ["nft -f file", "nft -c -f file", "nft list ruleset", "ufw status"], "correct": 1,
+     "explanation": "-c means check, without loading."},
+    {"type": "single", "prompt": "You're connected by SSH and want to enable ufw with default deny. What must you do first?", "options": ["Reboot", "Allow SSH from your address or subnet", "Disable IPv6", "Delete all rules"], "correct": 1,
+     "explanation": "Otherwise ufw blocks your own session's new connections."},
+    {"type": "single", "prompt": "How should you verify a new firewall rule?", "options": ["Check it's listed", "Test from another machine, from allowed and disallowed sources", "Restart the server", "Ask a colleague"], "correct": 1,
+     "explanation": "A listed rule may still be wrong or overridden."},
+    {"type": "truefalse", "prompt": "Ports published by Docker can bypass ufw rules.", "correct": true,
+     "explanation": "Docker writes its own rules; bind to 127.0.0.1 or use the DOCKER-USER chain."}
+  ]
+}

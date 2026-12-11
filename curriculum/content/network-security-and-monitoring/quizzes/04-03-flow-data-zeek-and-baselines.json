@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: flows, Zeek and baselines",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a flow record NOT contain?", "options": ["Source and destination addresses", "Byte counts", "Start and end times", "The full content of the traffic"], "correct": 3,
+     "explanation": "Flows are summaries; that's why they're cheap to keep."},
+    {"type": "single", "prompt": "In Zeek, which log lists every connection?", "options": ["dns.log", "conn.log", "notice.log", "files.log"], "correct": 1,
+     "explanation": "Other logs link to it through the uid field."},
+    {"type": "single", "prompt": "What is a baseline for?", "options": ["Encrypting traffic", "Knowing normal behaviour so deviations stand out", "Blocking ports", "Speeding up the network"], "correct": 1,
+     "explanation": "Without it every alert is a guess."},
+    {"type": "single", "prompt": "Which pattern most suggests lateral movement?", "options": ["Workstation to internal DNS resolver", "Workstation to workstation SMB connections", "Workstation to file server during office hours", "Server to update mirror"], "correct": 1,
+     "explanation": "Workstations rarely need to talk SMB to each other."},
+    {"type": "single", "prompt": "A host connects to an unknown IP every 60 seconds exactly. What's the right conclusion?", "options": ["It's definitely malware", "It's a lead worth investigating; legitimate software can also beacon", "It's normal, ignore it", "Block the whole internet"], "correct": 1,
+     "explanation": "Check the process, destination and context."},
+    {"type": "truefalse", "prompt": "Flow data can reveal large outbound transfers even when traffic is encrypted.", "correct": true,
+     "explanation": "Byte counts and times are visible regardless of encryption."}
+  ]
+}
