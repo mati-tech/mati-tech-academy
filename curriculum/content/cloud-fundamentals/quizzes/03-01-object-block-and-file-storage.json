@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: cloud storage",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which storage type suits user uploads in a horizontally scaled web app?", "options": ["Block storage on one VM", "Object storage", "Instance store", "RAM"], "correct": 1,
+     "explanation": "All servers can reach it, and it scales without limit."},
+    {"type": "single", "prompt": "How should you share one private file for an hour?", "options": ["Make the bucket public", "Create a pre-signed URL that expires", "Email your access keys", "Copy it to a VM"], "correct": 1,
+     "explanation": "The link stops working after the expiry time."},
+    {"type": "single", "prompt": "Is high durability the same as a backup?", "options": ["Yes", "No: deleting or overwriting an object still loses it unless versioning or copies exist", "Only in Europe", "Only for archive classes"], "correct": 1,
+     "explanation": "Durability protects against hardware loss, not your own mistakes."},
+    {"type": "single", "prompt": "What do lifecycle rules do?", "options": ["Encrypt data", "Move objects to cheaper classes or delete them automatically", "Create buckets", "Scale VMs"], "correct": 1,
+     "explanation": "They can cut costs a lot for logs and backups."},
+    {"type": "single", "prompt": "Which storage attaches to a single VM like a disk?", "options": ["Object storage", "Block storage", "File storage", "CDN"], "correct": 1,
+     "explanation": "Protect it with snapshots."},
+    {"type": "truefalse", "prompt": "Object storage has real folders like a file system.", "correct": false,
+     "explanation": "Keys like reports/a.pdf only look like paths."}
+  ]
+}

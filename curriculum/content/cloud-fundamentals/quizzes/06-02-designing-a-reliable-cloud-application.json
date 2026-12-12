@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: well-architected design",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "About how much downtime per month does a 99.9% availability target allow?", "options": ["About 4 minutes", "About 43 minutes", "About 7 hours", "About 1 day"], "correct": 1,
+     "explanation": "0.1% of roughly 43,800 minutes."},
+    {"type": "single", "prompt": "Private servers in two AZs share one NAT gateway in AZ a. What happens if AZ a fails?", "options": ["Nothing", "Servers in AZ b lose outbound internet access", "The database is deleted", "DNS stops working"], "correct": 1,
+     "explanation": "Use one NAT per AZ or VPC endpoints."},
+    {"type": "single", "prompt": "Which question helps find single points of failure?", "options": ["How much does it cost?", "What happens if this component fails?", "Which colour is the diagram?", "Who wrote the code?"], "correct": 1,
+     "explanation": "Ask it for every component."},
+    {"type": "single", "prompt": "What is an architecture decision record for?", "options": ["Billing", "Recording a decision, its options and reasons", "Storing logs", "Encrypting data"], "correct": 1,
+     "explanation": "So future team members understand the trade-offs."},
+    {"type": "multiple", "prompt": "Which are pillars of the AWS Well-Architected Framework? (Choose all that apply.)", "options": ["Security", "Reliability", "Cost optimisation", "Marketing"], "correct": [0, 1, 2],
+     "explanation": "Also operational excellence, performance efficiency and sustainability."},
+    {"type": "truefalse", "prompt": "When cutting costs, removing backups and monitoring is a sensible first step.", "correct": false,
+     "explanation": "Save on capacity and architecture, not on safety."}
+  ]
+}

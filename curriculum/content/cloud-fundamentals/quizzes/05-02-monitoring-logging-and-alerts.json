@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: monitoring and logging",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "multiple", "prompt": "Which are the four golden signals? (Choose all that apply.)", "options": ["Latency", "Traffic", "Errors", "Saturation"], "correct": [0, 1, 2, 3],
+     "explanation": "All four."},
+    {"type": "single", "prompt": "Why watch p95 latency rather than only the average?", "options": ["It's cheaper", "Averages can hide a minority of very slow requests", "Averages are always wrong", "p95 is required by law"], "correct": 1,
+     "explanation": "Tail latency is what unhappy users feel."},
+    {"type": "single", "prompt": "Which service records who changed a security group and when (at AWS)?", "options": ["CloudFront", "CloudTrail", "S3", "Route 53"], "correct": 1,
+     "explanation": "The audit log of API calls."},
+    {"type": "single", "prompt": "What makes a good alert?", "options": ["It fires on every CPU spike", "It means a human must act, is based on user-facing symptoms and links to a runbook", "It goes to everyone in the company", "It never fires"], "correct": 1,
+     "explanation": "Fewer, meaningful alerts."},
+    {"type": "single", "prompt": "Why store audit logs in a separate account?", "options": ["It's faster", "So an attacker in the production account can't delete or disable them", "To save money", "Logs can't be stored in production"], "correct": 1,
+     "explanation": "Protect the evidence."},
+    {"type": "truefalse", "prompt": "Writing application logs as structured JSON makes them easier to search and filter.", "correct": true,
+     "explanation": "You can query by field."}
+  ]
+}

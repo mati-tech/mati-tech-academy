@@ -166,6 +166,9 @@ def test_real_content_is_valid():
     mathml = contents["mathematics-for-machine-learning"]
     assert len(mathml.lessons) == 18 and all(l.quiz for l in mathml.lessons) and mathml.capstone
     assert sum(1 for l in mathml.lessons if l.practice) == 6
+    cloud = contents["cloud-fundamentals"]
+    assert len(cloud.lessons) == 18 and all(l.quiz for l in cloud.lessons) and cloud.capstone
+    assert sum(1 for l in cloud.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

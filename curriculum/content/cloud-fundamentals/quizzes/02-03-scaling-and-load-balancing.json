@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: scaling and load balancing",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which is horizontal scaling?", "options": ["Moving to a bigger instance type", "Adding more instances behind a load balancer", "Adding more disk", "Upgrading the OS"], "correct": 1,
+     "explanation": "Scale out with more machines."},
+    {"type": "single", "prompt": "What does a load balancer do with a target that fails its health checks?", "options": ["Sends it more traffic", "Stops sending traffic to it", "Deletes the database", "Nothing"], "correct": 1,
+     "explanation": "Auto scaling may then replace it."},
+    {"type": "single", "prompt": "Why set a maximum size on an auto scaling group?", "options": ["It's required by DNS", "To cap costs and protect downstream systems", "To make scaling faster", "To disable health checks"], "correct": 1,
+     "explanation": "A bug or attack could otherwise scale up endlessly."},
+    {"type": "single", "prompt": "Users get logged out randomly after you add a second server. A likely cause?", "options": ["The load balancer is in one AZ", "Sessions are stored in each server's memory", "The database is too big", "TLS is enabled"], "correct": 1,
+     "explanation": "Store sessions in a shared store."},
+    {"type": "single", "prompt": "Why use a minimum of two instances in different AZs?", "options": ["It's cheaper", "So the app survives the loss of one instance or zone", "To use more IP addresses", "For faster builds"], "correct": 1,
+     "explanation": "One instance is a single point of failure."},
+    {"type": "truefalse", "prompt": "Auto scaling reacts instantly, so no capacity headroom is ever needed.", "correct": false,
+     "explanation": "New VMs take minutes to start; plan headroom and scheduled scaling."}
+  ]
+}

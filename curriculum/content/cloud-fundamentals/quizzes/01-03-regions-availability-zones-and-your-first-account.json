@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: regions and accounts",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is an availability zone?", "options": ["A country", "An isolated data centre (or group) within a region", "A CDN cache", "A billing account"], "correct": 1,
+     "explanation": "Several AZs make up a region."},
+    {"type": "single", "prompt": "Why run a database across two availability zones?", "options": ["To lower latency for users abroad", "To survive the failure of one data centre", "To avoid paying for storage", "It's required by law"], "correct": 1,
+     "explanation": "AZs fail independently."},
+    {"type": "single", "prompt": "What should you do with the root user of a new account?", "options": ["Use it daily", "Protect it with MFA and use a separate admin identity for daily work", "Share its password with the team", "Create access keys for scripts"], "correct": 1,
+     "explanation": "Root can do anything, including close the account."},
+    {"type": "single", "prompt": "Which is NOT a main factor when choosing a region?", "options": ["Data residency law", "Latency to users", "The provider's headquarters city", "Service availability and price"], "correct": 2,
+     "explanation": "What matters is where your users and legal obligations are."},
+    {"type": "single", "prompt": "Which command shows which identity the AWS CLI is using?", "options": ["aws whoami", "aws sts get-caller-identity", "aws iam list", "aws configure show"], "correct": 1,
+     "explanation": "Use it whenever you're unsure which account you're in."},
+    {"type": "truefalse", "prompt": "A small budget alert is a good idea even on a free-tier account.", "correct": true,
+     "explanation": "It catches forgotten or unexpected resources early."}
+  ]
+}

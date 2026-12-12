@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: cloud virtual machines",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does the instance type decide?", "options": ["The operating system", "CPU, memory and network capacity", "The region", "The SSH key"], "correct": 1,
+     "explanation": "The image decides the OS."},
+    {"type": "single", "prompt": "Which security group rule for SSH is safest?", "options": ["Port 22 from 0.0.0.0/0", "Port 22 only from your own IP, or no SSH and a session manager instead", "All ports from anywhere", "Port 22 from your whole ISP"], "correct": 1,
+     "explanation": "Exposing SSH to the internet invites constant attacks."},
+    {"type": "single", "prompt": "What is user data used for?", "options": ["Storing user passwords", "Running a configuration script at first boot", "Billing information", "Backups"], "correct": 1,
+     "explanation": "Never put secrets in it."},
+    {"type": "single", "prompt": "You stop an instance. What do you still pay for?", "options": ["Nothing", "Its disks (and any reserved public IP)", "Full compute time", "Only bandwidth"], "correct": 1,
+     "explanation": "Terminate to stop paying for the instance."},
+    {"type": "single", "prompt": "What happens to data on an instance store volume when the instance is stopped?", "options": ["It's kept", "It's lost", "It's moved to object storage", "It's emailed to you"], "correct": 1,
+     "explanation": "Instance store is temporary; use block volumes or managed services for data."},
+    {"type": "truefalse", "prompt": "It's a good idea to start with a small instance type and resize based on monitoring.", "correct": true,
+     "explanation": "Oversizing wastes money."}
+  ]
+}

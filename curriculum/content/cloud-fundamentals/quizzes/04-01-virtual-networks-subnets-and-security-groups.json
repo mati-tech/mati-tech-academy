@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: VPCs and security groups",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What makes a subnet public?", "options": ["Its name", "A route to an internet gateway", "Having more than 256 addresses", "A NAT gateway inside it"], "correct": 1,
+     "explanation": "Route tables decide."},
+    {"type": "single", "prompt": "What does a NAT gateway allow?", "options": ["Inbound connections from the internet to private servers", "Outbound connections from private resources without allowing inbound ones", "Connections between AZs only", "DNS resolution only"], "correct": 1,
+     "explanation": "It sits in a public subnet."},
+    {"type": "single", "prompt": "The database security group should allow port 5432 from:", "options": ["0.0.0.0/0", "The app servers' security group", "Any VPC", "The load balancer's public IP"], "correct": 1,
+     "explanation": "Referencing security groups keeps rules correct as instances change."},
+    {"type": "single", "prompt": "Security groups are:", "options": ["Stateless deny lists", "Stateful allow-only firewalls attached to resources", "Routing tables", "DNS records"], "correct": 1,
+     "explanation": "Network ACLs are the stateless subnet-level option."},
+    {"type": "single", "prompt": "Why avoid overlapping IP ranges between your VPC and office network?", "options": ["It's slower", "You couldn't route between them if you connect them later", "It costs more", "Security groups require it"], "correct": 1,
+     "explanation": "Plan ranges before connecting networks."},
+    {"type": "truefalse", "prompt": "In the standard design, only the load balancer is directly reachable from the internet.", "correct": true,
+     "explanation": "Apps and databases stay in private subnets."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: backups and DR",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does RPO measure?", "options": ["Maximum acceptable downtime", "Maximum acceptable data loss, as an amount of time", "Backup storage cost", "Number of regions"], "correct": 1,
+     "explanation": "RTO is the acceptable downtime."},
+    {"type": "single", "prompt": "Which backup location best protects against a compromised production account?", "options": ["The same bucket", "Another region in the same account", "A separate, locked-down account (ideally in another region)", "The application server's disk"], "correct": 2,
+     "explanation": "Attackers with production credentials shouldn't be able to delete backups."},
+    {"type": "single", "prompt": "Which feature helps against ransomware deleting or encrypting stored objects?", "options": ["Public access", "Object versioning and object lock", "A bigger VM", "A CDN"], "correct": 1,
+     "explanation": "Old versions remain and locked objects can't be deleted."},
+    {"type": "single", "prompt": "Which DR strategy keeps a scaled-down full copy always running in another region?", "options": ["Backup and restore", "Pilot light", "Warm standby", "No strategy"], "correct": 2,
+     "explanation": "It's scaled up on failover."},
+    {"type": "single", "prompt": "Why test restores regularly?", "options": ["Providers require it", "To prove backups work and that RTO and RPO can be met", "To use up storage", "To make backups smaller"], "correct": 1,
+     "explanation": "An untested backup is only a hope."},
+    {"type": "truefalse", "prompt": "Who decides RPO and RTO? Mainly the business, because they trade cost against risk.", "correct": true,
+     "explanation": "Engineers then design to meet them."}
+  ]
+}

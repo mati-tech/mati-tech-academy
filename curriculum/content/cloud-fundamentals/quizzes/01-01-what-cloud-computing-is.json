@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: what cloud computing is",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which is one of NIST's five essential characteristics of cloud computing?", "options": ["Annual contracts", "On-demand self-service", "Dedicated hardware for each customer", "Manual provisioning by email"], "correct": 1,
+     "explanation": "You create resources yourself, when you need them."},
+    {"type": "single", "prompt": "You rent a virtual machine and install the operating system updates and your app yourself. Which model is this?", "options": ["SaaS", "PaaS", "IaaS", "FaaS"], "correct": 2,
+     "explanation": "You manage everything from the OS up."},
+    {"type": "single", "prompt": "Microsoft 365 used by a company is an example of:", "options": ["IaaS", "PaaS", "SaaS", "Private cloud"], "correct": 2,
+     "explanation": "The whole application is provided."},
+    {"type": "single", "prompt": "An organisation runs some systems in its own data centre and others in a public cloud, connected together. This is:", "options": ["Public cloud", "Hybrid cloud", "SaaS", "Serverless"], "correct": 1,
+     "explanation": "Multi-cloud would mean several public providers."},
+    {"type": "single", "prompt": "Which is a real drawback of the cloud?", "options": ["You must buy servers upfront", "Costs can grow unexpectedly without control", "It cannot scale", "It has no data centres outside the US"], "correct": 1,
+     "explanation": "Pay-as-you-go needs budgets and monitoring."},
+    {"type": "truefalse", "prompt": "Moving to the cloud always reduces costs.", "correct": false,
+     "explanation": "Steady workloads can be cheaper on owned hardware; the cloud's strengths are speed and flexibility."}
+  ]
+}

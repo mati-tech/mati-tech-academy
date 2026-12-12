@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: infrastructure as code",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the main purpose of terraform plan?", "options": ["Create resources", "Show what would change before applying", "Delete state", "Format code"], "correct": 1,
+     "explanation": "Read it carefully every time."},
+    {"type": "single", "prompt": "In a plan, -/+ on a database resource means:", "options": ["A small tag change", "The database will be destroyed and re-created", "Nothing will happen", "A new read replica"], "correct": 1,
+     "explanation": "That can mean data loss."},
+    {"type": "single", "prompt": "Where should Terraform state be stored for a team?", "options": ["In Git", "Remotely, with locking, encryption and restricted access", "On one developer's laptop", "In an email"], "correct": 1,
+     "explanation": "State can contain secrets."},
+    {"type": "single", "prompt": "What is drift?", "options": ["Slow network", "Differences between the code and the real infrastructure, often from manual changes", "A Terraform command", "A database feature"], "correct": 1,
+     "explanation": "Make changes through code."},
+    {"type": "multiple", "prompt": "Which are benefits of IaC? (Choose all that apply.)", "options": ["Repeatable environments", "Reviewable changes in pull requests", "Faster recovery in another region", "No need to understand the cloud"], "correct": [0, 1, 2],
+     "explanation": "You still need to understand what you're creating."},
+    {"type": "truefalse", "prompt": "OpenTofu is an open-source fork of Terraform that uses the same configuration language.", "correct": true,
+     "explanation": "Commands are similar (tofu instead of terraform)."}
+  ]
+}

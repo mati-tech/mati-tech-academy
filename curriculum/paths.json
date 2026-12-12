@@ -498,9 +498,7 @@
      "course": "network-security-and-monitoring"
     },
     {
-     "title": "Cloud fundamentals",
-     "division": "cloud-computing",
-     "note": "Coming soon."
+     "course": "cloud-fundamentals"
     },
     {
      "title": "Cloud architecture and design",
@@ -558,9 +556,7 @@
      "course": "git-development-workflow"
     },
     {
-     "title": "Cloud fundamentals",
-     "division": "cloud-computing",
-     "note": "Coming soon."
+     "course": "cloud-fundamentals"
     },
     {
      "course": "containers-with-docker"
@@ -601,9 +597,7 @@
    ],
    "steps": [
     {
-     "title": "Cloud fundamentals",
-     "division": "cloud-computing",
-     "note": "Coming soon.",
+     "course": "cloud-fundamentals",
      "optional": true
     },
     {
@@ -861,9 +855,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Cloud fundamentals",
-     "division": "cloud-computing",
-     "note": "Coming soon."
+     "course": "cloud-fundamentals"
     },
     {
      "title": "Infrastructure as code",
@@ -1705,9 +1697,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Cloud fundamentals",
-     "division": "cloud-computing",
-     "note": "Coming soon.",
+     "course": "cloud-fundamentals",
      "optional": true
     },
     {
@@ -2897,9 +2887,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Cloud fundamentals",
-     "division": "cloud-computing",
-     "note": "Coming soon.",
+     "course": "cloud-fundamentals",
      "optional": true
     },
     {
@@ -3618,9 +3606,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Cloud fundamentals",
-     "division": "cloud-computing",
-     "note": "Coming soon."
+     "course": "cloud-fundamentals"
     },
     {
      "title": "IT consulting practice",
@@ -3661,9 +3647,7 @@
    ],
    "steps": [
     {
-     "title": "Cloud fundamentals",
-     "division": "cloud-computing",
-     "note": "Coming soon."
+     "course": "cloud-fundamentals"
     },
     {
      "title": "System design",

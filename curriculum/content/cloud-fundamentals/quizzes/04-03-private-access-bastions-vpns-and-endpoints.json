@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: private access",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the main advantage of a session manager over a bastion host?", "options": ["It's faster", "No inbound ports are needed and access is controlled and logged through IAM", "It's free of IAM", "It works without an agent"], "correct": 1,
+     "explanation": "Nothing listens for SSH on the internet."},
+    {"type": "single", "prompt": "Which option connects an office network to a VPC over the internet with encryption?", "options": ["VPC peering", "Site-to-site VPN", "A gateway endpoint", "A CDN"], "correct": 1,
+     "explanation": "Dedicated links are the private-line alternative."},
+    {"type": "single", "prompt": "VPC A is peered with B, and B with C. Can A reach C through B?", "options": ["Yes", "No, peering is not transitive", "Only over IPv6", "Only with NAT"], "correct": 1,
+     "explanation": "Use a transit gateway for hub-and-spoke designs."},
+    {"type": "single", "prompt": "Private servers send lots of data to object storage through NAT. What's a cheaper, more private option?", "options": ["A public IP on each server", "A gateway VPC endpoint", "A bigger NAT gateway", "A CDN"], "correct": 1,
+     "explanation": "Traffic stays inside the provider's network."},
+    {"type": "single", "prompt": "What must you check before connecting two networks?", "options": ["That they use the same DNS provider", "That their IP ranges don't overlap", "That they have the same number of subnets", "Nothing"], "correct": 1,
+     "explanation": "Overlapping ranges can't be routed."},
+    {"type": "truefalse", "prompt": "Opening RDP to 0.0.0.0/0 for a day is an acceptable shortcut.", "correct": false,
+     "explanation": "Exposed RDP is attacked within minutes."}
+  ]
+}

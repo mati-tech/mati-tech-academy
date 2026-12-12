@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "cloud-fundamentals",
+ "title": "Cloud Fundamentals",
+ "division": "cloud-computing",
+ "level": "beginner",
+ "summary": "Understand and use the public cloud with confidence: service models, shared responsibility, regions, compute, storage, databases, networking, identity, monitoring, backups, automation and cost control, with examples from AWS and notes on other providers.",
+ "audience": "Students, developers, IT support staff and administrators who want to move from running everything on their own machines to the cloud. You should know basic networking and be comfortable on the command line; our Computer Fundamentals, Linux and Networking courses help.",
+ "outcomes": [
+  "Explain cloud service and deployment models and the shared responsibility model",
+  "Choose regions and availability zones for reliability and latency",
+  "Run applications on virtual machines, containers and serverless functions, and scale them",
+  "Choose suitable storage and managed database services and plan backups and recovery",
+  "Design a secure virtual network and apply least-privilege identity and access management",
+  "Monitor cloud workloads, automate them with infrastructure as code, and keep costs under control"
+ ],
+ "tools": [
+  "A cloud account with a free tier or trial credits (AWS is used in examples; Azure, Google Cloud or a regional provider works too)",
+  "The provider's command-line tool (for example the AWS CLI)",
+  "A terminal",
+  "A code editor"
+ ],
+ "tags": [
+  "cloud",
+  "aws",
+  "azure",
+  "google cloud",
+  "iaas",
+  "paas",
+  "serverless",
+  "s3",
+  "ec2",
+  "vpc",
+  "iam",
+  "cloud cost",
+  "finops",
+  "devops"
+ ],
+ "duration_hours": [
+  25,
+  40
+ ],
+ "prerequisites": [
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "NIST SP 800-145: The NIST Definition of Cloud Computing",
+   "url": "https://csrc.nist.gov/pubs/sp/800/145/final"
+  },
+  {
+   "title": "AWS documentation",
+   "url": "https://docs.aws.amazon.com/"
+  },
+  {
+   "title": "AWS Well-Architected Framework",
+   "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+  },
+  {
+   "title": "Microsoft Learn: Azure Fundamentals",
+   "url": "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "What the cloud is",
+   "description": "Models, responsibilities and global infrastructure.",
+   "lessons": [
+    {
+     "title": "What cloud computing is",
+     "objectives": [
+      "Define cloud computing",
+      "Compare IaaS, PaaS and SaaS"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Shared responsibility and choosing a provider",
+     "objectives": [
+      "Explain the shared responsibility model",
+      "Compare providers sensibly"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Regions, availability zones and your first account",
+     "objectives": [
+      "Choose regions and zones",
+      "Secure a new cloud account"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Compute",
+   "description": "Virtual machines, containers, serverless and scaling.",
+   "lessons": [
+    {
+     "title": "Virtual machines in the cloud",
+     "objectives": [
+      "Launch and connect to a VM",
+      "Choose instance types and images"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Containers and serverless",
+     "objectives": [
+      "Compare managed containers and functions",
+      "Know when each fits"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Scaling and load balancing",
+     "objectives": [
+      "Scale vertically and horizontally",
+      "Use load balancers and auto scaling"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Storage and data",
+   "description": "Storage types, managed databases and recovery.",
+   "lessons": [
+    {
+     "title": "Object, block and file storage",
+     "objectives": [
+      "Choose a storage type",
+      "Use object storage from the CLI"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Managed databases",
+     "objectives": [
+      "Compare self-managed and managed databases",
+      "Choose relational or NoSQL services"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Backups, durability and disaster recovery",
+     "objectives": [
+      "Define RPO and RTO",
+      "Plan backups and recovery"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Cloud networking",
+   "description": "Virtual networks, traffic and private connectivity.",
+   "lessons": [
+    {
+     "title": "Virtual networks, subnets and security groups",
+     "objectives": [
+      "Design a VPC with public and private subnets",
+      "Use security groups"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "DNS, load balancers and CDNs",
+     "objectives": [
+      "Route users to your app",
+      "Speed up delivery with a CDN"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Private access: bastions, VPNs and endpoints",
+     "objectives": [
+      "Reach private resources safely",
+      "Connect cloud and office networks"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Security and operations",
+   "description": "Identity, monitoring and automation.",
+   "lessons": [
+    {
+     "title": "Identity and access management",
+     "objectives": [
+      "Apply least privilege with users, roles and policies",
+      "Avoid long-lived keys"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Monitoring, logging and alerts",
+     "objectives": [
+      "Collect metrics and logs",
+      "Set useful alerts and audit trails"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Infrastructure as code and automation",
+     "objectives": [
+      "Explain infrastructure as code",
+      "Read a simple template"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Cost and design",
+   "description": "Costs, good architecture and the final check.",
+   "lessons": [
+    {
+     "title": "Cloud costs and FinOps",
+     "objectives": [
+      "Read pricing models",
+      "Set budgets and reduce waste"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Designing a reliable cloud application",
+     "objectives": [
+      "Apply well-architected principles",
+      "Design a small production setup"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Pass the final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

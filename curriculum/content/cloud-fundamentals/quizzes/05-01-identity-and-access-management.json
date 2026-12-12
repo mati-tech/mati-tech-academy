@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: IAM",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How should an application on a cloud VM get permissions to read a bucket?", "options": ["Access keys in the code", "A role attached to the VM, giving short-lived credentials", "The root user's password", "Making the bucket public"], "correct": 1,
+     "explanation": "Nothing to leak in code or images."},
+    {"type": "single", "prompt": "An Allow and an explicit Deny both match a request. What happens?", "options": ["Allowed", "Denied", "Random", "The newest rule wins"], "correct": 1,
+     "explanation": "Explicit deny always wins."},
+    {"type": "single", "prompt": "Which policy statement is most dangerous for an application?", "options": ["s3:GetObject on one bucket", "Action * on Resource *", "s3:ListBucket on one bucket", "logs:PutLogEvents on its log group"], "correct": 1,
+     "explanation": "It grants everything."},
+    {"type": "single", "prompt": "How should a GitHub Actions workflow deploy to the cloud?", "options": ["Store an admin access key as a secret", "Assume a role through OIDC federation", "Use the root user", "Email credentials to the runner"], "correct": 1,
+     "explanation": "No long-lived keys to leak."},
+    {"type": "single", "prompt": "An access key was pushed to a public repository. What is the first step?", "options": ["Delete the commit and hope", "Deactivate the key immediately, then check what it did", "Make the repository private only", "Change the account name"], "correct": 1,
+     "explanation": "Scanners find leaked keys within minutes."},
+    {"type": "truefalse", "prompt": "Separating production and development into different accounts limits the damage of mistakes.", "correct": true,
+     "explanation": "Accounts are strong isolation boundaries."}
+  ]
+}

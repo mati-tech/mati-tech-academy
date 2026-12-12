@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: DNS and CDNs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How should www.example.com point to a cloud load balancer?", "options": ["An A record with the load balancer's current IP", "A CNAME (or alias) to the load balancer's DNS name", "An MX record", "A TXT record"], "correct": 1,
+     "explanation": "Load balancer IPs can change."},
+    {"type": "single", "prompt": "What should you do before moving a site to a new address?", "options": ["Raise the TTL", "Lower the TTL in advance", "Delete the domain", "Disable HTTPS"], "correct": 1,
+     "explanation": "So resolvers pick up the change quickly."},
+    {"type": "single", "prompt": "Which content should never be cached at a CDN?", "options": ["Versioned JavaScript files", "Product images", "A logged-in user's account page", "Fonts"], "correct": 2,
+     "explanation": "Use Cache-Control: private, no-store."},
+    {"type": "single", "prompt": "What is a main benefit of managed certificates?", "options": ["Cheaper domains", "Automatic renewal, avoiding expired-certificate outages", "Faster databases", "No need for DNS"], "correct": 1,
+     "explanation": "Validation is usually via a DNS record."},
+    {"type": "single", "prompt": "Why restrict the origin to accept traffic only from the CDN?", "options": ["To save DNS costs", "So attackers can't bypass the CDN's protections", "It's required by HTTP", "To disable caching"], "correct": 1,
+     "explanation": "Otherwise the WAF and DDoS protection can be skipped."},
+    {"type": "truefalse", "prompt": "Versioned file names such as app.3f2a9c.js can be cached for a very long time.", "correct": true,
+     "explanation": "A new version gets a new name."}
+  ]
+}

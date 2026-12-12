@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: shared responsibility",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Who patches the operating system of an IaaS virtual machine?", "options": ["The provider", "The customer", "Nobody", "The hardware vendor"], "correct": 1,
+     "explanation": "With IaaS, the OS is yours."},
+    {"type": "single", "prompt": "Which responsibility always stays with the customer, even with SaaS?", "options": ["Physical security", "Hardware repairs", "Managing who has access and protecting the data", "Patching the application"], "correct": 2,
+     "explanation": "Identity, access and data remain yours."},
+    {"type": "single", "prompt": "A storage bucket was accidentally made public and data leaked. Under the shared responsibility model, whose failure is this?", "options": ["The provider's", "The customer's", "The internet's", "Nobody's"], "correct": 1,
+     "explanation": "Configuration is security in the cloud."},
+    {"type": "multiple", "prompt": "Which criteria matter when choosing a provider? (Choose all that apply.)", "options": ["Regions where data may legally be stored", "Services you actually need", "The logo's colour", "Egress and support costs"], "correct": [0, 1, 3],
+     "explanation": "Also compliance, skills and legal availability."},
+    {"type": "single", "prompt": "Which choice reduces lock-in?", "options": ["Using only proprietary services", "Running containers and open-source databases", "Never exporting data", "Configuring everything by hand"], "correct": 1,
+     "explanation": "Portable technologies run on many providers."},
+    {"type": "truefalse", "prompt": "Data transfer out of a cloud (egress) is usually free.", "correct": false,
+     "explanation": "It's often charged and can be significant."}
+  ]
+}

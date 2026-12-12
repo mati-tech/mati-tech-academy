@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: managed databases",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a managed database service typically handle for you?", "options": ["Your table design", "Patching, backups and failover options", "Your SQL queries", "Your app's passwords"], "correct": 1,
+     "explanation": "You still design schemas and configure access."},
+    {"type": "single", "prompt": "What does Multi-AZ provide?", "options": ["Faster queries", "A standby in another AZ with automatic failover", "Backups to another country", "A NoSQL interface"], "correct": 1,
+     "explanation": "It's for availability, not backup."},
+    {"type": "single", "prompt": "What are read replicas for?", "options": ["Writing data faster", "Spreading read-only queries across copies", "Encrypting data", "Storing files"], "correct": 1,
+     "explanation": "They lag slightly behind the primary."},
+    {"type": "single", "prompt": "Where should a production database usually be placed?", "options": ["A public subnet with a public IP", "A private subnet, reachable only from the app's security group", "On a developer's laptop", "In object storage"], "correct": 1,
+     "explanation": "Never expose databases to the internet."},
+    {"type": "single", "prompt": "Which is the best default for typical business data such as orders and customers?", "options": ["A cache", "A relational database", "A key-value store", "A file share"], "correct": 1,
+     "explanation": "Choose NoSQL only for clear reasons."},
+    {"type": "truefalse", "prompt": "A Multi-AZ standby protects you from someone accidentally deleting a table.", "correct": false,
+     "explanation": "The deletion is replicated; you need backups and point-in-time restore."}
+  ]
+}

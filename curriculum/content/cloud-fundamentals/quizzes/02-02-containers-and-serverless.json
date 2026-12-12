@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: containers and serverless",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What do you provide to a managed container service?", "options": ["A VM image", "A container image and settings", "Only a function", "Physical servers"], "correct": 1,
+     "explanation": "The platform runs and scales it."},
+    {"type": "single", "prompt": "Which workload fits a serverless function best?", "options": ["A 2-hour data processing job", "Resizing images when they are uploaded", "A database server", "A legacy Windows application"], "correct": 1,
+     "explanation": "Short, event-driven work."},
+    {"type": "single", "prompt": "Why must serverless functions be stateless?", "options": ["They have no code", "Each invocation may run in a fresh environment", "State is illegal", "They can't use databases"], "correct": 1,
+     "explanation": "Keep state in databases or storage."},
+    {"type": "single", "prompt": "What is a cold start?", "options": ["A crashed function", "The extra delay when a new function environment starts", "A frozen VM", "A backup restore"], "correct": 1,
+     "explanation": "Matters for latency-sensitive endpoints."},
+    {"type": "single", "prompt": "At constant high traffic, which is often cheaper than functions?", "options": ["Nothing", "Containers or VMs", "More functions", "SaaS"], "correct": 1,
+     "explanation": "Per-request billing adds up at scale."},
+    {"type": "truefalse", "prompt": "Container images are generally easier to move between providers than code written for one provider's function events.", "correct": true,
+     "explanation": "Containers are a portable standard."}
+  ]
+}

@@ -600,5 +600,33 @@
   "school": "mathematics-logic-physics",
   "description": "Explains losses, maximum likelihood, cross-entropy and gradient-based optimisation, and implements gradient descent.",
   "evidence": "Trains a small model with hand-written gradient descent and explains the effect of the learning rate."
+ },
+ {
+  "slug": "cloud-concepts",
+  "name": "Cloud concepts",
+  "school": "cloud-computing",
+  "description": "Explains cloud service and deployment models, shared responsibility, regions and availability zones, and how to choose services.",
+  "evidence": "Recommends IaaS, PaaS or SaaS for a scenario and states who is responsible for which security tasks."
+ },
+ {
+  "slug": "cloud-compute-storage",
+  "name": "Cloud compute and storage",
+  "school": "cloud-computing",
+  "description": "Launches and scales virtual machines, containers and serverless functions, and chooses object, block, file and database services.",
+  "evidence": "Deploys a small application with a managed database, a load balancer and object storage, and explains the choices."
+ },
+ {
+  "slug": "cloud-networking-security",
+  "name": "Cloud networking and identity",
+  "school": "cloud-computing",
+  "description": "Designs virtual networks with subnets and security groups, and applies least-privilege identity and access management.",
+  "evidence": "Writes a least-privilege IAM policy and a network design where only the load balancer is public."
+ },
+ {
+  "slug": "cloud-operations-cost",
+  "name": "Cloud operations and cost",
+  "school": "cloud-computing",
+  "description": "Monitors cloud resources, plans backups and recovery, automates with infrastructure as code, and controls costs.",
+  "evidence": "Produces a cost estimate, budget alert and backup plan with stated RPO and RTO for a small workload."
  }
 ]

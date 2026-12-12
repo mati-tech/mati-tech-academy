@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: cloud costs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which pricing model suits a fault-tolerant batch job that can be interrupted?", "options": ["On-demand", "Spot / preemptible", "3-year reserved", "Dedicated host"], "correct": 1,
+     "explanation": "Big discounts in exchange for possible interruption."},
+    {"type": "single", "prompt": "What do commitments (Savings Plans, Reserved Instances) suit best?", "options": ["Short experiments", "Steady baseline usage over 1–3 years", "Spiky unknown traffic", "Free-tier accounts"], "correct": 1,
+     "explanation": "Understand usage before committing."},
+    {"type": "single", "prompt": "Why tag every resource with project, environment and owner?", "options": ["Tags make resources faster", "To split costs and know who owns what", "Tags are required to launch resources", "To encrypt data"], "correct": 1,
+     "explanation": "Untagged resources become orphans nobody dares to delete."},
+    {"type": "single", "prompt": "Running a test environment only 50 of 168 hours per week cuts its hourly costs by about:", "options": ["10%", "30%", "70%", "100%"], "correct": 2,
+     "explanation": "50/168 ≈ 30% of the hours remain."},
+    {"type": "multiple", "prompt": "Which are common hidden cost sources? (Choose all that apply.)", "options": ["Data transfer out", "NAT gateway processing", "Unattached volumes and old snapshots", "Reading the pricing page"], "correct": [0, 1, 2],
+     "explanation": "Review them regularly."},
+    {"type": "truefalse", "prompt": "Prices are identical in every region, so the region doesn't affect cost.", "correct": false,
+     "explanation": "Prices differ by region; use the calculator."}
+  ]
+}
