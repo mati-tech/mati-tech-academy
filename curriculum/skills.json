@@ -943,5 +943,26 @@
   "school": "computer-hardware-architecture",
   "description": "Installs operating systems, drivers and printers, secures endpoints, recovers data and supports users professionally.",
   "evidence": "Prepares a ready-to-use computer for a user with OS, drivers, security and backups."
+ },
+ {
+  "slug": "lan-switching",
+  "name": "LAN switching",
+  "school": "networking-telecommunications",
+  "description": "Configures VLANs, 802.1Q trunks, spanning tree, EtherChannel and switch security features on enterprise switches.",
+  "evidence": "Builds a multi-switch network with VLANs, trunks and a chosen root bridge, and explains every port's role."
+ },
+ {
+  "slug": "ip-routing",
+  "name": "IP routing",
+  "school": "networking-telecommunications",
+  "description": "Configures static, inter-VLAN, OSPF, basic BGP and IPv6 routing, and reads routing tables to predict and fix paths.",
+  "evidence": "Builds a multi-router network with OSPF and an eBGP edge, and fixes injected routing faults."
+ },
+ {
+  "slug": "network-device-operations",
+  "name": "Network device operations",
+  "school": "networking-telecommunications",
+  "description": "Manages switches and routers securely: CLI, configuration backups, ACLs, NAT, monitoring with SNMP and syslog, and Python automation.",
+  "evidence": "Secures device management, backs up configurations automatically and documents a network."
  }
 ]

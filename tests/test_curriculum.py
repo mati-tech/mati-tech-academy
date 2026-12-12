@@ -211,6 +211,9 @@ def test_real_content_is_valid():
     pc = contents["pc-hardware-and-troubleshooting"]
     assert len(pc.lessons) == 18 and all(l.quiz for l in pc.lessons) and pc.capstone
     assert sum(1 for l in pc.lessons if l.practice) == 6
+    rs = contents["routing-and-switching"]
+    assert len(rs.lessons) == 18 and all(l.quiz for l in rs.lessons) and rs.capstone
+    assert sum(1 for l in rs.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

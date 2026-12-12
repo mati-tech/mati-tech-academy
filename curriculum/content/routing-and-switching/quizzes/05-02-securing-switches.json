@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: securing switches",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which feature blocks rogue DHCP servers on access ports?", "options": ["Port security", "DHCP snooping", "STP", "NAT"], "correct": 1, "explanation": "Only trusted ports may send DHCP offers."},
+    {"type": "single", "prompt": "Which feature stops ARP spoofing?", "options": ["Dynamic ARP Inspection", "PortFast", "HSRP", "VTP"], "correct": 0, "explanation": "Uses the snooping binding table."},
+    {"type": "single", "prompt": "What does port security defend against?", "options": ["Routing loops", "MAC flooding and unauthorised devices", "DNS attacks", "BGP leaks"], "correct": 1, "explanation": "Limits MAC addresses per port."},
+    {"type": "single", "prompt": "In 802.1X, which component is the RADIUS server?", "options": ["Supplicant", "Authenticator", "Authentication server", "Access point only"], "correct": 2, "explanation": "The switch is the authenticator."},
+    {"type": "single", "prompt": "Which SNMP version should be used?", "options": ["v1 with 'public'", "v2c with write access", "SNMPv3 with authentication and privacy", "None ever"], "correct": 2, "explanation": "authPriv."},
+    {"type": "truefalse", "prompt": "The uplink towards the DHCP server must be trusted when DHCP snooping is enabled.", "correct": true, "explanation": "Otherwise offers are dropped."}
+  ]
+}

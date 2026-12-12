@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: troubleshooting networks",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which approach starts with ping and traceroute at layer 3?", "options": ["Bottom up", "Top down", "Divide and conquer", "Random"], "correct": 2, "explanation": "Then move up or down."},
+    {"type": "single", "prompt": "An interface shows many CRC errors. Likely cause:", "options": ["Wrong VLAN", "Bad cable/optic or duplex mismatch", "Missing route", "ACL"], "correct": 1, "explanation": "Physical layer."},
+    {"type": "single", "prompt": "Traceroute shows the same two routers repeating. What's happening?", "options": ["Normal", "A routing loop", "DNS failure", "STP blocking"], "correct": 1, "explanation": "Packets bounce until TTL expires."},
+    {"type": "single", "prompt": "Why use extended ping with a source interface?", "options": ["It's faster", "To test the path and the return route from a specific network", "To encrypt pings", "To bypass ACLs"], "correct": 1, "explanation": "Checks routing both ways."},
+    {"type": "single", "prompt": "What's a risk of debug commands on production routers?", "options": ["None", "High CPU load affecting forwarding", "They delete configs", "They disable SSH"], "correct": 1, "explanation": "Filter and use carefully."},
+    {"type": "truefalse", "prompt": "A port in err-disabled state may have been shut down by BPDU Guard or port security.", "correct": true, "explanation": "Check logs for the reason."}
+  ]
+}

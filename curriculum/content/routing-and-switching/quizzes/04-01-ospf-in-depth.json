@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: OSPF in depth",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which area must all other OSPF areas connect to?", "options": ["Area 1", "Area 0", "Any stub area", "NSSA"], "correct": 1, "explanation": "The backbone."},
+    {"type": "single", "prompt": "What does an ABR do?", "options": ["Connects to the ISP only", "Connects areas and can summarise routes between them", "Elects the DR", "Runs BGP only"], "correct": 1, "explanation": "Area border router."},
+    {"type": "single", "prompt": "Two neighbours are stuck in EXSTART. The usual cause is:", "options": ["Wrong area", "MTU mismatch", "Wrong hostname", "DNS failure"], "correct": 1, "explanation": "Database description exchange fails."},
+    {"type": "single", "prompt": "Which LSA type carries routes between areas?", "options": ["Type 1", "Type 3", "Type 5", "Type 7"], "correct": 1, "explanation": "Summary LSAs, shown as O IA."},
+    {"type": "single", "prompt": "What is the best way to detect link failures in milliseconds?", "options": ["Hello 1 s timers everywhere", "BFD", "Static routes", "Reloading"], "correct": 1, "explanation": "Bidirectional Forwarding Detection."},
+    {"type": "truefalse", "prompt": "Neighbours with different Hello and Dead timers will not form an adjacency.", "correct": true, "explanation": "They must match."}
+  ]
+}

@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "slug": "routing-and-switching",
+ "title": "Routing and Switching",
+ "division": "networking-telecommunications",
+ "level": "intermediate",
+ "summary": "Build and run enterprise LANs and routed networks: device CLI, addressing plans, VLANs, trunks, spanning tree, EtherChannel, static and inter-VLAN routing, OSPF, BGP basics, IPv6, ACLs, NAT, switch security, wireless and troubleshooting.",
+ "audience": "Learners who have completed Networking Fundamentals and want to configure and troubleshoot switches and routers, for example on the way to CCNA or a network engineer role.",
+ "outcomes": [
+  "Configure switches and routers from the command line and manage their configurations",
+  "Design IPv4 and IPv6 addressing plans with VLSM",
+  "Build switched networks with VLANs, trunks, spanning tree and EtherChannel",
+  "Configure static, inter-VLAN, OSPF and basic BGP routing",
+  "Secure networks with ACLs, NAT, port security and 802.1X",
+  "Troubleshoot routed and switched networks methodically and automate routine tasks"
+ ],
+ "tools": [
+  "Cisco Packet Tracer",
+  "GNS3 or containerlab",
+  "FRRouting",
+  "Wireshark",
+  "Python"
+ ],
+ "tags": [
+  "networking",
+  "routing",
+  "switching",
+  "vlan",
+  "ospf",
+  "bgp",
+  "ccna"
+ ],
+ "duration_hours": [
+  26,
+  32
+ ],
+ "prerequisites": [
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "Cisco CCNA 200-301 exam topics",
+   "url": "https://learningnetwork.cisco.com/s/ccna-exam-topics"
+  },
+  {
+   "title": "FRRouting documentation",
+   "url": "https://docs.frrouting.org/"
+  },
+  {
+   "title": "RFC 2328: OSPF Version 2",
+   "url": "https://www.rfc-editor.org/rfc/rfc2328"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Network foundations in practice",
+   "lessons": [
+    {
+     "title": "How enterprise networks are built",
+     "objectives": [
+      "Describe access, distribution and core layers",
+      "Compare campus, branch and data centre designs",
+      "Choose between layer 2 and layer 3 boundaries"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Working with network devices",
+     "objectives": [
+      "Navigate CLI modes and configure basic device settings",
+      "Save, back up and restore configurations",
+      "Secure management access with SSH and local users"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Addressing plans and VLSM",
+     "objectives": [
+      "Plan IPv4 subnets with VLSM",
+      "Document an addressing plan",
+      "Verify plans with Python's ipaddress module"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Switching",
+   "lessons": [
+    {
+     "title": "VLANs and trunks",
+     "objectives": [
+      "Create VLANs and assign access ports",
+      "Configure 802.1Q trunks and the native VLAN",
+      "Verify and troubleshoot VLAN membership"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Spanning Tree Protocol",
+     "objectives": [
+      "Explain why loops break Ethernet networks",
+      "Describe root bridge election, port roles and states",
+      "Configure Rapid PVST+, PortFast and BPDU Guard"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "EtherChannel and gateway redundancy",
+     "objectives": [
+      "Bundle links with LACP",
+      "Explain first-hop redundancy with HSRP and VRRP",
+      "Verify bundles and failover"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Routing",
+   "lessons": [
+    {
+     "title": "How routers make decisions",
+     "objectives": [
+      "Read a routing table",
+      "Apply longest prefix match, administrative distance and metrics",
+      "Trace a packet's path hop by hop"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Static and inter-VLAN routing",
+     "objectives": [
+      "Configure static and default routes, including floating statics",
+      "Route between VLANs with router-on-a-stick and SVIs",
+      "Troubleshoot missing and asymmetric routes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "OSPF",
+     "objectives": [
+      "Explain link-state routing and the SPF algorithm",
+      "Configure single-area OSPFv2",
+      "Verify neighbours, the LSDB and routes"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Larger networks",
+   "lessons": [
+    {
+     "title": "OSPF in depth",
+     "objectives": [
+      "Design multi-area OSPF",
+      "Tune costs, timers and passive interfaces",
+      "Troubleshoot adjacency problems"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "BGP basics",
+     "objectives": [
+      "Explain why the internet uses BGP",
+      "Configure eBGP peering and advertise prefixes",
+      "Describe path selection and filtering basics"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "IPv6 routing",
+     "objectives": [
+      "Configure IPv6 addresses, SLAAC and DHCPv6",
+      "Configure static IPv6 and OSPFv3 routes",
+      "Troubleshoot dual-stack networks"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Services and security",
+   "lessons": [
+    {
+     "title": "ACLs, NAT and DHCP on routers",
+     "objectives": [
+      "Write standard and extended ACLs",
+      "Configure PAT and static NAT",
+      "Run DHCP and DHCP relay on routers"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Securing switches",
+     "objectives": [
+      "Configure port security, DHCP snooping and Dynamic ARP Inspection",
+      "Explain 802.1X network access control",
+      "Harden device management planes"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Wireless LANs",
+     "objectives": [
+      "Explain 802.11 standards, channels and roaming",
+      "Describe controller-based and cloud-managed WLANs",
+      "Secure Wi-Fi with WPA3 and 802.1X"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Operations",
+   "lessons": [
+    {
+     "title": "Troubleshooting routed and switched networks",
+     "objectives": [
+      "Apply a layered troubleshooting method",
+      "Use show commands, debug and packet captures",
+      "Resolve common VLAN, STP and routing faults"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Monitoring and network automation",
+     "objectives": [
+      "Collect SNMP, syslog and flow data",
+      "Back up configurations automatically",
+      "Automate device tasks with Python and APIs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Design and troubleshoot a small enterprise network",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

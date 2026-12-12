@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: EtherChannel and gateway redundancy",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How does STP treat an EtherChannel?", "options": ["Blocks all but one member", "As one logical link", "Ignores it", "Disables it"], "correct": 1, "explanation": "So all members forward."},
+    {"type": "single", "prompt": "Which is the standard negotiation protocol for EtherChannel?", "options": ["PAgP", "LACP", "DTP", "VTP"], "correct": 1, "explanation": "IEEE 802.3ad."},
+    {"type": "single", "prompt": "Can a single TCP flow use the combined bandwidth of all members?", "options": ["Yes", "No, each flow is hashed to one member", "Only on Fridays", "Only with IPv6"], "correct": 1, "explanation": "Many flows spread across members."},
+    {"type": "single", "prompt": "What do hosts use as their default gateway with HSRP?", "options": ["The active router's real IP", "The virtual IP", "The standby's MAC", "The DNS server"], "correct": 1, "explanation": "Shared by both routers."},
+    {"type": "single", "prompt": "Why configure 'preempt'?", "options": ["To disable failover", "So the higher-priority router takes back the active role after recovering", "To encrypt", "To bundle links"], "correct": 1, "explanation": "Otherwise the backup keeps the role."},
+    {"type": "truefalse", "prompt": "VRRP is an open standard, while HSRP is Cisco proprietary.", "correct": true, "explanation": "RFC 5798."}
+  ]
+}

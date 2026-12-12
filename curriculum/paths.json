@@ -364,9 +364,7 @@
      "course": "linux-fundamentals"
     },
     {
-     "title": "Routing and switching",
-     "division": "networking-telecommunications",
-     "note": "Coming soon."
+     "course": "routing-and-switching"
     },
     {
      "title": "Network services and troubleshooting",
@@ -417,9 +415,7 @@
      "course": "programming-fundamentals-python"
     },
     {
-     "title": "Routing and switching",
-     "division": "networking-telecommunications",
-     "note": "Coming soon."
+     "course": "routing-and-switching"
     },
     {
      "title": "Network services and troubleshooting",
@@ -463,9 +459,7 @@
      "optional": true
     },
     {
-     "title": "Routing and switching",
-     "division": "networking-telecommunications",
-     "note": "Coming soon."
+     "course": "routing-and-switching"
     },
     {
      "title": "Network design and architecture",

@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: enterprise network design",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which layer connects end devices such as PCs and access points?", "options": ["Core", "Distribution", "Access", "Internet edge"], "correct": 2, "explanation": "Access switches are in wiring closets."},
+    {"type": "single", "prompt": "What is a collapsed core?", "options": ["A failed core switch", "Combining core and distribution into one layer", "Removing the access layer", "A wireless-only network"], "correct": 1, "explanation": "Common for medium sites."},
+    {"type": "single", "prompt": "Why are redundant links a problem in layer 2 networks without protection?", "options": ["They're too fast", "They create loops that cause broadcast storms", "They need IPv6", "They disable DHCP"], "correct": 1, "explanation": "Spanning tree or routing prevents loops."},
+    {"type": "single", "prompt": "Which design is typical for modern data centres?", "options": ["Daisy chain", "Spine-leaf", "Token ring", "Bus"], "correct": 1, "explanation": "Equal-cost paths for east-west traffic."},
+    {"type": "single", "prompt": "Where does inter-VLAN routing typically happen in the traditional design?", "options": ["On end PCs", "On distribution (layer 3) switches", "On access points", "On printers"], "correct": 1, "explanation": "With gateway redundancy."},
+    {"type": "truefalse", "prompt": "Keeping layer 2 domains small limits the impact of broadcasts and loops.", "correct": true, "explanation": "Route close to the edge where practical."}
+  ]
+}

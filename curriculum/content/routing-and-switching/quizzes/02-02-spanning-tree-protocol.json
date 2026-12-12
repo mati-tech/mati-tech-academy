@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: Spanning Tree Protocol",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What problem does STP prevent?", "options": ["IP conflicts", "Layer 2 loops causing broadcast storms", "DNS failures", "Slow Wi-Fi"], "correct": 1, "explanation": "Frames have no TTL."},
+    {"type": "single", "prompt": "How is the root bridge chosen?", "options": ["Highest MAC", "Lowest bridge ID (priority, then MAC)", "Most ports", "Newest switch"], "correct": 1, "explanation": "Set priority deliberately."},
+    {"type": "single", "prompt": "Which port state results for redundant links in RSTP?", "options": ["Root", "Designated", "Alternate (blocked)", "Trunk"], "correct": 2, "explanation": "It unblocks on failure."},
+    {"type": "single", "prompt": "What does BPDU Guard do on an edge port?", "options": ["Speeds up DHCP", "Err-disables the port if it receives BPDUs", "Encrypts traffic", "Assigns VLANs"], "correct": 1, "explanation": "Stops rogue switches."},
+    {"type": "single", "prompt": "Which is the main advantage of RSTP over 802.1D?", "options": ["More VLANs", "Much faster convergence", "Encryption", "Fewer cables"], "correct": 1, "explanation": "About a second instead of 30–50."},
+    {"type": "truefalse", "prompt": "PortFast should be enabled on links between switches.", "correct": false, "explanation": "Only on edge ports to end devices."}
+  ]
+}

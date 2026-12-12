@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: addressing plans and VLSM",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which is NOT an RFC 1918 private range?", "options": ["10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "100.0.0.0/8"], "correct": 3, "explanation": "The others are private."},
+    {"type": "single", "prompt": "In VLSM, why allocate the largest subnets first?", "options": ["Tradition", "To keep subnets aligned and avoid unusable gaps", "It saves power", "Routers require it"], "correct": 1, "explanation": "Smaller subnets fill the remaining space."},
+    {"type": "single", "prompt": "How many usable hosts are in a /26?", "options": ["30", "62", "126", "254"], "correct": 1, "explanation": "64 addresses minus network and broadcast."},
+    {"type": "single", "prompt": "Which prefix is commonly used for point-to-point links to save addresses?", "options": ["/24", "/31", "/16", "/8"], "correct": 1, "explanation": "RFC 3021; /30 is also used."},
+    {"type": "single", "prompt": "Why build a hierarchical plan like 10.<site>.<function>.0/24?", "options": ["It looks nice", "Routes can be summarised and addresses are easy to interpret", "It uses more addresses", "Required by DHCP"], "correct": 1, "explanation": "One route per site."},
+    {"type": "truefalse", "prompt": "Using 192.168.1.0/24 for a corporate LAN can clash with home networks over VPN.", "correct": true, "explanation": "Pick less common ranges."}
+  ]
+}

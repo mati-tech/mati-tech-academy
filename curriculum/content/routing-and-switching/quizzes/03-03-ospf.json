@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: OSPF",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What type of routing protocol is OSPF?", "options": ["Distance vector", "Link-state", "Path vector", "Static"], "correct": 1, "explanation": "Routers share a topology map."},
+    {"type": "single", "prompt": "Which algorithm does OSPF use to compute best paths?", "options": ["Bellman-Ford", "Dijkstra's SPF", "Round robin", "Spanning tree"], "correct": 1, "explanation": "Shortest path first."},
+    {"type": "single", "prompt": "Why change the reference bandwidth?", "options": ["To save memory", "So 1, 10 and 100 Gbit/s links get different costs", "To enable IPv6", "To elect a DR"], "correct": 1, "explanation": "Default makes all ≥100 Mbit/s links cost 1."},
+    {"type": "single", "prompt": "What does a passive interface do in OSPF?", "options": ["Shuts the interface", "Advertises its network but sends no Hellos", "Blocks all traffic", "Makes it the DR"], "correct": 1, "explanation": "Use on user-facing interfaces."},
+    {"type": "single", "prompt": "Which neighbour state shows a complete adjacency?", "options": ["INIT", "FULL", "DOWN", "ATTEMPT"], "correct": 1, "explanation": "Databases are synchronised."},
+    {"type": "truefalse", "prompt": "Two OSPF routers must not share the same router ID.", "correct": true, "explanation": "Duplicates cause serious problems."}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: how routers make decisions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A router has routes 10.0.0.0/8 and 10.5.0.0/16. Which is used for 10.5.1.1?", "options": ["10.0.0.0/8", "10.5.0.0/16", "Both alternately", "Neither"], "correct": 1, "explanation": "Longest prefix match."},
+    {"type": "single", "prompt": "When is administrative distance used?", "options": ["Always first", "To choose between the same prefix learned from different sources", "To pick the longest prefix", "To assign VLANs"], "correct": 1, "explanation": "Prefix length is compared first."},
+    {"type": "single", "prompt": "What is the default AD of OSPF on Cisco routers?", "options": ["1", "20", "110", "120"], "correct": 2, "explanation": "Static is 1, eBGP 20."},
+    {"type": "single", "prompt": "What is a floating static route?", "options": ["A route without a next hop", "A static route with a high AD used as a backup", "A route for Wi-Fi", "A BGP route"], "correct": 1, "explanation": "Installed only when the preferred route disappears."},
+    {"type": "single", "prompt": "What changes at each hop as a packet is forwarded (without NAT)?", "options": ["Source and destination IP", "Layer 2 header and TTL", "TCP port", "Payload"], "correct": 1, "explanation": "IP addresses stay the same."},
+    {"type": "truefalse", "prompt": "A ping can fail because the destination has no route back to the source.", "correct": true, "explanation": "Check both directions."}
+  ]
+}

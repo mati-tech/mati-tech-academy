@@ -1,0 +1,21 @@
+{
+  "title": "Final quiz: Routing and Switching",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which layer of the hierarchical model connects end devices?", "options": ["Core", "Distribution", "Access", "Edge"], "correct": 2, "explanation": "Access switches in wiring closets."},
+    {"type": "single", "prompt": "Which command saves the running configuration?", "options": ["copy running-config startup-config", "show run", "reload", "erase startup-config"], "correct": 0, "explanation": "Or write memory."},
+    {"type": "single", "prompt": "How many usable hosts does a /27 provide?", "options": ["14", "30", "62", "126"], "correct": 1, "explanation": "32 minus 2."},
+    {"type": "single", "prompt": "What does an 802.1Q trunk do?", "options": ["Carries one VLAN untagged", "Carries multiple VLANs with tags", "Routes between VLANs", "Prevents loops"], "correct": 1, "explanation": "4-byte tags with VLAN IDs."},
+    {"type": "single", "prompt": "How is the STP root bridge chosen?", "options": ["Highest priority", "Lowest bridge ID", "Most VLANs", "Fastest ports"], "correct": 1, "explanation": "Priority, then MAC."},
+    {"type": "single", "prompt": "Which protocol bundles links using an open standard?", "options": ["PAgP", "LACP", "HSRP", "VTP"], "correct": 1, "explanation": "IEEE 802.3ad."},
+    {"type": "single", "prompt": "Routes 10.0.0.0/8 (OSPF) and 10.4.0.0/16 (static) exist. Which is used for 10.4.1.1?", "options": ["10.0.0.0/8", "10.4.0.0/16", "The default route", "Neither"], "correct": 1, "explanation": "Longest prefix match first."},
+    {"type": "single", "prompt": "Which command must be enabled for SVIs to route between VLANs on a Cisco layer 3 switch?", "options": ["ip routing", "spanning-tree", "vtp mode", "ip nat inside"], "correct": 0, "explanation": "Often forgotten."},
+    {"type": "single", "prompt": "Which algorithm does OSPF use?", "options": ["Bellman-Ford", "Dijkstra SPF", "DUAL", "Path vector"], "correct": 1, "explanation": "Link-state."},
+    {"type": "single", "prompt": "OSPF neighbours stuck in EXSTART usually have:", "options": ["Different hostnames", "An MTU mismatch", "Different VLAN names", "Different DNS servers"], "correct": 1, "explanation": "Make MTUs match."},
+    {"type": "single", "prompt": "Which BGP attribute chooses the exit from your own AS?", "options": ["MED", "LOCAL_PREF", "Origin", "Community only"], "correct": 1, "explanation": "Higher wins."},
+    {"type": "single", "prompt": "How do IPv6 hosts learn their default gateway?", "options": ["DHCPv6", "Router Advertisements", "ARP", "DNS"], "correct": 1, "explanation": "NDP."},
+    {"type": "single", "prompt": "What is at the end of every ACL?", "options": ["Implicit permit", "Implicit deny", "Logging", "NAT"], "correct": 1, "explanation": "Traffic not permitted is denied."},
+    {"type": "single", "prompt": "Which feature stops rogue DHCP servers?", "options": ["DHCP snooping", "PortFast", "OSPF", "CDP"], "correct": 0, "explanation": "Trust only uplinks."},
+    {"type": "single", "prompt": "Best security for corporate Wi-Fi:", "options": ["WEP", "Open", "WPA3/WPA2-Enterprise with 802.1X", "Shared PSK forever"], "correct": 2, "explanation": "Per-user credentials."}
+  ]
+}

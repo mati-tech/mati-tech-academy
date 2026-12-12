@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: wireless LANs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which 2.4 GHz channels don't overlap?", "options": ["1, 2, 3", "1, 6, 11", "2, 7, 12", "All of them"], "correct": 1, "explanation": "Only three."},
+    {"type": "single", "prompt": "What does a wireless LAN controller do?", "options": ["Replaces switches", "Centrally manages APs, RF and roaming", "Provides DNS", "Charges laptops"], "correct": 1, "explanation": "APs tunnel to it using CAPWAP."},
+    {"type": "single", "prompt": "Best security for staff Wi-Fi in an organisation:", "options": ["WEP", "Open network", "WPA3/WPA2-Enterprise with 802.1X", "A shared PSK written on the wall"], "correct": 2, "explanation": "Per-user credentials."},
+    {"type": "single", "prompt": "A crowded hall has strong signal but slow Wi-Fi. The likely issue is:", "options": ["Coverage", "Capacity and contention", "DNS", "IPv6"], "correct": 1, "explanation": "More APs at lower power."},
+    {"type": "single", "prompt": "How are SSIDs usually connected to the wired network?", "options": ["Each SSID maps to a VLAN", "All on VLAN 1", "Through NAT only", "Via BGP"], "correct": 0, "explanation": "Separates guests from staff."},
+    {"type": "truefalse", "prompt": "The 6 GHz band requires WPA3.", "correct": true, "explanation": "No legacy security there."}
+  ]
+}

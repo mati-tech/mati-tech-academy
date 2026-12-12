@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: static and inter-VLAN routing",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command creates a default route via 203.0.113.1?", "options": ["ip route 0.0.0.0 0.0.0.0 203.0.113.1", "ip default 203.0.113.1", "route add all", "default-gateway vlan 1"], "correct": 0, "explanation": "0.0.0.0/0."},
+    {"type": "single", "prompt": "What is a disadvantage of static routing?", "options": ["High CPU use", "No automatic adaptation to failures without extra tracking", "Can't route IPv4", "Needs BGP"], "correct": 1, "explanation": "Manual changes everywhere."},
+    {"type": "single", "prompt": "In router-on-a-stick, each VLAN gets:", "options": ["A separate physical router", "A subinterface with dot1Q encapsulation", "A new switch", "An access port"], "correct": 1, "explanation": "One trunk link to the switch."},
+    {"type": "single", "prompt": "Which command enables routing on a Cisco layer 3 switch?", "options": ["ip routing", "router enable", "switchport routing", "no switchport all"], "correct": 0, "explanation": "Often forgotten."},
+    {"type": "single", "prompt": "Why does an SVI stay down?", "options": ["Too many VLANs", "The VLAN doesn't exist or has no active ports", "IPv6 is on", "DHCP is off"], "correct": 1, "explanation": "Create the VLAN and connect a port."},
+    {"type": "truefalse", "prompt": "Static routes are needed in both directions for two-way communication.", "correct": true, "explanation": "Return routes matter."}
+  ]
+}

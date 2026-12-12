@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: VLANs and trunks",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What connects two devices in different VLANs?", "options": ["A hub", "Routing (a router or layer 3 switch)", "A longer cable", "STP"], "correct": 1, "explanation": "VLANs are separate broadcast domains."},
+    {"type": "single", "prompt": "What does 802.1Q add to frames on a trunk?", "options": ["A MAC address", "A VLAN tag with the VLAN ID", "An IP header", "Encryption"], "correct": 1, "explanation": "A 4-byte tag."},
+    {"type": "single", "prompt": "Which command adds VLAN 40 to an existing trunk allowed list without removing others?", "options": ["switchport trunk allowed vlan 40", "switchport trunk allowed vlan add 40", "vlan 40 trunk", "switchport access vlan 40"], "correct": 1, "explanation": "Without 'add' the list is replaced."},
+    {"type": "single", "prompt": "Which command shows trunk ports and their allowed VLANs?", "options": ["show vlan brief", "show interfaces trunk", "show ip route", "show clock"], "correct": 1, "explanation": "Also shows the native VLAN."},
+    {"type": "single", "prompt": "Why change the native VLAN to an unused VLAN?", "options": ["Speed", "To prevent double-tagging VLAN hopping attacks", "To enable DHCP", "Required by IPv6"], "correct": 1, "explanation": "Also don't use VLAN 1."},
+    {"type": "truefalse", "prompt": "An IP phone port can carry a data VLAN and a separate voice VLAN.", "correct": true, "explanation": "switchport voice vlan."}
+  ]
+}

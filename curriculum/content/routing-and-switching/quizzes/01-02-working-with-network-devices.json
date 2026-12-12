@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: working with network devices",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command enters global configuration mode from privileged EXEC?", "options": ["enable", "configure terminal", "show run", "interface"], "correct": 1, "explanation": "conf t"},
+    {"type": "single", "prompt": "Where is the configuration loaded at boot stored?", "options": ["running-config in RAM", "startup-config in NVRAM", "flash only as an image", "The PC"], "correct": 1, "explanation": "Save with copy run start."},
+    {"type": "single", "prompt": "Why use 'reload in 10' before a risky remote change?", "options": ["To speed it up", "If you lose access, the device reboots to the saved config", "To erase the config", "To enable Telnet"], "correct": 1, "explanation": "Cancel with reload cancel when it works."},
+    {"type": "single", "prompt": "Which line setting allows only SSH for remote access?", "options": ["transport input telnet", "transport input ssh", "login", "exec-timeout 0"], "correct": 1, "explanation": "Telnet is unencrypted."},
+    {"type": "single", "prompt": "Which command shows a quick summary of interfaces, IPs and status?", "options": ["show ip interface brief", "show clock", "show users", "show flash"], "correct": 0, "explanation": "sh ip int br"},
+    {"type": "truefalse", "prompt": "TACACS+ or RADIUS lets organisations centralise device logins and log commands.", "correct": true, "explanation": "AAA."}
+  ]
+}

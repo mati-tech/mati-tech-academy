@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: monitoring and automation",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which data source shows who talks to whom and how much?", "options": ["Syslog", "Flow data (NetFlow/IPFIX/sFlow)", "NTP", "CDP"], "correct": 1, "explanation": "Traffic flow records."},
+    {"type": "single", "prompt": "Why store configuration backups in Git?", "options": ["It's required by SNMP", "To see exactly what changed and when, and restore", "To speed up routers", "To encrypt devices"], "correct": 1, "explanation": "Change history."},
+    {"type": "single", "prompt": "Which Python library connects to many vendors' CLIs over SSH?", "options": ["Netmiko", "NumPy", "Flask", "Pandas"], "correct": 0, "explanation": "NAPALM and Nornir build on similar ideas."},
+    {"type": "single", "prompt": "What should automation start with?", "options": ["Mass config changes", "Read-only tasks such as backups and compliance checks", "Reloading all devices", "Deleting VLANs"], "correct": 1, "explanation": "Safe first steps."},
+    {"type": "single", "prompt": "Where should automation credentials be kept?", "options": ["In the script", "In a vault or environment variables", "In the Git repo", "In device banners"], "correct": 1, "explanation": "Never in code."},
+    {"type": "truefalse", "prompt": "NTP on all devices makes logs from different devices line up in time.", "correct": true, "explanation": "Essential for troubleshooting."}
+  ]
+}

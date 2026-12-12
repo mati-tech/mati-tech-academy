@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: ACLs, NAT and DHCP",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What happens to traffic that matches no ACL entry?", "options": ["Permitted", "Denied by the implicit deny", "Logged only", "Sent to DHCP"], "correct": 1, "explanation": "Every ACL ends with deny any."},
+    {"type": "single", "prompt": "Where should extended ACLs normally be placed?", "options": ["Close to the destination", "Close to the source", "On the ISP router", "On switches only"], "correct": 1, "explanation": "Drop unwanted traffic early."},
+    {"type": "single", "prompt": "What is the wildcard mask for a /24?", "options": ["255.255.255.0", "0.0.0.255", "0.0.255.255", "255.0.0.0"], "correct": 1, "explanation": "Inverted mask."},
+    {"type": "single", "prompt": "Which NAT type lets many inside hosts share one public IP?", "options": ["Static NAT", "PAT (overload)", "No NAT", "DHCP"], "correct": 1, "explanation": "Distinguished by ports."},
+    {"type": "single", "prompt": "Why is ip helper-address needed for a central DHCP server?", "options": ["DHCP uses broadcasts that routers don't forward", "To encrypt DHCP", "For IPv6 only", "To speed up DNS"], "correct": 0, "explanation": "The gateway relays requests."},
+    {"type": "truefalse", "prompt": "ACL entries are evaluated top down and the first match wins.", "correct": true, "explanation": "Order matters."}
+  ]
+}

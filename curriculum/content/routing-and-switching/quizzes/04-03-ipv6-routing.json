@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: IPv6 routing",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What prefix length should LAN subnets use in IPv6?", "options": ["/24", "/48", "/64", "/128"], "correct": 2, "explanation": "SLAAC requires /64."},
+    {"type": "single", "prompt": "How do IPv6 hosts learn their default gateway?", "options": ["DHCPv6", "Router Advertisements", "ARP", "DNS"], "correct": 1, "explanation": "Even with stateful DHCPv6."},
+    {"type": "single", "prompt": "Which protocol replaces ARP in IPv6?", "options": ["NDP (ICMPv6)", "IGMP", "RIP", "DHCPv6"], "correct": 0, "explanation": "Neighbor Discovery."},
+    {"type": "single", "prompt": "Which command enables IPv6 routing on Cisco IOS?", "options": ["ip routing", "ipv6 unicast-routing", "ipv6 enable all", "router ipv6"], "correct": 1, "explanation": "Also enables RAs."},
+    {"type": "single", "prompt": "What does RA Guard protect against?", "options": ["Loops", "Rogue Router Advertisements from unauthorised devices", "DNS spoofing", "BGP leaks"], "correct": 1, "explanation": "Configure on access switches."},
+    {"type": "truefalse", "prompt": "Blocking all ICMPv6 is a safe best practice.", "correct": false, "explanation": "It breaks NDP and path MTU discovery."}
+  ]
+}

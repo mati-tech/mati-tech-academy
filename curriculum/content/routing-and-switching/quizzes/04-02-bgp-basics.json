@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: BGP basics",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which transport and port does BGP use?", "options": ["UDP 520", "TCP 179", "IP protocol 89", "UDP 53"], "correct": 1, "explanation": "Peers form TCP sessions."},
+    {"type": "single", "prompt": "How does BGP prevent routing loops between ASes?", "options": ["TTL only", "Rejecting routes whose AS_PATH contains its own ASN", "Spanning tree", "Hello timers"], "correct": 1, "explanation": "Path vector."},
+    {"type": "single", "prompt": "Which attribute is commonly used to choose the outbound exit from your AS?", "options": ["MED", "LOCAL_PREF", "Router ID", "Origin"], "correct": 1, "explanation": "Higher is preferred."},
+    {"type": "single", "prompt": "Why filter outbound BGP advertisements to an ISP?", "options": ["Speed", "To avoid leaking routes and becoming transit for others' traffic", "Required for IPv6", "To enable OSPF"], "correct": 1, "explanation": "Advertise only your prefixes."},
+    {"type": "single", "prompt": "A neighbour stuck in 'Active' usually indicates:", "options": ["The session is working", "TCP connection problems to the peer", "Too many routes", "Wrong MED"], "correct": 1, "explanation": "Check IP, ACLs, remote-as."},
+    {"type": "truefalse", "prompt": "RPKI lets routers validate that an AS is authorised to originate a prefix.", "correct": true, "explanation": "Using signed ROAs."}
+  ]
+}
