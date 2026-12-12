@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: BIOS, UEFI and boot",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is POST?", "options": ["A network protocol", "The firmware's power-on self-test of core hardware", "A Windows service", "A printer setting"], "correct": 1,
+     "explanation": "Failures produce beep codes or debug LEDs."},
+    {"type": "single", "prompt": "Which partition table do UEFI systems normally use?", "options": ["MBR", "GPT", "FAT", "NTFS"], "correct": 1,
+     "explanation": "GPT supports large disks and many partitions."},
+    {"type": "single", "prompt": "What does Secure Boot do?", "options": ["Encrypts files", "Only allows signed, trusted boot loaders to run", "Speeds up the CPU", "Backs up the BIOS"], "correct": 1,
+     "explanation": "It blocks bootkits."},
+    {"type": "single", "prompt": "BitLocker typically stores its keys in:", "options": ["The GPU", "The TPM", "The keyboard", "The PSU"], "correct": 1,
+     "explanation": "Trusted Platform Module."},
+    {"type": "single", "prompt": "After changing the storage mode from AHCI to RAID, Windows fails with INACCESSIBLE_BOOT_DEVICE. Why?", "options": ["The disk is broken", "Windows lacks the driver for the new mode", "Secure Boot", "The monitor"], "correct": 1,
+     "explanation": "Change it back, or prepare drivers before switching."},
+    {"type": "truefalse", "prompt": "Clear CMOS resets firmware settings to defaults.", "correct": true,
+     "explanation": "Useful after a bad configuration."}
+  ]
+}

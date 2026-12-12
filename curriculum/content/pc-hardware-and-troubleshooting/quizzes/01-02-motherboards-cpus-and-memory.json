@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: motherboards, CPUs and memory",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Besides the socket, what must you check before installing a CPU?", "options": ["The keyboard model", "The motherboard's CPU support list and firmware version", "The monitor size", "Nothing"], "correct": 1,
+     "explanation": "A firmware update may be needed."},
+    {"type": "single", "prompt": "Can DDR4 modules be installed in DDR5 slots?", "options": ["Yes", "No, they're physically and electrically different", "Only in laptops", "Only with XMP"], "correct": 1,
+     "explanation": "Different notches and voltages."},
+    {"type": "single", "prompt": "Why install RAM in matched pairs?", "options": ["Looks nicer", "Dual-channel operation doubles memory bandwidth", "It's cheaper", "Required for Wi-Fi"], "correct": 1,
+     "explanation": "Use the slots the manual specifies."},
+    {"type": "single", "prompt": "Laptops normally use which memory modules?", "options": ["DIMM", "SO-DIMM", "PCIe cards", "SATA"], "correct": 1,
+     "explanation": "Small outline DIMMs."},
+    {"type": "single", "prompt": "Why does a 1 TB SSD show as about 931 GB in Windows?", "options": ["It's faulty", "Makers use decimal units; Windows shows binary units", "Hidden malware", "The partition is damaged"], "correct": 1,
+     "explanation": "10¹² bytes ≈ 931 GiB."},
+    {"type": "truefalse", "prompt": "Without enabling XMP/EXPO, RAM may run slower than its rated speed.", "correct": true,
+     "explanation": "Enable the profile in firmware."}
+  ]
+}

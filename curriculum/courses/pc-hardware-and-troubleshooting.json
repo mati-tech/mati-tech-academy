@@ -1,0 +1,242 @@
+{
+ "schema": 1,
+ "slug": "pc-hardware-and-troubleshooting",
+ "title": "PC Hardware and Troubleshooting",
+ "division": "computer-hardware-architecture",
+ "level": "beginner",
+ "summary": "Build, upgrade, repair and support computers: components, storage, power and cooling, laptops and peripherals, firmware and operating system installation, printers, a proven troubleshooting method, networking and security for support work, data recovery, and professional practice.",
+ "audience": "Beginners who want to work in IT support or help desks, students preparing for CompTIA A+, and anyone who wants to fix and upgrade their own computers. Basic computer use is enough; our Computer Fundamentals course helps.",
+ "outcomes": [
+  "Identify PC components and choose compatible parts for a build or upgrade",
+  "Assemble a PC safely and configure firmware, storage and an operating system",
+  "Support laptops, displays, peripherals and printers",
+  "Troubleshoot hardware, boot and operating system problems with a structured method",
+  "Connect and secure devices, remove malware and protect and recover data",
+  "Work professionally as a support technician with safety, documentation and customer care"
+ ],
+ "tools": [
+  "A desktop PC you can open (an old one is ideal) and a Phillips screwdriver",
+  "An anti-static wrist strap",
+  "A USB flash drive (16 GB or more)",
+  "Free tools: CPU-Z, HWiNFO, CrystalDiskInfo, MemTest86, Ventoy or Rufus"
+ ],
+ "tags": [
+  "pc hardware",
+  "troubleshooting",
+  "it support",
+  "comptia a+",
+  "repair",
+  "laptops",
+  "printers",
+  "help desk"
+ ],
+ "duration_hours": [
+  25,
+  40
+ ],
+ "prerequisites": [
+  "computer-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "CompTIA A+ certification objectives",
+   "url": "https://www.comptia.org/certifications/a"
+  },
+  {
+   "title": "Microsoft Learn: Windows client documentation",
+   "url": "https://learn.microsoft.com/en-us/windows/client-management/"
+  },
+  {
+   "title": "iFixit repair guides",
+   "url": "https://www.ifixit.com/"
+  },
+  {
+   "title": "Professor Messer: CompTIA A+ training",
+   "url": "https://www.professormesser.com/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Inside the computer",
+   "description": "Core components and how they fit together.",
+   "lessons": [
+    {
+     "title": "How a PC works",
+     "objectives": [
+      "Name the main components and their roles",
+      "Follow what happens when a computer starts"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Motherboards, CPUs and memory",
+     "objectives": [
+      "Match CPUs, sockets, chipsets and RAM",
+      "Read specifications and check compatibility"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Storage devices",
+     "objectives": [
+      "Compare HDDs, SATA SSDs and NVMe SSDs",
+      "Understand capacity, partitions and RAID"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Building and peripherals",
+   "description": "Power, cooling, assembly and devices.",
+   "lessons": [
+    {
+     "title": "Power, cooling and building a PC",
+     "objectives": [
+      "Choose a power supply and cooling",
+      "Assemble a PC safely step by step"
+     ],
+     "minutes": 40
+    },
+    {
+     "title": "Displays, ports and peripherals",
+     "objectives": [
+      "Identify connectors and display standards",
+      "Connect and configure peripherals"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Laptops and mobile devices",
+     "objectives": [
+      "Upgrade and repair common laptop parts",
+      "Support phones and tablets"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Firmware, operating systems and printers",
+   "description": "Making the hardware usable.",
+   "lessons": [
+    {
+     "title": "BIOS, UEFI and the boot process",
+     "objectives": [
+      "Configure UEFI settings safely",
+      "Explain Secure Boot, TPM and boot order"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Installing operating systems and drivers",
+     "objectives": [
+      "Create installation media and install Windows and Linux",
+      "Install and manage drivers and updates"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Printers and imaging devices",
+     "objectives": [
+      "Install, share and maintain printers",
+      "Fix common printing problems"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Troubleshooting",
+   "description": "A method and common problems.",
+   "lessons": [
+    {
+     "title": "A troubleshooting method",
+     "objectives": [
+      "Apply a structured troubleshooting process",
+      "Document problems and solutions"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Hardware troubleshooting",
+     "objectives": [
+      "Diagnose power, POST, memory, storage and overheating problems",
+      "Use diagnostic tools"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Boot and operating system troubleshooting",
+     "objectives": [
+      "Fix boot failures and blue screens",
+      "Use recovery tools and logs"
+     ],
+     "minutes": 35
+    }
+   ]
+  },
+  {
+   "title": "Networking and security for support",
+   "description": "Connections, threats and data.",
+   "lessons": [
+    {
+     "title": "Connecting devices to networks",
+     "objectives": [
+      "Set up wired and wireless connections and a small office router",
+      "Diagnose connectivity problems"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Malware removal and endpoint security",
+     "objectives": [
+      "Recognise and remove malware with a safe procedure",
+      "Harden and protect computers"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Backup, data recovery and disposal",
+     "objectives": [
+      "Set up backups and recover data",
+      "Wipe and dispose of devices securely"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Professional practice",
+   "description": "Working as a technician.",
+   "lessons": [
+    {
+     "title": "Working as a support technician",
+     "objectives": [
+      "Work safely and handle customers professionally",
+      "Use tickets, documentation and remote support"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Upgrades, purchasing and lifecycle",
+     "objectives": [
+      "Recommend upgrades and new purchases",
+      "Plan device lifecycles and total cost"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

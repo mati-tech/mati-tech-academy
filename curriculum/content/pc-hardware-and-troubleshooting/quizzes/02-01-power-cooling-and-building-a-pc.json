@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: power, cooling and building",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why should you never open a power supply?", "options": ["It voids the warranty only", "Capacitors inside can hold dangerous charges", "It's too heavy", "It has no screws"], "correct": 1,
+     "explanation": "Replace, don't repair."},
+    {"type": "single", "prompt": "What protects components from static electricity?", "options": ["Rubber gloves on carpet", "An anti-static wrist strap and anti-static bags", "Working fast", "Wearing wool"], "correct": 1,
+     "explanation": "ESD can damage parts invisibly."},
+    {"type": "single", "prompt": "A new PC doesn't start; the 24-pin is connected. Which cable is often forgotten?", "options": ["SATA data", "CPU 8-pin (EPS) power", "Audio header", "Wi-Fi antenna"], "correct": 1,
+     "explanation": "The CPU needs its own power."},
+    {"type": "single", "prompt": "Where should the monitor be connected in a PC with a graphics card?", "options": ["Motherboard video output", "The graphics card's outputs", "USB", "Either always"], "correct": 1,
+     "explanation": "Integrated outputs are usually disabled."},
+    {"type": "single", "prompt": "What does a UPS do?", "options": ["Speeds up the CPU", "Keeps the PC running briefly during outages and allows clean shutdown", "Cools the PC", "Backs up files"], "correct": 1,
+     "explanation": "Essential where power is unreliable."},
+    {"type": "truefalse", "prompt": "PSU quality and protections matter more than the wattage number alone.", "correct": true,
+     "explanation": "A poor PSU can damage everything."}
+  ]
+}

@@ -208,6 +208,9 @@ def test_real_content_is_valid():
     cs = contents["cloud-security"]
     assert len(cs.lessons) == 18 and all(l.quiz for l in cs.lessons) and cs.capstone
     assert sum(1 for l in cs.lessons if l.practice) == 6
+    pc = contents["pc-hardware-and-troubleshooting"]
+    assert len(pc.lessons) == 18 and all(l.quiz for l in pc.lessons) and pc.capstone
+    assert sum(1 for l in pc.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

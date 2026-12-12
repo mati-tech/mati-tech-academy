@@ -1,0 +1,21 @@
+{
+  "title": "Final quiz: PC Hardware and Troubleshooting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which component holds running programs and data temporarily, and loses it when power is off?", "options": ["SSD", "RAM", "PSU", "UEFI"], "correct": 1, "explanation": "RAM is volatile."},
+    {"type": "single", "prompt": "Why does a '1 TB' drive show about 931 GB in Windows?", "options": ["Hidden viruses", "Manufacturers use decimal units, Windows binary units", "The drive is faulty", "Recycle Bin"], "correct": 1, "explanation": "10^12 bytes ≈ 931 GiB."},
+    {"type": "single", "prompt": "A new build powers on but has no display. Which cable is commonly forgotten?", "options": ["SATA data", "CPU 8-pin EPS power", "USB header", "Audio"], "correct": 1, "explanation": "The CPU needs its own power."},
+    {"type": "single", "prompt": "Which USB-C feature lets a laptop output video?", "options": ["USB Power Delivery", "DisplayPort Alt Mode or Thunderbolt", "Bluetooth", "NFC"], "correct": 1, "explanation": "Not every USB-C port has it."},
+    {"type": "single", "prompt": "What should you do with a swollen laptop battery?", "options": ["Keep using it", "Stop using/charging it and dispose of it safely", "Press it flat", "Puncture it"], "correct": 1, "explanation": "Fire risk."},
+    {"type": "single", "prompt": "Which firmware feature allows only signed boot loaders?", "options": ["XMP", "Secure Boot", "CSM", "Fast Boot"], "correct": 1, "explanation": "Protects against bootkits."},
+    {"type": "single", "prompt": "Which reinstall keeps apps and files?", "options": ["Clean install", "In-place upgrade (repair install)", "Disk wipe", "Format"], "correct": 1, "explanation": "Run setup from Windows."},
+    {"type": "single", "prompt": "Print jobs are stuck. What do you restart?", "options": ["DNS client", "Print Spooler service", "BIOS", "Monitor"], "correct": 1, "explanation": "And clear the spool folder."},
+    {"type": "single", "prompt": "What is the first step of the troubleshooting method?", "options": ["Replace parts", "Identify the problem", "Document", "Escalate"], "correct": 1, "explanation": "Question, reproduce, back up."},
+    {"type": "single", "prompt": "A drive's SMART data shows growing reallocated sectors. You should:", "options": ["Ignore it", "Back up and replace it", "Defragment it", "Run stress tests"], "correct": 1, "explanation": "It's failing."},
+    {"type": "single", "prompt": "Which WinRE option removes the update that broke booting?", "options": ["Uninstall Updates", "Disk Cleanup", "Defragment", "Paint"], "correct": 0, "explanation": "Troubleshoot → Advanced options."},
+    {"type": "single", "prompt": "A PC has a 169.254.x.x address. What failed?", "options": ["DNS", "DHCP", "The monitor", "The printer"], "correct": 1, "explanation": "APIPA means no DHCP lease."},
+    {"type": "single", "prompt": "What is the first action after confirming a malware infection?", "options": ["Reinstall Office", "Quarantine the PC from the network", "Email everyone", "Disable the firewall"], "correct": 1, "explanation": "Stop it spreading."},
+    {"type": "single", "prompt": "How should an SSD be sanitised before resale?", "options": ["Delete files", "Quick format", "Secure Erase / sanitize or crypto-erase", "Degauss"], "correct": 2, "explanation": "Degaussing doesn't affect SSDs."},
+    {"type": "single", "prompt": "Ticket priority is based on:", "options": ["Caller seniority alone", "Impact and urgency", "Ticket length", "Random order"], "correct": 1, "explanation": "Impact × urgency."}
+  ]
+}

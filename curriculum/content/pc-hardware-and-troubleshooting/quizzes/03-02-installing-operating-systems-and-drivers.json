@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: installing OSs and drivers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you always do before reinstalling an OS?", "options": ["Update the BIOS", "Back up user data and verify the backup", "Remove the RAM", "Disable the network"], "correct": 1,
+     "explanation": "Reinstalls can wipe data."},
+    {"type": "single", "prompt": "Which reinstall keeps apps and files?", "options": ["Clean install", "In-place upgrade / repair install", "Disk wipe", "Formatting C:"], "correct": 1,
+     "explanation": "Run setup from within Windows."},
+    {"type": "single", "prompt": "Why verify an ISO's checksum?", "options": ["To make it smaller", "To confirm the download is complete and untampered", "To activate it", "To install drivers"], "correct": 1,
+     "explanation": "Compare with the published hash."},
+    {"type": "single", "prompt": "Which file system works on Windows, macOS and Linux and supports large files?", "options": ["FAT32", "exFAT", "ext4", "NTFS only"], "correct": 1,
+     "explanation": "FAT32 is limited to 4 GB files."},
+    {"type": "single", "prompt": "A new graphics driver causes crashes. The quickest fix is:", "options": ["Reinstall Windows", "Roll Back Driver in Device Manager", "Replace the GPU", "Disable Windows Update forever"], "correct": 1,
+     "explanation": "Restore the previous version."},
+    {"type": "truefalse", "prompt": "Driver updater websites are a safe source of drivers.", "correct": false,
+     "explanation": "Use Windows Update or the manufacturer."}
+  ]
+}

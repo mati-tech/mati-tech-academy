@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: storage devices",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which drive is fastest?", "options": ["HDD", "SATA SSD", "NVMe SSD (PCIe 4.0)", "USB 2.0 stick"], "correct": 2,
+     "explanation": "Around 7,000 MB/s."},
+    {"type": "single", "prompt": "Why can't a 6 GB file be copied to a FAT32 drive?", "options": ["Virus", "FAT32 has a 4 GB maximum file size", "The drive is full", "USB is too slow"], "correct": 1,
+     "explanation": "Use exFAT or NTFS."},
+    {"type": "single", "prompt": "Which partition table is needed for UEFI boot on modern PCs?", "options": ["MBR", "GPT", "FAT", "RAID"], "correct": 1,
+     "explanation": "GUID partition table."},
+    {"type": "single", "prompt": "Rising reallocated sectors in S.M.A.R.T. data mean:", "options": ["The drive is getting faster", "The drive is failing; back up now", "Nothing", "The drive needs defragmenting"], "correct": 1,
+     "explanation": "Replace it soon."},
+    {"type": "single", "prompt": "Which RAID level survives one drive failure with two drives?", "options": ["RAID 0", "RAID 1", "None", "RAID 6"], "correct": 1,
+     "explanation": "Mirroring."},
+    {"type": "truefalse", "prompt": "RAID 1 protects files from accidental deletion.", "correct": false,
+     "explanation": "Deletion is mirrored too; RAID isn't backup."}
+  ]
+}

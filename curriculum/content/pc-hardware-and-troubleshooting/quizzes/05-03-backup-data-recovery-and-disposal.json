@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: backup, recovery and disposal",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does the 3-2-1 rule mean?", "options": ["3 PCs, 2 users, 1 server", "3 copies, 2 media types, 1 off-site", "3 passwords, 2 factors, 1 account", "Backup 3 times a day"], "correct": 1,
+     "explanation": "Add an offline/immutable copy against ransomware."},
+    {"type": "single", "prompt": "A restore from differential backups needs:", "options": ["Every backup ever", "The last full plus the latest differential", "Only the latest differential", "Only the first full"], "correct": 1,
+     "explanation": "Differentials contain changes since the last full."},
+    {"type": "single", "prompt": "Why isn't file sync alone a full backup?", "options": ["It's too slow", "Deletions and ransomware encryption sync too", "It's illegal", "It's always offline"], "correct": 1,
+     "explanation": "Version history helps but isn't a full backup strategy."},
+    {"type": "single", "prompt": "The right way to sanitise an SSD for resale is:", "options": ["Delete files", "Quick format", "Secure Erase / sanitize or crypto-erase", "Degaussing"], "correct": 2,
+     "explanation": "Degaussing doesn't work on SSDs."},
+    {"type": "single", "prompt": "A drive clicks and isn't detected. To recover important data you should:", "options": ["Run chkdsk repeatedly", "Stop powering it and use a professional recovery service", "Freeze it", "Open it in the office"], "correct": 1,
+     "explanation": "Further use can destroy data."},
+    {"type": "truefalse", "prompt": "An untested backup may fail when you need it.", "correct": true,
+     "explanation": "Test restores regularly."}
+  ]
+}

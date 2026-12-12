@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: working as a support technician",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In ITIL, 'I need access to the finance folder' is a:", "options": ["Incident", "Service request", "Problem", "Major outage"], "correct": 1,
+     "explanation": "Something wanted, not broken."},
+    {"type": "single", "prompt": "Priority is usually based on:", "options": ["Who shouts loudest", "Impact and urgency", "Ticket length", "Alphabetical order"], "correct": 1,
+     "explanation": "Impact × urgency."},
+    {"type": "single", "prompt": "A caller asks for a password reset. What must you do first?", "options": ["Reset it immediately", "Verify their identity", "Email the password to anyone", "Ignore them"], "correct": 1,
+     "explanation": "Attackers impersonate users."},
+    {"type": "single", "prompt": "Before connecting remotely to a user's PC, you should:", "options": ["Connect silently", "Get the user's consent and use approved tools", "Disable their antivirus", "Read their emails"], "correct": 1,
+     "explanation": "Consent and approved tools."},
+    {"type": "single", "prompt": "Which extinguisher type suits electrical fires?", "options": ["Water", "CO₂ / Class C (electrical)", "Foam only", "Sand bucket only"], "correct": 1,
+     "explanation": "Never water on live electrics."},
+    {"type": "truefalse", "prompt": "You should confirm with the user that the issue is resolved before closing a ticket.", "correct": true,
+     "explanation": "And document the fix."}
+  ]
+}

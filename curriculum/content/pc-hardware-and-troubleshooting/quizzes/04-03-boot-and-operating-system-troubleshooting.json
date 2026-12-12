@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: boot and OS troubleshooting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which tool rolls back system files and drivers while keeping personal files?", "options": ["Disk format", "System Restore", "Clean install", "BIOS update"], "correct": 1,
+     "explanation": "Uses restore points."},
+    {"type": "single", "prompt": "A problem disappears in Safe Mode. This suggests:", "options": ["Hardware failure", "A driver or startup program causes it", "The monitor is broken", "Nothing"], "correct": 1,
+     "explanation": "Safe Mode loads minimal drivers."},
+    {"type": "single", "prompt": "Which command repairs protected Windows system files?", "options": ["ipconfig /renew", "sfc /scannow", "ping", "format C:"], "correct": 1,
+     "explanation": "Run DISM first if sfc can't repair."},
+    {"type": "single", "prompt": "A blue screen names nvlddmkm.sys. What is the likely culprit?", "options": ["Printer", "NVIDIA graphics driver", "Keyboard", "Antivirus"], "correct": 1,
+     "explanation": "The driver file name tells you."},
+    {"type": "single", "prompt": "An app crashes for one user only on a shared PC. Likely cause:", "options": ["Bad CPU", "Something in that user's profile", "PSU", "Monitor"], "correct": 1,
+     "explanation": "Per-user problems point to the profile."},
+    {"type": "truefalse", "prompt": "After a bad update, you can uninstall it from Windows Recovery Environment.", "correct": true,
+     "explanation": "Troubleshoot → Advanced options → Uninstall Updates."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: connecting to networks",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A PC has address 169.254.10.5. What does this mean?", "options": ["It's working normally", "It didn't get a DHCP address", "DNS is broken only", "It's on the internet"], "correct": 1,
+     "explanation": "APIPA self-assigned address."},
+    {"type": "single", "prompt": "You can ping 8.8.8.8 but websites by name don't load. The likely problem is:", "options": ["Cable", "DNS", "Wi-Fi password", "Monitor"], "correct": 1,
+     "explanation": "Connectivity works, name resolution doesn't."},
+    {"type": "single", "prompt": "Which command shows IP address, gateway, DNS servers and MAC address in Windows?", "options": ["ipconfig /all", "chkdsk", "sfc", "tasklist"], "correct": 0,
+     "explanation": "Start here."},
+    {"type": "single", "prompt": "Which Wi-Fi security is current best practice?", "options": ["WEP", "WPA3 (or WPA2 if needed)", "Open network", "WPS PIN"], "correct": 1,
+     "explanation": "WEP is broken."},
+    {"type": "single", "prompt": "When share and NTFS permissions both apply, which wins?", "options": ["The most permissive", "The most restrictive", "Share only", "NTFS only"], "correct": 1,
+     "explanation": "Most restrictive combination."},
+    {"type": "truefalse", "prompt": "The Public network profile blocks network discovery and file sharing.", "correct": true,
+     "explanation": "Use it on untrusted networks."}
+  ]
+}

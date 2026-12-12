@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: how a PC works",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which component keeps data when the power is off?", "options": ["RAM", "Storage (SSD or HDD)", "CPU cache", "GPU memory"], "correct": 1,
+     "explanation": "RAM is volatile."},
+    {"type": "single", "prompt": "What runs first when you press the power button?", "options": ["Windows", "The firmware (UEFI/BIOS)", "The web browser", "The antivirus"], "correct": 1,
+     "explanation": "Then POST and boot."},
+    {"type": "single", "prompt": "Fans spin but there's no image and the PC beeps. The problem is most likely during:", "options": ["Operating system login", "POST (hardware check)", "Printing", "Network connection"], "correct": 1,
+     "explanation": "Beep codes identify the fault."},
+    {"type": "single", "prompt": "Which upgrade usually makes an old PC feel faster the most?", "options": ["A new mouse", "Replacing the hard drive with an SSD", "A bigger case", "A new keyboard"], "correct": 1,
+     "explanation": "Storage speed dominates everyday use."},
+    {"type": "single", "prompt": "What does the power supply do?", "options": ["Stores files", "Converts mains AC to DC for components", "Displays images", "Runs programs"], "correct": 1,
+     "explanation": "12 V, 5 V, 3.3 V rails."},
+    {"type": "truefalse", "prompt": "In many laptops, RAM is soldered to the motherboard and can't be upgraded.", "correct": true,
+     "explanation": "Check before buying."}
+  ]
+}

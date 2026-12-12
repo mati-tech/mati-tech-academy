@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: displays, ports and peripherals",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Does every USB-C port support video output?", "options": ["Yes", "No; it depends on the device and port capabilities", "Only on desktops", "Only with Bluetooth"], "correct": 1,
+     "explanation": "Look for DisplayPort Alt Mode or Thunderbolt."},
+    {"type": "single", "prompt": "Which shortcut quickly switches between extend and duplicate displays in Windows?", "options": ["Ctrl + C", "Windows key + P", "Alt + F4", "Ctrl + Z"], "correct": 1,
+     "explanation": "Project menu."},
+    {"type": "single", "prompt": "Text looks blurry on a monitor. The likely cause:", "options": ["Virus", "Not using the native resolution", "Too much RAM", "Wrong mouse"], "correct": 1,
+     "explanation": "Set native resolution and suitable scaling."},
+    {"type": "single", "prompt": "Where do you see a device with a driver problem in Windows?", "options": ["Task Scheduler", "Device Manager (yellow triangle)", "Paint", "Notepad"], "correct": 1,
+     "explanation": "Update, roll back or reinstall the driver."},
+    {"type": "single", "prompt": "A laptop won't charge from a USB-C dock. What do you check first?", "options": ["The keyboard", "Dock wattage, the charging-capable port and cable rating", "Screen brightness", "Wi-Fi"], "correct": 1,
+     "explanation": "Power Delivery needs matching capability."},
+    {"type": "truefalse", "prompt": "DisplayPort can daisy-chain multiple monitors using MST.", "correct": true,
+     "explanation": "If the monitors and GPU support it."}
+  ]
+}

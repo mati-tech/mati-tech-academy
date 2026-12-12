@@ -922,5 +922,26 @@
   "school": "cybersecurity",
   "description": "Hardens cloud configurations, protects data and networks, and maps controls to compliance frameworks.",
   "evidence": "Scans an account with posture tools, fixes high-risk findings and maps controls to a framework."
+ },
+ {
+  "slug": "pc-hardware-components",
+  "name": "PC hardware components",
+  "school": "computer-hardware-architecture",
+  "description": "Identifies components, checks compatibility, and builds and upgrades desktops and laptops safely.",
+  "evidence": "Builds or upgrades a PC with a documented, compatible parts list and working firmware setup."
+ },
+ {
+  "slug": "hardware-troubleshooting",
+  "name": "Hardware and OS troubleshooting",
+  "school": "computer-hardware-architecture",
+  "description": "Diagnoses hardware, boot and operating system problems with a structured method and tools.",
+  "evidence": "Diagnoses and fixes a faulty computer with a documented troubleshooting log."
+ },
+ {
+  "slug": "desktop-support",
+  "name": "Desktop support",
+  "school": "computer-hardware-architecture",
+  "description": "Installs operating systems, drivers and printers, secures endpoints, recovers data and supports users professionally.",
+  "evidence": "Prepares a ready-to-use computer for a user with OS, drivers, security and backups."
  }
 ]

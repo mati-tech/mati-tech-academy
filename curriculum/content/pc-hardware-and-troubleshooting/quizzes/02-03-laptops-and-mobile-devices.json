@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: laptops and mobile devices",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you do first after opening a laptop for repair?", "options": ["Remove the screen", "Disconnect the internal battery", "Apply thermal paste", "Turn it on"], "correct": 1,
+     "explanation": "Prevent shorts."},
+    {"type": "single", "prompt": "Which command creates a battery health report in Windows?", "options": ["ipconfig", "powercfg /batteryreport", "chkdsk", "sfc /scannow"], "correct": 1,
+     "explanation": "Compare design and full charge capacity."},
+    {"type": "single", "prompt": "A laptop's trackpad is pushed up and the case is bulging. What do you do?", "options": ["Keep charging it", "Stop using and charging it; replace and dispose of the battery safely", "Press it down", "Puncture it to release air"], "correct": 1,
+     "explanation": "Swollen lithium batteries can catch fire."},
+    {"type": "single", "prompt": "What does MDM let an organisation do when a phone is lost?", "options": ["Nothing", "Locate, lock and wipe company data", "Increase battery life", "Change the screen size"], "correct": 1,
+     "explanation": "Mobile device management."},
+    {"type": "single", "prompt": "A common cause of laptop overheating is:", "options": ["Too much storage", "Dust in fans and vents or blocked airflow", "A dark wallpaper", "Bluetooth"], "correct": 1,
+     "explanation": "Clean and replace thermal paste."},
+    {"type": "truefalse", "prompt": "Using a lower-wattage charger can make a laptop charge slowly or not at all under load.", "correct": true,
+     "explanation": "Match the manufacturer's rating."}
+  ]
+}

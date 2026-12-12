@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: hardware troubleshooting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A PC shows no lights and no fans. What do you check first?", "options": ["RAM", "Outlet, power cable and PSU switch", "Graphics driver", "Windows updates"], "correct": 1,
+     "explanation": "Start with power."},
+    {"type": "single", "prompt": "Which tool tests RAM thoroughly from a bootable USB?", "options": ["CHKDSK", "MemTest86", "Defrag", "ipconfig"], "correct": 1,
+     "explanation": "Run multiple passes."},
+    {"type": "single", "prompt": "A drive shows rising reallocated and pending sectors. You should:", "options": ["Ignore it", "Back up immediately and replace the drive", "Defragment it", "Overclock it"], "correct": 1,
+     "explanation": "It is failing."},
+    {"type": "single", "prompt": "Event ID 41 Kernel-Power means:", "options": ["Normal shutdown", "The system lost power or restarted without a clean shutdown", "Printer error", "Login failure"], "correct": 1,
+     "explanation": "Check PSU and temperatures."},
+    {"type": "single", "prompt": "A PC freezes only under heavy load. A likely cause:", "options": ["Wrong wallpaper", "Overheating or an insufficient PSU", "Keyboard layout", "Printer driver"], "correct": 1,
+     "explanation": "Load stresses cooling and power."},
+    {"type": "truefalse", "prompt": "A clicking or grinding hard drive should be backed up immediately.", "correct": true,
+     "explanation": "Mechanical failure is imminent."}
+  ]
+}

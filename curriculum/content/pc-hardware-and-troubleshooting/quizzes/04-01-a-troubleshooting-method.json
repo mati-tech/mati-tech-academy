@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: troubleshooting method",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the first step of the troubleshooting methodology?", "options": ["Replace the part", "Identify the problem", "Document", "Escalate"], "correct": 1,
+     "explanation": "Gather information and reproduce."},
+    {"type": "single", "prompt": "Why change only one thing at a time?", "options": ["It's slower", "To know which change fixed or caused the problem", "Policy only", "To save power"], "correct": 1,
+     "explanation": "Otherwise you can't tell."},
+    {"type": "single", "prompt": "Twenty users on one floor report the same problem at once. This suggests:", "options": ["Twenty broken PCs", "A shared cause such as the network or a server", "User error", "Monitor issues"], "correct": 1,
+     "explanation": "Check the scope."},
+    {"type": "single", "prompt": "Which tool shows a timeline of crashes, updates and installs?", "options": ["Paint", "Reliability Monitor", "Calculator", "Disk Cleanup"], "correct": 1,
+     "explanation": "perfmon /rel"},
+    {"type": "single", "prompt": "If your theory is not confirmed, you should:", "options": ["Close the ticket", "Form a new theory or escalate", "Reinstall Windows immediately", "Blame the user"], "correct": 1,
+     "explanation": "Step 3."},
+    {"type": "truefalse", "prompt": "The last step of the methodology is documenting findings, actions and outcomes.", "correct": true,
+     "explanation": "Good notes save time later."}
+  ]
+}

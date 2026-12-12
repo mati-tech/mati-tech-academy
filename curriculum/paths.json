@@ -77,9 +77,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "PC hardware and troubleshooting",
-     "division": "computer-hardware-architecture",
-     "note": "Coming soon."
+     "course": "pc-hardware-and-troubleshooting"
     },
     {
      "course": "windows-and-active-directory-administration"
@@ -127,9 +125,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "PC hardware and troubleshooting",
-     "division": "computer-hardware-architecture",
-     "note": "Coming soon."
+     "course": "pc-hardware-and-troubleshooting"
     },
     {
      "course": "communication-and-teamwork-for-engineers",
@@ -166,9 +162,7 @@
      "course": "networking-fundamentals"
     },
     {
-     "title": "PC hardware and troubleshooting",
-     "division": "computer-hardware-architecture",
-     "note": "Coming soon."
+     "course": "pc-hardware-and-troubleshooting"
     },
     {
      "course": "windows-and-active-directory-administration"

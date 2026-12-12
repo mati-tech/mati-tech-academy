@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: printers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which part of a laser printer melts toner onto paper?", "options": ["Drum", "Fuser", "ADF", "Print head"], "correct": 1,
+     "explanation": "It's hot; be careful."},
+    {"type": "single", "prompt": "Print jobs are stuck in the queue. What do you restart?", "options": ["The monitor", "The Print Spooler service", "DNS", "The BIOS"], "correct": 1,
+     "explanation": "Clear the spool folder too."},
+    {"type": "single", "prompt": "Why give network printers a reserved IP address?", "options": ["Faster printing", "So the address doesn't change and PCs keep finding it", "To save toner", "Required by USB"], "correct": 1,
+     "explanation": "Changing addresses cause 'offline' errors."},
+    {"type": "single", "prompt": "Toner rubs off the page easily. Which part is likely failing?", "options": ["Fuser", "Paper tray", "Network card", "Scanner glass"], "correct": 0,
+     "explanation": "Toner isn't being melted properly."},
+    {"type": "single", "prompt": "Which printer type is common for receipts and shipping labels?", "options": ["Laser", "Thermal", "Impact only", "3D"], "correct": 1,
+     "explanation": "Heat-sensitive paper or ribbons."},
+    {"type": "truefalse", "prompt": "Network printers should keep their default admin passwords for easy support.", "correct": false,
+     "explanation": "Change defaults and update firmware."}
+  ]
+}

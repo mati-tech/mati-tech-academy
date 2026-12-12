@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: upgrades, purchasing and lifecycle",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which upgrade usually gives the biggest improvement to a slow PC with a hard drive?", "options": ["New mouse", "Replacing the HDD with an SSD", "Bigger monitor", "New case"], "correct": 1,
+     "explanation": "Storage speed dominates responsiveness."},
+    {"type": "single", "prompt": "What does total cost of ownership include?", "options": ["Purchase price only", "Purchase, support, energy, downtime and disposal", "Shipping only", "Warranty only"], "correct": 1,
+     "explanation": "The full life cost."},
+    {"type": "single", "prompt": "A PC's CPU can't run a supported OS version. Best decision?", "options": ["Keep it unsupported", "Replace it (or repurpose with a supported OS)", "Add RAM", "Disable updates"], "correct": 1,
+     "explanation": "Unsupported OSs are a security risk."},
+    {"type": "single", "prompt": "Why standardise on a few PC models?", "options": ["They're always cheapest", "Easier support, imaging and spare parts", "Required by law", "Faster Wi-Fi"], "correct": 1,
+     "explanation": "Consistency saves support time."},
+    {"type": "single", "prompt": "Which information belongs in an asset record?", "options": ["User's password", "Asset tag, serial number, user, location, warranty end", "Browsing history", "Favourite colour"], "correct": 1,
+     "explanation": "Never store passwords there."},
+    {"type": "truefalse", "prompt": "Business laptops are typically refreshed every 3–4 years.", "correct": true,
+     "explanation": "Desktops 4–5."}
+  ]
+}
