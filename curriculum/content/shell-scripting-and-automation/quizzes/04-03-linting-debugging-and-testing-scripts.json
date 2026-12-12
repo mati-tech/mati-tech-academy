@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: linting, debugging and testing",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does ShellCheck do?", "options": ["Runs scripts in a sandbox", "Analyses scripts for common bugs and pitfalls", "Formats code only", "Encrypts scripts"], "correct": 1,
+     "explanation": "Each warning has a code and a wiki page."},
+    {"type": "single", "prompt": "ShellCheck reports SC2086 for cp $file /backup/. What's the fix?", "options": ["Ignore it", "Quote the variable: cp \"$file\" /backup/", "Use sudo", "Rename the file"], "correct": 1,
+     "explanation": "Unquoted variables are split and globbed."},
+    {"type": "single", "prompt": "What does bash -x script.sh show?", "options": ["Only errors", "Each command after expansion, prefixed with +", "The script's size", "Execution time"], "correct": 1,
+     "explanation": "You see the real values each command received."},
+    {"type": "single", "prompt": "Why be careful with set -x in production scripts?", "options": ["It's slow", "The trace prints variable values, which may include secrets", "It disables errors", "It deletes logs"], "correct": 1,
+     "explanation": "Turn it off around sensitive steps."},
+    {"type": "single", "prompt": "What is bats?", "options": ["A linter", "A test framework for Bash scripts", "A scheduler", "A JSON tool"], "correct": 1,
+     "explanation": "Bash Automated Testing System."},
+    {"type": "truefalse", "prompt": "Running ShellCheck and tests in CI helps catch script bugs before they reach servers.", "correct": true,
+     "explanation": "Every push gets checked."}
+  ]
+}

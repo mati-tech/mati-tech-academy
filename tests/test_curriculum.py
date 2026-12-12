@@ -178,6 +178,9 @@ def test_real_content_is_valid():
     api = contents["web-apis-with-python-and-fastapi"]
     assert len(api.lessons) == 18 and all(l.quiz for l in api.lessons) and api.capstone
     assert sum(1 for l in api.lessons if l.practice) == 6
+    sh = contents["shell-scripting-and-automation"]
+    assert len(sh.lessons) == 18 and all(l.quiz for l in sh.lessons) and sh.capstone
+    assert sum(1 for l in sh.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

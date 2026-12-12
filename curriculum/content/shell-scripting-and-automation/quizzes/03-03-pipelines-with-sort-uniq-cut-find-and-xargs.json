@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: pipelines and find",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why must you sort before uniq -c?", "options": ["uniq is slow", "uniq only merges adjacent duplicate lines", "sort adds counts", "It's not needed"], "correct": 1,
+     "explanation": "Sorting puts duplicates next to each other."},
+    {"type": "single", "prompt": "Which pipeline shows the 5 most common values?", "options": ["sort | head -5", "sort | uniq -c | sort -rn | head -n 5", "uniq | sort", "head -5 | uniq"], "correct": 1,
+     "explanation": "Count, then sort by count."},
+    {"type": "single", "prompt": "Which find command lists files modified more than 30 days ago?", "options": ["find . -mtime -30", "find . -type f -mtime +30", "find . -size +30", "find . -name 30"], "correct": 1,
+     "explanation": "+30 means more than 30 days."},
+    {"type": "single", "prompt": "Why use find -print0 | xargs -0?", "options": ["Faster", "File names with spaces or newlines stay intact", "To delete faster", "To sort"], "correct": 1,
+     "explanation": "Names are separated by zero bytes."},
+    {"type": "single", "prompt": "What should you do before a find command that deletes files?", "options": ["Nothing", "Run it without the delete action and read the list", "Use sudo", "Add -f"], "correct": 1,
+     "explanation": "A dry run prevents disasters."},
+    {"type": "truefalse", "prompt": "sort without -n puts \"10\" before \"9\".", "correct": true,
+     "explanation": "It compares text; use -n for numbers."}
+  ]
+}

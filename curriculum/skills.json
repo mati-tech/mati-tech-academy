@@ -698,5 +698,19 @@
   "school": "web-engineering",
   "description": "Tests APIs automatically, documents them, and deploys them with containers and environment-based configuration.",
   "evidence": "Ships an API with an automated test suite, a Docker image and a live deployment."
+ },
+ {
+  "slug": "text-processing",
+  "name": "Command-line text processing",
+  "school": "operating-systems",
+  "description": "Processes text and logs with grep, sed, awk, sort, uniq, cut, find, xargs and jq in pipelines.",
+  "evidence": "Produces a summary report from raw log files with a single, readable pipeline."
+ },
+ {
+  "slug": "robust-automation",
+  "name": "Robust automation",
+  "school": "operating-systems",
+  "description": "Makes scripts safe and reliable with strict mode, traps, locking, logging, linting and tests, and schedules them with cron or systemd timers.",
+  "evidence": "Automates a recurring task that runs unattended, logs its results, alerts on failure and can't run twice at once."
  }
 ]

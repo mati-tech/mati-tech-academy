@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: APIs and JSON",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why use curl --fail in scripts?", "options": ["To retry", "To exit with an error on HTTP 4xx/5xx instead of treating the error page as data", "To hide output", "To follow redirects"], "correct": 1,
+     "explanation": "Combine with -sS and --max-time."},
+    {"type": "single", "prompt": "What does jq -r '.servers[].name' print?", "options": ["The first name only", "Every server name, one per line, without quotes", "The JSON unchanged", "The number of servers"], "correct": 1,
+     "explanation": "[] iterates; -r prints raw strings."},
+    {"type": "single", "prompt": "Which jq expression keeps only servers with cpu above 80?", "options": [".servers | cpu > 80", ".servers[] | select(.cpu > 80)", "grep cpu", ".servers[80]"], "correct": 1,
+     "explanation": "select() filters."},
+    {"type": "single", "prompt": "How should a script build a JSON request body with user text?", "options": ["\"{\\\"text\\\": \\\"$msg\\\"}\" string concatenation", "jq -n --arg text \"$msg\" '{text: $text}'", "echo $msg", "sed"], "correct": 1,
+     "explanation": "jq escapes quotes and newlines correctly."},
+    {"type": "single", "prompt": "Where should an API token come from?", "options": ["Hard-coded in the script", "The environment or a protected file", "A public Git repo", "The command history"], "correct": 1,
+     "explanation": "Keep it out of logs too."},
+    {"type": "truefalse", "prompt": "Parsing JSON with grep and sed is as reliable as using jq.", "correct": false,
+     "explanation": "Use a real JSON parser."}
+  ]
+}

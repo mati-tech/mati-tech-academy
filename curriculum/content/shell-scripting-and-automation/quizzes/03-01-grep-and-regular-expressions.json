@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: grep and regex",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command shows lines that do NOT contain INFO?", "options": ["grep INFO", "grep -v INFO", "grep -c INFO", "grep -o INFO"], "correct": 1,
+     "explanation": "-v inverts the match."},
+    {"type": "single", "prompt": "What does ^ mean in a regular expression?", "options": ["Any character", "Start of the line", "Repeat", "End of the line"], "correct": 1,
+     "explanation": "$ is the end."},
+    {"type": "single", "prompt": "Why use grep -E for 'a+(b|c)'?", "options": ["It's faster", "Extended syntax supports + and (|) without backslashes", "To ignore case", "To search recursively"], "correct": 1,
+     "explanation": "Basic regexes need \\+ and \\|."},
+    {"type": "single", "prompt": "What does grep -oE 'ip=[0-9.]+' print?", "options": ["Whole matching lines", "Only the matching parts, one per line", "The count", "File names"], "correct": 1,
+     "explanation": "-o extracts matches."},
+    {"type": "single", "prompt": "grep 1.2 also matches \"1x2\". Why?", "options": ["A bug", "In a regex, . matches any character", "grep ignores dots", "Case-insensitivity"], "correct": 1,
+     "explanation": "Escape it (1\\.2) or use -F."},
+    {"type": "truefalse", "prompt": "Patterns should be in single quotes so the shell doesn't change them.", "correct": true,
+     "explanation": "Otherwise * and other characters may be expanded."}
+  ]
+}

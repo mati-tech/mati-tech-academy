@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: arguments, I/O and exit codes",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which expression gives all arguments, each kept as one word?", "options": ["$*", "$@", "\"$@\"", "$#"], "correct": 2,
+     "explanation": "Quoted \"$@\" keeps arguments with spaces intact."},
+    {"type": "single", "prompt": "What does ${1:-guest} give if no argument was passed?", "options": ["An error", "guest", "An empty string", "1"], "correct": 1,
+     "explanation": "${var:-default} supplies a default."},
+    {"type": "single", "prompt": "Which loop reads lines safely, keeping spaces and backslashes?", "options": ["for line in $(cat file)", "while IFS= read -r line", "read line", "while read line"], "correct": 1,
+     "explanation": "for over $(cat) splits on every space."},
+    {"type": "single", "prompt": "Where should a script print error messages?", "options": ["stdout", "stderr (>&2)", "A random file", "Nowhere"], "correct": 1,
+     "explanation": "So piped output stays clean."},
+    {"type": "single", "prompt": "What does mkdir backup && cd backup do if mkdir fails?", "options": ["Runs cd anyway", "Skips cd", "Deletes backup", "Loops"], "correct": 1,
+     "explanation": "&& runs the second command only on success."},
+    {"type": "truefalse", "prompt": "An exit code of 0 means failure.", "correct": false,
+     "explanation": "0 means success; 1–255 mean failure."}
+  ]
+}

@@ -1,0 +1,246 @@
+{
+ "schema": 1,
+ "slug": "shell-scripting-and-automation",
+ "title": "Shell Scripting and Automation",
+ "division": "operating-systems",
+ "level": "beginner",
+ "summary": "Automate everyday work on Linux with Bash: variables and quoting, conditions, loops, functions, arguments, text processing with grep, sed, awk and jq, strict error handling, logging, scheduling with cron and systemd timers, safe file handling, testing, and knowing when to switch to Python.",
+ "audience": "Anyone comfortable with the Linux command line (our Linux Fundamentals course) who wants to stop doing repetitive tasks by hand: students, IT support staff, system administrators, DevOps engineers and developers.",
+ "outcomes": [
+  "Write Bash scripts with correct quoting, variables, conditions, loops and functions",
+  "Handle arguments, options, input, output and exit codes like standard command-line tools",
+  "Process text, logs, CSV and JSON with grep, sed, awk, sort, find, xargs and jq",
+  "Make scripts robust with strict mode, traps, locking, logging and safe temporary files",
+  "Lint, debug and test scripts, and schedule them with cron and systemd timers",
+  "Decide when a task needs Python instead of a shell script"
+ ],
+ "tools": [
+  "A Linux system (Ubuntu or Debian, WSL 2, a VM or a cloud machine) with Bash 5",
+  "A text editor (VS Code with the ShellCheck extension works well)",
+  "ShellCheck and jq (sudo apt install shellcheck jq)"
+ ],
+ "tags": [
+  "bash",
+  "shell",
+  "scripting",
+  "automation",
+  "linux",
+  "grep",
+  "sed",
+  "awk",
+  "jq",
+  "cron",
+  "systemd",
+  "devops",
+  "sysadmin"
+ ],
+ "duration_hours": [
+  25,
+  35
+ ],
+ "prerequisites": [
+  "linux-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "GNU Bash Reference Manual",
+   "url": "https://www.gnu.org/software/bash/manual/bash.html"
+  },
+  {
+   "title": "ShellCheck",
+   "url": "https://www.shellcheck.net/"
+  },
+  {
+   "title": "Greg's Wiki: BashGuide and BashPitfalls",
+   "url": "https://mywiki.wooledge.org/BashGuide"
+  },
+  {
+   "title": "jq manual",
+   "url": "https://jqlang.org/manual/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "First scripts",
+   "description": "Why automate, the first script, and input and output.",
+   "lessons": [
+    {
+     "title": "Why automate with shell scripts",
+     "objectives": [
+      "Recognise tasks worth automating",
+      "Know what shell scripts are good and bad at"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Your first script: variables and quoting",
+     "objectives": [
+      "Write and run a script",
+      "Use variables and quotes correctly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Arguments, input, output and exit codes",
+     "objectives": [
+      "Use positional arguments and read",
+      "Redirect output and return exit codes"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Logic",
+   "description": "Conditions, loops and functions.",
+   "lessons": [
+    {
+     "title": "Conditions and tests",
+     "objectives": [
+      "Use if, [[ ]] and case",
+      "Test files, strings and numbers"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Loops",
+     "objectives": [
+      "Loop over lists, files and lines",
+      "Handle file names with spaces"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Functions, arrays and scope",
+     "objectives": [
+      "Write functions with local variables",
+      "Use indexed and associative arrays"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Text processing",
+   "description": "grep, sed, awk and pipelines.",
+   "lessons": [
+    {
+     "title": "grep and regular expressions",
+     "objectives": [
+      "Search text with grep",
+      "Write basic and extended regular expressions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "sed and awk",
+     "objectives": [
+      "Edit streams with sed",
+      "Process columns with awk"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Pipelines with sort, uniq, cut, find and xargs",
+     "objectives": [
+      "Build pipelines that summarise data",
+      "Find and act on files safely"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Robust scripts",
+   "description": "Error handling, options and quality.",
+   "lessons": [
+    {
+     "title": "Error handling and strict mode",
+     "objectives": [
+      "Use set -euo pipefail and its limits",
+      "Clean up with trap"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Options, usage messages and logging",
+     "objectives": [
+      "Parse options with getopts",
+      "Log and print usage like real tools"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Linting, debugging and testing scripts",
+     "objectives": [
+      "Find bugs with ShellCheck and bash -x",
+      "Test scripts automatically"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Automation in practice",
+   "description": "Scheduling, files and JSON.",
+   "lessons": [
+    {
+     "title": "Scheduling with cron and systemd timers",
+     "objectives": [
+      "Schedule jobs with cron",
+      "Use systemd timers and services"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Working with files safely: temp files, locks and backups",
+     "objectives": [
+      "Use temporary files and locks",
+      "Back up and rotate files safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Calling APIs and processing JSON",
+     "objectives": [
+      "Call APIs with curl",
+      "Process JSON with jq"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Beyond Bash",
+   "description": "Python for automation, a complete project, and the final check.",
+   "lessons": [
+    {
+     "title": "When to use Python instead",
+     "objectives": [
+      "Recognise the limits of shell scripts",
+      "Automate with Python's subprocess, pathlib and csv"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Automating a real task end to end",
+     "objectives": [
+      "Plan, build and run a complete automation",
+      "Monitor and maintain it"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Pass the final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

@@ -229,9 +229,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Shell scripting and automation",
-     "division": "operating-systems",
-     "note": "Coming soon."
+     "course": "shell-scripting-and-automation"
     },
     {
      "title": "Storage, backup and data centres",
@@ -286,9 +284,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Shell scripting and automation",
-     "division": "operating-systems",
-     "note": "Coming soon."
+     "course": "shell-scripting-and-automation"
     },
     {
      "course": "introduction-to-cybersecurity",
@@ -343,9 +339,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Shell scripting and automation",
-     "division": "operating-systems",
-     "note": "Coming soon."
+     "course": "shell-scripting-and-automation"
     },
     {
      "title": "Storage, backup and data centres",
@@ -863,9 +857,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Shell scripting and automation",
-     "division": "operating-systems",
-     "note": "Coming soon."
+     "course": "shell-scripting-and-automation"
     }
    ]
   },

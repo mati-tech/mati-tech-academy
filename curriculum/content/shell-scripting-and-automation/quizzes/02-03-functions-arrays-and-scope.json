@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: functions and arrays",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why use local inside functions?", "options": ["It's faster", "So variables stay inside the function and don't overwrite the caller's", "To export them", "It's required for arguments"], "correct": 1,
+     "explanation": "Without local, variables are global."},
+    {"type": "single", "prompt": "How does a Bash function return a string?", "options": ["return \"text\"", "By printing it, captured with $( )", "With exit", "It can't"], "correct": 1,
+     "explanation": "return only sets an exit code."},
+    {"type": "single", "prompt": "How do you loop over all elements of an array correctly?", "options": ["for x in ${arr}", "for x in \"${arr[@]}\"", "for x in $arr[@]", "for x in arr"], "correct": 1,
+     "explanation": "Quoted [@] keeps elements with spaces whole."},
+    {"type": "single", "prompt": "What gives the number of elements in an array?", "options": ["${arr}", "${#arr[@]}", "$#arr", "len(arr)"], "correct": 1,
+     "explanation": "${#arr[@]}."},
+    {"type": "single", "prompt": "What must you do before using string keys in an array?", "options": ["Nothing", "declare -A name", "export name", "local -i name"], "correct": 1,
+     "explanation": "Otherwise Bash makes an indexed array."},
+    {"type": "truefalse", "prompt": "Building command options in an array avoids quoting problems.", "correct": true,
+     "explanation": "Each option stays one word."}
+  ]
+}

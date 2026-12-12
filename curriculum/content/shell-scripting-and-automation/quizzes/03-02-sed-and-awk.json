@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: sed and awk",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does sed 's/cat/dog/g' do?", "options": ["Replaces the first cat per line", "Replaces every cat with dog on each line", "Deletes lines with cat", "Edits the file in place"], "correct": 1,
+     "explanation": "g means global on each line."},
+    {"type": "single", "prompt": "How do you edit a file in place with a backup?", "options": ["sed -n", "sed -i.bak '...' file", "sed > file", "sed -b"], "correct": 1,
+     "explanation": "Test the expression without -i first."},
+    {"type": "single", "prompt": "In awk -F, '{print $3}', what is printed?", "options": ["The third line", "The third comma-separated field of each line", "Three characters", "The file name"], "correct": 1,
+     "explanation": "-F sets the field separator."},
+    {"type": "single", "prompt": "When does an awk END block run?", "options": ["Before the first line", "After the last line", "On every line", "Never"], "correct": 1,
+     "explanation": "Ideal for totals."},
+    {"type": "single", "prompt": "Why put awk programs in single quotes?", "options": ["awk requires it", "So the shell doesn't replace $1 and other fields", "For speed", "To allow comments"], "correct": 1,
+     "explanation": "Double quotes let the shell expand $1."},
+    {"type": "truefalse", "prompt": "awk -F, handles quoted CSV fields containing commas correctly.", "correct": false,
+     "explanation": "Use a real CSV parser for such files."}
+  ]
+}

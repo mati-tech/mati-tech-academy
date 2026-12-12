@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: scheduling",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does the cron expression 30 2 * * * mean?", "options": ["Every 30 minutes", "Every day at 02:30", "On the 30th at 2 a.m.", "Every 2 hours"], "correct": 1,
+     "explanation": "Fields: minute, hour, day, month, weekday."},
+    {"type": "single", "prompt": "Which expression runs a job every 15 minutes?", "options": ["15 * * * *", "*/15 * * * *", "* 15 * * *", "0 */15 * * *"], "correct": 1,
+     "explanation": "15 * * * * runs at minute 15 of every hour."},
+    {"type": "single", "prompt": "A script works by hand but not in cron (command not found). The most likely cause?", "options": ["cron is broken", "cron's minimal PATH and environment", "The script is too long", "cron needs sudo"], "correct": 1,
+     "explanation": "Use absolute paths or set PATH."},
+    {"type": "single", "prompt": "Where does a systemd timer's job output go?", "options": ["Nowhere", "The journal (journalctl -u name.service)", "An email only", "/dev/null"], "correct": 1,
+     "explanation": "That's one advantage over cron."},
+    {"type": "single", "prompt": "What does Persistent=true do in a timer?", "options": ["Keeps the service running forever", "Runs a missed job when the machine comes back on", "Saves the log", "Disables the timer"], "correct": 1,
+     "explanation": "Useful for laptops and servers that were down."},
+    {"type": "truefalse", "prompt": "A % in a crontab command line must be escaped as \\%.", "correct": true,
+     "explanation": "Unescaped, cron treats it as a newline."}
+  ]
+}

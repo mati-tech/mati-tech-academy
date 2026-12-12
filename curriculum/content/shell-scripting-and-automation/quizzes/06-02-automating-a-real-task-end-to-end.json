@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: an end-to-end automation",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should come first when automating a manual routine?", "options": ["Writing code", "Writing down requirements, including failure behaviour and exit codes", "Buying a server", "Choosing colours"], "correct": 1,
+     "explanation": "Requirements guide every later decision."},
+    {"type": "single", "prompt": "Why does morning-check.sh exit with 1 when a check fails?", "options": ["By accident", "So systemd, cron and monitoring can see the run failed", "To restart the server", "Bash requires it"], "correct": 1,
+     "explanation": "Exit codes make failures visible."},
+    {"type": "single", "prompt": "Where should the webhook URL be kept?", "options": ["In the script", "In a protected environment file outside Git", "In the README", "In the log"], "correct": 1,
+     "explanation": "Webhook URLs are secrets."},
+    {"type": "single", "prompt": "How do you check that the alert path works?", "options": ["Hope", "Make a check fail on purpose (for example a low threshold) and confirm the alert arrives", "Read the code only", "Wait for a real outage"], "correct": 1,
+     "explanation": "Untested alerts often don't work."},
+    {"type": "single", "prompt": "What does flock -n 9 achieve in the script?", "options": ["Faster execution", "Prevents two runs at the same time", "Encrypts the report", "Opens a network port"], "correct": 1,
+     "explanation": "The second run exits immediately."},
+    {"type": "truefalse", "prompt": "Too many false alarms can make people ignore real ones.", "correct": true,
+     "explanation": "Tune thresholds regularly."}
+  ]
+}

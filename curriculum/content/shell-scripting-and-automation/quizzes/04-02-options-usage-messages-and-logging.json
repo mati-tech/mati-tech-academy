@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: options and logging",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In getopts \":d:xnvh\", what does the colon after d mean?", "options": ["-d is forbidden", "-d takes a value, available in $OPTARG", "-d is the default", "-d is a long option"], "correct": 1,
+     "explanation": "The leading colon enables your own error handling."},
+    {"type": "single", "prompt": "Why run shift $(( OPTIND - 1 )) after the getopts loop?", "options": ["To reset options", "To remove processed options so $1 is the first positional argument", "To exit", "To read stdin"], "correct": 1,
+     "explanation": "OPTIND is the index of the next argument."},
+    {"type": "single", "prompt": "What should a destructive script offer?", "options": ["No options", "A dry-run mode that shows what would happen", "Silent operation only", "Random behaviour"], "correct": 1,
+     "explanation": "Let users preview before changing anything."},
+    {"type": "single", "prompt": "Which command writes a message to the system journal?", "options": ["echo", "logger -t mytool \"message\"", "printf > /dev/log", "journalctl -w"], "correct": 1,
+     "explanation": "Read it with journalctl -t mytool."},
+    {"type": "single", "prompt": "Why avoid interactive prompts in scripts run by cron?", "options": ["Cron forbids read", "Nobody is there to answer, so the script hangs or fails", "Prompts are slow", "They break logging"], "correct": 1,
+     "explanation": "Offer a -y option instead."},
+    {"type": "truefalse", "prompt": "It's fine to log passwords if the log file is on a server.", "correct": false,
+     "explanation": "Never log secrets."}
+  ]
+}

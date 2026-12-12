@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: shell or Python",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which task is a better fit for Python than Bash?", "options": ["Restarting a service when a URL fails", "Merging CSV files with quoted fields and doing money calculations", "Compressing old log files", "Printing disk usage"], "correct": 1,
+     "explanation": "Real CSV parsing and decimals are easier in Python."},
+    {"type": "single", "prompt": "Why pass subprocess commands as a list, e.g. [\"rm\", path]?", "options": ["It's faster", "No shell is involved, so spaces and special characters can't cause injection", "Lists are required", "To run in parallel"], "correct": 1,
+     "explanation": "Avoid shell=True with variable input."},
+    {"type": "single", "prompt": "What does check=True do in subprocess.run?", "options": ["Checks syntax", "Raises an error if the command exits non-zero", "Checks the timeout", "Prints output"], "correct": 1,
+     "explanation": "Similar to set -e."},
+    {"type": "single", "prompt": "Which module gives a Python script options and --help automatically?", "options": ["sys", "argparse", "os", "csv"], "correct": 1,
+     "explanation": "Defaults, types and validation included."},
+    {"type": "single", "prompt": "Why use Decimal for prices?", "options": ["It's shorter", "It does exact decimal arithmetic, unlike float", "CSV requires it", "It's faster"], "correct": 1,
+     "explanation": "Floats round decimals."},
+    {"type": "truefalse", "prompt": "Python scripts can be scheduled with cron or systemd timers just like shell scripts.", "correct": true,
+     "explanation": "Use the full path to the right Python interpreter."}
+  ]
+}

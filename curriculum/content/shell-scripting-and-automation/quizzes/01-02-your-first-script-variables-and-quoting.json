@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: variables and quoting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which assignment is correct in Bash?", "options": ["name = \"Ali\"", "name=\"Ali\"", "$name=\"Ali\"", "set name \"Ali\""], "correct": 1,
+     "explanation": "No spaces around =."},
+    {"type": "single", "prompt": "With name=\"Ali\", what does echo 'Hi $name' print?", "options": ["Hi Ali", "Hi $name", "Hi", "An error"], "correct": 1,
+     "explanation": "Single quotes are literal."},
+    {"type": "single", "prompt": "file=\"my report.txt\"; rm $file — what goes wrong?", "options": ["Nothing", "The unquoted variable splits into \"my\" and \"report.txt\", so rm targets two other names", "rm refuses spaces", "It deletes the folder"], "correct": 1,
+     "explanation": "Always quote: rm \"$file\"."},
+    {"type": "single", "prompt": "What does $(( 7 / 2 )) give?", "options": ["3.5", "3", "4", "An error"], "correct": 1,
+     "explanation": "Bash arithmetic is integer only."},
+    {"type": "single", "prompt": "What does the line #!/usr/bin/env bash do?", "options": ["It's a comment only", "Tells the system to run the script with Bash", "Imports a library", "Sets a variable"], "correct": 1,
+     "explanation": "It's the shebang."},
+    {"type": "truefalse", "prompt": "today=$(date +%F) stores the output of the date command in the variable today.", "correct": true,
+     "explanation": "That's command substitution."}
+  ]
+}

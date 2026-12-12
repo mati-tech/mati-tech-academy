@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: files, locks and backups",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why use mktemp instead of /tmp/data.txt?", "options": ["It's shorter", "It creates a unique, unpredictable name with safe permissions", "It's faster", "It compresses files"], "correct": 1,
+     "explanation": "Fixed names can be guessed or pre-created by others."},
+    {"type": "single", "prompt": "How do you replace a config file so readers never see a half-written version?", "options": ["Write directly with >", "Write a temp file in the same folder, validate it, then mv it over the target", "Use cp", "Use >> to append"], "correct": 1,
+     "explanation": "A rename within one file system is atomic."},
+    {"type": "single", "prompt": "What does flock -n do when another process holds the lock?", "options": ["Waits forever", "Fails immediately so the script can exit", "Deletes the lock", "Kills the other process"], "correct": 1,
+     "explanation": "Without -n it waits."},
+    {"type": "single", "prompt": "Why is a flock lock better than a touch-created lock file?", "options": ["It's prettier", "It's released automatically when the process exits, even after a crash", "It's encrypted", "It works without a file"], "correct": 1,
+     "explanation": "Stale touch files block future runs."},
+    {"type": "single", "prompt": "Why write a backup as .part and rename it after verifying?", "options": ["To save space", "So a half-written archive never looks like a valid backup", "tar requires it", "To hide it"], "correct": 1,
+     "explanation": "Then verify with tar -tzf."},
+    {"type": "truefalse", "prompt": "Backups kept only on the same disk as the data are enough.", "correct": false,
+     "explanation": "Copy them off the machine and test restores."}
+  ]
+}

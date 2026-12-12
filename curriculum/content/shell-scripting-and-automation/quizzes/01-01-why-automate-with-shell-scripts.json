@@ -1,0 +1,16 @@
+{
+  "title": "Check yourself: why automate",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a shell script?", "options": ["A compiled program", "A text file of commands that a shell such as Bash runs", "A web page", "A database"], "correct": 1,
+     "explanation": "With variables, conditions and loops for decisions."},
+    {"type": "single", "prompt": "Which task is the best candidate for a shell script?", "options": ["Writing a novel", "Compressing and copying the week's log files to a backup folder every Friday", "A complex accounting system", "Designing a logo"], "correct": 1,
+     "explanation": "Repetitive, multi-step file work."},
+    {"type": "single", "prompt": "What is Bash not good at?", "options": ["Gluing commands together", "Managing files", "Complex data structures and floating-point maths", "Text pipelines"], "correct": 2,
+     "explanation": "Bash arithmetic is integer only; use Python for complex logic."},
+    {"type": "single", "prompt": "What does ShellCheck do?", "options": ["Runs scripts faster", "Finds common bugs and pitfalls in shell scripts", "Formats JSON", "Schedules jobs"], "correct": 1,
+     "explanation": "Lesson 4.3 covers it."},
+    {"type": "truefalse", "prompt": "Running a script from the internet with sudo without reading it is safe if the website looks professional.", "correct": false,
+     "explanation": "Always read scripts before running them, especially as root."}
+  ]
+}

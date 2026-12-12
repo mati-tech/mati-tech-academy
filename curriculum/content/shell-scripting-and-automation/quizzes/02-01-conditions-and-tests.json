@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: conditions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does if check in Bash?", "options": ["A Boolean variable", "The exit code of a command (0 means true)", "The output text", "Nothing"], "correct": 1,
+     "explanation": "if grep -q ...; then works because grep returns 0 on a match."},
+    {"type": "single", "prompt": "Which test is true if path is a directory?", "options": ["[[ -f path ]]", "[[ -d path ]]", "[[ -z path ]]", "[[ -x path ]]"], "correct": 1,
+     "explanation": "-f is for regular files."},
+    {"type": "single", "prompt": "How should you compare numbers in Bash?", "options": ["[[ $a > $b ]]", "(( a > b ))", "[[ \"$a\" == \"$b\" ]] only", "if a > b"], "correct": 1,
+     "explanation": "> inside [[ ]] compares strings."},
+    {"type": "single", "prompt": "What does [[ \"$file\" == *.log ]] check?", "options": ["That file contains .log", "That the name ends with .log (glob pattern)", "That the file exists", "That it's a regex"], "correct": 1,
+     "explanation": "Leave the pattern unquoted."},
+    {"type": "single", "prompt": "In a case statement, what does *) match?", "options": ["Only an asterisk", "Anything not matched by earlier patterns", "Empty strings only", "Numbers"], "correct": 1,
+     "explanation": "It's the catch-all branch."},
+    {"type": "truefalse", "prompt": "[[-f file]] without spaces works fine.", "correct": false,
+     "explanation": "Spaces after [[ and before ]] are required."}
+  ]
+}
