@@ -649,9 +649,7 @@
      "course": "containers-with-docker"
     },
     {
-     "title": "CI/CD pipelines",
-     "division": "devops-sre-platform-engineering",
-     "note": "Coming soon."
+     "course": "ci-cd-pipelines"
     },
     {
      "course": "kubernetes-fundamentals"
@@ -700,9 +698,7 @@
      "course": "kubernetes-fundamentals"
     },
     {
-     "title": "CI/CD pipelines",
-     "division": "devops-sre-platform-engineering",
-     "note": "Coming soon."
+     "course": "ci-cd-pipelines"
     },
     {
      "course": "infrastructure-as-code"
@@ -1441,9 +1437,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "CI/CD pipelines",
-     "division": "devops-sre-platform-engineering",
-     "note": "Coming soon."
+     "course": "ci-cd-pipelines"
     }
    ]
   },

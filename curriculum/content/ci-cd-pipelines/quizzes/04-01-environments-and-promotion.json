@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: environments and promotion",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should be deployed to production after staging passes?", "options": ["A fresh build", "The same artifact digest tested in staging", "The latest tag", "Source code"], "correct": 1,
+     "explanation": "Promote, don't rebuild."},
+    {"type": "single", "prompt": "How do environment secrets help security?", "options": ["They encrypt the code", "Only jobs targeting that environment (and allowed branches) can read them", "They speed up deploys", "They replace OIDC"], "correct": 1,
+     "explanation": "PR workflows can't see production secrets."},
+    {"type": "single", "prompt": "What is a preview environment?", "options": ["Production for VIPs", "A temporary deployment of a pull request", "A copy of the database", "A staging server forever"], "correct": 1,
+     "explanation": "Clean it up automatically."},
+    {"type": "single", "prompt": "When is a manual approval worth keeping?", "options": ["Always, for every change", "When a human adds real judgement, such as reviewing a risky migration", "Never", "Only on weekends"], "correct": 1,
+     "explanation": "Automate rubber-stamp checks."},
+    {"type": "single", "prompt": "How should configuration differ between environments?", "options": ["Different code branches", "Runtime configuration and secrets per environment", "Different Dockerfiles", "Manual edits on servers"], "correct": 1,
+     "explanation": "Twelve-factor config."},
+    {"type": "truefalse", "prompt": "Staging should resemble production as closely as is affordable.", "correct": true,
+     "explanation": "Otherwise it gives false confidence."}
+  ]
+}

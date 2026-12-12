@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: database migrations",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why must migrations be compatible with the old and new code?", "options": ["For style", "Both versions run at the same time during rolling, blue-green or canary deployments", "Databases require it", "To save storage"], "correct": 1,
+     "explanation": "Hence expand and contract."},
+    {"type": "single", "prompt": "What's the first step to rename a column safely?", "options": ["Rename it directly", "Add the new column (expand)", "Drop the old column", "Stop the app"], "correct": 1,
+     "explanation": "Then dual-write, backfill, switch reads, contract."},
+    {"type": "single", "prompt": "How should an index be created on a busy PostgreSQL table?", "options": ["CREATE INDEX during peak", "CREATE INDEX CONCURRENTLY", "Drop the table first", "Never index"], "correct": 1,
+     "explanation": "Doesn't block writes."},
+    {"type": "single", "prompt": "Where should migrations run?", "options": ["In every app instance at start-up", "Once, as a separate deployment step or job", "Manually by any developer", "In the browser"], "correct": 1,
+     "explanation": "Avoid races and crash loops."},
+    {"type": "single", "prompt": "How should a large backfill be done?", "options": ["One giant UPDATE", "In batches in a background job", "Not at all", "By hand"], "correct": 1,
+     "explanation": "Avoids long locks and replication lag."},
+    {"type": "truefalse", "prompt": "Setting a lock_timeout makes a blocked migration fail instead of queueing all other queries behind it.", "correct": true,
+     "explanation": "Then retry at a better time."}
+  ]
+}

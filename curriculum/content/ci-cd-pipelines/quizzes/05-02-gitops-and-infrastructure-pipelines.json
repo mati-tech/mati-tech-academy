@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: GitOps and infrastructure pipelines",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In pull-based GitOps, who applies changes to the cluster?", "options": ["The CI pipeline", "An agent inside the cluster such as Argo CD or Flux", "Developers with kubectl", "The registry"], "correct": 1,
+     "explanation": "CI doesn't need cluster credentials."},
+    {"type": "single", "prompt": "How is a production deployment promoted in GitOps?", "options": ["SSH to servers", "A reviewed pull request changing the production overlay", "Editing live objects", "Emailing ops"], "correct": 1,
+     "explanation": "Git records who and why."},
+    {"type": "single", "prompt": "When should terraform apply run in a pipeline?", "options": ["On every PR", "After merge, applying the reviewed plan with a write role", "From laptops", "Never"], "correct": 1,
+     "explanation": "Plan on PR, apply after merge."},
+    {"type": "single", "prompt": "What happens to a manual kubectl change in a cluster with Argo CD self-heal?", "options": ["It stays forever", "It's reverted to match Git", "It's copied to Git", "The cluster stops"], "correct": 1,
+     "explanation": "Make changes in Git instead."},
+    {"type": "single", "prompt": "Which credential should the plan step use?", "options": ["An admin key", "A read-only role", "A personal token", "None"], "correct": 1,
+     "explanation": "Least privilege; write only for apply."},
+    {"type": "truefalse", "prompt": "Rollback in GitOps is usually a Git revert.", "correct": true,
+     "explanation": "The agent syncs the previous state."}
+  ]
+}

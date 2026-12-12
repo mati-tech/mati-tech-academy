@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: testing in pipelines",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which checks should run first in a pipeline?", "options": ["Full E2E suite", "Cheap, fast checks like lint and unit tests", "Performance tests", "Manual QA"], "correct": 1,
+     "explanation": "Fast feedback, fail early."},
+    {"type": "single", "prompt": "How do you test against a real PostgreSQL in GitHub Actions?", "options": ["Mock everything", "A service container (or Testcontainers)", "Use production", "It isn't possible"], "correct": 1,
+     "explanation": "Disposable, real dependencies."},
+    {"type": "single", "prompt": "What should you do with a known flaky test?", "options": ["Retry it automatically forever", "Quarantine it with an owner and fix the cause", "Delete all tests", "Ignore red pipelines"], "correct": 1,
+     "explanation": "Flakiness destroys trust."},
+    {"type": "single", "prompt": "What is coverage most useful for?", "options": ["A 100% target at any cost", "Finding untested areas and protecting new code", "Measuring developer speed", "Replacing reviews"], "correct": 1,
+     "explanation": "Diff coverage on changed lines."},
+    {"type": "single", "prompt": "Roughly how fast should a pull request get its main CI signal?", "options": ["Within a day", "Within about 10 minutes", "Within an hour", "It doesn't matter"], "correct": 1,
+     "explanation": "Slow pipelines get ignored."},
+    {"type": "truefalse", "prompt": "Running migrations in CI integration tests helps catch migration bugs before production.", "correct": true,
+     "explanation": "Test as you deploy."}
+  ]
+}

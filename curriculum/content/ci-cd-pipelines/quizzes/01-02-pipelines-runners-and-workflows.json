@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: pipelines and workflows",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Where do GitHub Actions workflows live?", "options": ["In the README", ".github/workflows/*.yml", "In a database", "On the runner only"], "correct": 1,
+     "explanation": "Versioned with the code."},
+    {"type": "single", "prompt": "What does needs: test do on a job?", "options": ["Runs it before test", "Runs it only after the test job succeeds", "Skips tests", "Runs it in parallel"], "correct": 1,
+     "explanation": "Creates a dependency."},
+    {"type": "single", "prompt": "Why can't a later job see files built in an earlier job?", "options": ["Files are encrypted", "Each job runs on a fresh runner; pass files as artifacts", "Git deletes them", "They are cached"], "correct": 1,
+     "explanation": "Use upload/download-artifact."},
+    {"type": "single", "prompt": "What is a runner?", "options": ["A test framework", "The machine that executes jobs", "A Git branch", "A secret"], "correct": 1,
+     "explanation": "Hosted or self-hosted."},
+    {"type": "single", "prompt": "Which GitLab CI concept matches jobs running in order groups?", "options": ["stages", "artifacts", "variables", "services"], "correct": 0,
+     "explanation": "Jobs in a stage run in parallel."},
+    {"type": "truefalse", "prompt": "Setting permissions: contents: read limits what the workflow's automatic token can do.", "correct": true,
+     "explanation": "Least privilege."}
+  ]
+}

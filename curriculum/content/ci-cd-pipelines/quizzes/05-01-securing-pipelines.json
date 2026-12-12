@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: securing pipelines",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does OIDC replace in deployment workflows?", "options": ["Tests", "Long-lived cloud access keys stored as secrets", "Git", "Docker"], "correct": 1,
+     "explanation": "Short-lived credentials restricted by repo, branch or environment."},
+    {"type": "single", "prompt": "How should third-party actions be referenced?", "options": ["@main", "@latest", "A full commit SHA", "Any tag"], "correct": 2,
+     "explanation": "Tags can be moved; SHAs can't."},
+    {"type": "single", "prompt": "Why is pull_request_target dangerous if it builds the PR's code?", "options": ["It's slow", "It runs with secrets and write access, so an attacker's PR can steal them", "It skips tests", "It doesn't run"], "correct": 1,
+     "explanation": "A 'pwn request'."},
+    {"type": "single", "prompt": "How do you safely use a PR title in a run script?", "options": ["Insert ${{ github.event.pull_request.title }} directly", "Pass it via env and quote the variable", "Base64 it", "You can't use it"], "correct": 1,
+     "explanation": "Prevents script injection."},
+    {"type": "single", "prompt": "What should the default workflow token permissions be?", "options": ["write-all", "Read-only, with extra permissions per job as needed", "Admin", "None ever"], "correct": 1,
+     "explanation": "Least privilege."},
+    {"type": "truefalse", "prompt": "Self-hosted runners are safe to use for pull requests from public forks.", "correct": false,
+     "explanation": "Untrusted code could compromise the machine."}
+  ]
+}

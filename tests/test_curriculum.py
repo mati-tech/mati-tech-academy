@@ -199,6 +199,9 @@ def test_real_content_is_valid():
     sd = contents["system-design"]
     assert len(sd.lessons) == 18 and all(l.quiz for l in sd.lessons) and sd.capstone
     assert sum(1 for l in sd.lessons if l.practice) == 6
+    cicd = contents["ci-cd-pipelines"]
+    assert len(cicd.lessons) == 18 and all(l.quiz for l in cicd.lessons) and cicd.capstone
+    assert sum(1 for l in cicd.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

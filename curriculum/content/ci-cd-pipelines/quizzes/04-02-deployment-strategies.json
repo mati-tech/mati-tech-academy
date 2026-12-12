@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: deployment strategies",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which strategy offers instant rollback by switching traffic back?", "options": ["Recreate", "Blue-green", "Rolling", "Manual copy"], "correct": 1,
+     "explanation": "The old environment stays ready."},
+    {"type": "single", "prompt": "What makes a canary release safe?", "options": ["A long name", "Automated comparison of errors, latency and business metrics before increasing traffic", "Deploying at night", "Skipping tests"], "correct": 1,
+     "explanation": "Abort automatically when worse."},
+    {"type": "single", "prompt": "What do feature flags separate?", "options": ["Code from tests", "Deployment from release", "Frontend from backend", "Dev from QA"], "correct": 1,
+     "explanation": "Code can be deployed but off."},
+    {"type": "single", "prompt": "Errors are normal but conversions dropped 30% in the canary. What should happen?", "options": ["Continue to 100%", "Abort and roll back", "Ignore business metrics", "Restart servers"], "correct": 1,
+     "explanation": "Many bugs don't produce errors."},
+    {"type": "single", "prompt": "What must all zero-downtime strategies tolerate?", "options": ["No tests", "Old and new versions running at the same time", "Single servers", "Manual deploys"], "correct": 1,
+     "explanation": "Compatible APIs, messages and schemas."},
+    {"type": "truefalse", "prompt": "Old feature flags should be removed once a feature is fully released.", "correct": true,
+     "explanation": "Each flag adds code paths and risk."}
+  ]
+}

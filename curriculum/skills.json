@@ -859,5 +859,26 @@
   "school": "software-engineering",
   "description": "Connects services with APIs and queues and designs for failure with retries, idempotency, circuit breakers and rate limits.",
   "evidence": "Designs an asynchronous workflow that survives failures without losing or duplicating work."
+ },
+ {
+  "slug": "ci-pipelines",
+  "name": "Continuous integration pipelines",
+  "school": "devops-sre-platform-engineering",
+  "description": "Builds fast CI pipelines that lint, test and scan every change.",
+  "evidence": "Sets up a pipeline with tests, scans, caching and branch protection that runs in minutes."
+ },
+ {
+  "slug": "continuous-delivery",
+  "name": "Continuous delivery and deployment",
+  "school": "devops-sre-platform-engineering",
+  "description": "Promotes versioned artifacts through environments with safe deployment strategies and migrations.",
+  "evidence": "Deploys an app through staging to production with a canary and automatic rollback."
+ },
+ {
+  "slug": "software-supply-chain-security",
+  "name": "Software supply-chain security",
+  "school": "devops-sre-platform-engineering",
+  "description": "Secures pipelines and artifacts with OIDC, least privilege, pinned dependencies, SBOMs and signing.",
+  "evidence": "Publishes a signed container image with an SBOM from a pipeline without long-lived secrets."
  }
 ]

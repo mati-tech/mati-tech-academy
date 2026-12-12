@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: your first CI pipeline",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A matrix with 3 OSes and 4 Python versions creates how many jobs?", "options": ["7", "12", "3", "4"], "correct": 1,
+     "explanation": "3 × 4 combinations."},
+    {"type": "single", "prompt": "What turns a pipeline into a real quality gate?", "options": ["Nice colours", "Branch protection requiring its status checks before merging", "Running it weekly", "Email notifications"], "correct": 1,
+     "explanation": "Red pipelines can't be merged."},
+    {"type": "single", "prompt": "What does concurrency with cancel-in-progress do?", "options": ["Runs everything twice", "Cancels older runs for the same branch or PR when a new commit arrives", "Blocks merges", "Caches dependencies"], "correct": 1,
+     "explanation": "Saves minutes and gives faster feedback."},
+    {"type": "single", "prompt": "When a pipeline fails, what do you read first?", "options": ["The last line", "The first error in the failed job", "The README", "Nothing; just rerun"], "correct": 1,
+     "explanation": "Later errors are often consequences."},
+    {"type": "single", "prompt": "Why run CI on pull requests, not just main?", "options": ["To find problems before merging", "It's free", "GitHub requires it", "To skip reviews"], "correct": 0,
+     "explanation": "Keep main green."},
+    {"type": "truefalse", "prompt": "Pre-commit hooks replace the need for CI.", "correct": false,
+     "explanation": "They help locally; CI remains the authority."}
+  ]
+}

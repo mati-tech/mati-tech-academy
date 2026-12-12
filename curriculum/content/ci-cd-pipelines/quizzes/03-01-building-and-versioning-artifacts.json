@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: artifacts and versioning",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why build an artifact once and promote it?", "options": ["Saves disk", "Production then runs exactly what was tested", "Registries require it", "It's faster to type"], "correct": 1,
+     "explanation": "Rebuilding can change dependencies."},
+    {"type": "single", "prompt": "In semver, a backward-compatible new feature increases:", "options": ["MAJOR", "MINOR", "PATCH", "Nothing"], "correct": 1,
+     "explanation": "PATCH is for fixes; MAJOR for breaking changes."},
+    {"type": "single", "prompt": "Why avoid deploying the latest tag?", "options": ["It's slow", "It's mutable, so you can't tell exactly what's running or roll back reliably", "It's not allowed by Docker", "It's encrypted"], "correct": 1,
+     "explanation": "Deploy by immutable tag or digest."},
+    {"type": "single", "prompt": "What makes builds reproducible?", "options": ["Building on laptops", "Locked dependencies, pinned base images and clean CI builds", "Using latest everywhere", "Skipping tests"], "correct": 1,
+     "explanation": "Same inputs, same output."},
+    {"type": "single", "prompt": "How should environment differences be handled?", "options": ["Different builds per environment", "Runtime configuration for one artifact", "Editing code per environment", "Separate repositories"], "correct": 1,
+     "explanation": "Environment variables or config."},
+    {"type": "truefalse", "prompt": "A /version endpoint showing the commit helps answer what's running in production.", "correct": true,
+     "explanation": "Traceability."}
+  ]
+}

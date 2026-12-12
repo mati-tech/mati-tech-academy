@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: fast pipelines",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you do before optimising a slow pipeline?", "options": ["Buy bigger runners", "Measure where the time goes", "Delete tests", "Switch CI provider"], "correct": 1,
+     "explanation": "Find the real bottleneck."},
+    {"type": "single", "prompt": "What should a dependency cache key be based on?", "options": ["The date", "A hash of the lock file", "The branch name only", "A random number"], "correct": 1,
+     "explanation": "Refreshes when dependencies change."},
+    {"type": "single", "prompt": "What is test sharding?", "options": ["Deleting slow tests", "Splitting a test suite across several runners in parallel", "Running tests twice", "Encrypting tests"], "correct": 1,
+     "explanation": "For example pytest-split with a matrix."},
+    {"type": "single", "prompt": "How do you speed up Docker builds in GitHub Actions?", "options": ["Build without a Dockerfile", "BuildKit with cache-from/cache-to and a cache-friendly Dockerfile", "Use latest tags", "Disable caching"], "correct": 1,
+     "explanation": "Reuse layers between runs."},
+    {"type": "single", "prompt": "Path filters skip jobs. What keeps branch protection reliable?", "options": ["Nothing", "An always-run summary job used as the required check", "Removing protection", "Running everything always"], "correct": 1,
+     "explanation": "Skipped required checks can block or bypass merges."},
+    {"type": "truefalse", "prompt": "Moving the full E2E suite to post-merge or nightly runs can speed up PR feedback.", "correct": true,
+     "explanation": "Keep a small smoke set on PRs."}
+  ]
+}

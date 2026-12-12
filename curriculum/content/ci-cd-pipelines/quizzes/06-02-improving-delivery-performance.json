@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: improving delivery",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Where does most lead time usually go?", "options": ["CI pipeline execution", "Waiting: reviews, approvals, release trains", "Typing code", "Network latency"], "correct": 1,
+     "explanation": "Map the value stream to see it."},
+    {"type": "single", "prompt": "What did DORA research find about heavyweight change approval boards?", "options": ["They greatly reduce failures", "They slow delivery without reducing failures", "They are required for CI", "They improve morale"], "correct": 1,
+     "explanation": "Prefer peer review plus automation."},
+    {"type": "single", "prompt": "Which change usually reduces lead time most?", "options": ["Bigger PRs", "Smaller PRs and faster reviews", "Monthly releases", "More approvals"], "correct": 1,
+     "explanation": "Smaller batches flow faster."},
+    {"type": "single", "prompt": "What is the improvement loop?", "options": ["Buy a new tool yearly", "Measure, fix the biggest constraint, measure again", "Change everything at once", "Wait for problems"], "correct": 1,
+     "explanation": "Continuous improvement."},
+    {"type": "single", "prompt": "Which is a technical capability linked to good delivery?", "options": ["Long-lived feature branches", "Loosely coupled architecture allowing independent deployment", "Manual deployments", "Shared databases between teams"], "correct": 1,
+     "explanation": "Teams can ship without coordinating."},
+    {"type": "truefalse", "prompt": "Speeding up an 8-minute pipeline is the best fix when changes wait 9 days for review and approval.", "correct": false,
+     "explanation": "Fix the biggest constraint."}
+  ]
+}

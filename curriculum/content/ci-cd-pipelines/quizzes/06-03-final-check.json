@@ -1,0 +1,186 @@
+{
+  "title": "Final quiz: CI/CD Pipelines",
+  "pass_mark": 70,
+  "questions": [
+    {
+      "type": "single",
+      "prompt": "What is continuous integration?",
+      "options": [
+        "Monthly merges with manual tests",
+        "Frequent merges to main, each automatically built and tested",
+        "Deploying every commit without tests",
+        "Only nightly builds"
+      ],
+      "correct": 1,
+      "explanation": "Small changes, fast feedback."
+    },
+    {
+      "type": "single",
+      "prompt": "Which is a DORA metric?",
+      "options": [
+        "Lines of code",
+        "Lead time for changes",
+        "Number of meetings",
+        "Test count"
+      ],
+      "correct": 1,
+      "explanation": "Plus deployment frequency, change failure rate, recovery time."
+    },
+    {
+      "type": "single",
+      "prompt": "Why can't a deploy job see files from the build job by default?",
+      "options": [
+        "They're encrypted",
+        "Each job runs on a fresh runner; use artifacts",
+        "Git deletes them",
+        "Secrets block them"
+      ],
+      "correct": 1,
+      "explanation": "Upload and download artifacts."
+    },
+    {
+      "type": "single",
+      "prompt": "What makes CI a real quality gate?",
+      "options": [
+        "Email reports",
+        "Branch protection requiring status checks",
+        "Coloured badges",
+        "Nightly runs"
+      ],
+      "correct": 1,
+      "explanation": "Red checks can't be merged."
+    },
+    {
+      "type": "single",
+      "prompt": "What should you do with a flaky test?",
+      "options": [
+        "Retry it forever",
+        "Quarantine it with an owner and fix the cause",
+        "Ignore red builds",
+        "Delete all tests"
+      ],
+      "correct": 1,
+      "explanation": "Flakiness destroys trust."
+    },
+    {
+      "type": "single",
+      "prompt": "A secret was committed. The essential step is:",
+      "options": [
+        "Rewrite history only",
+        "Rotate the secret",
+        "Make the repo private",
+        "Nothing"
+      ],
+      "correct": 1,
+      "explanation": "Assume it was copied."
+    },
+    {
+      "type": "single",
+      "prompt": "Why build an artifact once and promote it?",
+      "options": [
+        "Saves disk space",
+        "Production runs exactly what was tested",
+        "Registries require it",
+        "It's faster to type"
+      ],
+      "correct": 1,
+      "explanation": "Rebuilds can differ."
+    },
+    {
+      "type": "single",
+      "prompt": "What does an SBOM provide?",
+      "options": [
+        "Test results",
+        "A list of components and versions in an artifact",
+        "A signature",
+        "A deployment plan"
+      ],
+      "correct": 1,
+      "explanation": "Answer 'are we affected?' quickly."
+    },
+    {
+      "type": "single",
+      "prompt": "Which strategy sends a small share of traffic to the new version first?",
+      "options": [
+        "Recreate",
+        "Canary",
+        "Big bang",
+        "Rolling only"
+      ],
+      "correct": 1,
+      "explanation": "With automated analysis."
+    },
+    {
+      "type": "single",
+      "prompt": "What do feature flags separate?",
+      "options": [
+        "Tests from code",
+        "Deployment from release",
+        "Frontend from backend",
+        "Staging from dev"
+      ],
+      "correct": 1,
+      "explanation": "Code ships off, turns on later."
+    },
+    {
+      "type": "single",
+      "prompt": "How do you rename a column without downtime?",
+      "options": [
+        "Rename directly",
+        "Expand and contract: add, dual-write, backfill, switch, drop later",
+        "Drop and recreate the table",
+        "Stop all servers"
+      ],
+      "correct": 1,
+      "explanation": "Compatible at every step."
+    },
+    {
+      "type": "single",
+      "prompt": "What does OIDC give CI pipelines?",
+      "options": [
+        "Faster builds",
+        "Short-lived cloud credentials without stored keys",
+        "Free runners",
+        "Code reviews"
+      ],
+      "correct": 1,
+      "explanation": "Trust restricted by repo, branch, environment."
+    },
+    {
+      "type": "single",
+      "prompt": "How should third-party actions be pinned?",
+      "options": [
+        "@main",
+        "A full commit SHA",
+        "@latest",
+        "Not at all"
+      ],
+      "correct": 1,
+      "explanation": "Tags can be moved."
+    },
+    {
+      "type": "single",
+      "prompt": "In pull-based GitOps, who applies changes to the cluster?",
+      "options": [
+        "The CI pipeline",
+        "An in-cluster agent like Argo CD or Flux",
+        "Developers",
+        "The registry"
+      ],
+      "correct": 1,
+      "explanation": "Git is the source of truth."
+    },
+    {
+      "type": "single",
+      "prompt": "Where does most lead time usually go?",
+      "options": [
+        "Pipeline execution",
+        "Waiting for reviews, approvals and release trains",
+        "Compiling",
+        "DNS"
+      ],
+      "correct": 1,
+      "explanation": "Map the value stream."
+    }
+  ]
+}

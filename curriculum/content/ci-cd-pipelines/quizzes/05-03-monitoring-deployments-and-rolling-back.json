@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: monitoring deployments",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should happen right after a production deployment?", "options": ["Nothing", "Health checks, smoke tests and comparison of key metrics", "A long meeting", "A new deployment"], "correct": 1,
+     "explanation": "Verify it works for users."},
+    {"type": "single", "prompt": "Users are affected after a deploy and the cause isn't obvious. What first?", "options": ["Investigate for an hour", "Roll back, then investigate", "Deploy again unchanged", "Wait for complaints"], "correct": 1,
+     "explanation": "Restore service first."},
+    {"type": "single", "prompt": "What makes a rollback quick and safe?", "options": ["Rebuilding from source", "Immutable artifacts and backward-compatible schema changes", "Manual server edits", "Deleting the database"], "correct": 1,
+     "explanation": "Redeploy the previous digest."},
+    {"type": "single", "prompt": "How is change failure rate calculated?", "options": ["Failed tests ÷ all tests", "Deployments causing failures ÷ all deployments", "Bugs per developer", "Downtime minutes"], "correct": 1,
+     "explanation": "Includes rollbacks and hotfixes."},
+    {"type": "single", "prompt": "How should DORA metrics be used?", "options": ["To rank individual developers", "To track team trends and find delivery bottlenecks", "To set bonuses", "Never"], "correct": 1,
+     "explanation": "Targets for individuals get gamed."},
+    {"type": "truefalse", "prompt": "Deployment annotations on dashboards help connect metric changes to releases.", "correct": true,
+     "explanation": "Most incidents follow changes."}
+  ]
+}

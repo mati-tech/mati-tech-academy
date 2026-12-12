@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: what CI/CD is",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is continuous integration?", "options": ["Deploying every Friday", "Merging small changes frequently to main, each automatically built and tested", "Writing integration tests only", "Running tests nightly"], "correct": 1,
+     "explanation": "At least daily integration with automated checks."},
+    {"type": "single", "prompt": "How does continuous deployment differ from continuous delivery?", "options": ["No difference", "Every passing change goes to production automatically, without manual approval", "It skips tests", "It deploys monthly"], "correct": 1,
+     "explanation": "Delivery keeps changes releasable; deployment releases them automatically."},
+    {"type": "single", "prompt": "Which is a DORA metric?", "options": ["Lines of code per day", "Lead time for changes", "Number of developers", "Test count"], "correct": 1,
+     "explanation": "Also deployment frequency, change failure rate, recovery time."},
+    {"type": "single", "prompt": "Why do small batches help?", "options": ["They use less disk", "They are easier to review, test, debug and roll back", "They need no tests", "They avoid Git"], "correct": 1,
+     "explanation": "Smaller risk per change."},
+    {"type": "single", "prompt": "The main branch pipeline is red. What should the team do?", "options": ["Keep merging", "Fix or revert immediately", "Wait for next week", "Disable the tests"], "correct": 1,
+     "explanation": "A broken main blocks everyone."},
+    {"type": "truefalse", "prompt": "DORA research found that high performers are both faster and more stable.", "correct": true,
+     "explanation": "Speed and stability go together."}
+  ]
+}

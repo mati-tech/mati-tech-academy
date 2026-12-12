@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: supply-chain security",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does an SBOM list?", "options": ["Bugs", "The components and versions inside an artifact", "Team members", "Build times"], "correct": 1,
+     "explanation": "SPDX or CycloneDX formats."},
+    {"type": "single", "prompt": "What does provenance prove?", "options": ["Code quality", "How and from what source an artifact was built", "That tests passed only", "The licence"], "correct": 1,
+     "explanation": "Repository, commit, workflow, builder."},
+    {"type": "single", "prompt": "What is keyless signing?", "options": ["Not signing", "Signing with the pipeline's short-lived OIDC identity instead of a stored private key", "Signing with a password", "Signing only on laptops"], "correct": 1,
+     "explanation": "Sigstore cosign with a transparency log."},
+    {"type": "single", "prompt": "What's the best way to publish to PyPI from CI?", "options": ["A long-lived API token in every repo", "Trusted publishing with OIDC", "Uploading from a laptop", "Emailing the package"], "correct": 1,
+     "explanation": "No stored tokens."},
+    {"type": "single", "prompt": "Signatures only help if:", "options": ["They are large", "Something verifies them before deployment", "They're in the README", "Images use latest"], "correct": 1,
+     "explanation": "Admission policies or deploy checks."},
+    {"type": "truefalse", "prompt": "Attackers can compromise users by tampering with a build pipeline rather than the running app.", "correct": true,
+     "explanation": "For example SolarWinds and Codecov."}
+  ]
+}

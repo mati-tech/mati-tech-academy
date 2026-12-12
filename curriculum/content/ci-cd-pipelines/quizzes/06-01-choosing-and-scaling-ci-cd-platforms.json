@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: CI/CD platforms at scale",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How do you avoid copying pipeline YAML into 100 repositories?", "options": ["Email it", "Versioned reusable workflows or templates", "Use no CI", "One giant repository only"], "correct": 1,
+     "explanation": "Owned by a platform team."},
+    {"type": "single", "prompt": "What should self-hosted runners be?", "options": ["Long-lived and shared by everyone", "Ephemeral, autoscaled and isolated by trust level", "Developers' laptops", "Public"], "correct": 1,
+     "explanation": "One job per fresh environment."},
+    {"type": "single", "prompt": "Which metric shows developers waiting for CI capacity?", "options": ["Coverage", "Runner queue time", "Lines of code", "Number of branches"], "correct": 1,
+     "explanation": "Scale runners when it grows."},
+    {"type": "single", "prompt": "Why version shared templates (@v3)?", "options": ["Decoration", "So changes roll out deliberately without breaking every repository at once", "GitHub requires it", "To hide them"], "correct": 1,
+     "explanation": "Consumers upgrade on purpose."},
+    {"type": "single", "prompt": "What helps monorepo pipelines stay fast?", "options": ["Running everything always", "Building and testing only affected projects with remote caching", "Removing tests", "Bigger commits"], "correct": 1,
+     "explanation": "Nx, Turborepo, Bazel, Pants."},
+    {"type": "truefalse", "prompt": "Setting timeout-minutes on jobs prevents stuck jobs from burning runner time.", "correct": true,
+     "explanation": "Also control artifact retention."}
+  ]
+}

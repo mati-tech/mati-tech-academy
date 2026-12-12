@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: quality and security scanning",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which scan finds known vulnerabilities in libraries you use?", "options": ["SAST", "Dependency scanning (SCA)", "Formatting", "DAST"], "correct": 1,
+     "explanation": "pip-audit, Dependabot, OSV-Scanner, Trivy."},
+    {"type": "single", "prompt": "A secret was committed and then removed from history. What must happen?", "options": ["Nothing", "Rotate the secret", "Make the repo private only", "Delete the branch"], "correct": 1,
+     "explanation": "Assume it was copied."},
+    {"type": "single", "prompt": "How should you introduce a scanner on a project with many old findings?", "options": ["Block every finding immediately", "Report first, then block new high/critical findings and burn down the backlog", "Never block anything", "Disable it"], "correct": 1,
+     "explanation": "Gradual gating keeps teams productive."},
+    {"type": "single", "prompt": "What does DAST test?", "options": ["Source code", "A running application", "Dependencies", "Git history"], "correct": 1,
+     "explanation": "For example OWASP ZAP against staging."},
+    {"type": "single", "prompt": "What does Dependabot or Renovate do?", "options": ["Writes tests", "Opens pull requests to update dependencies", "Deploys to production", "Scans images only"], "correct": 1,
+     "explanation": "CI then tests each update."},
+    {"type": "truefalse", "prompt": "Suppressing a finding should include a written reason reviewed like code.", "correct": true,
+     "explanation": "So the decision is visible."}
+  ]
+}

@@ -1,0 +1,244 @@
+{
+ "schema": 1,
+ "slug": "ci-cd-pipelines",
+ "title": "CI/CD Pipelines",
+ "division": "devops-sre-platform-engineering",
+ "level": "intermediate",
+ "summary": "Ship software quickly and safely: continuous integration with automated tests and scans, fast pipelines, versioned artifacts and secure supply chains, environments and promotion, rolling, blue-green and canary deployments, database migrations, pipeline security, GitOps and DORA metrics.",
+ "audience": "Developers, testers and DevOps learners who use Git and want every change built, tested and deployed automatically and safely. You should know Git and the command line and have built a small application; our Git, Docker and Software Testing courses help.",
+ "outcomes": [
+  "Explain continuous integration, delivery and deployment and measure delivery with DORA metrics",
+  "Build CI pipelines that lint, test, scan and give fast feedback on every change",
+  "Produce versioned, signed artifacts and container images with an SBOM",
+  "Deploy through environments with approvals using rolling, blue-green and canary strategies and safe database migrations",
+  "Secure pipelines with OIDC, least privilege, pinned dependencies and protection against untrusted code",
+  "Choose and scale a CI/CD platform and improve delivery performance over time"
+ ],
+ "tools": [
+  "Git and a GitHub account (GitHub Actions; GitLab CI shown for comparison)",
+  "Docker",
+  "A small application with tests (any language; examples use Python)",
+  "A free cloud or PaaS account for deployments (optional)"
+ ],
+ "tags": [
+  "ci/cd",
+  "continuous integration",
+  "continuous delivery",
+  "github actions",
+  "gitlab ci",
+  "devops",
+  "deployment",
+  "supply chain security",
+  "dora"
+ ],
+ "duration_hours": [
+  25,
+  40
+ ],
+ "prerequisites": [
+  "git-development-workflow",
+  "containers-with-docker"
+ ],
+ "sources": [
+  {
+   "title": "GitHub Actions documentation",
+   "url": "https://docs.github.com/en/actions"
+  },
+  {
+   "title": "GitLab CI/CD documentation",
+   "url": "https://docs.gitlab.com/ci/"
+  },
+  {
+   "title": "DORA research",
+   "url": "https://dora.dev/"
+  },
+  {
+   "title": "Jez Humble and David Farley: Continuous Delivery",
+   "url": "https://continuousdelivery.com/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Foundations",
+   "description": "What CI/CD is and how pipelines work.",
+   "lessons": [
+    {
+     "title": "What CI/CD is",
+     "objectives": [
+      "Explain continuous integration, delivery and deployment",
+      "Describe how CI/CD improves speed and stability"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Pipelines, runners and workflows",
+     "objectives": [
+      "Describe triggers, jobs, steps, runners and artifacts",
+      "Read and write GitHub Actions workflows"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Your first CI pipeline",
+     "objectives": [
+      "Build a pipeline that lints and tests on every push and pull request",
+      "Use matrices and branch protection"
+     ],
+     "minutes": 35
+    }
+   ]
+  },
+  {
+   "title": "Building quality in",
+   "description": "Tests, scans and fast feedback.",
+   "lessons": [
+    {
+     "title": "Automated testing in pipelines",
+     "objectives": [
+      "Arrange test stages for fast feedback",
+      "Handle flaky tests, coverage and test environments"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Code quality and security scanning",
+     "objectives": [
+      "Add linters, SAST, dependency and secret scanning",
+      "Act on findings without blocking everything"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Fast pipelines",
+     "objectives": [
+      "Speed up pipelines with caching, parallelism and selective runs",
+      "Share artifacts between jobs"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Artifacts and releases",
+   "description": "Versioning, registries and supply chain.",
+   "lessons": [
+    {
+     "title": "Building and versioning artifacts",
+     "objectives": [
+      "Version software with semantic versioning and Git tags",
+      "Build reproducible container images once and promote them"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Registries and supply-chain security",
+     "objectives": [
+      "Publish to package and image registries",
+      "Generate SBOMs, sign artifacts and use provenance"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Release management",
+     "objectives": [
+      "Compare trunk-based development with release branches",
+      "Automate changelogs and releases"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Deployment",
+   "description": "Environments, strategies and data.",
+   "lessons": [
+    {
+     "title": "Environments and promotion",
+     "objectives": [
+      "Deploy through dev, staging and production with approvals",
+      "Manage configuration per environment"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Deployment strategies",
+     "objectives": [
+      "Use rolling, blue-green and canary deployments",
+      "Separate deploy from release with feature flags"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Database migrations in pipelines",
+     "objectives": [
+      "Run migrations safely in automated deployments",
+      "Use expand and contract for zero-downtime changes"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Security and operations",
+   "description": "Securing pipelines and operating deployments.",
+   "lessons": [
+    {
+     "title": "Securing pipelines",
+     "objectives": [
+      "Use OIDC and least-privilege tokens",
+      "Protect against untrusted code and compromised dependencies"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "GitOps and infrastructure pipelines",
+     "objectives": [
+      "Deliver infrastructure and Kubernetes changes from Git",
+      "Plan, review and apply infrastructure safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Monitoring deployments and rolling back",
+     "objectives": [
+      "Verify deployments with health checks and metrics",
+      "Roll back automatically and measure DORA metrics"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Running CI/CD at scale",
+   "description": "Platforms, culture and improvement.",
+   "lessons": [
+    {
+     "title": "Choosing and scaling CI/CD platforms",
+     "objectives": [
+      "Compare GitHub Actions, GitLab CI, Jenkins and others",
+      "Use self-hosted runners, reusable workflows and monorepo strategies"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Improving delivery performance",
+     "objectives": [
+      "Find and remove bottlenecks in the delivery process",
+      "Build a culture of small, safe, frequent changes"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

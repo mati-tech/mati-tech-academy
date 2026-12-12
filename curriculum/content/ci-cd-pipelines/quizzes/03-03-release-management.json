@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: release management",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In trunk-based development, unfinished features are usually:", "options": ["Kept on long branches", "Merged behind feature flags", "Never merged", "Committed to production branches only"], "correct": 1,
+     "explanation": "Main stays releasable."},
+    {"type": "single", "prompt": "Which commit triggers a MINOR version bump with conventional commits?", "options": ["fix: …", "feat: …", "docs: …", "chore: …"], "correct": 1,
+     "explanation": "feat! or BREAKING CHANGE triggers MAJOR."},
+    {"type": "single", "prompt": "When are release branches useful?", "options": ["Never", "When several versions must be supported and patched", "For every web service", "To avoid tests"], "correct": 1,
+     "explanation": "Mobile apps, libraries, on-prem software."},
+    {"type": "single", "prompt": "Where should a bug fix go first when using release branches?", "options": ["Only the release branch", "Main, then cherry-pick to supported branches", "A new repository", "Nowhere"], "correct": 1,
+     "explanation": "Otherwise the bug returns."},
+    {"type": "single", "prompt": "What does release-please do?", "options": ["Runs tests", "Opens a release PR with version bump and changelog from commits", "Deploys databases", "Scans secrets"], "correct": 1,
+     "explanation": "Merging it creates the tag and release."},
+    {"type": "truefalse", "prompt": "GitFlow is generally recommended for teams deploying many times a day.", "correct": false,
+     "explanation": "It suits infrequent, scheduled releases."}
+  ]
+}
