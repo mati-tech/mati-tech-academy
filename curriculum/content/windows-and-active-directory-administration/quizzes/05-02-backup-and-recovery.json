@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: backup and recovery",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does RPO describe?", "options": ["How fast service must return", "How much data you can afford to lose", "The number of backups", "Backup software"], "correct": 1,
+     "explanation": "RTO is the time to recover."},
+    {"type": "single", "prompt": "Why keep an offline or immutable backup?", "options": ["It's cheaper", "Ransomware with admin rights can't delete or encrypt it", "It's faster to restore", "Windows requires it"], "correct": 1,
+     "explanation": "The modern addition to 3-2-1."},
+    {"type": "single", "prompt": "With the AD Recycle Bin enabled, a deleted user is restored:", "options": ["Only from tape", "Online with Restore-ADObject, including attributes and group memberships", "By re-creating the account", "It can't be restored"], "correct": 1,
+     "explanation": "Within the deleted-object lifetime."},
+    {"type": "single", "prompt": "One of four DCs has a damaged database. What's usually simplest?", "options": ["Forest recovery", "Rebuild it (or restore non-authoritatively) and let it replicate", "Authoritative restore of the whole domain", "Delete the domain"], "correct": 1,
+     "explanation": "Other DCs have the current data."},
+    {"type": "single", "prompt": "What does system state on a DC include?", "options": ["Users' documents", "The AD database, SYSVOL, registry and boot files", "Only the registry", "Printer drivers"], "correct": 1,
+     "explanation": "Back it up daily on at least one DC per domain."},
+    {"type": "truefalse", "prompt": "After an AD compromise, the krbtgt password should be reset twice.", "correct": true,
+     "explanation": "With replication between resets, to invalidate forged tickets."}
+  ]
+}

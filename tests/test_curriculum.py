@@ -187,6 +187,9 @@ def test_real_content_is_valid():
     iac = contents["infrastructure-as-code"]
     assert len(iac.lessons) == 18 and all(l.quiz for l in iac.lessons) and iac.capstone
     assert sum(1 for l in iac.lessons if l.practice) == 6
+    win = contents["windows-and-active-directory-administration"]
+    assert len(win.lessons) == 18 and all(l.quiz for l in win.lessons) and win.capstone
+    assert sum(1 for l in win.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

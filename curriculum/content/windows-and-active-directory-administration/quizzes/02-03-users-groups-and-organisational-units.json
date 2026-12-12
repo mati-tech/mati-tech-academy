@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: users, groups and OUs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What are OUs mainly for?", "options": ["Storing files", "Applying Group Policy and delegating administration", "Replication", "Email"], "correct": 1,
+     "explanation": "Design them for those two purposes."},
+    {"type": "single", "prompt": "In AGDLP, permissions are granted to:", "options": ["User accounts", "Global groups", "Domain local groups", "Distribution groups"], "correct": 2,
+     "explanation": "Accounts → Global → Domain Local → Permissions."},
+    {"type": "single", "prompt": "What should happen to a leaver's account on their last day?", "options": ["Delete it immediately", "Disable it, remove memberships, move it to a Disabled OU, delete after retention", "Leave it enabled", "Rename it"], "correct": 1,
+     "explanation": "You may need data and audit trails."},
+    {"type": "single", "prompt": "When does a new group membership take effect for a user?", "options": ["Immediately everywhere", "At the user's next sign-in", "After a server restart", "Never"], "correct": 1,
+     "explanation": "Group memberships are in the Kerberos ticket."},
+    {"type": "single", "prompt": "Which command repairs a broken trust relationship without rejoining?", "options": ["Test-ComputerSecureChannel -Repair", "gpupdate /force", "ipconfig /renew", "Remove-ADComputer"], "correct": 0,
+     "explanation": "Run on the affected computer with domain credentials."},
+    {"type": "truefalse", "prompt": "Help desk staff should be Domain Admins so they can reset passwords.", "correct": false,
+     "explanation": "Delegate password resets on the user OUs instead."}
+  ]
+}

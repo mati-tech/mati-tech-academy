@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Windows Server and your lab",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which role provides central user accounts and sign-in?", "options": ["DHCP", "Active Directory Domain Services", "IIS", "Hyper-V"], "correct": 1,
+     "explanation": "AD DS."},
+    {"type": "single", "prompt": "Why is Server Core recommended for domain controllers?", "options": ["It has a nicer interface", "Smaller attack surface and fewer updates", "It's the only edition with AD", "It's free forever"], "correct": 1,
+     "explanation": "Manage it remotely."},
+    {"type": "single", "prompt": "Which edition gives unlimited virtual machines on the licensed host?", "options": ["Standard", "Datacenter", "Essentials", "Home"], "correct": 1,
+     "explanation": "Standard covers 2 VMs."},
+    {"type": "single", "prompt": "Why put the lab on an internal network?", "options": ["It's faster", "So lab DHCP and DNS don't interfere with real networks", "Windows requires it", "To save disk space"], "correct": 1,
+     "explanation": "A rogue DHCP server breaks other devices."},
+    {"type": "single", "prompt": "Which tool configures Server Core with a text menu?", "options": ["sconfig", "regedit", "Paint", "Task Manager"], "correct": 0,
+     "explanation": "Or use PowerShell."},
+    {"type": "truefalse", "prompt": "Servers providing DNS or DHCP should have static IP addresses.", "correct": true,
+     "explanation": "Clients must find them reliably."}
+  ]
+}

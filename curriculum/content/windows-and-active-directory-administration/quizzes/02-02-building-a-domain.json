@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: building a domain",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which cmdlet creates the first domain controller of a new forest?", "options": ["Install-ADDSDomainController", "Install-ADDSForest", "New-ADDomain", "Add-Computer"], "correct": 1,
+     "explanation": "Install-ADDSDomainController adds DCs to an existing domain."},
+    {"type": "single", "prompt": "What is the DSRM password for?", "options": ["Daily administrator sign-in", "Directory Services Restore Mode during recovery", "Wi-Fi", "DNS forwarding"], "correct": 1,
+     "explanation": "Keep it in your password vault."},
+    {"type": "single", "prompt": "Which tool summarises replication failures between DCs?", "options": ["repadmin /replsummary", "ipconfig", "gpupdate", "chkdsk"], "correct": 0,
+     "explanation": "Also Get-ADReplicationFailure."},
+    {"type": "single", "prompt": "Before joining a computer to the domain, its DNS server must be:", "options": ["8.8.8.8", "A domain DNS server (a DC)", "The router", "Empty"], "correct": 1,
+     "explanation": "To find the domain controllers."},
+    {"type": "single", "prompt": "Why configure DNS forwarders on the DCs?", "options": ["To resolve internet names for domain computers", "To replicate AD", "To join computers", "For DHCP"], "correct": 0,
+     "explanation": "Clients use only domain DNS, which forwards the rest."},
+    {"type": "truefalse", "prompt": "VMs cloned without Sysprep can cause duplicate identity problems in a domain.", "correct": true,
+     "explanation": "Use generalised templates."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Group Policy",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In what order are GPOs applied?", "options": ["OU, Domain, Site, Local", "Local, Site, Domain, OU", "Domain only", "Random"], "correct": 1,
+     "explanation": "LSDOU; later wins."},
+    {"type": "single", "prompt": "A GPO with user settings is linked to an OU containing only computers. What happens?", "options": ["Users get the settings anyway", "The user settings don't apply, because no users are in that OU", "Computers become users", "The GPO is deleted"], "correct": 1,
+     "explanation": "User settings follow the user's OU (unless loopback is used)."},
+    {"type": "single", "prompt": "Which command shows which GPOs applied and which were filtered?", "options": ["ipconfig /all", "gpresult /r", "dcdiag", "netstat"], "correct": 1,
+     "explanation": "Or gpresult /h for HTML."},
+    {"type": "single", "prompt": "What does Enforced on a GPO link do?", "options": ["Deletes conflicting GPOs", "Makes it win over lower GPOs and ignore Block Inheritance", "Applies it only to admins", "Speeds up processing"], "correct": 1,
+     "explanation": "Use sparingly."},
+    {"type": "single", "prompt": "How do you make a GPO apply only to members of GG-Finance-Staff?", "options": ["Link it to the group", "Security filtering with that group (keeping Read for computers)", "A WMI filter on the group name", "Rename the GPO"], "correct": 1,
+     "explanation": "GPOs link to OUs; filtering targets groups."},
+    {"type": "truefalse", "prompt": "Group Policy Preferences are enforced and users can never change them.", "correct": false,
+     "explanation": "Policies are enforced; preferences can be changed by users."}
+  ]
+}

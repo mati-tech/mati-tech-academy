@@ -82,9 +82,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Windows and Active Directory administration",
-     "division": "it-support-it-administration",
-     "note": "Coming soon."
+     "course": "windows-and-active-directory-administration"
     },
     {
      "title": "Help desk practice and ITSM",
@@ -173,9 +171,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Windows and Active Directory administration",
-     "division": "it-support-it-administration",
-     "note": "Coming soon."
+     "course": "windows-and-active-directory-administration"
     },
     {
      "title": "Managing devices and endpoints",
@@ -224,9 +220,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Windows and Active Directory administration",
-     "division": "it-support-it-administration",
-     "note": "Coming soon."
+     "course": "windows-and-active-directory-administration"
     },
     {
      "course": "shell-scripting-and-automation"
@@ -329,9 +323,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Windows and Active Directory administration",
-     "division": "it-support-it-administration",
-     "note": "Coming soon."
+     "course": "windows-and-active-directory-administration"
     },
     {
      "title": "Managing devices and endpoints",
@@ -2639,9 +2631,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Windows and Active Directory administration",
-     "division": "it-support-it-administration",
-     "note": "Coming soon."
+     "course": "windows-and-active-directory-administration"
     },
     {
      "title": "Identity and access management",

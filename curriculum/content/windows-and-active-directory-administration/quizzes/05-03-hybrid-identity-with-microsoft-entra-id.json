@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: hybrid identity",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which is true of Microsoft Entra ID?", "options": ["It has OUs and Group Policy like AD", "It's a cloud identity service using protocols like OAuth, OpenID Connect and SAML", "It replaces DNS", "It runs on your DCs"], "correct": 1,
+     "explanation": "It's not AD in the cloud."},
+    {"type": "single", "prompt": "Which sign-in method does Microsoft recommend by default for hybrid identity?", "options": ["Federation with AD FS", "Password hash synchronisation", "No passwords in the cloud", "NTLM"], "correct": 1,
+     "explanation": "Simple and resilient."},
+    {"type": "single", "prompt": "For synced users, where do you change their department?", "options": ["In Entra ID", "In on-premises AD, the source of authority", "In both separately", "In DNS"], "correct": 1,
+     "explanation": "Sync carries the change to the cloud."},
+    {"type": "single", "prompt": "Why fix UPNs like user@corp.local before syncing?", "options": ["They can't be used to sign in to the cloud; UPNs should use a verified domain", "To speed up DNS", "AD requires it", "They're too long"], "correct": 0,
+     "explanation": "Use the organisation's real domain."},
+    {"type": "single", "prompt": "What does Conditional Access do?", "options": ["Encrypts disks", "Decides how users may sign in based on conditions such as device, location and risk", "Synchronises users", "Backs up AD"], "correct": 1,
+     "explanation": "For example require MFA or a compliant device."},
+    {"type": "truefalse", "prompt": "The Entra Connect sync server should be protected as a tier-0 system.", "correct": true,
+     "explanation": "It can change identities in both directories."}
+  ]
+}

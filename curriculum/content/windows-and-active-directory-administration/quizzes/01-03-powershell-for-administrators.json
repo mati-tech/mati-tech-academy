@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: PowerShell for administrators",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does the PowerShell pipeline pass between commands?", "options": ["Plain text", "Objects with properties", "Files only", "Nothing"], "correct": 1,
+     "explanation": "Filter by property, not text."},
+    {"type": "single", "prompt": "Which command shows the properties of objects?", "options": ["Get-Member", "Get-Help", "Format-Table", "Out-File"], "correct": 0,
+     "explanation": "Pipe objects into Get-Member."},
+    {"type": "single", "prompt": "Where should Format-Table go in a pipeline?", "options": ["At the start", "In the middle", "At the end, for display only", "Never"], "correct": 2,
+     "explanation": "Formatted output can't be processed further."},
+    {"type": "single", "prompt": "What does \"Server: $name\" produce if $name = 'DC01'?", "options": ["Server: $name", "Server: DC01", "An error", "DC01"], "correct": 1,
+     "explanation": "Double quotes expand variables."},
+    {"type": "single", "prompt": "Why use -Filter instead of Where-Object for large AD queries?", "options": ["It filters on the server, so it's much faster", "It's prettier", "Where-Object doesn't work", "It changes objects"], "correct": 0,
+     "explanation": "Filter early."},
+    {"type": "truefalse", "prompt": "Execution policy is a strong security boundary against malicious scripts.", "correct": false,
+     "explanation": "It's a safety net against accidents."}
+  ]
+}

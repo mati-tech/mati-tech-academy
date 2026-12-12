@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: how Active Directory works",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the security boundary in Active Directory?", "options": ["The OU", "The domain", "The forest", "The site"], "correct": 2,
+     "explanation": "Forest-level admins can control every domain."},
+    {"type": "single", "prompt": "How do clients find domain controllers?", "options": ["Broadcasting", "DNS SRV records", "Email", "DHCP option 3"], "correct": 1,
+     "explanation": "So members must use the domain DNS servers."},
+    {"type": "single", "prompt": "Why have at least two domain controllers per domain?", "options": ["Licensing requires it", "So sign-in keeps working if one fails", "To double the speed", "For DHCP"], "correct": 1,
+     "explanation": "Redundancy."},
+    {"type": "single", "prompt": "Which FSMO role is the domain's time source and handles account lockouts?", "options": ["Schema master", "RID master", "PDC emulator", "Infrastructure master"], "correct": 2,
+     "explanation": "Clock skew over 5 minutes breaks Kerberos."},
+    {"type": "single", "prompt": "A user is deleted and re-created with the same name. What happens to their old permissions?", "options": ["They return automatically", "They're lost, because the new account has a new SID", "They double", "They move to the Administrator"], "correct": 1,
+     "explanation": "Permissions use SIDs, not names."},
+    {"type": "truefalse", "prompt": "Domain-joined clients should use a public DNS server such as 8.8.8.8 directly.", "correct": false,
+     "explanation": "Use the domain DNS servers, which forward external queries."}
+  ]
+}

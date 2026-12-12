@@ -1,0 +1,186 @@
+{
+  "title": "Final quiz: Windows and Active Directory Administration",
+  "pass_mark": 70,
+  "questions": [
+    {
+      "type": "single",
+      "prompt": "Which installation option is recommended for domain controllers?",
+      "options": [
+        "Desktop Experience",
+        "Server Core",
+        "Windows 11",
+        "Nano Server on bare metal"
+      ],
+      "correct": 1,
+      "explanation": "Smaller attack surface; manage remotely."
+    },
+    {
+      "type": "single",
+      "prompt": "What does the PowerShell pipeline pass between commands?",
+      "options": [
+        "Text",
+        "Objects",
+        "Only numbers",
+        "Files"
+      ],
+      "correct": 1,
+      "explanation": "Filter by properties."
+    },
+    {
+      "type": "single",
+      "prompt": "Domain-joined clients should use which DNS servers?",
+      "options": [
+        "Public resolvers",
+        "The domain DNS servers",
+        "The ISP's",
+        "None"
+      ],
+      "correct": 1,
+      "explanation": "They find DCs through SRV records."
+    },
+    {
+      "type": "single",
+      "prompt": "Which FSMO role is the time source of a domain?",
+      "options": [
+        "Schema master",
+        "RID master",
+        "PDC emulator",
+        "Infrastructure master"
+      ],
+      "correct": 2,
+      "explanation": "Time skew breaks Kerberos."
+    },
+    {
+      "type": "single",
+      "prompt": "In AGDLP, permissions are granted to:",
+      "options": [
+        "Users",
+        "Global groups",
+        "Domain local groups",
+        "Universal distribution groups"
+      ],
+      "correct": 2,
+      "explanation": "Accounts → Global → Domain Local → Permissions."
+    },
+    {
+      "type": "single",
+      "prompt": "Group Policy processing order is:",
+      "options": [
+        "OU, Domain, Site, Local",
+        "Local, Site, Domain, OU",
+        "Domain only",
+        "Alphabetical"
+      ],
+      "correct": 1,
+      "explanation": "Later wins; Enforced overrides."
+    },
+    {
+      "type": "single",
+      "prompt": "A user setting GPO is linked to an OU containing only computers. Result:",
+      "options": [
+        "It applies to all users",
+        "It doesn't apply to users",
+        "It applies to admins only",
+        "The GPO is deleted"
+      ],
+      "correct": 1,
+      "explanation": "User settings follow the user's OU."
+    },
+    {
+      "type": "single",
+      "prompt": "Share permission Read plus NTFS Modify gives network users:",
+      "options": [
+        "Modify",
+        "Read",
+        "Full Control",
+        "Nothing"
+      ],
+      "correct": 1,
+      "explanation": "The most restrictive wins."
+    },
+    {
+      "type": "single",
+      "prompt": "A client has the address 169.254.5.9. This means:",
+      "options": [
+        "Static address",
+        "No DHCP response",
+        "DNS failure only",
+        "A domain controller"
+      ],
+      "correct": 1,
+      "explanation": "APIPA."
+    },
+    {
+      "type": "single",
+      "prompt": "What does Windows LAPS provide?",
+      "options": [
+        "Unique, rotated local admin passwords per computer",
+        "Faster sign-in",
+        "Disk encryption",
+        "DNS failover"
+      ],
+      "correct": 0,
+      "explanation": "Stops lateral movement with one shared password."
+    },
+    {
+      "type": "single",
+      "prompt": "Which account type suits a service with an automatically rotated password?",
+      "options": [
+        "Domain Admin",
+        "gMSA",
+        "Guest",
+        "Local user"
+      ],
+      "correct": 1,
+      "explanation": "Nobody knows the password."
+    },
+    {
+      "type": "single",
+      "prompt": "How do you apply a stricter password policy to admins only?",
+      "options": [
+        "A second domain password GPO",
+        "A fine-grained password policy on their group",
+        "Disable complexity",
+        "Shorter passwords"
+      ],
+      "correct": 1,
+      "explanation": "Only one domain-level password policy applies."
+    },
+    {
+      "type": "single",
+      "prompt": "Which tool summarises AD replication health?",
+      "options": [
+        "repadmin /replsummary",
+        "ipconfig",
+        "gpupdate",
+        "chkdsk"
+      ],
+      "correct": 0,
+      "explanation": "Also dcdiag."
+    },
+    {
+      "type": "single",
+      "prompt": "With the AD Recycle Bin enabled, how is a deleted user restored?",
+      "options": [
+        "From tape only",
+        "Restore-ADObject, with attributes and memberships",
+        "Re-create it",
+        "It can't be"
+      ],
+      "correct": 1,
+      "explanation": "Online, no restart."
+    },
+    {
+      "type": "single",
+      "prompt": "Which sign-in method is Microsoft's recommended default for hybrid identity?",
+      "options": [
+        "AD FS federation",
+        "Password hash synchronisation",
+        "NTLM",
+        "Cloud passwords only"
+      ],
+      "correct": 1,
+      "explanation": "Simple and resilient."
+    }
+  ]
+}

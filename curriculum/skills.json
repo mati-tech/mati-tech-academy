@@ -768,5 +768,33 @@
   "school": "devops-sre-platform-engineering",
   "description": "Tests infrastructure code, runs plans in CI and handles drift and imports.",
   "evidence": "Sets up a pipeline that validates, scans and plans on pull requests and applies after approval."
+ },
+ {
+  "slug": "windows-server-administration",
+  "name": "Windows Server administration",
+  "school": "it-support-it-administration",
+  "description": "Installs, configures, updates and remotely manages Windows Server roles and services.",
+  "evidence": "Builds a lab with a domain controller, file server and DHCP, managed remotely."
+ },
+ {
+  "slug": "active-directory",
+  "name": "Active Directory administration",
+  "school": "it-support-it-administration",
+  "description": "Designs domains and OUs, manages users, groups and computers, and secures privileged access.",
+  "evidence": "Builds a domain with tiered admin accounts, delegated OUs and LAPS."
+ },
+ {
+  "slug": "group-policy",
+  "name": "Group Policy",
+  "school": "it-support-it-administration",
+  "description": "Configures users and computers centrally with linked, filtered Group Policy Objects.",
+  "evidence": "Deploys and troubleshoots policies for drive mapping, security settings and software."
+ },
+ {
+  "slug": "powershell-administration",
+  "name": "PowerShell administration",
+  "school": "it-support-it-administration",
+  "description": "Automates Windows and Active Directory tasks with safe, reusable PowerShell scripts.",
+  "evidence": "Writes a script that onboards users from CSV with logging, -WhatIf and error handling."
  }
 ]

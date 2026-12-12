@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: managing servers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which cmdlet installs a role on a server?", "options": ["Add-Role", "Install-WindowsFeature", "New-Service", "Get-WindowsFeature"], "correct": 1,
+     "explanation": "Use -ComputerName for remote servers."},
+    {"type": "single", "prompt": "What does Invoke-Command -ComputerName A, B -ScriptBlock {...} do?", "options": ["Opens RDP sessions", "Runs the script block on both computers through PowerShell remoting", "Installs RSAT", "Restarts both"], "correct": 1,
+     "explanation": "One command, many servers."},
+    {"type": "single", "prompt": "Which tool is browser-based?", "options": ["Windows Admin Center", "regedit", "sconfig", "MMC only"], "correct": 0,
+     "explanation": "It manages servers including Server Core."},
+    {"type": "single", "prompt": "How should RDP be reached from outside the office?", "options": ["Open port 3389 to the internet", "Through a VPN or Remote Desktop Gateway", "Disable NLA", "Use the Guest account"], "correct": 1,
+     "explanation": "Exposed RDP is a top attack route."},
+    {"type": "single", "prompt": "What does -WhatIf do?", "options": ["Shows what would happen without making changes", "Forces the change", "Restarts the server", "Logs off"], "correct": 0,
+     "explanation": "Preview risky commands."},
+    {"type": "truefalse", "prompt": "RSAT adds AD, DNS, DHCP and Group Policy consoles to a Windows 11 admin workstation.", "correct": true,
+     "explanation": "Installed as Windows capabilities."}
+  ]
+}

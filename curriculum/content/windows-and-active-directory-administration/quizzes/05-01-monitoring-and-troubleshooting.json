@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: monitoring and troubleshooting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which event ID records a failed sign-in?", "options": ["4624", "4625", "1074", "7036"], "correct": 1,
+     "explanation": "4624 is a successful sign-in."},
+    {"type": "single", "prompt": "Why use -FilterHashtable with Get-WinEvent?", "options": ["It filters at the source, which is much faster", "It formats output", "It deletes events", "It's required for remote use"], "correct": 0,
+     "explanation": "Avoid piping huge logs to Where-Object."},
+    {"type": "single", "prompt": "What should you do first when troubleshooting?", "options": ["Reboot the server", "Define the problem precisely: who, what, since when, what changed", "Reinstall Windows", "Change several settings"], "correct": 1,
+     "explanation": "Then check the obvious and read the evidence."},
+    {"type": "single", "prompt": "Which tool shows which DC a client uses?", "options": ["nltest /dsgetdc:corp.mati-tech.info", "ping", "chkdsk", "gpupdate"], "correct": 0,
+     "explanation": "It also shows the site."},
+    {"type": "single", "prompt": "Why forward logs to a central system?", "options": ["Logs on a failed or compromised server can be lost or cleared", "It makes servers faster", "Windows deletes all logs daily", "It's required for DNS"], "correct": 0,
+     "explanation": "WEF or a SIEM."},
+    {"type": "truefalse", "prompt": "A DC that hasn't replicated for longer than the tombstone lifetime should be removed and rebuilt.", "correct": true,
+     "explanation": "Bringing it back can reintroduce deleted objects."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: real-world administration",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the most important step when someone moves to a new role?", "options": ["Give them a new account", "Remove old group memberships as well as adding new ones", "Make them a local admin", "Nothing"], "correct": 1,
+     "explanation": "Prevents privilege creep."},
+    {"type": "single", "prompt": "A caller urgently requests a password reset. Before resetting you must:", "options": ["Reset it immediately", "Verify their identity by your procedure", "Email them the password", "Add them to Domain Admins"], "correct": 1,
+     "explanation": "Help desks are a target of social engineering."},
+    {"type": "single", "prompt": "A user can't open a shared folder their team uses. The right fix is usually:", "options": ["Grant the user Full Control on the folder", "Add the user to the team's group and have them sign in again", "Give Everyone access", "Make them Domain Admin"], "correct": 1,
+     "explanation": "Groups, not individual permissions."},
+    {"type": "single", "prompt": "What should every risky change include?", "options": ["A rollback plan and testing", "A Friday evening window", "No documentation", "Several unrelated changes"], "correct": 0,
+     "explanation": "And approval and verification."},
+    {"type": "single", "prompt": "What should happen first for an immediate dismissal?", "options": ["Delete the account", "Disable the account, reset the password and revoke cloud sessions", "Wait until the end of the month", "Remove the computer from the domain"], "correct": 1,
+     "explanation": "Cut access first; clean up afterwards."},
+    {"type": "truefalse", "prompt": "Temporarily adding a user to Domain Admins is an acceptable fix for access problems.", "correct": false,
+     "explanation": "Find and fix the specific permission instead."}
+  ]
+}

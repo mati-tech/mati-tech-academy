@@ -1,0 +1,244 @@
+{
+ "schema": 1,
+ "slug": "windows-and-active-directory-administration",
+ "title": "Windows and Active Directory Administration",
+ "division": "it-support-it-administration",
+ "level": "intermediate",
+ "summary": "Run Windows Server and Active Directory in a real organisation: install and manage servers, build a domain, manage users, groups and computers, apply Group Policy, run DNS, DHCP and file services, secure and back up the directory, connect to Microsoft Entra ID, and automate it all with PowerShell.",
+ "audience": "IT support staff, junior system administrators and students who want to manage Windows networks in schools, offices, hospitals or companies. You should know how computers and networks work; our Computer Fundamentals and Networking Fundamentals courses help.",
+ "outcomes": [
+  "Install, configure and remotely manage Windows Server with Server Manager, Windows Admin Center and PowerShell",
+  "Design and build an Active Directory domain and join computers to it",
+  "Manage users, groups, organisational units and delegation following least privilege",
+  "Configure computers and users centrally with Group Policy, and run DNS, DHCP and file services",
+  "Secure, patch, monitor, back up and recover Windows servers and Active Directory",
+  "Connect on-premises Active Directory to Microsoft Entra ID and automate administration with PowerShell"
+ ],
+ "tools": [
+  "A computer with 16 GB of RAM (8 GB is enough for a small lab) and virtualisation (Hyper-V, VirtualBox or VMware)",
+  "Windows Server 2025 evaluation (free for 180 days) and a Windows 11 evaluation or Enterprise VM",
+  "PowerShell 7 and Windows PowerShell 5.1",
+  "Remote Server Administration Tools (RSAT) or Windows Admin Center"
+ ],
+ "tags": [
+  "windows server",
+  "active directory",
+  "group policy",
+  "powershell",
+  "dns",
+  "dhcp",
+  "entra id",
+  "system administration",
+  "it support"
+ ],
+ "duration_hours": [
+  30,
+  45
+ ],
+ "prerequisites": [
+  "computer-fundamentals",
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "Microsoft Learn: Windows Server documentation",
+   "url": "https://learn.microsoft.com/en-us/windows-server/"
+  },
+  {
+   "title": "Microsoft Learn: Active Directory Domain Services overview",
+   "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview"
+  },
+  {
+   "title": "Microsoft Learn: PowerShell documentation",
+   "url": "https://learn.microsoft.com/en-us/powershell/"
+  },
+  {
+   "title": "Microsoft Learn: Securing privileged access",
+   "url": "https://learn.microsoft.com/en-us/security/privileged-access-workstations/overview"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Windows Server foundations",
+   "description": "Installing and managing servers.",
+   "lessons": [
+    {
+     "title": "Windows Server and your lab",
+     "objectives": [
+      "Compare Windows Server editions and installation options",
+      "Build a virtual lab"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Managing servers locally and remotely",
+     "objectives": [
+      "Use Server Manager, Windows Admin Center and remote tools",
+      "Install roles and features"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "PowerShell for administrators",
+     "objectives": [
+      "Use cmdlets, the pipeline and objects",
+      "Find help and manage remote computers"
+     ],
+     "minutes": 35
+    }
+   ]
+  },
+  {
+   "title": "Active Directory",
+   "description": "Domains, controllers and directory objects.",
+   "lessons": [
+    {
+     "title": "How Active Directory works",
+     "objectives": [
+      "Explain domains, forests, domain controllers and the role of DNS",
+      "Describe replication and FSMO roles"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Building a domain",
+     "objectives": [
+      "Promote a domain controller",
+      "Join computers and add a second controller"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Users, groups and organisational units",
+     "objectives": [
+      "Design OUs and manage accounts",
+      "Use groups correctly and delegate administration"
+     ],
+     "minutes": 35
+    }
+   ]
+  },
+  {
+   "title": "Group Policy and core services",
+   "description": "Central configuration and network services.",
+   "lessons": [
+    {
+     "title": "Group Policy",
+     "objectives": [
+      "Create, link and filter Group Policy Objects",
+      "Troubleshoot policy with gpresult"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "DNS and DHCP on Windows Server",
+     "objectives": [
+      "Manage AD-integrated DNS zones and records",
+      "Configure DHCP scopes, options and failover"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "File services and permissions",
+     "objectives": [
+      "Create shares with NTFS and share permissions",
+      "Use DFS and quotas, and map drives with policy"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "description": "Protecting identities, servers and the directory.",
+   "lessons": [
+    {
+     "title": "Securing Active Directory",
+     "objectives": [
+      "Protect privileged accounts with tiering and protected groups",
+      "Deploy Windows LAPS and audit AD security"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Authentication and password policy",
+     "objectives": [
+      "Explain Kerberos and NTLM",
+      "Set password, lockout and fine-grained policies"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Updates and hardening",
+     "objectives": [
+      "Patch servers with Windows Update, WSUS or Azure Update Manager",
+      "Apply security baselines and Defender"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Operations",
+   "description": "Keeping Windows infrastructure healthy.",
+   "lessons": [
+    {
+     "title": "Monitoring and troubleshooting",
+     "objectives": [
+      "Read event logs and performance data",
+      "Troubleshoot logons, replication and DNS"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Backup and recovery",
+     "objectives": [
+      "Back up servers and system state",
+      "Recover deleted objects and restore Active Directory"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Hybrid identity with Microsoft Entra ID",
+     "objectives": [
+      "Synchronise users with Entra Connect",
+      "Explain hybrid join, MFA and conditional access"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Automation and real-world administration",
+   "description": "Scripts and day-to-day work.",
+   "lessons": [
+    {
+     "title": "Automating administration with PowerShell",
+     "objectives": [
+      "Write scripts that create and update AD objects in bulk",
+      "Schedule and secure scripts"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Real-world administration scenarios",
+     "objectives": [
+      "Handle onboarding, offboarding and common tickets",
+      "Document and change infrastructure safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: updates and hardening",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why use update rings?", "options": ["To delay all updates for a year", "To find problems on a small group before updating everyone", "To save licences", "Microsoft requires it"], "correct": 1,
+     "explanation": "Test, pilot, broad."},
+    {"type": "single", "prompt": "Which tool lets laptops outside the office get updates from Microsoft with your deferrals and deadlines?", "options": ["WSUS only", "Windows Update for Business", "DHCP", "DFS"], "correct": 1,
+     "explanation": "Configured by Group Policy or Intune."},
+    {"type": "single", "prompt": "How should ASR rules be introduced?", "options": ["Block mode everywhere immediately", "Audit mode first, review, then block", "Never", "Only on DCs"], "correct": 1,
+     "explanation": "Avoid breaking business applications."},
+    {"type": "single", "prompt": "What is a security baseline?", "options": ["A backup", "A recommended set of security settings, such as Microsoft's GPOs", "An antivirus product", "A network diagram"], "correct": 1,
+     "explanation": "From the Security Compliance Toolkit or CIS."},
+    {"type": "single", "prompt": "How should the two DCs be restarted after patching?", "options": ["Both at the same time", "One at a time", "Never restart DCs", "Only in an emergency"], "correct": 1,
+     "explanation": "Sign-in keeps working."},
+    {"type": "truefalse", "prompt": "Patching only Windows is enough; browsers, firmware and applications don't matter.", "correct": false,
+     "explanation": "Attackers use any unpatched software."}
+  ]
+}

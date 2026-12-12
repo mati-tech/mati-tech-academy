@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: automating with PowerShell",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does [CmdletBinding(SupportsShouldProcess)] give a script?", "options": ["Faster execution", "-WhatIf and -Confirm support", "Automatic logging", "Admin rights"], "correct": 1,
+     "explanation": "Use $PSCmdlet.ShouldProcess around changes."},
+    {"type": "single", "prompt": "Why set $ErrorActionPreference = 'Stop' in the script?", "options": ["To stop the computer", "So errors become exceptions that try/catch can handle and log", "To hide errors", "To speed up AD"], "correct": 1,
+     "explanation": "Many errors are otherwise non-terminating."},
+    {"type": "single", "prompt": "Why check whether the account already exists before creating it?", "options": ["To make the script idempotent and safe to re-run", "AD requires it", "To save memory", "It isn't needed"], "correct": 0,
+     "explanation": "Re-running then skips finished rows."},
+    {"type": "single", "prompt": "Which account should run a scheduled reporting script?", "options": ["A Domain Admin", "A gMSA with only the needed permissions", "The help desk's personal account", "Guest"], "correct": 1,
+     "explanation": "No password to manage, least privilege."},
+    {"type": "single", "prompt": "What is splatting?", "options": ["Passing parameters from a hashtable with @", "Deleting objects in bulk", "A logging format", "Encrypting scripts"], "correct": 0,
+     "explanation": "New-ADUser @params."},
+    {"type": "truefalse", "prompt": "Storing a service password in plain text in a script is acceptable if the script is on a server.", "correct": false,
+     "explanation": "Use gMSAs or SecretManagement vaults."}
+  ]
+}

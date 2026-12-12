@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: DNS and DHCP",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A client has the address 169.254.12.7. What does that mean?", "options": ["It has a static address", "It got no answer from a DHCP server", "DNS is broken", "It's a domain controller"], "correct": 1,
+     "explanation": "APIPA is assigned when DHCP fails."},
+    {"type": "single", "prompt": "Which DNS servers should DHCP give domain clients?", "options": ["Public resolvers like 8.8.8.8", "The domain's DNS servers", "The router only", "None"], "correct": 1,
+     "explanation": "They forward external queries."},
+    {"type": "single", "prompt": "What does DNS scavenging do?", "options": ["Speeds up queries", "Removes stale dynamically registered records", "Encrypts DNS", "Creates reverse zones"], "correct": 1,
+     "explanation": "Prevents old records pointing to wrong addresses."},
+    {"type": "single", "prompt": "Why does a new VLAN need a DHCP relay?", "options": ["DHCP uses broadcasts, which don't cross routers", "To encrypt DHCP", "To authorise DHCP", "It doesn't"], "correct": 0,
+     "explanation": "The relay forwards requests to the server."},
+    {"type": "single", "prompt": "A printer must always have the same address from DHCP. You configure:", "options": ["An exclusion", "A reservation", "A new scope", "Scavenging"], "correct": 1,
+     "explanation": "Based on its MAC address."},
+    {"type": "truefalse", "prompt": "Authorising DHCP in Active Directory stops a home router plugged into the network from giving out addresses.", "correct": false,
+     "explanation": "It only affects Windows DHCP servers; use DHCP snooping on switches."}
+  ]
+}

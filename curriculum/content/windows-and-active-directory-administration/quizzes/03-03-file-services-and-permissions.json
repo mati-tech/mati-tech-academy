@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: file services and permissions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Share permission is Read and NTFS permission is Modify. Over the network the user can:", "options": ["Modify", "Read only", "Nothing", "Full Control"], "correct": 1,
+     "explanation": "The most restrictive applies."},
+    {"type": "single", "prompt": "Which permission should normal users usually get on shared work folders?", "options": ["Full Control", "Modify", "Take ownership", "Deny"], "correct": 1,
+     "explanation": "Full Control lets them change permissions."},
+    {"type": "single", "prompt": "What does Access-based Enumeration do?", "options": ["Encrypts files", "Hides folders the user can't access", "Speeds up copying", "Maps drives"], "correct": 1,
+     "explanation": "Users see only what they can open."},
+    {"type": "single", "prompt": "Why use a DFS namespace path?", "options": ["It's required for NTFS", "Users keep the same path when shares move to another server", "It removes the need for permissions", "It backs up files"], "correct": 1,
+     "explanation": "Change the target, not users' paths."},
+    {"type": "single", "prompt": "What does (OI)(CI) mean in icacls?", "options": ["Owner and creator", "Inherited by files and subfolders", "Only this folder", "Read only"], "correct": 1,
+     "explanation": "Object inherit and container inherit."},
+    {"type": "truefalse", "prompt": "Shadow copies on the same volume are a complete backup.", "correct": false,
+     "explanation": "They're lost with the disk; keep real backups elsewhere."}
+  ]
+}

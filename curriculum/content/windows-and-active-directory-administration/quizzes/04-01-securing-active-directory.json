@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: securing Active Directory",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why should a Domain Admin account never sign in to a normal workstation?", "options": ["It's slower", "Its credentials could be stolen from a compromised workstation", "It's not allowed by licensing", "It breaks DNS"], "correct": 1,
+     "explanation": "Tier 0 accounts stay on tier 0 systems."},
+    {"type": "single", "prompt": "What does Windows LAPS solve?", "options": ["Slow sign-ins", "The same local administrator password on every computer", "DNS failures", "Printing"], "correct": 1,
+     "explanation": "Unique, rotated passwords per computer."},
+    {"type": "single", "prompt": "Which account type has an automatically rotated password for services?", "options": ["Guest", "Group Managed Service Account (gMSA)", "Domain Admin", "Local user"], "correct": 1,
+     "explanation": "Nobody knows the password; Kerberoasting doesn't work."},
+    {"type": "single", "prompt": "What is Kerberoasting?", "options": ["Cracking service account passwords from Kerberos service tickets offline", "Overheating a DC", "A backup method", "A DNS attack"], "correct": 0,
+     "explanation": "Long passwords or gMSAs defend against it."},
+    {"type": "single", "prompt": "Which event should trigger an alert?", "options": ["A user printing", "A member added to Domain Admins", "A DHCP lease renewed", "A file opened"], "correct": 1,
+     "explanation": "Event IDs 4728/4732/4756."},
+    {"type": "truefalse", "prompt": "Members of Protected Users can't use NTLM authentication.", "correct": true,
+     "explanation": "Test before adding accounts used by old applications."}
+  ]
+}
