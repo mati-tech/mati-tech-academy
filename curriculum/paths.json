@@ -485,9 +485,7 @@
      "course": "cloud-fundamentals"
     },
     {
-     "title": "Cloud architecture and design",
-     "division": "cloud-computing",
-     "note": "Coming soon."
+     "course": "cloud-architecture-and-design"
     },
     {
      "title": "Security architecture",
@@ -583,9 +581,7 @@
      "optional": true
     },
     {
-     "title": "Cloud architecture and design",
-     "division": "cloud-computing",
-     "note": "Coming soon."
+     "course": "cloud-architecture-and-design"
     },
     {
      "course": "kubernetes-fundamentals"
@@ -1102,9 +1098,7 @@
      "optional": true
     },
     {
-     "title": "Cloud architecture and design",
-     "division": "cloud-computing",
-     "note": "Coming soon.",
+     "course": "cloud-architecture-and-design",
      "optional": true
     },
     {
@@ -3556,9 +3550,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Cloud architecture and design",
-     "division": "cloud-computing",
-     "note": "Coming soon."
+     "course": "cloud-architecture-and-design"
     },
     {
      "course": "introduction-to-cybersecurity",
@@ -3607,9 +3599,7 @@
      "optional": true
     },
     {
-     "title": "Cloud architecture and design",
-     "division": "cloud-computing",
-     "note": "Coming soon.",
+     "course": "cloud-architecture-and-design",
      "optional": true
     },
     {

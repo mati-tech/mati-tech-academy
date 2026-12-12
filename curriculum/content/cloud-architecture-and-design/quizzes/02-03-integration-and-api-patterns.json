@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: integration patterns",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does an API gateway typically handle?", "options": ["Database backups", "Authentication, rate limits, routing and monitoring for APIs", "Compiling code", "DNS registration"], "correct": 1,
+     "explanation": "Cross-cutting concerns."},
+    {"type": "single", "prompt": "How do you keep a legacy system's odd data model out of your code?", "options": ["Copy it everywhere", "An anti-corruption layer that translates in one place", "Ignore it", "Rewrite the legacy system first"], "correct": 1,
+     "explanation": "Isolate external models."},
+    {"type": "single", "prompt": "A 200 MB file must be processed via a queue. Which pattern?", "options": ["Put it in the message", "Claim check: store it in object storage and pass a reference", "Email it", "Split into 200 MB messages"], "correct": 1,
+     "explanation": "Queues have size limits."},
+    {"type": "single", "prompt": "Which integration suits syncing another system from a database without changing the app?", "options": ["Change data capture", "Synchronous API calls", "Manual export", "Webhooks"], "correct": 0,
+     "explanation": "Debezium, AWS DMS."},
+    {"type": "single", "prompt": "When are low-code integration tools a good fit?", "options": ["Critical high-volume payment logic", "Simple, low-volume business processes between SaaS tools", "Real-time trading", "Never"], "correct": 1,
+     "explanation": "Use code for complex or critical logic."},
+    {"type": "truefalse", "prompt": "Critical third-party services such as SMS may need a fallback provider.", "correct": true,
+     "explanation": "Plan for partner outages."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: performance and scaling",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you do before optimising performance?", "options": ["Add servers", "Measure to find the actual bottleneck", "Rewrite in another language", "Disable logs"], "correct": 1,
+     "explanation": "Then fix it and measure again."},
+    {"type": "single", "prompt": "Which metric suits autoscaling queue workers?", "options": ["CPU only", "Queue depth or age of oldest message", "Disk size", "Number of developers"], "correct": 1,
+     "explanation": "Reflects pending work."},
+    {"type": "single", "prompt": "What helps serverless functions avoid exhausting database connections?", "options": ["More functions", "A connection pooler such as RDS Proxy and concurrency limits", "Bigger payloads", "Public endpoints"], "correct": 1,
+     "explanation": "Pool and limit."},
+    {"type": "single", "prompt": "How do you handle a known traffic spike at 10:00?", "options": ["Hope autoscaling reacts", "Pre-scale and warm caches beforehand", "Turn off the site", "Reduce capacity"], "correct": 1,
+     "explanation": "Scaling takes time."},
+    {"type": "single", "prompt": "What helps users far from the region most for static content?", "options": ["Bigger database", "A CDN edge cache", "More logging", "A larger VPC"], "correct": 1,
+     "explanation": "Content served nearby."},
+    {"type": "truefalse", "prompt": "Efficient, right-sized systems are often both faster and cheaper.", "correct": true,
+     "explanation": "Performance and cost are linked."}
+  ]
+}

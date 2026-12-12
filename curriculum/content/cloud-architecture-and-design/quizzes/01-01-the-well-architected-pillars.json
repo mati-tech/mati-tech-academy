@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Well-Architected pillars",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which is NOT one of AWS's six Well-Architected pillars?", "options": ["Reliability", "Cost optimisation", "Marketing", "Sustainability"], "correct": 2,
+     "explanation": "The others are operational excellence, security, performance efficiency."},
+    {"type": "single", "prompt": "Database credentials committed to Git are mainly a risk for which pillar?", "options": ["Performance", "Security", "Sustainability", "Cost"], "correct": 1,
+     "explanation": "Store secrets in a secrets manager."},
+    {"type": "single", "prompt": "All servers in a single availability zone is mainly a risk for:", "options": ["Reliability", "Cost", "Performance", "Sustainability"], "correct": 0,
+     "explanation": "A zone failure takes everything down."},
+    {"type": "single", "prompt": "What decides how much reliability a workload needs?", "options": ["The newest services", "Its business requirements and criticality", "The largest possible budget", "The provider"], "correct": 1,
+     "explanation": "Not every workload needs 99.99%."},
+    {"type": "single", "prompt": "How often should Well-Architected reviews happen?", "options": ["Once at launch only", "Regularly, because designs and requirements change", "Never", "Only after outages"], "correct": 1,
+     "explanation": "Designs drift."},
+    {"type": "truefalse", "prompt": "Improving one pillar can make another worse.", "correct": true,
+     "explanation": "That's why trade-offs are documented."}
+  ]
+}

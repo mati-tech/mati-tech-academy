@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: disaster recovery",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "RPO of 1 hour means:", "options": ["Service must be back within 1 hour", "Up to the last hour of data may be lost", "Backups every day", "One-hour outages are forbidden"], "correct": 1,
+     "explanation": "RTO is the time to restore."},
+    {"type": "single", "prompt": "Which strategy keeps a smaller working copy running in the DR region?", "options": ["Backup and restore", "Pilot light", "Warm standby", "None"], "correct": 2,
+     "explanation": "Scale it up on failover."},
+    {"type": "single", "prompt": "Why isn't replication enough as a backup?", "options": ["It's slow", "It copies corruption and deletions instantly", "It's expensive", "It isn't encrypted"], "correct": 1,
+     "explanation": "Keep point-in-time and immutable backups."},
+    {"type": "single", "prompt": "What protects backups from an attacker with production admin access?", "options": ["Same account backups", "Immutable backups in a separate account", "Longer passwords only", "Public buckets"], "correct": 1,
+     "explanation": "Vault lock / object lock."},
+    {"type": "single", "prompt": "What makes backup-and-restore or pilot light viable?", "options": ["Manual console steps", "Infrastructure as code to rebuild environments quickly", "Bigger servers", "Ignoring RTO"], "correct": 1,
+     "explanation": "Recreate infrastructure in minutes."},
+    {"type": "truefalse", "prompt": "An untested DR plan should be assumed not to work.", "correct": true,
+     "explanation": "Drills find forgotten secrets, quotas and hard-coded endpoints."}
+  ]
+}

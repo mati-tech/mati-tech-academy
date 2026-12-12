@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: e-learning case study",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is usually the largest cost driver for a video-based learning platform?", "options": ["Login screens", "Video delivery: CDN and egress", "DNS", "IAM"], "correct": 1,
+     "explanation": "Compress, use low defaults, partner with ISPs."},
+    {"type": "single", "prompt": "Why use adaptive bitrate video (HLS)?", "options": ["It's prettier", "Phones on slow networks get smaller renditions automatically", "It's required by law", "It removes the CDN"], "correct": 1,
+     "explanation": "Matches quality to bandwidth."},
+    {"type": "single", "prompt": "Which DR strategy fits RTO 4 h on a tight budget?", "options": ["Active-active across two clouds", "Pilot light with replicated data and Terraform-ready infrastructure", "No DR", "Warm standby at full size"], "correct": 1,
+     "explanation": "Cheaper, tested quarterly."},
+    {"type": "single", "prompt": "How do you handle the 07:30 school-day spike?", "options": ["Hope autoscaling is fast", "Scheduled pre-scaling plus autoscaling", "Turn off caching", "Ask students to wait"], "correct": 1,
+     "explanation": "Known peaks are scaled ahead."},
+    {"type": "single", "prompt": "Which practice protects exam periods?", "options": ["Daily risky releases", "A change freeze and canaries outside exams", "Disabling monitoring", "Manual deployments"], "correct": 1,
+     "explanation": "Reduce risk when it matters most."},
+    {"type": "truefalse", "prompt": "Children's data needs stricter privacy defaults than ordinary data.", "correct": true,
+     "explanation": "Consent, no public profiles, minimal collection."}
+  ]
+}

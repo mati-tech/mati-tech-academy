@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: choosing compute",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What's the general guidance for choosing compute?", "options": ["Always use VMs", "Choose the most managed option that meets the requirements", "Always use Kubernetes", "Use the newest service"], "correct": 1,
+     "explanation": "Less to operate."},
+    {"type": "single", "prompt": "Which suits resizing images when files are uploaded?", "options": ["A large VM running 24/7", "Functions triggered by storage events", "A Kubernetes cluster per image", "Manual processing"], "correct": 1,
+     "explanation": "Event-driven, short, spiky."},
+    {"type": "single", "prompt": "Which pricing suits interruptible batch work?", "options": ["On-demand only", "Spot/preemptible", "3-year commitment", "Free tier"], "correct": 1,
+     "explanation": "Up to ~90% cheaper, can be reclaimed."},
+    {"type": "single", "prompt": "Why can functions be a poor fit for a 30-minute job?", "options": ["They're too fast", "Execution time limits (Lambda allows 15 minutes)", "They can't run Python", "They have no logs"], "correct": 1,
+     "explanation": "Use containers or batch."},
+    {"type": "single", "prompt": "When does managed Kubernetes make most sense?", "options": ["One small app, team of two", "Many services with a platform team needing a consistent platform", "A static website", "A weekly cron job"], "correct": 1,
+     "explanation": "Its power comes with operational cost."},
+    {"type": "truefalse", "prompt": "Commitments (savings plans, reservations) suit steady baseline usage.", "correct": true,
+     "explanation": "Use on-demand or spot for variable parts."}
+  ]
+}

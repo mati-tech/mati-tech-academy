@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: migration and multi-cloud",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Moving an email system to Microsoft 365 is which R?", "options": ["Rehost", "Repurchase", "Refactor", "Retain"], "correct": 1,
+     "explanation": "Replacing with SaaS."},
+    {"type": "single", "prompt": "What should happen first in a migration?", "options": ["Move the biggest system", "Assess: inventory applications, dependencies and costs", "Buy commitments", "Turn off the data centre"], "correct": 1,
+     "explanation": "Discovery prevents broken dependencies."},
+    {"type": "single", "prompt": "How do you migrate a database with minimal downtime?", "options": ["Copy files over a weekend with the app running", "Full load plus continuous replication, then a short cutover", "Rebuild it by hand", "Export to email"], "correct": 1,
+     "explanation": "DMS or native replication."},
+    {"type": "single", "prompt": "What's a common mistake after lift-and-shift?", "options": ["Optimising costs", "Never optimising, so costs exceed the old data centre", "Using tags", "Testing backups"], "correct": 1,
+     "explanation": "Right-size and modernise afterwards."},
+    {"type": "single", "prompt": "Which is a good reason for multi-cloud?", "options": ["It's fashionable", "Using a specific best-in-class service or meeting regulatory requirements", "It's always cheaper", "It simplifies operations"], "correct": 1,
+     "explanation": "It adds cost and complexity."},
+    {"type": "truefalse", "prompt": "Every cutover plan should include a rollback plan.", "correct": true,
+     "explanation": "With a clear point of no return."}
+  ]
+}

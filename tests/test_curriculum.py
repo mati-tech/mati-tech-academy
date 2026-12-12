@@ -202,6 +202,9 @@ def test_real_content_is_valid():
     cicd = contents["ci-cd-pipelines"]
     assert len(cicd.lessons) == 18 and all(l.quiz for l in cicd.lessons) and cicd.capstone
     assert sum(1 for l in cicd.lessons if l.practice) == 6
+    ca = contents["cloud-architecture-and-design"]
+    assert len(ca.lessons) == 18 and all(l.quiz for l in ca.lessons) and ca.capstone
+    assert sum(1 for l in ca.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

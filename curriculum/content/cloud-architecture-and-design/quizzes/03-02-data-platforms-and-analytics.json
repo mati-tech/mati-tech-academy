@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: data platforms",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why not run heavy analytics on the production database?", "options": ["It's illegal", "It slows the database for users; analytics belongs in a separate platform", "Production databases can't run SQL", "It's always cheaper"], "correct": 1,
+     "explanation": "Separate operational and analytical workloads."},
+    {"type": "single", "prompt": "What is a data warehouse optimised for?", "options": ["Single-row updates", "Analytical queries over large datasets", "File storage", "Caching sessions"], "correct": 1,
+     "explanation": "Columnar storage and SQL."},
+    {"type": "single", "prompt": "What does row-level security allow?", "options": ["Faster loading", "Each user sees only permitted rows, such as their own district", "Deleting rows", "Encrypting disks"], "correct": 1,
+     "explanation": "Fine-grained governance."},
+    {"type": "single", "prompt": "What reduces warehouse query cost?", "options": ["SELECT * everywhere", "Partitioning and clustering tables, selecting only needed columns", "More dashboards", "Removing indexes from the lake"], "correct": 1,
+     "explanation": "Scan less data."},
+    {"type": "single", "prompt": "What is the bronze layer in a medallion architecture?", "options": ["Business-ready tables", "Raw ingested data kept for reprocessing", "Dashboards", "Backups"], "correct": 1,
+     "explanation": "Silver is cleaned, gold is business-ready."},
+    {"type": "truefalse", "prompt": "A data lake without a catalogue, ownership or quality checks can become a 'data swamp'.", "correct": true,
+     "explanation": "Governance makes data usable."}
+  ]
+}

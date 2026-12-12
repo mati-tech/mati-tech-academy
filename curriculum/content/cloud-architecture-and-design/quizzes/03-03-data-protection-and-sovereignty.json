@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: data protection and sovereignty",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a customer-managed key let you do?", "options": ["Skip encryption", "Control rotation and access, disable the key and audit every use", "Avoid TLS", "Store data anywhere"], "correct": 1,
+     "explanation": "More control than provider-managed keys."},
+    {"type": "single", "prompt": "What is data residency?", "options": ["Data in RAM", "A requirement that data is stored in a specific country or region", "A backup method", "A storage class"], "correct": 1,
+     "explanation": "Enforce with region guardrails."},
+    {"type": "single", "prompt": "Which can silently move personal data out of an approved region?", "options": ["Nothing", "Global logging, support tickets, CDNs, analytics and AI services", "Encryption", "Lifecycle rules"], "correct": 1,
+     "explanation": "Check every service's data location."},
+    {"type": "single", "prompt": "Why encrypt national ID numbers in the application?", "options": ["Speed", "So database admins and backups never see plaintext", "Databases can't store them", "It's required for search"], "correct": 1,
+     "explanation": "Field-level protection for the most sensitive data."},
+    {"type": "single", "prompt": "What should guide controls for a dataset?", "options": ["The same maximum controls for all data", "Its classification and sensitivity", "Team preference", "Storage price only"], "correct": 1,
+     "explanation": "Proportional protection."},
+    {"type": "truefalse", "prompt": "Retention policies should apply to backups and analytics copies too.", "correct": true,
+     "explanation": "Data lives in many places."}
+  ]
+}

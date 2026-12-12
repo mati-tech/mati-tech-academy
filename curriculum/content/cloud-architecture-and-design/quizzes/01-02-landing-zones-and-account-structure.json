@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: landing zones",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why separate production and development into different accounts?", "options": ["It's cheaper", "Stronger isolation: mistakes or compromises in dev can't reach production", "Required by law", "For faster networks"], "correct": 1,
+     "explanation": "Accounts are the strongest boundary."},
+    {"type": "single", "prompt": "What should run in the management (root) account?", "options": ["Production workloads", "Billing and organisation policies only", "Developer sandboxes", "Databases"], "correct": 1,
+     "explanation": "Keep it minimal and protected."},
+    {"type": "single", "prompt": "Where should audit logs be stored?", "options": ["In each workload account only", "In a central, write-once log archive account", "On laptops", "Nowhere"], "correct": 1,
+     "explanation": "Attackers in a workload account can't erase them."},
+    {"type": "single", "prompt": "What is a preventive guardrail?", "options": ["An alert after the fact", "A policy that blocks non-compliant actions, such as an SCP", "A dashboard", "A backup"], "correct": 1,
+     "explanation": "Detective guardrails alert instead."},
+    {"type": "single", "prompt": "How should people access many accounts?", "options": ["A separate IAM user per account", "Federated identity with role-based access and MFA", "Shared root passwords", "Access keys in email"], "correct": 1,
+     "explanation": "IAM Identity Center or equivalent."},
+    {"type": "truefalse", "prompt": "Accounts should be created from code with a baseline already applied.", "correct": true,
+     "explanation": "Account vending keeps them consistent."}
+  ]
+}

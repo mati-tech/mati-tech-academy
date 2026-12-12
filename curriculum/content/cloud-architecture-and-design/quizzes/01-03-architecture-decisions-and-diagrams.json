@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: decisions and diagrams",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does an ADR record?", "options": ["Server passwords", "The context, decision, alternatives and consequences of a significant choice", "Daily tasks", "Test results"], "correct": 1,
+     "explanation": "Short and kept in the repository."},
+    {"type": "single", "prompt": "What should happen to an outdated ADR?", "options": ["Delete it", "Supersede it with a new ADR and keep the old one", "Edit history", "Ignore it"], "correct": 1,
+     "explanation": "The history of reasoning matters."},
+    {"type": "single", "prompt": "Which C4 level shows deployable pieces like APIs, databases and queues?", "options": ["Context", "Containers", "Code", "Components"], "correct": 1,
+     "explanation": "The most useful level for most discussions."},
+    {"type": "single", "prompt": "Which is a good diagram habit?", "options": ["No legend", "Labelled arrows with protocols and a title", "Every icon available", "Never update it"], "correct": 1,
+     "explanation": "Clarity over decoration."},
+    {"type": "single", "prompt": "What should a presentation to business leaders focus on?", "options": ["Class diagrams", "Problem, context, costs, risks and benefits", "Port numbers", "Code style"], "correct": 1,
+     "explanation": "Adapt depth to the audience."},
+    {"type": "truefalse", "prompt": "Keeping diagrams as code helps them stay versioned and reviewed.", "correct": true,
+     "explanation": "Structurizr, Mermaid and similar."}
+  ]
+}

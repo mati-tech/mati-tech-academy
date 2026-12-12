@@ -1,0 +1,186 @@
+{
+  "title": "Final quiz: Cloud Architecture and Design",
+  "pass_mark": 70,
+  "questions": [
+    {
+      "type": "single",
+      "prompt": "Which is one of the six AWS Well-Architected pillars?",
+      "options": [
+        "Marketing",
+        "Sustainability",
+        "Branding",
+        "Recruitment"
+      ],
+      "correct": 1,
+      "explanation": "Plus operational excellence, security, reliability, performance, cost."
+    },
+    {
+      "type": "single",
+      "prompt": "Why use separate accounts for production and development?",
+      "options": [
+        "Lower prices",
+        "Strong isolation of security, cost and mistakes",
+        "DNS needs it",
+        "Faster CPUs"
+      ],
+      "correct": 1,
+      "explanation": "Accounts are the strongest boundary."
+    },
+    {
+      "type": "single",
+      "prompt": "What does a Service Control Policy do?",
+      "options": [
+        "Monitors CPU",
+        "Limits what actions are possible in member accounts",
+        "Backs up data",
+        "Routes traffic"
+      ],
+      "correct": 1,
+      "explanation": "A preventive guardrail."
+    },
+    {
+      "type": "single",
+      "prompt": "What does an ADR record?",
+      "options": [
+        "Passwords",
+        "Context, decision, alternatives and consequences",
+        "Test results",
+        "Invoices"
+      ],
+      "correct": 1,
+      "explanation": "Short and versioned."
+    },
+    {
+      "type": "single",
+      "prompt": "General rule for choosing compute:",
+      "options": [
+        "Always VMs",
+        "The most managed option that meets requirements",
+        "Always Kubernetes",
+        "The newest service"
+      ],
+      "correct": 1,
+      "explanation": "Less to operate."
+    },
+    {
+      "type": "single",
+      "prompt": "Why must serverless event handlers be idempotent?",
+      "options": [
+        "Billing",
+        "Events can be delivered more than once",
+        "Logging",
+        "Cold starts"
+      ],
+      "correct": 1,
+      "explanation": "At-least-once delivery."
+    },
+    {
+      "type": "single",
+      "prompt": "Which protects backups from an attacker with production admin access?",
+      "options": [
+        "Same-account snapshots",
+        "Immutable backups in a separate account",
+        "Public buckets",
+        "Longer TTLs"
+      ],
+      "correct": 1,
+      "explanation": "Vault lock / object lock."
+    },
+    {
+      "type": "single",
+      "prompt": "Two components in series, each 99.9%, give about:",
+      "options": [
+        "99.9%",
+        "99.8%",
+        "99.99%",
+        "100%"
+      ],
+      "correct": 1,
+      "explanation": "Multiply availabilities."
+    },
+    {
+      "type": "single",
+      "prompt": "What is static stability?",
+      "options": [
+        "Never deploying",
+        "Having capacity to survive a zone loss without scaling or changes",
+        "Static websites only",
+        "Fixed IPs"
+      ],
+      "correct": 1,
+      "explanation": "Don't depend on the control plane in a failure."
+    },
+    {
+      "type": "single",
+      "prompt": "Which DR strategy keeps data replicated and infrastructure ready to start?",
+      "options": [
+        "Backup and restore",
+        "Pilot light",
+        "Active-active",
+        "None"
+      ],
+      "correct": 1,
+      "explanation": "Cheaper than warm standby."
+    },
+    {
+      "type": "single",
+      "prompt": "Why must VPC IP ranges not overlap?",
+      "options": [
+        "Cost",
+        "Overlapping networks can't be connected later",
+        "Security groups",
+        "Performance"
+      ],
+      "correct": 1,
+      "explanation": "Plan with IPAM."
+    },
+    {
+      "type": "single",
+      "prompt": "What reduces NAT gateway costs for S3 traffic?",
+      "options": [
+        "A gateway VPC endpoint",
+        "Bigger NAT",
+        "Public subnets",
+        "More AZs"
+      ],
+      "correct": 0,
+      "explanation": "Private and free for S3."
+    },
+    {
+      "type": "single",
+      "prompt": "What should happen before buying commitments?",
+      "options": [
+        "Nothing",
+        "Right-sizing and removing waste",
+        "Doubling capacity",
+        "Disabling tags"
+      ],
+      "correct": 1,
+      "explanation": "Avoid locking in waste."
+    },
+    {
+      "type": "single",
+      "prompt": "Moving email to a SaaS product is which migration strategy?",
+      "options": [
+        "Rehost",
+        "Repurchase",
+        "Refactor",
+        "Relocate"
+      ],
+      "correct": 1,
+      "explanation": "Replace with SaaS."
+    },
+    {
+      "type": "single",
+      "prompt": "When is multi-cloud justified?",
+      "options": [
+        "Always",
+        "For specific best-in-class services, regulation or acquisitions",
+        "Never",
+        "Only for cost savings"
+      ],
+      "correct": 1,
+      "explanation": "It adds complexity and cost."
+    }
+  ]
+}

@@ -880,5 +880,26 @@
   "school": "devops-sre-platform-engineering",
   "description": "Secures pipelines and artifacts with OIDC, least privilege, pinned dependencies, SBOMs and signing.",
   "evidence": "Publishes a signed container image with an SBOM from a pipeline without long-lived secrets."
+ },
+ {
+  "slug": "cloud-solution-architecture",
+  "name": "Cloud solution architecture",
+  "school": "cloud-computing",
+  "description": "Designs cloud solutions against the Well-Architected pillars with suitable compute, data, integration and account structure.",
+  "evidence": "Presents a documented architecture with diagrams, ADRs and a review against the pillars."
+ },
+ {
+  "slug": "cloud-resilience-design",
+  "name": "Cloud resilience design",
+  "school": "cloud-computing",
+  "description": "Designs networks, high availability, multi-region and disaster recovery to meet availability, RPO and RTO targets.",
+  "evidence": "Designs and tests a multi-AZ architecture with a documented DR strategy."
+ },
+ {
+  "slug": "cloud-finops",
+  "name": "Cloud cost management (FinOps)",
+  "school": "cloud-computing",
+  "description": "Estimates, monitors and optimises cloud costs through right-sizing, commitments and architecture choices.",
+  "evidence": "Builds a cost model and reduces a workload's monthly cost with measured changes."
  }
 ]

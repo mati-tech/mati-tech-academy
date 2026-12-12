@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: cost and FinOps",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you do before buying commitments?", "options": ["Nothing", "Right-size and remove waste", "Double capacity", "Disable monitoring"], "correct": 1,
+     "explanation": "Otherwise you lock in waste."},
+    {"type": "single", "prompt": "Why tag every resource?", "options": ["Decoration", "To allocate costs to teams, products and environments", "Faster instances", "Required by Linux"], "correct": 1,
+     "explanation": "Visibility comes first."},
+    {"type": "single", "prompt": "Which cost is often overlooked?", "options": ["Instance hours", "Data transfer and NAT gateway processing", "Login screens", "Code size"], "correct": 1,
+     "explanation": "Egress, cross-AZ, NAT."},
+    {"type": "single", "prompt": "What is a unit cost?", "options": ["Price of one server", "Cost per business unit, such as per order or per student", "The cheapest instance", "Monthly total"], "correct": 1,
+     "explanation": "Should fall as the business grows."},
+    {"type": "single", "prompt": "Which tool shows the cost change of a Terraform plan in a pull request?", "options": ["Infracost", "kubectl", "Grafana", "Ansible"], "correct": 0,
+     "explanation": "Cost awareness for engineers."},
+    {"type": "truefalse", "prompt": "Scheduling non-production environments to stop outside working hours can save most of their compute cost.", "correct": true,
+     "explanation": "Roughly 60–65% for a 12-hour weekday schedule."}
+  ]
+}

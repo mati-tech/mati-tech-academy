@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: managed data services",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does point-in-time recovery allow?", "options": ["Faster queries", "Restoring the database to any moment within the retention window", "Automatic sharding", "Free storage"], "correct": 1,
+     "explanation": "Set retention to your RPO and compliance needs."},
+    {"type": "single", "prompt": "Why copy backups to another account?", "options": ["Cheaper storage", "Protection if the production account is compromised or deleted", "Required by SQL", "Faster restores"], "correct": 1,
+     "explanation": "Ideally immutable too."},
+    {"type": "single", "prompt": "Which storage approach suits videos rarely watched after a year?", "options": ["Keep everything in Standard forever", "Lifecycle rules moving them to infrequent access and archive classes", "Delete them", "Store them in the database"], "correct": 1,
+     "explanation": "Match cost to access frequency."},
+    {"type": "single", "prompt": "What should a production database have for availability?", "options": ["Single AZ", "Multi-AZ with automatic failover", "No backups", "A public endpoint"], "correct": 1,
+     "explanation": "A standby in another zone."},
+    {"type": "single", "prompt": "When does a serverless database tier fit best?", "options": ["Steady heavy load 24/7", "Variable or low traffic", "Never", "Only for analytics"], "correct": 1,
+     "explanation": "Provisioned with commitments is cheaper for steady load."},
+    {"type": "truefalse", "prompt": "Your real RTO is only known after you test a restore.", "correct": true,
+     "explanation": "Measure how long restores take."}
+  ]
+}

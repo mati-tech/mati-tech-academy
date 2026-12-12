@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: serverless and events",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why must serverless event handlers be idempotent?", "options": ["They run slowly", "Event sources deliver at least once, so handlers may run twice", "Billing requires it", "They can't log"], "correct": 1,
+     "explanation": "Use idempotency keys and conditional writes."},
+    {"type": "single", "prompt": "What protects a relational database from thousands of concurrent functions?", "options": ["More functions", "Concurrency limits, a queue or RDS Proxy", "Bigger payloads", "Longer timeouts"], "correct": 1,
+     "explanation": "Functions scale faster than databases."},
+    {"type": "single", "prompt": "Which service coordinates a multi-step process with retries and compensation?", "options": ["A CDN", "A workflow service such as Step Functions", "DNS", "Object storage"], "correct": 1,
+     "explanation": "Better than chains of functions."},
+    {"type": "single", "prompt": "What should every asynchronous event source have?", "options": ["A public URL", "Retries and a dead-letter queue with an alarm", "A VM", "A GPU"], "correct": 1,
+     "explanation": "So failed events aren't lost silently."},
+    {"type": "single", "prompt": "What does an event bus such as EventBridge do?", "options": ["Stores files", "Routes events from producers to interested consumers by rules", "Runs SQL", "Balances HTTP load"], "correct": 1,
+     "explanation": "Producers don't need to know consumers."},
+    {"type": "truefalse", "prompt": "Initialising clients outside the function handler helps reduce latency on warm invocations.", "correct": true,
+     "explanation": "Reused across invocations of the same instance."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: high availability",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Two components in series, each 99.9% available, give about:", "options": ["99.9%", "99.8%", "99.99%", "100%"], "correct": 1,
+     "explanation": "0.999 × 0.999 ≈ 0.998."},
+    {"type": "single", "prompt": "Two independent 99% instances in parallel give about:", "options": ["98%", "99%", "99.99%", "100%"], "correct": 2,
+     "explanation": "1 − 0.01² = 0.9999."},
+    {"type": "single", "prompt": "What is static stability?", "options": ["Never changing code", "Having enough pre-provisioned capacity to survive a zone loss without scaling or changes", "Using one server", "Static websites"], "correct": 1,
+     "explanation": "Don't rely on the control plane during failures."},
+    {"type": "single", "prompt": "What is usually the hardest part of multi-region active-active?", "options": ["DNS", "Data replication, consistency and conflict handling", "Buying servers", "Logging"], "correct": 1,
+     "explanation": "Stateless tiers are easy to duplicate."},
+    {"type": "single", "prompt": "What does a cell-based architecture limit?", "options": ["Cost", "The blast radius of failures and bad deployments", "Latency", "Storage"], "correct": 1,
+     "explanation": "Each cell serves a subset of customers."},
+    {"type": "truefalse", "prompt": "Calling a 99.5% third-party API on every request caps your availability near 99.5%.", "correct": true,
+     "explanation": "Dependencies in series dominate; use async calls or fallbacks."}
+  ]
+}

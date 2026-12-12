@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: cloud network architecture",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why must VPC CIDR ranges not overlap?", "options": ["Billing", "Overlapping networks can't be connected and routed later", "Security groups require it", "DNS needs it"], "correct": 1,
+     "explanation": "Plan ranges organisation-wide."},
+    {"type": "single", "prompt": "Where should databases live?", "options": ["Public subnets", "Isolated subnets with no internet route", "On the load balancer", "In the hub"], "correct": 1,
+     "explanation": "Only app tiers reach them."},
+    {"type": "single", "prompt": "What problem does hub-and-spoke solve?", "options": ["Slow CPUs", "Unmanageable meshes of peering between many VPCs", "Backups", "DNS caching"], "correct": 1,
+     "explanation": "Central routing, inspection and connectivity."},
+    {"type": "single", "prompt": "Which connection gives consistent, high-bandwidth links to on-premises?", "options": ["Site-to-site VPN over the internet", "Direct Connect / ExpressRoute / Interconnect", "Email", "Peering"], "correct": 1,
+     "explanation": "Takes weeks to provision; add encryption for sensitive data."},
+    {"type": "single", "prompt": "What reduces NAT costs for traffic to S3?", "options": ["Bigger NAT gateways", "A VPC gateway endpoint for S3", "Public subnets for apps", "More regions"], "correct": 1,
+     "explanation": "Traffic stays private and free."},
+    {"type": "truefalse", "prompt": "VPC peering routes traffic transitively through a third VPC.", "correct": false,
+     "explanation": "Peering isn't transitive; use a hub."}
+  ]
+}

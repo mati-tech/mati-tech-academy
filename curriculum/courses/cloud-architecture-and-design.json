@@ -1,0 +1,244 @@
+{
+ "schema": 1,
+ "slug": "cloud-architecture-and-design",
+ "title": "Cloud Architecture and Design",
+ "division": "cloud-computing",
+ "level": "advanced",
+ "summary": "Design cloud solutions that are secure, reliable, fast and affordable: the Well-Architected pillars, landing zones, compute and data choices, serverless and event-driven patterns, network architecture, high availability and disaster recovery, FinOps, migration and multi-cloud.",
+ "audience": "Developers, cloud engineers and system administrators who know cloud basics and want to design complete solutions, lead migrations or prepare for solutions architect roles and certifications. You should have completed Cloud Fundamentals and ideally System Design.",
+ "outcomes": [
+  "Evaluate designs against the Well-Architected pillars and record decisions with ADRs and diagrams",
+  "Set up a multi-account landing zone with identity, guardrails and shared networking",
+  "Choose compute, data and integration services, including serverless and event-driven patterns",
+  "Design cloud networks and highly available, multi-region architectures with disaster recovery",
+  "Optimise cost and performance with FinOps practices and scaling patterns",
+  "Plan migrations, hybrid and multi-cloud strategies and present a complete architecture"
+ ],
+ "tools": [
+  "A free-tier or credit-funded cloud account (AWS in examples; Azure and Google Cloud equivalents shown)",
+  "A diagramming tool (draw.io, Excalidraw, Structurizr)",
+  "The cloud provider's pricing calculator",
+  "Terraform or OpenTofu (optional)"
+ ],
+ "tags": [
+  "cloud architecture",
+  "solutions architect",
+  "well-architected",
+  "aws",
+  "azure",
+  "google cloud",
+  "serverless",
+  "high availability",
+  "finops",
+  "migration"
+ ],
+ "duration_hours": [
+  30,
+  45
+ ],
+ "prerequisites": [
+  "cloud-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "AWS Well-Architected Framework",
+   "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+  },
+  {
+   "title": "Microsoft Azure Well-Architected Framework",
+   "url": "https://learn.microsoft.com/en-us/azure/well-architected/"
+  },
+  {
+   "title": "Google Cloud Architecture Framework",
+   "url": "https://cloud.google.com/architecture/framework"
+  },
+  {
+   "title": "AWS Architecture Center",
+   "url": "https://aws.amazon.com/architecture/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Foundations of cloud architecture",
+   "description": "Frameworks, account structure and decisions.",
+   "lessons": [
+    {
+     "title": "The Well-Architected pillars",
+     "objectives": [
+      "Explain the six Well-Architected pillars",
+      "Review a design against them"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Landing zones and account structure",
+     "objectives": [
+      "Design a multi-account organisation with guardrails",
+      "Centralise identity, logging and networking"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Architecture decisions and diagrams",
+     "objectives": [
+      "Record decisions with ADRs",
+      "Draw clear diagrams with the C4 model"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Compute and integration",
+   "description": "Choosing how code runs and talks.",
+   "lessons": [
+    {
+     "title": "Choosing compute",
+     "objectives": [
+      "Compare VMs, containers, managed platforms and serverless",
+      "Match compute to workload characteristics"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Serverless and event-driven architectures",
+     "objectives": [
+      "Design with functions, queues, events and workflows",
+      "Handle cold starts, limits and idempotency"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Integration and API patterns",
+     "objectives": [
+      "Use API gateways, messaging and workflow services",
+      "Connect SaaS and legacy systems"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Data in the cloud",
+   "description": "Managed data services and data platforms.",
+   "lessons": [
+    {
+     "title": "Choosing managed data services",
+     "objectives": [
+      "Select managed databases, caches and storage classes",
+      "Plan backups, retention and lifecycle"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Data platforms and analytics",
+     "objectives": [
+      "Design data lakes, warehouses and pipelines",
+      "Govern access to analytical data"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Data protection and sovereignty",
+     "objectives": [
+      "Encrypt and control data across services",
+      "Meet data residency and retention requirements"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Networking and resilience",
+   "description": "Networks, availability and recovery.",
+   "lessons": [
+    {
+     "title": "Cloud network architecture",
+     "objectives": [
+      "Design hub-and-spoke and segmented VPC/VNet networks",
+      "Connect on-premises networks and use private endpoints"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "High availability and multi-region design",
+     "objectives": [
+      "Calculate availability of composed systems",
+      "Design multi-AZ and multi-region architectures"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Disaster recovery strategies",
+     "objectives": [
+      "Choose backup-restore, pilot light, warm standby or active-active",
+      "Test recovery against RPO and RTO"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Cost, performance and operations",
+   "description": "Running architectures efficiently.",
+   "lessons": [
+    {
+     "title": "Cost optimisation and FinOps",
+     "objectives": [
+      "Estimate and model cloud costs",
+      "Reduce cost with right-sizing, commitments and architecture"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Performance and scaling patterns",
+     "objectives": [
+      "Apply caching, autoscaling and asynchronous patterns",
+      "Load test and tune for performance efficiency"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Operating at scale",
+     "objectives": [
+      "Use infrastructure as code, policy and observability across many accounts",
+      "Plan sustainable operations"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Strategy and practice",
+   "description": "Migration, multi-cloud and a full design.",
+   "lessons": [
+    {
+     "title": "Migration, hybrid and multi-cloud",
+     "objectives": [
+      "Plan migrations with the 7 Rs",
+      "Decide when hybrid or multi-cloud makes sense"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Case study: a national e-learning platform",
+     "objectives": [
+      "Design a complete cloud architecture end to end",
+      "Present trade-offs and costs"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: operating at scale",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a golden path?", "options": ["The most expensive option", "The supported, recommended way to build and run a type of service", "A network route", "A backup method"], "correct": 1,
+     "explanation": "Secure and compliant by default."},
+    {"type": "single", "prompt": "What does a security posture service such as Security Hub or Defender for Cloud do?", "options": ["Writes code", "Aggregates and scores configuration and security findings across accounts", "Deploys apps", "Encrypts disks only"], "correct": 1,
+     "explanation": "Findings need owners."},
+    {"type": "single", "prompt": "How should a platform team avoid becoming a bottleneck?", "options": ["Approve every change manually", "Provide self-service templates with built-in standards", "Stop all deployments", "Give everyone admin"], "correct": 1,
+     "explanation": "Automation over meetings."},
+    {"type": "single", "prompt": "Which action supports both sustainability and cost?", "options": ["Over-provisioning", "Right-sizing and scaling to zero when idle", "Keeping all data forever", "Running test environments 24/7"], "correct": 1,
+     "explanation": "Higher utilisation, less waste."},
+    {"type": "single", "prompt": "Why manage quotas proactively?", "options": ["They never matter", "Limits can block launches or DR failovers if not raised in advance", "To lower prices", "For DNS"], "correct": 1,
+     "explanation": "Check DR regions too."},
+    {"type": "truefalse", "prompt": "An internal platform should be treated like a product with developers as its users.", "correct": true,
+     "explanation": "Measure adoption and satisfaction."}
+  ]
+}
