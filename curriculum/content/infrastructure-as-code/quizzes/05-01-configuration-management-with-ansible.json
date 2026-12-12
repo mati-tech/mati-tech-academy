@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Ansible basics",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does agentless mean for Ansible?", "options": ["It needs no network", "It connects over SSH and needs no permanent agent on targets", "It only manages Windows", "It has no modules"], "correct": 1,
+     "explanation": "Targets need SSH and Python."},
+    {"type": "single", "prompt": "What does ansible all -m ping check?", "options": ["ICMP reachability", "SSH login and that Python runs on the hosts", "DNS", "Disk space"], "correct": 1,
+     "explanation": "It's a module, not ICMP ping."},
+    {"type": "single", "prompt": "Which module is NOT idempotent by default?", "options": ["apt", "file", "command", "service"], "correct": 2,
+     "explanation": "command and shell run every time."},
+    {"type": "single", "prompt": "What does --become do?", "options": ["Runs tasks with privilege escalation (usually sudo)", "Changes the inventory", "Runs in check mode", "Installs Ansible"], "correct": 0,
+     "explanation": "Needed for system changes."},
+    {"type": "single", "prompt": "Where do variables for the group web usually go?", "options": ["group_vars/web.yml", "web.tf", "host_vars/all.yml", "ansible.cfg"], "correct": 0,
+     "explanation": "host_vars for single hosts."},
+    {"type": "truefalse", "prompt": "Running a playbook with --check shows what would change without changing anything.", "correct": true,
+     "explanation": "Add --diff to see file differences."}
+  ]
+}

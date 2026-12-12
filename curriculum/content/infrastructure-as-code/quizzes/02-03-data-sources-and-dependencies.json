@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: data sources and dependencies",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a data block do?", "options": ["Creates a resource", "Reads existing information without managing it", "Deletes resources", "Stores state"], "correct": 1,
+     "explanation": "Terraform never creates or destroys data sources."},
+    {"type": "single", "prompt": "What creates an implicit dependency?", "options": ["Putting resources in the same file", "A reference such as subnet_id = aws_subnet.public.id", "Alphabetical order", "A comment"], "correct": 1,
+     "explanation": "References define the graph."},
+    {"type": "single", "prompt": "Which lifecycle rule makes a plan fail if it would destroy the resource?", "options": ["create_before_destroy", "ignore_changes", "prevent_destroy", "replace_triggered_by"], "correct": 2,
+     "explanation": "Use it for databases and data stores."},
+    {"type": "single", "prompt": "When should you use depends_on?", "options": ["For every resource", "Only for hidden dependencies that references can't express", "Never", "To speed up apply"], "correct": 1,
+     "explanation": "It makes plans more conservative."},
+    {"type": "single", "prompt": "What does create_before_destroy help with?", "options": ["Reducing downtime during replacements", "Saving money", "Encrypting state", "Importing resources"], "correct": 0,
+     "explanation": "The new resource exists before the old one goes."},
+    {"type": "truefalse", "prompt": "prevent_destroy still protects the resource if you delete its whole block from the code.", "correct": false,
+     "explanation": "Removing the block removes the protection too."}
+  ]
+}

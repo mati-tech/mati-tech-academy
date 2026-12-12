@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: environments and structure",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should differ between dev and prod configurations?", "options": ["The modules' code", "Mainly the inputs (sizes, counts, names) and the state", "Nothing at all, including state", "The Terraform language"], "correct": 1,
+     "explanation": "Same modules, different inputs, separate state."},
+    {"type": "single", "prompt": "What is a risk of CLI workspaces for dev and prod?", "options": ["They are slow", "Forgetting the selected workspace and applying to the wrong environment with shared credentials", "They can't store state", "They require Terragrunt"], "correct": 1,
+     "explanation": "Directories make the target obvious."},
+    {"type": "single", "prompt": "Why split an environment into network, data and app layers?", "options": ["To limit blast radius and lock contention", "Terraform requires it", "To avoid modules", "To store state locally"], "correct": 0,
+     "explanation": "An app change can't touch the database state."},
+    {"type": "single", "prompt": "How do you promote a module change to production with versioned modules?", "options": ["Copy files by hand", "Update prod's module version or ref to the tested release and apply after review", "Edit prod in the console", "Delete staging"], "correct": 1,
+     "explanation": "Same version that was tested."},
+    {"type": "single", "prompt": "What does default_tags in the AWS provider do?", "options": ["Deletes tags", "Adds the given tags to every resource the provider creates", "Encrypts tags", "Nothing"], "correct": 1,
+     "explanation": "Consistent tagging for cost and ownership."},
+    {"type": "truefalse", "prompt": "Each environment should have its own state.", "correct": true,
+     "explanation": "So a mistake in one can't affect another."}
+  ]
+}

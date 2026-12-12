@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: how Terraform works",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does terraform init do?", "options": ["Creates resources", "Downloads providers and modules and sets up the backend", "Deletes everything", "Shows the plan"], "correct": 1,
+     "explanation": "Run it before plan and after provider changes."},
+    {"type": "single", "prompt": "In a plan, what does -/+ mean?", "options": ["Update in place", "Replace: destroy and re-create", "No change", "Import"], "correct": 1,
+     "explanation": "Data in the old resource is lost."},
+    {"type": "single", "prompt": "What is a provider?", "options": ["A cloud company only", "A plugin that lets Terraform talk to an API", "A state file", "A variable"], "correct": 1,
+     "explanation": "aws, azurerm, github, local, random…"},
+    {"type": "single", "prompt": "Why should state files not be committed to Git?", "options": ["They're too small", "They can contain secrets in plain text and must be shared with locking instead", "Git can't store JSON", "Terraform deletes Git"], "correct": 1,
+     "explanation": "Use a remote backend."},
+    {"type": "single", "prompt": "How do you make sure the reviewed plan is exactly what runs?", "options": ["terraform plan -out=tfplan, then terraform apply tfplan", "Run apply twice", "Use destroy first", "Edit the state file"], "correct": 0,
+     "explanation": "A saved plan is applied as-is."},
+    {"type": "truefalse", "prompt": "OpenTofu uses almost the same language and commands as Terraform.", "correct": true,
+     "explanation": "It's a fork: tofu init, tofu plan, tofu apply."}
+  ]
+}

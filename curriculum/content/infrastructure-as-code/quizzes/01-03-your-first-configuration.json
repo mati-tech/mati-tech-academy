@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: your first configuration",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which file should be committed to Git?", "options": ["terraform.tfstate", ".terraform/ folder", ".terraform.lock.hcl", "tfplan"], "correct": 2,
+     "explanation": "The lock file pins provider versions for everyone."},
+    {"type": "single", "prompt": "You run plan twice without changing anything. The second time shows:", "options": ["Everything replaced", "No changes", "An error", "Everything destroyed"], "correct": 1,
+     "explanation": "Idempotence."},
+    {"type": "single", "prompt": "What does terraform fmt do?", "options": ["Formats .tf files in the standard style", "Formats your disk", "Deletes state", "Applies changes"], "correct": 0,
+     "explanation": "Run it before committing; CI can check with fmt -check."},
+    {"type": "single", "prompt": "Why is random_pet created before local_file in the example?", "options": ["Alphabetical order", "The file's content references random_pet.server_name.id, creating a dependency", "Random always comes first", "It isn't"], "correct": 1,
+     "explanation": "References define the order."},
+    {"type": "single", "prompt": "You delete the managed file by hand. What does the next plan show?", "options": ["No changes", "It plans to create the file again", "It deletes the state", "It crashes"], "correct": 1,
+     "explanation": "Terraform refreshes and corrects drift."},
+    {"type": "truefalse", "prompt": "Terraform reads .tf files in all subfolders automatically.", "correct": false,
+     "explanation": "Only the current directory; subfolders are used as modules."}
+  ]
+}

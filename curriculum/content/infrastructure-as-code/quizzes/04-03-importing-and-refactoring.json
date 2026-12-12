@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: importing and refactoring",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does an import block do?", "options": ["Creates a new resource", "Adds an existing resource to state at a given address", "Deletes a resource", "Downloads a module"], "correct": 1,
+     "explanation": "It is planned and applied like other changes."},
+    {"type": "single", "prompt": "What does terraform plan -generate-config-out=generated.tf do?", "options": ["Writes resource blocks for resources being imported", "Generates documentation", "Creates a backend", "Formats code"], "correct": 0,
+     "explanation": "Then clean up and review."},
+    {"type": "single", "prompt": "After importing, the plan should show:", "options": ["Many changes to the imported resources", "No changes to the imported resources", "A destroy", "A replacement"], "correct": 1,
+     "explanation": "That proves the code matches reality."},
+    {"type": "single", "prompt": "You rename aws_instance.server to aws_instance.web. What prevents a replacement?", "options": ["A moved block from the old to the new address", "depends_on", "prevent_destroy only", "Running apply twice"], "correct": 0,
+     "explanation": "The plan shows a move instead."},
+    {"type": "single", "prompt": "How do you stop managing a resource without deleting it, in a reviewable way?", "options": ["Delete the block and apply", "A removed block with lifecycle destroy = false", "terraform destroy", "Rename it"], "correct": 1,
+     "explanation": "Deleting the block alone would destroy it."},
+    {"type": "truefalse", "prompt": "Importing a whole account into one state at once is the safest approach.", "correct": false,
+     "explanation": "Import layer by layer into separate states."}
+  ]
+}

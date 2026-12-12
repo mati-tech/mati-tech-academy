@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: combining tools",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How does Ansible find servers that Terraform created?", "options": ["Hard-coded IPs only", "A dynamic inventory that reads hosts from the cloud by tag", "Terraform state files", "DNS guessing"], "correct": 1,
+     "explanation": "Tags are the hand-off."},
+    {"type": "single", "prompt": "What is immutable infrastructure?", "options": ["Servers that can't be deleted", "Servers replaced with new ones built from a new image instead of changed in place", "Read-only databases", "Infrastructure without code"], "correct": 1,
+     "explanation": "No in-place changes, so little drift."},
+    {"type": "single", "prompt": "What does Packer produce?", "options": ["A Terraform state", "A machine image such as an AMI", "An Ansible inventory", "A container registry"], "correct": 1,
+     "explanation": "It can run Ansible during the build."},
+    {"type": "single", "prompt": "Which is a poor practice?", "options": ["Tagging resources by role", "Baking secrets into images", "Rolling instance refreshes", "Keeping data outside replaceable servers"], "correct": 1,
+     "explanation": "Fetch secrets at runtime."},
+    {"type": "single", "prompt": "Which tool should manage networks, DNS and databases?", "options": ["Ansible", "Terraform/OpenTofu", "Packer", "cron"], "correct": 1,
+     "explanation": "Provisioning belongs to Terraform."},
+    {"type": "truefalse", "prompt": "Rollback in immutable infrastructure means deploying the previous image.", "correct": true,
+     "explanation": "Simple and predictable."}
+  ]
+}

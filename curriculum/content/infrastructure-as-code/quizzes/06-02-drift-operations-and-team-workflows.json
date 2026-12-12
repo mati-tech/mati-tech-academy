@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: drift and operations",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does exit code 2 from terraform plan -detailed-exitcode mean?", "options": ["Error", "No changes", "Changes are present (drift or unapplied code)", "Locked state"], "correct": 2,
+     "explanation": "0 = no changes, 1 = error."},
+    {"type": "single", "prompt": "A correct emergency change was made in the console. What next?", "options": ["Leave it", "Update the code to match through a PR, then confirm plan shows no changes", "Destroy the resource", "Delete the state"], "correct": 1,
+     "explanation": "Code and reality must agree again."},
+    {"type": "single", "prompt": "An apply failed halfway. What's the right approach?", "options": ["Delete the state and start again", "Read the error, fix the cause, plan again and apply", "Run apply ten times", "Edit the state JSON"], "correct": 1,
+     "explanation": "State records what succeeded."},
+    {"type": "single", "prompt": "Where should a major provider upgrade be applied first?", "options": ["Production", "Dev, then staging, then production", "All at once", "Nowhere"], "correct": 1,
+     "explanation": "Gradual rollout."},
+    {"type": "single", "prompt": "What does a CODEOWNERS file do?", "options": ["Encrypts code", "Assigns required reviewers to parts of the repository", "Stores state", "Runs plans"], "correct": 1,
+     "explanation": "The right teams review the right changes."},
+    {"type": "truefalse", "prompt": "Restricting console write access helps reduce drift.", "correct": true,
+     "explanation": "Most changes then go through code."}
+  ]
+}

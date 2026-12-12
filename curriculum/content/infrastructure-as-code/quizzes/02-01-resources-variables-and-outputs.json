@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: variables and outputs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which has the highest priority when setting a variable?", "options": ["default", "terraform.tfvars", "-var on the command line", "TF_VAR_ environment variable"], "correct": 2,
+     "explanation": "Command-line -var overrides the others."},
+    {"type": "single", "prompt": "What does sensitive = true do?", "options": ["Encrypts the value in state", "Hides the value in plan and apply output", "Deletes the value", "Stores it in Vault"], "correct": 1,
+     "explanation": "It is still plain text in state."},
+    {"type": "single", "prompt": "How do you refer to an input variable named region?", "options": ["region", "var.region", "local.region", "input.region"], "correct": 1,
+     "explanation": "Locals use local.name."},
+    {"type": "single", "prompt": "What is a validation block for?", "options": ["Checking that an input meets a condition, with a clear error message", "Testing the cloud", "Formatting code", "Encrypting outputs"], "correct": 0,
+     "explanation": "For example allowed environment names."},
+    {"type": "single", "prompt": "Where should a database password come from?", "options": ["A committed terraform.tfvars", "A default value in variables.tf", "A secret store, for example as TF_VAR_db_password in CI", "A comment in main.tf"], "correct": 2,
+     "explanation": "Never commit secrets."},
+    {"type": "truefalse", "prompt": "Terraform requires the file names main.tf, variables.tf and outputs.tf.", "correct": false,
+     "explanation": "It reads all .tf files; the names are a convention."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: what infrastructure as code is",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is infrastructure as code?", "options": ["Writing apps that run on servers", "Describing infrastructure in versioned files that tools turn into real resources", "Using only the web console", "Buying physical servers"], "correct": 1,
+     "explanation": "Code, in Git, applied by a tool."},
+    {"type": "single", "prompt": "Which statement describes a declarative tool?", "options": ["You list each step to run", "You describe the end state and the tool works out the steps", "It only works on Windows", "It can't be run twice"], "correct": 1,
+     "explanation": "Terraform and Ansible are declarative."},
+    {"type": "single", "prompt": "What does idempotent mean?", "options": ["Fast", "Applying the same code repeatedly gives the same result", "Encrypted", "Running in parallel"], "correct": 1,
+     "explanation": "The second run changes nothing."},
+    {"type": "single", "prompt": "Which tool is mainly for configuring software inside servers?", "options": ["Terraform", "Ansible", "CloudFormation", "Bicep"], "correct": 1,
+     "explanation": "Configuration management."},
+    {"type": "single", "prompt": "What is drift?", "options": ["Slow network", "Differences between real infrastructure and its code", "A Terraform command", "A backup method"], "correct": 1,
+     "explanation": "Often caused by manual console changes."},
+    {"type": "truefalse", "prompt": "Infrastructure as code also backs up the data inside your databases.", "correct": false,
+     "explanation": "It re-creates infrastructure; data needs backups."}
+  ]
+}

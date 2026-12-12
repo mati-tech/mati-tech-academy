@@ -1,0 +1,244 @@
+{
+ "schema": 1,
+ "slug": "infrastructure-as-code",
+ "title": "Infrastructure as Code",
+ "division": "devops-sre-platform-engineering",
+ "level": "intermediate",
+ "summary": "Define, build and change servers, networks and cloud services with code instead of clicks: Terraform (and OpenTofu) for provisioning, state and modules, Ansible for configuration, and testing, review and CI/CD so infrastructure changes are safe and repeatable.",
+ "audience": "System administrators, developers and cloud or DevOps learners who manage infrastructure by hand today and want it reproducible and reviewable. You should be comfortable with the command line, Git and basic cloud concepts; our Linux, Git and Cloud Fundamentals courses help.",
+ "outcomes": [
+  "Explain what infrastructure as code is and how declarative tools plan and apply changes",
+  "Write Terraform configurations with resources, variables, outputs, loops and data sources",
+  "Manage Terraform state safely with remote backends and locking, and structure code with modules and environments",
+  "Provision a secure cloud network and servers, handle secrets, and import existing resources",
+  "Configure servers repeatably with Ansible playbooks, roles and templates",
+  "Test, review and deliver infrastructure changes through CI/CD and handle drift"
+ ],
+ "tools": [
+  "Terraform or OpenTofu (free)",
+  "Ansible (free; Linux, macOS or WSL)",
+  "A cloud account with a free tier (AWS in examples) or Docker for local-only exercises",
+  "Git and a GitHub account",
+  "A code editor with HCL and YAML support"
+ ],
+ "tags": [
+  "infrastructure as code",
+  "terraform",
+  "opentofu",
+  "ansible",
+  "devops",
+  "automation",
+  "cloud",
+  "hcl",
+  "gitops"
+ ],
+ "duration_hours": [
+  25,
+  40
+ ],
+ "prerequisites": [
+  "cloud-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "Terraform documentation",
+   "url": "https://developer.hashicorp.com/terraform/docs"
+  },
+  {
+   "title": "OpenTofu documentation",
+   "url": "https://opentofu.org/docs/"
+  },
+  {
+   "title": "Ansible documentation",
+   "url": "https://docs.ansible.com/"
+  },
+  {
+   "title": "Kief Morris: Infrastructure as Code (O'Reilly)",
+   "url": "https://infrastructure-as-code.com/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Foundations",
+   "description": "Why code instead of clicks, and how declarative tools work.",
+   "lessons": [
+    {
+     "title": "What infrastructure as code is",
+     "objectives": [
+      "Explain the problems IaC solves",
+      "Compare declarative and imperative tools"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "How Terraform works",
+     "objectives": [
+      "Describe providers, resources and the plan/apply cycle",
+      "Explain the role of state"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Your first configuration",
+     "objectives": [
+      "Install Terraform or OpenTofu",
+      "Run init, plan, apply and destroy"
+     ],
+     "minutes": 35
+    }
+   ]
+  },
+  {
+   "title": "The Terraform language",
+   "description": "Writing flexible, readable configurations.",
+   "lessons": [
+    {
+     "title": "Resources, variables and outputs",
+     "objectives": [
+      "Declare resources and input variables with types and validation",
+      "Expose outputs and use locals"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Expressions, loops and conditions",
+     "objectives": [
+      "Use count, for_each and for expressions",
+      "Write conditional and dynamic configuration"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Data sources and dependencies",
+     "objectives": [
+      "Read existing information with data sources",
+      "Understand implicit and explicit dependencies and lifecycle rules"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "State, modules and environments",
+   "description": "Working safely as a team and reusing code.",
+   "lessons": [
+    {
+     "title": "State and remote backends",
+     "objectives": [
+      "Store state remotely with locking",
+      "Inspect and safely change state"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Writing and using modules",
+     "objectives": [
+      "Create a reusable module with inputs and outputs",
+      "Use registry modules and pin versions"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Environments and project structure",
+     "objectives": [
+      "Separate dev, staging and production",
+      "Choose between directories and workspaces"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Real cloud infrastructure",
+   "description": "Networks, servers, secrets and existing resources.",
+   "lessons": [
+    {
+     "title": "Building a network and servers",
+     "objectives": [
+      "Provision a VPC, subnets, security groups and a server",
+      "Use user data and outputs to reach it"
+     ],
+     "minutes": 40
+    },
+    {
+     "title": "Secrets, security and policy",
+     "objectives": [
+      "Keep secrets out of code and state",
+      "Apply least privilege and policy checks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Importing and refactoring",
+     "objectives": [
+      "Import existing resources",
+      "Refactor with moved blocks without destroying resources"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Configuration management",
+   "description": "Configuring what runs on the servers.",
+   "lessons": [
+    {
+     "title": "Configuration management with Ansible",
+     "objectives": [
+      "Explain agentless configuration management",
+      "Write an inventory and run ad-hoc commands"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Playbooks, roles and templates",
+     "objectives": [
+      "Write idempotent playbooks with handlers",
+      "Organise roles and use Jinja2 templates and variables"
+     ],
+     "minutes": 40
+    },
+    {
+     "title": "Images, Terraform and Ansible together",
+     "objectives": [
+      "Combine provisioning and configuration",
+      "Explain immutable infrastructure and golden images"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Delivering infrastructure changes",
+   "description": "Testing, CI/CD and day-two operations.",
+   "lessons": [
+    {
+     "title": "Testing and CI/CD for infrastructure",
+     "objectives": [
+      "Lint, validate, scan and test infrastructure code",
+      "Run plans in pull requests and apply from a pipeline"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Drift, operations and team workflows",
+     "objectives": [
+      "Detect and fix drift",
+      "Handle upgrades, incidents and reviews safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

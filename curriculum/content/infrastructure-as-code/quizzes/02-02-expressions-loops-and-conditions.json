@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: expressions, loops and conditions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why is for_each usually better than count for a list of users?", "options": ["It's faster", "Instances are identified by key, so removing one user doesn't affect the others", "count doesn't exist", "for_each uses less memory"], "correct": 1,
+     "explanation": "count identifies by position."},
+    {"type": "single", "prompt": "What does cidrsubnet(\"10.0.0.0/16\", 8, 2) return?", "options": ["10.0.2.0/24", "10.2.0.0/16", "10.0.0.2/32", "10.0.8.0/24"], "correct": 0,
+     "explanation": "8 extra bits make /24; network number 2."},
+    {"type": "single", "prompt": "How do you create a resource only in production?", "options": ["count = var.environment == \"prod\" ? 1 : 0", "if prod { resource }", "count = prod", "You can't"], "correct": 0,
+     "explanation": "The conditional expression with count."},
+    {"type": "single", "prompt": "Which produces a map?", "options": ["[for n in var.names : upper(n)]", "{ for n in var.names : n => upper(n) }", "toset(var.names)", "join(\",\", var.names)"], "correct": 1,
+     "explanation": "Curly braces with key => value."},
+    {"type": "single", "prompt": "What is a dynamic block for?", "options": ["Generating repeated nested blocks such as security group rules", "Running scripts", "Changing providers at runtime", "Importing resources"], "correct": 0,
+     "explanation": "Use sparingly for readability."},
+    {"type": "truefalse", "prompt": "for_each keys must be known before apply.", "correct": true,
+     "explanation": "Values computed during apply can't be keys."}
+  ]
+}

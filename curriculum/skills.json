@@ -740,5 +740,33 @@
   "school": "machine-learning-deep-learning",
   "description": "Explains embeddings, attention and transformers, and uses pretrained language models responsibly.",
   "evidence": "Implements scaled dot-product attention and fine-tunes a small pretrained text model."
+ },
+ {
+  "slug": "infrastructure-as-code",
+  "name": "Infrastructure as code",
+  "school": "devops-sre-platform-engineering",
+  "description": "Defines and changes infrastructure with declarative code, reviews plans and applies them safely.",
+  "evidence": "Builds a cloud environment with Terraform from a reviewed plan and destroys it cleanly."
+ },
+ {
+  "slug": "terraform-state-modules",
+  "name": "Terraform state and modules",
+  "school": "devops-sre-platform-engineering",
+  "description": "Manages remote state with locking, writes reusable modules and separates environments.",
+  "evidence": "Publishes a versioned module used by two environments with remote, locked state."
+ },
+ {
+  "slug": "configuration-management",
+  "name": "Configuration management",
+  "school": "devops-sre-platform-engineering",
+  "description": "Configures servers repeatably with idempotent Ansible playbooks, roles and templates.",
+  "evidence": "Runs a playbook twice with no changes on the second run and a template-driven service."
+ },
+ {
+  "slug": "iac-delivery",
+  "name": "Infrastructure delivery and operations",
+  "school": "devops-sre-platform-engineering",
+  "description": "Tests infrastructure code, runs plans in CI and handles drift and imports.",
+  "evidence": "Sets up a pipeline that validates, scans and plans on pull requests and applies after approval."
  }
 ]

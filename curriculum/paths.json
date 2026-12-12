@@ -556,9 +556,7 @@
      "course": "containers-with-docker"
     },
     {
-     "title": "Infrastructure as code",
-     "division": "devops-sre-platform-engineering",
-     "note": "Coming soon."
+     "course": "infrastructure-as-code"
     },
     {
      "title": "Cloud security",
@@ -605,9 +603,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Infrastructure as code",
-     "division": "devops-sre-platform-engineering",
-     "note": "Coming soon."
+     "course": "infrastructure-as-code"
     },
     {
      "title": "Cloud security",
@@ -677,9 +673,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Infrastructure as code",
-     "division": "devops-sre-platform-engineering",
-     "note": "Coming soon."
+     "course": "infrastructure-as-code"
     },
     {
      "title": "Monitoring and observability",
@@ -731,9 +725,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Infrastructure as code",
-     "division": "devops-sre-platform-engineering",
-     "note": "Coming soon."
+     "course": "infrastructure-as-code"
     },
     {
      "title": "Building internal developer platforms",
@@ -852,9 +844,7 @@
      "course": "cloud-fundamentals"
     },
     {
-     "title": "Infrastructure as code",
-     "division": "devops-sre-platform-engineering",
-     "note": "Coming soon."
+     "course": "infrastructure-as-code"
     },
     {
      "course": "shell-scripting-and-automation"

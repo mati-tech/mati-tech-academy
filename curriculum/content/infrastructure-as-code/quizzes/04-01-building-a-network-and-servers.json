@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: network and servers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What makes a subnet public?", "options": ["Its name", "A route to an internet gateway", "A security group", "Its CIDR size"], "correct": 1,
+     "explanation": "Route table 0.0.0.0/0 → internet gateway."},
+    {"type": "single", "prompt": "Why connect with Session Manager instead of SSH?", "options": ["It needs no open inbound port or SSH keys", "It's faster", "SSH doesn't work on Linux", "It's free of IAM"], "correct": 0,
+     "explanation": "It uses an IAM role and the SSM agent."},
+    {"type": "single", "prompt": "Where should AWS credentials for Terraform come from?", "options": ["Hard-coded in the provider block", "The AWS CLI profile, SSO or environment, never the code", "A comment in main.tf", "The state file"], "correct": 1,
+     "explanation": "Keep keys out of code."},
+    {"type": "single", "prompt": "What does cidrsubnet(\"10.10.0.0/16\", 8, 11) return?", "options": ["10.10.11.0/24", "10.11.0.0/16", "10.10.0.11/32", "10.10.8.0/24"], "correct": 0,
+     "explanation": "Network number 11 in /24 steps."},
+    {"type": "single", "prompt": "In a templatefile, how do you write a literal ${HOME} for the shell?", "options": ["${HOME}", "$${HOME}", "\\${HOME}", "{{HOME}}"], "correct": 1,
+     "explanation": "$$ escapes Terraform interpolation."},
+    {"type": "truefalse", "prompt": "NAT gateways and load balancers cost money every hour even when idle.", "correct": true,
+     "explanation": "Add them only when needed; destroy training setups."}
+  ]
+}

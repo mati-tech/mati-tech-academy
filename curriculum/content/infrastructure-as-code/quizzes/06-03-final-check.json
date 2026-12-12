@@ -1,0 +1,186 @@
+{
+  "title": "Final quiz: Infrastructure as Code",
+  "pass_mark": 70,
+  "questions": [
+    {
+      "type": "single",
+      "prompt": "A declarative tool like Terraform:",
+      "options": [
+        "Runs a list of steps every time",
+        "Compares desired state with reality and makes only the needed changes",
+        "Only works locally",
+        "Can't be run twice"
+      ],
+      "correct": 1,
+      "explanation": "That's what makes it idempotent."
+    },
+    {
+      "type": "single",
+      "prompt": "In a plan, -/+ next to a database means:",
+      "options": [
+        "A tag update",
+        "It will be destroyed and re-created, losing its data",
+        "No change",
+        "An import"
+      ],
+      "correct": 1,
+      "explanation": "Stop and investigate replacements of data stores."
+    },
+    {
+      "type": "single",
+      "prompt": "Which file should be committed to Git?",
+      "options": [
+        ".terraform.lock.hcl",
+        "terraform.tfstate",
+        ".terraform/",
+        "tfplan"
+      ],
+      "correct": 0,
+      "explanation": "State and plans can contain secrets."
+    },
+    {
+      "type": "single",
+      "prompt": "Why prefer for_each over count for a set of named users?",
+      "options": [
+        "It's newer",
+        "Instances are keyed by name, so removing one doesn't shift the others",
+        "count is deprecated",
+        "for_each is faster"
+      ],
+      "correct": 1,
+      "explanation": "count identifies by index."
+    },
+    {
+      "type": "single",
+      "prompt": "What does a data source do?",
+      "options": [
+        "Creates a resource",
+        "Reads existing information without managing it",
+        "Stores state",
+        "Runs Ansible"
+      ],
+      "correct": 1,
+      "explanation": "For example the latest image ID or an existing VPC."
+    },
+    {
+      "type": "single",
+      "prompt": "Which lifecycle setting stops a plan from destroying a resource?",
+      "options": [
+        "ignore_changes",
+        "prevent_destroy",
+        "create_before_destroy",
+        "depends_on"
+      ],
+      "correct": 1,
+      "explanation": "Also enable the provider's deletion protection."
+    },
+    {
+      "type": "single",
+      "prompt": "What does state locking prevent?",
+      "options": [
+        "Reading outputs",
+        "Two runs changing the same state at once",
+        "Formatting",
+        "Module downloads"
+      ],
+      "correct": 1,
+      "explanation": "The second run waits or fails."
+    },
+    {
+      "type": "single",
+      "prompt": "How should module versions be referenced?",
+      "options": [
+        "Always the default branch",
+        "Pinned to a version or Git tag",
+        "Copied by hand",
+        "Not at all"
+      ],
+      "correct": 1,
+      "explanation": "So upstream changes don't surprise you."
+    },
+    {
+      "type": "single",
+      "prompt": "Which setup best separates dev and prod?",
+      "options": [
+        "One state with a variable",
+        "A directory per environment with separate state, credentials and approvals",
+        "CLI workspaces sharing admin credentials",
+        "Console changes"
+      ],
+      "correct": 1,
+      "explanation": "Makes the target obvious and limits blast radius."
+    },
+    {
+      "type": "single",
+      "prompt": "You renamed a resource in code. What avoids destroying it?",
+      "options": [
+        "A moved block",
+        "terraform destroy",
+        "A new provider",
+        "Deleting the state"
+      ],
+      "correct": 0,
+      "explanation": "The plan then shows a move."
+    },
+    {
+      "type": "single",
+      "prompt": "The best way for CI to authenticate to the cloud:",
+      "options": [
+        "Long-lived access keys in the repository",
+        "OIDC federation to short-lived roles",
+        "A shared admin password",
+        "Credentials in tfvars"
+      ],
+      "correct": 1,
+      "explanation": "Nothing long-lived to leak."
+    },
+    {
+      "type": "single",
+      "prompt": "In Ansible, when does a handler run?",
+      "options": [
+        "Before tasks",
+        "Once at the end of the play if a notifying task changed something",
+        "On every run",
+        "Only in check mode"
+      ],
+      "correct": 1,
+      "explanation": "For example reloading nginx after config changes."
+    },
+    {
+      "type": "single",
+      "prompt": "Which Ansible module is not idempotent by default?",
+      "options": [
+        "apt",
+        "template",
+        "shell",
+        "service"
+      ],
+      "correct": 2,
+      "explanation": "Use changed_when or creates, or a specific module."
+    },
+    {
+      "type": "single",
+      "prompt": "Immutable infrastructure means:",
+      "options": [
+        "Servers can't be deleted",
+        "Servers are replaced from new images instead of changed in place",
+        "Code can't change",
+        "No backups"
+      ],
+      "correct": 1,
+      "explanation": "Packer builds the images."
+    },
+    {
+      "type": "single",
+      "prompt": "A nightly terraform plan -detailed-exitcode returns 2. This means:",
+      "options": [
+        "An error",
+        "Drift or unapplied changes exist",
+        "Everything matches",
+        "The lock is stuck"
+      ],
+      "correct": 1,
+      "explanation": "Investigate and fix code or reality."
+    }
+  ]
+}

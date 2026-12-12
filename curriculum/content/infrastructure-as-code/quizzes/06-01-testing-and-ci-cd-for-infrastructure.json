@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: testing and CI/CD",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which check is the fastest and should run first?", "options": ["Integration tests with real resources", "terraform fmt -check and validate", "A full production apply", "Manual testing"], "correct": 1,
+     "explanation": "Cheap checks first."},
+    {"type": "single", "prompt": "What does a run block with command = plan in terraform test do?", "options": ["Creates real resources", "Plans with given variables and checks assertions without creating resources", "Deletes state", "Formats code"], "correct": 1,
+     "explanation": "command = apply would create (and then destroy) resources."},
+    {"type": "single", "prompt": "When should production apply run?", "options": ["From any developer's laptop", "From the pipeline after merge to main, with approval, applying the saved plan", "On every pull request", "Nightly without review"], "correct": 1,
+     "explanation": "Reviewed and recorded."},
+    {"type": "single", "prompt": "Why post the plan on the pull request?", "options": ["Decoration", "So reviewers see the actual changes to infrastructure, not just the code diff", "It's required by Git", "To speed up apply"], "correct": 1,
+     "explanation": "The plan is the real effect."},
+    {"type": "single", "prompt": "What does expect_failures = [var.name] check?", "options": ["That the name variable's validation fails for the given input", "That the name is empty", "That the provider fails", "Nothing"], "correct": 0,
+     "explanation": "It tests your validation rules."},
+    {"type": "truefalse", "prompt": "Atlantis and HCP Terraform provide plan-on-PR and apply workflows ready-made.", "correct": true,
+     "explanation": "Along with Spacelift, env0 and others."}
+  ]
+}

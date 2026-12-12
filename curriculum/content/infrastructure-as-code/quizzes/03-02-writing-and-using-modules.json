@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: modules",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a Terraform module?", "options": ["A provider plugin", "A folder of .tf files with inputs and outputs that can be reused", "A state file", "A CI pipeline"], "correct": 1,
+     "explanation": "Every configuration is a module."},
+    {"type": "single", "prompt": "How do you read an output called vpc_id from module network?", "options": ["network.vpc_id", "module.network.vpc_id", "output.network.vpc_id", "var.vpc_id"], "correct": 1,
+     "explanation": "module.<name>.<output>."},
+    {"type": "single", "prompt": "Why pin module versions?", "options": ["It's faster", "So changes in the module's source don't change your infrastructure unexpectedly", "Terraform requires it for local modules", "To encrypt the module"], "correct": 1,
+     "explanation": "Use version or ?ref=tag."},
+    {"type": "single", "prompt": "Which is a good module design practice?", "options": ["Configure providers inside the module", "Secure defaults with typed, documented inputs", "Dozens of boolean switches", "Hard-code the region"], "correct": 1,
+     "explanation": "Let callers configure providers."},
+    {"type": "single", "prompt": "When must you run terraform init again?", "options": ["After adding or changing a module source", "After every apply", "Never", "Only when deleting state"], "correct": 0,
+     "explanation": "init downloads modules."},
+    {"type": "truefalse", "prompt": "Wrapping a single resource in a module with the same inputs usually adds value.", "correct": false,
+     "explanation": "It adds a layer without adding standards or simplicity."}
+  ]
+}

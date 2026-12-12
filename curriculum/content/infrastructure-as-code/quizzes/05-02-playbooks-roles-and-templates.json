@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: playbooks, roles and templates",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "When does a handler run?", "options": ["Before every task", "Once at the end of the play, if a task that notifies it reported changed", "Only on failure", "Every time the playbook runs"], "correct": 1,
+     "explanation": "So services reload only when configuration changed."},
+    {"type": "single", "prompt": "A second run of a good playbook should show:", "options": ["changed on every task", "changed=0", "failed=1", "Nothing at all"], "correct": 1,
+     "explanation": "Idempotence."},
+    {"type": "single", "prompt": "Which module renders a Jinja2 file onto a host?", "options": ["copy", "template", "command", "lineinfile"], "correct": 1,
+     "explanation": "Variables are filled in on rendering."},
+    {"type": "single", "prompt": "What is a role?", "options": ["A user account", "A reusable bundle of tasks, handlers, templates and defaults", "A cloud IAM role", "An inventory group"], "correct": 1,
+     "explanation": "Created with ansible-galaxy role init."},
+    {"type": "single", "prompt": "How do you keep a database password in group_vars safely?", "options": ["Plain text", "Encrypt it with Ansible Vault and use no_log on tasks that handle it", "Put it in the task name", "Email it to the team"], "correct": 1,
+     "explanation": "Or look it up from a secrets manager."},
+    {"type": "truefalse", "prompt": "serial: 1 in a play updates hosts one at a time.", "correct": true,
+     "explanation": "Limits the impact of a bad change."}
+  ]
+}

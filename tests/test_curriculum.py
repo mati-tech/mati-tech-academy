@@ -184,6 +184,9 @@ def test_real_content_is_valid():
     dl = contents["deep-learning"]
     assert len(dl.lessons) == 18 and all(l.quiz for l in dl.lessons) and dl.capstone
     assert sum(1 for l in dl.lessons if l.practice) == 6
+    iac = contents["infrastructure-as-code"]
+    assert len(iac.lessons) == 18 and all(l.quiz for l in iac.lessons) and iac.capstone
+    assert sum(1 for l in iac.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

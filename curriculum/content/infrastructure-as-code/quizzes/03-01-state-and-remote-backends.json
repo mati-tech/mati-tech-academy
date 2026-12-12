@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: state and remote backends",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why use a remote backend with locking?", "options": ["It's faster", "So a team shares one state safely and two applies can't run at once", "It removes the need for plans", "To avoid providers"], "correct": 1,
+     "explanation": "Shared state plus locks."},
+    {"type": "single", "prompt": "What does terraform state rm do?", "options": ["Deletes the real resource", "Stops Terraform managing the resource without deleting it", "Removes the backend", "Deletes all state"], "correct": 1,
+     "explanation": "The resource keeps existing."},
+    {"type": "single", "prompt": "Which feature lets you recover an older state file from S3?", "options": ["Bucket versioning", "Public access", "Lifecycle rules on servers", "terraform fmt"], "correct": 0,
+     "explanation": "Enable versioning on the state bucket."},
+    {"type": "single", "prompt": "When is terraform force-unlock appropriate?", "options": ["Whenever a plan is slow", "Only for a stale lock when you're sure nothing is running", "Before every apply", "Never"], "correct": 1,
+     "explanation": "Unlocking during a real apply risks corruption."},
+    {"type": "single", "prompt": "Why can't a backend block use variables?", "options": ["Backends are configured during init, before variables are evaluated; use -backend-config instead", "Variables are insecure", "It can", "Backends don't need configuration"], "correct": 0,
+     "explanation": "Partial configuration files solve this."},
+    {"type": "truefalse", "prompt": "Splitting state by environment and layer reduces blast radius.", "correct": true,
+     "explanation": "Smaller states, faster plans, fewer lock conflicts."}
+  ]
+}
