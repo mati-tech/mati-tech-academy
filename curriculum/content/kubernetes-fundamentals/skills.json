@@ -1,0 +1,6 @@
+[
+ "kubernetes-workloads",
+ "kubernetes-networking-storage",
+ "kubernetes-operations-security",
+ "container-security"
+]

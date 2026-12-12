@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: probes and resources",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What happens when a readiness probe fails?", "options": ["The container restarts", "The Pod is removed from Service endpoints until it passes again", "The node restarts", "The Deployment is deleted"], "correct": 1,
+     "explanation": "No restart; just no traffic."},
+    {"type": "single", "prompt": "Why should a liveness probe not check the database?", "options": ["It's slower", "A database hiccup would restart every Pod at once and worsen the outage", "Databases can't be reached from Pods", "Kubernetes forbids it"], "correct": 1,
+     "explanation": "Liveness checks only the process itself."},
+    {"type": "single", "prompt": "A container exceeds its memory limit. What happens?", "options": ["It's throttled", "It's OOM-killed", "Nothing", "It moves to another node"], "correct": 1,
+     "explanation": "CPU limits throttle; memory limits kill."},
+    {"type": "single", "prompt": "What do requests affect?", "options": ["Only logging", "Scheduling decisions and CPU share under contention", "Image pulls", "DNS"], "correct": 1,
+     "explanation": "The scheduler reserves requested capacity."},
+    {"type": "single", "prompt": "Which probe should protect an app that takes 2 minutes to start?", "options": ["A startup probe", "No probes", "A liveness probe with failureThreshold 1", "A readiness probe only"], "correct": 0,
+     "explanation": "Other probes wait until it succeeds."},
+    {"type": "truefalse", "prompt": "Pods without requests or limits have the BestEffort QoS class and are evicted first under memory pressure.", "correct": true,
+     "explanation": "Set realistic requests for important workloads."}
+  ]
+}

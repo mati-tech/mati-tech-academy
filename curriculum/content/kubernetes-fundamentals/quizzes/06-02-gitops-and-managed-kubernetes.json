@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: GitOps and managed Kubernetes",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In GitOps, what is the source of truth?", "options": ["The live cluster", "The Git repository", "The CI server", "A wiki page"], "correct": 1,
+     "explanation": "Agents reconcile the cluster to Git."},
+    {"type": "single", "prompt": "What does selfHeal in Argo CD do?", "options": ["Restarts nodes", "Reverts manual changes that differ from Git", "Heals broken images", "Deletes namespaces"], "correct": 1,
+     "explanation": "Drift is corrected automatically."},
+    {"type": "single", "prompt": "How do you roll back in a GitOps workflow?", "options": ["kubectl rollout undo", "Revert the commit in the deploy repository", "Delete the cluster", "Edit the Deployment live"], "correct": 1,
+     "explanation": "Keep Git as the truth."},
+    {"type": "single", "prompt": "What does the provider run in managed Kubernetes?", "options": ["Your applications' backups", "The control plane (API server, etcd)", "Your RBAC design", "Your ingress rules"], "correct": 1,
+     "explanation": "You still own workloads, add-ons and data."},
+    {"type": "single", "prompt": "How many minor versions can you upgrade a cluster at once?", "options": ["Any number", "One at a time", "Three", "None"], "correct": 1,
+     "explanation": "Check removed APIs for each step."},
+    {"type": "truefalse", "prompt": "In a pull-based GitOps setup, CI pipelines don't need credentials to the cluster.", "correct": true,
+     "explanation": "They push images and open pull requests."}
+  ]
+}

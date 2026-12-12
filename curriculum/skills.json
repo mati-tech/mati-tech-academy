@@ -796,5 +796,26 @@
   "school": "it-support-it-administration",
   "description": "Automates Windows and Active Directory tasks with safe, reusable PowerShell scripts.",
   "evidence": "Writes a script that onboards users from CSV with logging, -WhatIf and error handling."
+ },
+ {
+  "slug": "kubernetes-workloads",
+  "name": "Kubernetes workloads",
+  "school": "virtualization-containers",
+  "description": "Runs and updates applications on Kubernetes with Pods, Deployments, Jobs and StatefulSets.",
+  "evidence": "Deploys a multi-tier app with rolling updates, probes and resource settings."
+ },
+ {
+  "slug": "kubernetes-networking-storage",
+  "name": "Kubernetes networking and storage",
+  "school": "virtualization-containers",
+  "description": "Exposes apps with Services, Ingress and Gateway, and stores data with persistent volumes.",
+  "evidence": "Publishes an app over HTTPS with Ingress and keeps database data across Pod restarts."
+ },
+ {
+  "slug": "kubernetes-operations-security",
+  "name": "Kubernetes operations and security",
+  "school": "virtualization-containers",
+  "description": "Secures clusters with RBAC, Pod Security and NetworkPolicies, troubleshoots, and delivers with Helm and GitOps.",
+  "evidence": "Restricts a namespace with RBAC and NetworkPolicies and deploys it from Git with Argo CD."
  }
 ]

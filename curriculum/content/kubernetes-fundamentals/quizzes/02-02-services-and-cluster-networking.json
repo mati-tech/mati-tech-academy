@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Services",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why use a Service instead of Pod IPs?", "options": ["Pod IPs change when Pods are replaced; a Service gives a stable name and address", "Services are faster", "Pods have no IPs", "It's required for logs"], "correct": 0,
+     "explanation": "And it load-balances across ready Pods."},
+    {"type": "single", "prompt": "Which Pods receive traffic from a Service?", "options": ["All Pods in the cluster", "Ready Pods whose labels match the selector", "Only the newest Pod", "Pods on the control plane"], "correct": 1,
+     "explanation": "Readiness matters."},
+    {"type": "single", "prompt": "What DNS name reaches Service db in namespace data from another namespace?", "options": ["db", "db.data", "data.db", "db.local"], "correct": 1,
+     "explanation": "Or db.data.svc.cluster.local."},
+    {"type": "single", "prompt": "Which Service type asks the cloud for an external load balancer?", "options": ["ClusterIP", "NodePort", "LoadBalancer", "ExternalName"], "correct": 2,
+     "explanation": "One per Service, which can be costly."},
+    {"type": "single", "prompt": "A Service has no endpoints. What do you check first?", "options": ["The selector against the Pods' labels and their readiness", "The node's disk", "etcd backups", "The image size"], "correct": 0,
+     "explanation": "Most common cause."},
+    {"type": "truefalse", "prompt": "targetPort is the port the container listens on.", "correct": true,
+     "explanation": "port is the Service's own port."}
+  ]
+}

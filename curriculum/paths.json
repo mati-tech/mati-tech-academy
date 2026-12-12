@@ -590,9 +590,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Kubernetes fundamentals",
-     "division": "virtualization-containers",
-     "note": "Coming soon."
+     "course": "kubernetes-fundamentals"
     },
     {
      "course": "infrastructure-as-code"
@@ -660,9 +658,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Kubernetes fundamentals",
-     "division": "virtualization-containers",
-     "note": "Coming soon."
+     "course": "kubernetes-fundamentals"
     },
     {
      "course": "infrastructure-as-code"
@@ -707,9 +703,7 @@
      "course": "containers-with-docker"
     },
     {
-     "title": "Kubernetes fundamentals",
-     "division": "virtualization-containers",
-     "note": "Coming soon."
+     "course": "kubernetes-fundamentals"
     },
     {
      "title": "CI/CD pipelines",
@@ -769,9 +763,7 @@
      "course": "containers-with-docker"
     },
     {
-     "title": "Kubernetes fundamentals",
-     "division": "virtualization-containers",
-     "note": "Coming soon."
+     "course": "kubernetes-fundamentals"
     },
     {
      "title": "Monitoring and observability",

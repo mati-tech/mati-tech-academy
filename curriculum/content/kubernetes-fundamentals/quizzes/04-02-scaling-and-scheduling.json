@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: scaling and scheduling",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does an HPA need to scale on CPU utilisation?", "options": ["CPU limits only", "Metrics and CPU requests on the Pods", "A LoadBalancer", "A StatefulSet"], "correct": 1,
+     "explanation": "Utilisation is relative to requests."},
+    {"type": "single", "prompt": "4 Pods average 140% CPU utilisation and the target is 70%. How many replicas does the HPA aim for?", "options": ["4", "6", "8", "14"], "correct": 2,
+     "explanation": "4 × 140 / 70 = 8."},
+    {"type": "single", "prompt": "What does a taint on a node do?", "options": ["Attracts all Pods", "Repels Pods that don't tolerate it", "Deletes the node", "Encrypts the node"], "correct": 1,
+     "explanation": "Combine tolerations with a selector for dedicated nodes."},
+    {"type": "single", "prompt": "What adds nodes when Pods are Pending for lack of capacity?", "options": ["HPA", "Cluster Autoscaler or Karpenter", "CoreDNS", "kubelet"], "correct": 1,
+     "explanation": "HPA adds Pods; these add nodes."},
+    {"type": "single", "prompt": "How do you spread replicas across availability zones?", "options": ["Topology spread constraints with topology.kubernetes.io/zone", "More CPU", "A bigger node", "A ConfigMap"], "correct": 0,
+     "explanation": "So one zone failure doesn't remove all replicas."},
+    {"type": "truefalse", "prompt": "When an HPA manages a Deployment, you should remove replicas from the manifest in Git.", "correct": true,
+     "explanation": "Otherwise each apply resets the HPA's choice."}
+  ]
+}

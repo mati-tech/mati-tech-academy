@@ -1,0 +1,186 @@
+{
+  "title": "Final quiz: Kubernetes Fundamentals",
+  "pass_mark": 70,
+  "questions": [
+    {
+      "type": "single",
+      "prompt": "Which component stores cluster state?",
+      "options": [
+        "kubelet",
+        "etcd",
+        "kube-proxy",
+        "CoreDNS"
+      ],
+      "correct": 1,
+      "explanation": "Back it up on self-managed clusters."
+    },
+    {
+      "type": "single",
+      "prompt": "What recreates Pods when a node fails?",
+      "options": [
+        "Nothing",
+        "Controllers such as Deployments and their ReplicaSets",
+        "kubectl",
+        "The container image"
+      ],
+      "correct": 1,
+      "explanation": "Bare Pods aren't recreated."
+    },
+    {
+      "type": "single",
+      "prompt": "A Pod shows CrashLoopBackOff. First step:",
+      "options": [
+        "Delete the Deployment",
+        "kubectl logs --previous and kubectl describe pod",
+        "Upgrade the cluster",
+        "Add a LoadBalancer"
+      ],
+      "correct": 1,
+      "explanation": "Read the evidence."
+    },
+    {
+      "type": "single",
+      "prompt": "With maxUnavailable: 0 and maxSurge: 1, a rolling update:",
+      "options": [
+        "Causes downtime",
+        "Keeps full capacity, adding one new Pod before removing an old one",
+        "Deletes all Pods first",
+        "Never finishes"
+      ],
+      "correct": 1,
+      "explanation": "Readiness gates progress."
+    },
+    {
+      "type": "single",
+      "prompt": "Which Pods receive traffic from a Service?",
+      "options": [
+        "All Pods",
+        "Ready Pods matching its selector",
+        "Only Pods on the control plane",
+        "The oldest Pod"
+      ],
+      "correct": 1,
+      "explanation": "Check endpoints when debugging."
+    },
+    {
+      "type": "single",
+      "prompt": "What DNS name reaches Service api in namespace backend from another namespace?",
+      "options": [
+        "api",
+        "api.backend",
+        "backend.api",
+        "api.cluster"
+      ],
+      "correct": 1,
+      "explanation": "Or the fully qualified name."
+    },
+    {
+      "type": "single",
+      "prompt": "What does an Ingress need to work?",
+      "options": [
+        "An Ingress controller",
+        "A StatefulSet",
+        "A PVC",
+        "Nothing"
+      ],
+      "correct": 0,
+      "explanation": "Or use the Gateway API with an implementation."
+    },
+    {
+      "type": "single",
+      "prompt": "Kubernetes Secrets are by default:",
+      "options": [
+        "Strongly encrypted",
+        "base64-encoded; encrypt etcd at rest and restrict access",
+        "Hashed",
+        "Stored only in Git"
+      ],
+      "correct": 1,
+      "explanation": "base64 is not encryption."
+    },
+    {
+      "type": "single",
+      "prompt": "Which workload gives replicas stable names and their own volumes?",
+      "options": [
+        "Deployment",
+        "StatefulSet",
+        "DaemonSet",
+        "Job"
+      ],
+      "correct": 1,
+      "explanation": "With volumeClaimTemplates."
+    },
+    {
+      "type": "single",
+      "prompt": "Why must a liveness probe not check the database?",
+      "options": [
+        "It's slow",
+        "A database problem would restart every Pod and worsen the outage",
+        "Probes can't reach databases",
+        "It's not allowed"
+      ],
+      "correct": 1,
+      "explanation": "Readiness may check dependencies."
+    },
+    {
+      "type": "single",
+      "prompt": "A container exceeds its memory limit. It is:",
+      "options": [
+        "Throttled",
+        "OOM-killed",
+        "Moved",
+        "Ignored"
+      ],
+      "correct": 1,
+      "explanation": "CPU limits throttle instead."
+    },
+    {
+      "type": "single",
+      "prompt": "What does the HPA need to scale on CPU utilisation?",
+      "options": [
+        "CPU requests and metrics",
+        "A LoadBalancer",
+        "A StatefulSet",
+        "Node taints"
+      ],
+      "correct": 0,
+      "explanation": "Utilisation is relative to requests."
+    },
+    {
+      "type": "single",
+      "prompt": "Which permission is nearly equal to namespace admin?",
+      "options": [
+        "get configmaps",
+        "create pods",
+        "list events",
+        "watch services"
+      ],
+      "correct": 1,
+      "explanation": "Pods can mount Secrets and use any service account."
+    },
+    {
+      "type": "single",
+      "prompt": "By default, without NetworkPolicies, Pods can reach:",
+      "options": [
+        "Nothing",
+        "Every other Pod in the cluster",
+        "Only their own namespace",
+        "Only the internet"
+      ],
+      "correct": 1,
+      "explanation": "Use default deny plus allows."
+    },
+    {
+      "type": "single",
+      "prompt": "In GitOps, how do you roll back a bad release?",
+      "options": [
+        "kubectl edit",
+        "Revert the commit in Git",
+        "Delete the namespace",
+        "Restart the nodes"
+      ],
+      "correct": 1,
+      "explanation": "The agent syncs the previous state."
+    }
+  ]
+}

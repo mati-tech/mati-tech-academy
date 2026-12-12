@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Deployments",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What creates the Pods of a Deployment?", "options": ["The Deployment directly", "A ReplicaSet created by the Deployment", "The kubelet on its own", "A Service"], "correct": 1,
+     "explanation": "Each revision has its own ReplicaSet."},
+    {"type": "single", "prompt": "Which change triggers a rolling update?", "options": ["Changing replicas", "Changing the Pod template, such as the image", "Adding a label to the Deployment metadata only", "Reading the logs"], "correct": 1,
+     "explanation": "Template changes create a new revision."},
+    {"type": "single", "prompt": "With maxUnavailable: 0 and maxSurge: 1, during an update:", "options": ["All Pods stop first", "Capacity never drops below the desired replicas", "There is downtime", "Only one Pod runs"], "correct": 1,
+     "explanation": "One extra Pod is created before an old one is removed."},
+    {"type": "single", "prompt": "Which command returns to the previous version?", "options": ["kubectl rollout undo deploy/web", "kubectl delete deploy web", "kubectl rollout status", "kubectl scale --replicas=0"], "correct": 0,
+     "explanation": "Or revert the commit with GitOps."},
+    {"type": "single", "prompt": "What does a PodDisruptionBudget protect against?", "options": ["Image pull errors", "Too many Pods being evicted at once during voluntary disruptions like node drains", "Crashes", "DNS failures"], "correct": 1,
+     "explanation": "For example minAvailable: 2."},
+    {"type": "truefalse", "prompt": "Without a readiness probe, broken new Pods may receive traffic during a rollout.", "correct": true,
+     "explanation": "Readiness gates both traffic and rollout progress."}
+  ]
+}

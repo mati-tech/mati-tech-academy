@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: namespaces, labels and quotas",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which object is cluster-scoped, not namespaced?", "options": ["Pod", "Service", "Node", "Secret"], "correct": 2,
+     "explanation": "Also PersistentVolumes and StorageClasses."},
+    {"type": "single", "prompt": "What does a ResourceQuota limit?", "options": ["One container", "Total resource use in a namespace", "The whole cluster's nodes", "Network traffic"], "correct": 1,
+     "explanation": "CPU, memory, Pods, PVCs and more."},
+    {"type": "single", "prompt": "What does a LimitRange provide?", "options": ["Default and maximum resources per container", "DNS names", "TLS certificates", "Backups"], "correct": 0,
+     "explanation": "Useful with quotas."},
+    {"type": "single", "prompt": "Which is best for production isolation from dev experiments?", "options": ["The default namespace", "A separate cluster", "A label", "An annotation"], "correct": 1,
+     "explanation": "Stronger isolation for security and stability."},
+    {"type": "single", "prompt": "What are annotations for?", "options": ["Selecting Pods for Services", "Non-identifying information for people and tools", "Encrypting data", "Scheduling"], "correct": 1,
+     "explanation": "Labels select; annotations describe."},
+    {"type": "truefalse", "prompt": "Pods in different namespaces can't reach each other over the network by default.", "correct": false,
+     "explanation": "Use NetworkPolicies to restrict traffic."}
+  ]
+}

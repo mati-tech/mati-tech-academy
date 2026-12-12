@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: securing workloads",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which Pod Security Standard level is the target for applications?", "options": ["Privileged", "Baseline", "Restricted", "None"], "correct": 2,
+     "explanation": "Non-root, no escalation, dropped capabilities, seccomp."},
+    {"type": "single", "prompt": "By default, without NetworkPolicies, Pods can:", "options": ["Talk only to Pods in their namespace", "Talk to every other Pod", "Talk to nothing", "Only reach the internet"], "correct": 1,
+     "explanation": "Add default deny and explicit allows."},
+    {"type": "single", "prompt": "After default-deny egress, what must you usually allow for everything to work?", "options": ["SSH", "DNS to CoreDNS", "ICMP", "FTP"], "correct": 1,
+     "explanation": "Otherwise names don't resolve."},
+    {"type": "single", "prompt": "What does readOnlyRootFilesystem: true prevent?", "options": ["Reading config", "Writing to the container's filesystem, such as dropping tools", "Network access", "Logging"], "correct": 1,
+     "explanation": "Mount an emptyDir for /tmp if needed."},
+    {"type": "single", "prompt": "Which tool can enforce 'no latest tag' at admission?", "options": ["Kyverno or Gatekeeper", "CoreDNS", "kube-proxy", "etcd"], "correct": 0,
+     "explanation": "Or ValidatingAdmissionPolicy."},
+    {"type": "truefalse", "prompt": "Applications should commonly run with privileged: true.", "correct": false,
+     "explanation": "Privileged containers can take over the node."}
+  ]
+}

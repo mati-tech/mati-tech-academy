@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: what Kubernetes is",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which component stores the cluster's state?", "options": ["kubelet", "etcd", "kube-proxy", "containerd"], "correct": 1,
+     "explanation": "Back it up on self-managed clusters."},
+    {"type": "single", "prompt": "What does the kube-scheduler do?", "options": ["Runs containers", "Chooses a node for each new Pod", "Stores secrets", "Builds images"], "correct": 1,
+     "explanation": "The kubelet then starts them."},
+    {"type": "single", "prompt": "What is reconciliation?", "options": ["Billing", "Controllers repeatedly making actual state match desired state", "Merging Git branches", "Restarting the cluster"], "correct": 1,
+     "explanation": "Observe, compare, act."},
+    {"type": "single", "prompt": "Which component runs on every node and starts its containers?", "options": ["kube-apiserver", "kubelet", "etcd", "scheduler"], "correct": 1,
+     "explanation": "Through the container runtime."},
+    {"type": "single", "prompt": "When might Kubernetes be the wrong choice?", "options": ["Many services and teams", "One small app that a platform service or Compose could run simply", "High availability needs", "Multi-cloud portability"], "correct": 1,
+     "explanation": "Complexity has a cost."},
+    {"type": "truefalse", "prompt": "Images built with Docker run on Kubernetes clusters that use containerd.", "correct": true,
+     "explanation": "They're standard OCI images."}
+  ]
+}

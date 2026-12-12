@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Pods",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Containers in the same Pod share:", "options": ["Nothing", "The node, IP address and can share volumes", "Only the image", "A database"], "correct": 1,
+     "explanation": "They reach each other on localhost."},
+    {"type": "single", "prompt": "What does CrashLoopBackOff mean?", "options": ["The image can't be pulled", "The container keeps exiting and is restarted with growing delays", "The Pod is pending scheduling", "The Pod is healthy"], "correct": 1,
+     "explanation": "Check logs --previous and exit codes."},
+    {"type": "single", "prompt": "Exit code 137 together with OOMKilled indicates:", "options": ["A clean exit", "The container exceeded its memory limit and was killed", "A DNS failure", "A wrong image tag"], "correct": 1,
+     "explanation": "Measure memory and adjust."},
+    {"type": "single", "prompt": "What happens first when a Pod is deleted?", "options": ["SIGKILL immediately", "SIGTERM, then SIGKILL after the grace period", "The node restarts", "Nothing"], "correct": 1,
+     "explanation": "30 seconds by default."},
+    {"type": "single", "prompt": "What is an init container for?", "options": ["Running alongside the app forever", "Setup tasks that must finish before the main containers start", "Load balancing", "Storing secrets"], "correct": 1,
+     "explanation": "Sidecars keep running; init containers finish."},
+    {"type": "truefalse", "prompt": "If a bare Pod's node fails, Kubernetes recreates the Pod automatically.", "correct": false,
+     "explanation": "Only controllers like Deployments recreate Pods."}
+  ]
+}

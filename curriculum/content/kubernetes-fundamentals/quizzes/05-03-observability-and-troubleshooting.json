@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: troubleshooting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A Pod is Pending with 'Insufficient memory'. The likely fix is:", "options": ["Change the image tag", "Lower the requests or add capacity", "Delete the Service", "Restart CoreDNS"], "correct": 1,
+     "explanation": "The scheduler can't find room for the requests."},
+    {"type": "single", "prompt": "The Ingress returns 503 and the Service has no endpoints. Check:", "options": ["Pod readiness and the Service selector", "etcd size", "The node's kernel", "The registry"], "correct": 0,
+     "explanation": "No ready, matching Pods means no endpoints."},
+    {"type": "single", "prompt": "What should you do before deleting a crashing Pod?", "options": ["Nothing", "Read describe and logs (including --previous)", "Upgrade the cluster", "Delete the namespace"], "correct": 1,
+     "explanation": "Evidence disappears with the Pod."},
+    {"type": "single", "prompt": "Which tool is the standard for Kubernetes metrics and alerts?", "options": ["Prometheus with Alertmanager", "kind", "Helm", "cert-manager"], "correct": 0,
+     "explanation": "Often with Grafana dashboards."},
+    {"type": "single", "prompt": "Where should applications in containers write logs?", "options": ["Files inside the container only", "stdout/stderr, collected centrally by node agents", "etcd", "ConfigMaps"], "correct": 1,
+     "explanation": "kubectl logs and log agents read them."},
+    {"type": "truefalse", "prompt": "Alerting on symptoms users feel, such as error rate and latency, is better than alerting on every Pod restart.", "correct": true,
+     "explanation": "Avoids alert fatigue."}
+  ]
+}

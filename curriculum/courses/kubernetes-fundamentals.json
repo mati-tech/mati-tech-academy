@@ -1,0 +1,243 @@
+{
+ "schema": 1,
+ "slug": "kubernetes-fundamentals",
+ "title": "Kubernetes Fundamentals",
+ "division": "virtualization-containers",
+ "level": "intermediate",
+ "summary": "Run containerised applications on Kubernetes: how clusters work, Pods, Deployments, Services and Ingress, configuration and storage, health checks, scaling, namespaces, security with RBAC and network policies, troubleshooting, and delivering apps with Helm, Kustomize and GitOps.",
+ "audience": "Developers, system administrators and DevOps learners who can build and run containers and want to run them reliably at scale. You should be comfortable with Docker, the Linux command line and YAML; our Containers with Docker course helps.",
+ "outcomes": [
+  "Explain the Kubernetes architecture and use kubectl confidently against a local cluster",
+  "Run applications with Pods, Deployments, rolling updates and rollbacks",
+  "Expose applications with Services, Ingress and the Gateway API",
+  "Configure applications with ConfigMaps and Secrets and keep data with persistent volumes and StatefulSets",
+  "Make workloads reliable and secure with probes, resources, autoscaling, RBAC, security contexts and network policies",
+  "Troubleshoot clusters and deliver applications with Helm, Kustomize and GitOps"
+ ],
+ "tools": [
+  "Docker or Podman",
+  "kind, minikube or k3d for a local cluster (free)",
+  "kubectl",
+  "Helm",
+  "A code editor with YAML support"
+ ],
+ "tags": [
+  "kubernetes",
+  "k8s",
+  "containers",
+  "kubectl",
+  "helm",
+  "devops",
+  "cloud native",
+  "gitops"
+ ],
+ "duration_hours": [
+  25,
+  40
+ ],
+ "prerequisites": [
+  "containers-with-docker"
+ ],
+ "sources": [
+  {
+   "title": "Kubernetes documentation",
+   "url": "https://kubernetes.io/docs/home/"
+  },
+  {
+   "title": "Kubernetes documentation: Concepts",
+   "url": "https://kubernetes.io/docs/concepts/"
+  },
+  {
+   "title": "kind: Quick start",
+   "url": "https://kind.sigs.k8s.io/docs/user/quick-start/"
+  },
+  {
+   "title": "Helm documentation",
+   "url": "https://helm.sh/docs/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Kubernetes basics",
+   "description": "What Kubernetes does and how to talk to it.",
+   "lessons": [
+    {
+     "title": "What Kubernetes is and how it works",
+     "objectives": [
+      "Explain what problems Kubernetes solves",
+      "Describe the control plane, nodes and desired state"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Your first cluster and kubectl",
+     "objectives": [
+      "Create a local cluster",
+      "Use kubectl to inspect and change resources"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Pods",
+     "objectives": [
+      "Write a Pod manifest",
+      "Inspect logs, exec into containers and understand Pod lifecycle"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Running and exposing applications",
+   "description": "Deployments, Services and traffic from outside.",
+   "lessons": [
+    {
+     "title": "Deployments, rolling updates and rollbacks",
+     "objectives": [
+      "Run replicated applications with Deployments",
+      "Update and roll back safely"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Services and cluster networking",
+     "objectives": [
+      "Expose Pods with ClusterIP, NodePort and LoadBalancer Services",
+      "Explain cluster DNS and how traffic reaches Pods"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Ingress and the Gateway API",
+     "objectives": [
+      "Route HTTP traffic by host and path",
+      "Add TLS with cert-manager"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Configuration and storage",
+   "description": "Settings, secrets, data and batch work.",
+   "lessons": [
+    {
+     "title": "ConfigMaps and Secrets",
+     "objectives": [
+      "Pass configuration as environment variables and files",
+      "Handle secrets safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Persistent storage and StatefulSets",
+     "objectives": [
+      "Use PersistentVolumeClaims and StorageClasses",
+      "Run stateful applications with StatefulSets"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Jobs, CronJobs and DaemonSets",
+     "objectives": [
+      "Run one-off and scheduled tasks",
+      "Run an agent on every node"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Reliable workloads",
+   "description": "Health, resources, scaling and organisation.",
+   "lessons": [
+    {
+     "title": "Health probes, resources and limits",
+     "objectives": [
+      "Configure liveness, readiness and startup probes",
+      "Set CPU and memory requests and limits"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Scaling and scheduling",
+     "objectives": [
+      "Autoscale with the HorizontalPodAutoscaler",
+      "Control placement with affinity, taints and spread constraints"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Namespaces, labels and quotas",
+     "objectives": [
+      "Organise resources with namespaces and labels",
+      "Limit usage with ResourceQuotas and LimitRanges"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Security and operations",
+   "description": "Access control, workload security and troubleshooting.",
+   "lessons": [
+    {
+     "title": "RBAC and service accounts",
+     "objectives": [
+      "Grant least-privilege access with Roles and RoleBindings",
+      "Use service accounts for workloads"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Securing workloads",
+     "objectives": [
+      "Apply Pod Security Standards and security contexts",
+      "Restrict traffic with NetworkPolicies and use trusted images"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Observability and troubleshooting",
+     "objectives": [
+      "Debug Pods, Services and nodes methodically",
+      "Collect metrics and logs"
+     ],
+     "minutes": 35
+    }
+   ]
+  },
+  {
+   "title": "Delivering applications",
+   "description": "Packaging, environments and GitOps.",
+   "lessons": [
+    {
+     "title": "Helm and Kustomize",
+     "objectives": [
+      "Package and install applications with Helm",
+      "Customise manifests per environment with Kustomize"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "GitOps and managed Kubernetes",
+     "objectives": [
+      "Deploy from Git with Argo CD or Flux",
+      "Choose and operate a managed cluster"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

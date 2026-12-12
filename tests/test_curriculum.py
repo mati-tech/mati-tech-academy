@@ -190,6 +190,9 @@ def test_real_content_is_valid():
     win = contents["windows-and-active-directory-administration"]
     assert len(win.lessons) == 18 and all(l.quiz for l in win.lessons) and win.capstone
     assert sum(1 for l in win.lessons if l.practice) == 6
+    k8s = contents["kubernetes-fundamentals"]
+    assert len(k8s.lessons) == 18 and all(l.quiz for l in k8s.lessons) and k8s.capstone
+    assert sum(1 for l in k8s.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

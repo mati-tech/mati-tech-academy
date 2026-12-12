@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: kubectl",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command is the first stop when a Pod misbehaves?", "options": ["kubectl delete", "kubectl describe pod <name>", "kubectl create", "kind delete cluster"], "correct": 1,
+     "explanation": "It shows the state and recent events."},
+    {"type": "single", "prompt": "What is a kubeconfig context?", "options": ["A YAML manifest", "A combination of cluster, user and default namespace", "A Pod", "A container image"], "correct": 1,
+     "explanation": "Check it before changing anything."},
+    {"type": "single", "prompt": "Why prefer kubectl apply -f with files in Git?", "options": ["It's the only command that works", "Changes are declarative, reviewable and repeatable", "It's faster than get", "It deletes old Pods"], "correct": 1,
+     "explanation": "kubectl edit changes aren't recorded."},
+    {"type": "single", "prompt": "Which command shows documentation for a field?", "options": ["kubectl explain", "kubectl logs", "kubectl top", "kubectl exec"], "correct": 0,
+     "explanation": "For example kubectl explain pod.spec.containers."},
+    {"type": "single", "prompt": "How do you see the output of a container that just crashed and restarted?", "options": ["kubectl logs <pod> --previous", "kubectl get nodes", "kubectl describe node", "kubectl diff"], "correct": 0,
+     "explanation": "--previous shows the last run."},
+    {"type": "truefalse", "prompt": "kind runs each Kubernetes node as a Docker container.", "correct": true,
+     "explanation": "That's what makes it fast and disposable."}
+  ]
+}

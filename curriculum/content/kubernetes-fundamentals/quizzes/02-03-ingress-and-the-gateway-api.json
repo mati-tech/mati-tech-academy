@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Ingress and Gateway",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is needed for Ingress objects to work?", "options": ["Nothing else", "An Ingress controller running in the cluster", "A NodePort for each Service", "etcd backups"], "correct": 1,
+     "explanation": "Without a controller, rules do nothing."},
+    {"type": "single", "prompt": "What does an HTTPRoute contain?", "options": ["Node configuration", "Host and path rules sending traffic to Services", "TLS keys", "RBAC roles"], "correct": 1,
+     "explanation": "Attached to a Gateway with parentRefs."},
+    {"type": "single", "prompt": "What does cert-manager do?", "options": ["Manages container images", "Issues and renews TLS certificates automatically", "Schedules Pods", "Stores logs"], "correct": 1,
+     "explanation": "For example from Let's Encrypt."},
+    {"type": "single", "prompt": "Why use one Ingress or Gateway instead of a LoadBalancer per Service?", "options": ["One entry point and certificate setup for many Services, at lower cost", "LoadBalancers don't work", "Ingress is required by Kubernetes", "It's slower"], "correct": 0,
+     "explanation": "Routing by host and path."},
+    {"type": "single", "prompt": "Which is built into the Gateway API standard?", "options": ["Weighted traffic splitting", "Image building", "Database backups", "Node autoscaling"], "correct": 0,
+     "explanation": "Useful for canaries."},
+    {"type": "truefalse", "prompt": "For non-HTTP TCP services, a LoadBalancer Service is often the right choice.", "correct": true,
+     "explanation": "Ingress is HTTP-focused."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Helm and Kustomize",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In Helm, what is a release?", "options": ["A Git tag", "An installed instance of a chart", "A values file", "A container image"], "correct": 1,
+     "explanation": "You can install a chart several times as different releases."},
+    {"type": "single", "prompt": "Why pin --version when installing a chart?", "options": ["It's faster", "So installs and upgrades don't pull an unexpected new chart release", "Helm requires it", "To encrypt the chart"], "correct": 1,
+     "explanation": "Keep values in Git too."},
+    {"type": "single", "prompt": "Which command renders a chart locally without installing it?", "options": ["helm template", "helm install", "helm repo add", "helm uninstall"], "correct": 0,
+     "explanation": "Review the output before applying."},
+    {"type": "single", "prompt": "How does Kustomize customise manifests?", "options": ["With templates and a values file", "With bases, overlays and patches on plain YAML", "By editing live objects", "It can't"], "correct": 1,
+     "explanation": "No templating language."},
+    {"type": "single", "prompt": "Which command applies a Kustomize overlay?", "options": ["kubectl apply -k overlays/prod", "kubectl apply -f overlays/prod/kustomization.yaml", "helm install overlays/prod", "kubectl kustomize --apply"], "correct": 0,
+     "explanation": "kubectl kustomize only renders."},
+    {"type": "truefalse", "prompt": "helm upgrade --atomic rolls back automatically if the upgrade fails.", "correct": true,
+     "explanation": "Useful in pipelines."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: storage and StatefulSets",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What happens to files written in a container's own filesystem when the Pod is replaced?", "options": ["They're kept", "They're lost", "They move to etcd", "They're backed up"], "correct": 1,
+     "explanation": "Use a PVC for durable data."},
+    {"type": "single", "prompt": "What does a StorageClass enable?", "options": ["Dynamic provisioning of volumes when a PVC is created", "Faster CPUs", "TLS", "Backups"], "correct": 0,
+     "explanation": "Through a CSI driver."},
+    {"type": "single", "prompt": "Which access mode lets Pods on many nodes write to the same volume?", "options": ["ReadWriteOnce", "ReadWriteMany", "ReadOnlyMany", "ReadWriteOncePod"], "correct": 1,
+     "explanation": "Needs shared file storage."},
+    {"type": "single", "prompt": "What does a StatefulSet give each replica?", "options": ["A random name", "A stable name, DNS name and its own PVC", "A public IP", "Root access"], "correct": 1,
+     "explanation": "postgres-0, postgres-1…"},
+    {"type": "single", "prompt": "Who handles replication and failover for a database in Kubernetes?", "options": ["The StatefulSet automatically", "The database itself, usually managed by an operator", "CoreDNS", "kubectl"], "correct": 1,
+     "explanation": "For example CloudNativePG."},
+    {"type": "truefalse", "prompt": "Data on a persistent volume doesn't need backups.", "correct": false,
+     "explanation": "Deletion, corruption and ransomware still happen."}
+  ]
+}

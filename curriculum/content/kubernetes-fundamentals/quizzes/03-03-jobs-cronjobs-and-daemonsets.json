@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Jobs, CronJobs and DaemonSets",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which workload runs a database migration once to completion?", "options": ["Deployment", "Job", "DaemonSet", "Service"], "correct": 1,
+     "explanation": "Jobs run to completion with retries."},
+    {"type": "single", "prompt": "What does concurrencyPolicy: Forbid do on a CronJob?", "options": ["Prevents a new run while the previous one is still running", "Stops all runs", "Runs everything in parallel", "Deletes failed Jobs"], "correct": 0,
+     "explanation": "Avoids overlapping runs."},
+    {"type": "single", "prompt": "A log collector must run on every node. You use:", "options": ["A Deployment with many replicas", "A DaemonSet", "A CronJob", "A StatefulSet"], "correct": 1,
+     "explanation": "Including nodes added later."},
+    {"type": "single", "prompt": "Why must Job tasks be idempotent?", "options": ["Retries or duplicate Pods must not cause damage", "Kubernetes requires JSON output", "To save memory", "They don't need to be"], "correct": 0,
+     "explanation": "Failures trigger retries."},
+    {"type": "single", "prompt": "How do you test a CronJob immediately?", "options": ["Wait for the schedule", "kubectl create job --from=cronjob/<name> test-run", "Restart the cluster", "kubectl rollout undo"], "correct": 1,
+     "explanation": "Creates a Job from its template."},
+    {"type": "truefalse", "prompt": "Jobs normally use restartPolicy Always.", "correct": false,
+     "explanation": "Jobs use Never or OnFailure."}
+  ]
+}
