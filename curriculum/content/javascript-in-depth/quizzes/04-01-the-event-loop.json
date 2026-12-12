@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: the event loop",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which runs first after the current script finishes?", "options": ["setTimeout callbacks", "Promise .then callbacks (microtasks)", "Rendering", "setImmediate"], "correct": 1, "explanation": "All microtasks run before the next task."},
+    {"type": "single", "prompt": "What does setTimeout(fn, 0) mean?", "options": ["Run fn immediately", "Run fn as a new task after at least 0 ms", "Run fn before promises", "Never run fn"], "correct": 1, "explanation": "It waits for the stack and microtasks."},
+    {"type": "single", "prompt": "Code after await runs as:", "options": ["A task", "A microtask", "A worker", "Synchronously immediately"], "correct": 1, "explanation": "Promise continuation."},
+    {"type": "single", "prompt": "A 2-second synchronous loop in a click handler will:", "options": ["Run in the background", "Freeze the page for 2 seconds", "Be split automatically", "Speed up rendering"], "correct": 1, "explanation": "Nothing else runs meanwhile."},
+    {"type": "single", "prompt": "How can heavy CPU work avoid blocking the UI?", "options": ["Use more setTimeout(0) inside one loop", "Move it to a Web Worker", "Use var", "Use console.log"], "correct": 1, "explanation": "Or split it into chunks."},
+    {"type": "truefalse", "prompt": "JavaScript code itself runs on a single thread per event loop.", "correct": true, "explanation": "Workers have their own loops."}
+  ]
+}

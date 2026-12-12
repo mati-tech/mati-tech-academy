@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: testing JavaScript",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which test runner is built into Node.js?", "options": ["Jest", "node:test", "Mocha", "Cypress"], "correct": 1, "explanation": "Run with node --test."},
+    {"type": "single", "prompt": "Why inject dependencies such as fetchUser as parameters?", "options": ["It's faster", "Tests can replace them with fakes easily", "Required by ES modules", "To use more memory"], "correct": 1, "explanation": "Dependency injection simplifies mocking."},
+    {"type": "single", "prompt": "An async test without await on its assertion may:", "options": ["Fail always", "Pass even though the assertion never ran", "Run twice", "Crash Node.js"], "correct": 1, "explanation": "Always await async assertions."},
+    {"type": "single", "prompt": "What should good tests focus on?", "options": ["Private implementation details", "Behaviour through the public interface", "Line count", "Mocks only"], "correct": 1, "explanation": "Then refactors don't break them."},
+    {"type": "single", "prompt": "Which tool runs end-to-end tests in real browsers?", "options": ["Playwright", "ESLint", "Prettier", "tsc"], "correct": 0, "explanation": "Or Cypress."},
+    {"type": "truefalse", "prompt": "100% coverage guarantees the code has no bugs.", "correct": false, "explanation": "Coverage shows what ran, not that results were checked well."}
+  ]
+}

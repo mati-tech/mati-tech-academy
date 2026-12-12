@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: TypeScript essentials",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What happens to TypeScript types at runtime?", "options": ["They validate all data", "They are erased; the program is plain JavaScript", "They slow the program down", "They become comments the browser checks"], "correct": 1, "explanation": "Validate external data separately."},
+    {"type": "single", "prompt": "Which type is safer than any for values of unknown shape?", "options": ["object", "unknown", "never", "void"], "correct": 1, "explanation": "You must narrow before use."},
+    {"type": "single", "prompt": "In a discriminated union, how does TypeScript know which variant you have?", "options": ["Randomly", "By checking a common literal field such as kind", "By variable name", "At runtime only"], "correct": 1, "explanation": "Narrowing by the discriminant."},
+    {"type": "single", "prompt": "What does a generic like first<T>(items: T[]): T | undefined achieve?", "options": ["Works only with numbers", "Keeps the return type connected to the input type", "Disables checking", "Creates a class"], "correct": 1, "explanation": "first([1,2]) returns number | undefined."},
+    {"type": "single", "prompt": "Which tsconfig setting should almost always be on?", "options": ["allowJs", "strict", "noEmit only", "sourceMap"], "correct": 1, "explanation": "Enables null checks and more."},
+    {"type": "truefalse", "prompt": "Writing (data as User) checks at runtime that data really is a User.", "correct": false, "explanation": "Assertions only tell the compiler to trust you."}
+  ]
+}

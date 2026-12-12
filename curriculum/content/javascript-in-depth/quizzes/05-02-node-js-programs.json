@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: Node.js programs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why use streams for a 5 GB log file?", "options": ["They're required for text", "They process chunks with constant memory", "They're synchronous", "They compress automatically"], "correct": 1, "explanation": "readFile would load it all."},
+    {"type": "single", "prompt": "Which is a problem inside an HTTP request handler?", "options": ["await readFile(...)", "fs.readFileSync on a large file", "Using URL", "JSON.stringify"], "correct": 1, "explanation": "It blocks all clients."},
+    {"type": "single", "prompt": "Where should secrets such as database passwords come from?", "options": ["Hard-coded constants", "Environment variables or a secret manager", "Git history", "Query strings"], "correct": 1, "explanation": "Never commit them."},
+    {"type": "single", "prompt": "What should a server do on SIGTERM?", "options": ["Ignore it", "Stop accepting requests, finish in-flight ones, close resources, exit", "Restart immediately", "Delete logs"], "correct": 1, "explanation": "Graceful shutdown."},
+    {"type": "single", "prompt": "Which function connects streams with error handling and back-pressure?", "options": ["pipeline", "concat", "setTimeout", "JSON.parse"], "correct": 0, "explanation": "From node:stream/promises."},
+    {"type": "truefalse", "prompt": "fetch is built into modern Node.js versions.", "correct": true, "explanation": "Since Node.js 18."}
+  ]
+}

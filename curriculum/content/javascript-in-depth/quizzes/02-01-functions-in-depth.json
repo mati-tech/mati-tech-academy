@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: functions in depth",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In obj.method(), what is this?", "options": ["globalThis", "obj", "undefined", "The function itself"], "correct": 1, "explanation": "Method call."},
+    {"type": "single", "prompt": "What is this inside an arrow function?", "options": ["Always undefined", "Inherited from the surrounding scope", "The arrow function", "The caller"], "correct": 1, "explanation": "Arrows have no own this."},
+    {"type": "single", "prompt": "What does fn.bind(x) return?", "options": ["The result of calling fn", "A new function with this fixed to x", "x", "Nothing"], "correct": 1, "explanation": "call/apply invoke immediately; bind doesn't."},
+    {"type": "single", "prompt": "Why does setTimeout(obj.method, 0) often fail?", "options": ["Timers are broken", "The method is called without obj, so this is lost", "Methods can't be timers", "It runs too early"], "correct": 1, "explanation": "Wrap in an arrow or bind."},
+    {"type": "single", "prompt": "Which is a higher-order function?", "options": ["Math.max", "Array.prototype.map", "Number", "parseInt"], "correct": 1, "explanation": "It takes a function argument."},
+    {"type": "truefalse", "prompt": "Arrow functions can be used as constructors with new.", "correct": false, "explanation": "They throw a TypeError."}
+  ]
+}

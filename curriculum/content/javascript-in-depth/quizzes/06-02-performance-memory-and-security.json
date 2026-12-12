@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: performance, memory and security",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you do before optimising code?", "options": ["Rewrite it in another language", "Measure with a profiler", "Remove all comments", "Add more libraries"], "correct": 1, "explanation": "Find the real bottleneck."},
+    {"type": "single", "prompt": "Which commonly causes memory leaks in single-page apps?", "options": ["const variables", "Event listeners and intervals never removed", "Arrow functions", "Strict mode"], "correct": 1, "explanation": "References keep objects alive."},
+    {"type": "single", "prompt": "Which is safe for inserting user-provided text?", "options": ["innerHTML", "textContent", "document.write", "eval"], "correct": 1, "explanation": "Treated as text, not HTML."},
+    {"type": "single", "prompt": "Prototype pollution typically abuses which key?", "options": ["length", "__proto__", "toString", "id"], "correct": 1, "explanation": "Also constructor/prototype."},
+    {"type": "single", "prompt": "Where can a secret API key be stored safely?", "options": ["In front-end JavaScript", "On the server, in environment variables or a secret manager", "In localStorage", "In HTML comments"], "correct": 1, "explanation": "Browser code is public."},
+    {"type": "truefalse", "prompt": "Replacing array.includes with Set.has in a large lookup loop can change O(n²) work into O(n).", "correct": true, "explanation": "Data structures matter most."}
+  ]
+}

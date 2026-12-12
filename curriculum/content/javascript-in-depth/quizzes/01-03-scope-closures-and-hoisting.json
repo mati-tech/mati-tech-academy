@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: scope, closures and hoisting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a closure?", "options": ["A function that never returns", "A function plus the variables it captured from where it was created", "A closed browser tab", "A private class"], "correct": 1, "explanation": "It keeps access after the outer function returns."},
+    {"type": "single", "prompt": "Which keyword is function-scoped rather than block-scoped?", "options": ["let", "const", "var", "class"], "correct": 2, "explanation": "Avoid var."},
+    {"type": "single", "prompt": "for (var i = 0; i < 3; i++) fns.push(() => i); What do the functions return?", "options": ["0, 1, 2", "3, 3, 3", "undefined", "An error"], "correct": 1, "explanation": "One shared variable."},
+    {"type": "single", "prompt": "Accessing a let variable before its declaration:", "options": ["Returns undefined", "Throws ReferenceError (temporal dead zone)", "Returns null", "Creates a global"], "correct": 1, "explanation": "let/const aren't initialised early."},
+    {"type": "single", "prompt": "JavaScript scope is determined by:", "options": ["Where a function is called", "Where code is written (lexical)", "Random", "The browser"], "correct": 1, "explanation": "Lexical scope."},
+    {"type": "truefalse", "prompt": "Function declarations can be called before the line on which they are defined.", "correct": true, "explanation": "They are fully hoisted."}
+  ]
+}

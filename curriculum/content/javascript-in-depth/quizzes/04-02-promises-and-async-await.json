@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: promises and async/await",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does an async function always return?", "options": ["undefined", "A promise", "A generator", "The awaited value directly"], "correct": 1, "explanation": "Even if you return a plain value."},
+    {"type": "single", "prompt": "Promise.all rejects when:", "options": ["All promises reject", "Any promise rejects", "Never", "The first fulfils"], "correct": 1, "explanation": "Use allSettled to get every outcome."},
+    {"type": "single", "prompt": "Which combinator never rejects and reports every result?", "options": ["Promise.all", "Promise.allSettled", "Promise.race", "Promise.any"], "correct": 1, "explanation": "Each result has a status."},
+    {"type": "single", "prompt": "items.forEach(async i => await save(i)) followed by code: does the code wait for the saves?", "options": ["Yes", "No, forEach ignores the returned promises", "Only in Node.js", "Only with var"], "correct": 1, "explanation": "Use for...of or Promise.all."},
+    {"type": "single", "prompt": "Two independent requests take 1 s each. Awaiting them one after the other takes about:", "options": ["1 s", "2 s", "0.5 s", "0 s"], "correct": 1, "explanation": "Promise.all would take about 1 s."},
+    {"type": "truefalse", "prompt": "A try/catch around an un-awaited promise will catch its rejection.", "correct": false, "explanation": "You must await it (or use .catch)."}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: the DOM in depth",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is event delegation?", "options": ["Removing all events", "Handling child elements' events with one listener on a parent", "Sending events to a server", "Using setTimeout for clicks"], "correct": 1, "explanation": "Works for dynamically added children."},
+    {"type": "single", "prompt": "Which method finds the nearest matching ancestor of event.target?", "options": ["querySelectorAll", "closest", "parentNode only", "matchAll"], "correct": 1, "explanation": "event.target.closest(selector)."},
+    {"type": "single", "prompt": "What causes layout thrashing?", "options": ["Using CSS", "Alternating layout reads and style writes in a loop", "Using fragments", "Event delegation"], "correct": 1, "explanation": "Read first, then write."},
+    {"type": "single", "prompt": "Which API is best for lazy-loading images as they scroll into view?", "options": ["MutationObserver", "IntersectionObserver", "localStorage", "setInterval"], "correct": 1, "explanation": "Efficient visibility detection."},
+    {"type": "single", "prompt": "Which storage suits large structured offline data?", "options": ["Cookies", "localStorage", "IndexedDB", "sessionStorage"], "correct": 2, "explanation": "localStorage is small and synchronous."},
+    {"type": "truefalse", "prompt": "Inserting many elements via a DocumentFragment causes only one DOM insertion.", "correct": true, "explanation": "Batching improves performance."}
+  ]
+}

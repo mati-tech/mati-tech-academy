@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: values, types and coercion",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is \"5\" + 1?", "options": ["6", "\"51\"", "NaN", "TypeError"], "correct": 1, "explanation": "+ with a string concatenates."},
+    {"type": "single", "prompt": "What does typeof null return?", "options": ["\"null\"", "\"object\"", "\"undefined\"", "\"symbol\""], "correct": 1, "explanation": "A historic quirk."},
+    {"type": "single", "prompt": "Which value is truthy?", "options": ["0", "\"\"", "\"0\"", "NaN"], "correct": 2, "explanation": "Non-empty strings are truthy."},
+    {"type": "single", "prompt": "Given count = 0, what is count ?? 10?", "options": ["10", "0", "undefined", "null"], "correct": 1, "explanation": "?? only replaces null and undefined."},
+    {"type": "single", "prompt": "Two objects {x:1} and {x:1} compared with === are:", "options": ["Equal", "Not equal, because objects compare by reference", "An error", "Equal only in strict mode"], "correct": 1, "explanation": "Different objects."},
+    {"type": "truefalse", "prompt": "0.1 + 0.2 === 0.3 is true in JavaScript.", "correct": false, "explanation": "Floating-point rounding gives 0.30000000000000004."}
+  ]
+}

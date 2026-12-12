@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: objects, prototypes and classes",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "When a property isn't found on an object, JavaScript:", "options": ["Throws immediately", "Looks it up on the prototype chain", "Returns null", "Creates it"], "correct": 1, "explanation": "Up to Object.prototype, then undefined."},
+    {"type": "single", "prompt": "Where are class methods stored?", "options": ["Copied into each instance", "On the class's prototype, shared by instances", "In global scope", "In a database"], "correct": 1, "explanation": "One shared copy."},
+    {"type": "single", "prompt": "What does #balance declare in a class?", "options": ["A comment", "A private field accessible only inside the class", "A static method", "A CSS selector"], "correct": 1, "explanation": "Enforced by the engine."},
+    {"type": "single", "prompt": "In a subclass constructor, you must call ___ before using this.", "options": ["super()", "this.init()", "Object.create()", "bind()"], "correct": 0, "explanation": "Otherwise ReferenceError."},
+    {"type": "single", "prompt": "Why avoid modifying Array.prototype?", "options": ["It's slow", "It can conflict with libraries and future standards", "It's not possible", "It disables arrays"], "correct": 1, "explanation": "Global side effects."},
+    {"type": "truefalse", "prompt": "JavaScript classes are syntax built on top of prototypes.", "correct": true, "explanation": "typeof a class is \"function\"."}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: errors and defensive code",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why throw Error objects rather than strings?", "options": ["Strings are slower", "Errors carry a name, message and stack trace", "Strings can't be caught", "It's required by JSON"], "correct": 1, "explanation": "Stack traces help debugging."},
+    {"type": "single", "prompt": "How do you keep the original error when wrapping it?", "options": ["Concatenate messages", "new Error(msg, { cause: err })", "console.log it", "Ignore it"], "correct": 1, "explanation": "Error cause."},
+    {"type": "single", "prompt": "Where should external input be validated?", "options": ["Everywhere repeatedly", "At the boundaries where it enters the program", "Never", "Only in tests"], "correct": 1, "explanation": "Then trust it inside."},
+    {"type": "single", "prompt": "JSON.parse(\"{bad\") throws which type?", "options": ["TypeError", "SyntaxError", "RangeError", "ValidationError"], "correct": 1, "explanation": "Malformed JSON."},
+    {"type": "single", "prompt": "What runs whether or not an error occurred?", "options": ["catch", "finally", "throw", "else"], "correct": 1, "explanation": "Use it for cleanup."},
+    {"type": "truefalse", "prompt": "An empty catch block is a safe default.", "correct": false, "explanation": "It hides bugs."}
+  ]
+}

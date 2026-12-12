@@ -888,9 +888,7 @@
      "course": "git-development-workflow"
     },
     {
-     "title": "JavaScript in depth",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "javascript-in-depth"
     },
     {
      "title": "TypeScript",
@@ -950,9 +948,7 @@
      "course": "sql-database-fundamentals"
     },
     {
-     "title": "JavaScript in depth",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "javascript-in-depth"
     },
     {
      "title": "Building apps with React",
@@ -3009,9 +3005,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "JavaScript in depth",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "javascript-in-depth"
     },
     {
      "title": "Blockchain and smart contracts",

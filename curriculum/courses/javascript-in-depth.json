@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "javascript-in-depth",
+ "title": "JavaScript in Depth",
+ "division": "programming-languages",
+ "level": "intermediate",
+ "summary": "Go beyond the basics: types and coercion, scope and closures, this, prototypes and classes, iteration and generators, modules, the event loop, promises and async/await, Node.js, TypeScript essentials, testing, performance and security.",
+ "audience": "Learners who have written some JavaScript (for example in Web Foundations) and want to understand how the language really works and write professional browser and Node.js code.",
+ "outcomes": [
+  "Predict how JavaScript evaluates types, scope, closures and this",
+  "Design code with objects, prototypes, classes and modules",
+  "Process data with iterators, generators and functional array methods",
+  "Write correct asynchronous code with the event loop, promises and async/await",
+  "Build Node.js programs and add TypeScript types",
+  "Test, profile and secure JavaScript applications"
+ ],
+ "tools": [
+  "Node.js",
+  "Browser developer tools",
+  "npm",
+  "TypeScript",
+  "Vitest or node:test"
+ ],
+ "tags": [
+  "javascript",
+  "node.js",
+  "async",
+  "typescript",
+  "web"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [
+  "web-foundations"
+ ],
+ "sources": [
+  {
+   "title": "MDN JavaScript Guide",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+  },
+  {
+   "title": "ECMAScript Language Specification",
+   "url": "https://tc39.es/ecma262/"
+  },
+  {
+   "title": "Node.js documentation",
+   "url": "https://nodejs.org/docs/latest/api/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "The language core",
+   "lessons": [
+    {
+     "title": "JavaScript today: engines, runtimes and tooling",
+     "objectives": [
+      "Explain how engines and runtimes run JavaScript",
+      "Run code in Node.js and the browser console",
+      "Set up a project with npm and ES modules"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Values, types and coercion",
+     "objectives": [
+      "Distinguish primitives from objects",
+      "Predict implicit type coercion and equality results",
+      "Handle numbers, BigInt, null and undefined correctly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Scope, closures and hoisting",
+     "objectives": [
+      "Explain lexical scope and block scope",
+      "Use closures to keep private state",
+      "Avoid hoisting and temporal dead zone surprises"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Functions and objects",
+   "lessons": [
+    {
+     "title": "Functions in depth",
+     "objectives": [
+      "Predict the value of this in each kind of call",
+      "Use call, apply, bind and arrow functions appropriately",
+      "Write higher-order functions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Objects, prototypes and classes",
+     "objectives": [
+      "Explain the prototype chain",
+      "Write classes with private fields, getters and static members",
+      "Choose between inheritance and composition"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Iteration, generators and functional patterns",
+     "objectives": [
+      "Use map, filter, reduce and friends",
+      "Implement the iteration protocol",
+      "Write generators for lazy sequences"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Data, errors and modules",
+   "lessons": [
+    {
+     "title": "Collections and immutable data",
+     "objectives": [
+      "Use Map, Set, WeakMap and WeakRef appropriately",
+      "Destructure, spread and copy data safely",
+      "Work with JSON and structuredClone"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Errors and defensive code",
+     "objectives": [
+      "Throw and catch errors with useful information",
+      "Create custom error classes and use error causes",
+      "Validate input at boundaries"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Modules and packages",
+     "objectives": [
+      "Write and import ES modules",
+      "Explain the differences between ESM and CommonJS",
+      "Manage dependencies with npm and semantic versioning"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Asynchronous JavaScript",
+   "lessons": [
+    {
+     "title": "The event loop",
+     "objectives": [
+      "Explain the call stack, task queue and microtask queue",
+      "Predict the order of asynchronous output",
+      "Avoid blocking the event loop"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Promises and async/await",
+     "objectives": [
+      "Create and chain promises",
+      "Write async functions with proper error handling",
+      "Run tasks concurrently with Promise.all, allSettled, race and any"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Timers, cancellation and concurrency control",
+     "objectives": [
+      "Cancel work with AbortController",
+      "Add timeouts and retries with backoff",
+      "Limit concurrency and process async iterables"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "JavaScript in the browser and on the server",
+   "lessons": [
+    {
+     "title": "The DOM in depth",
+     "objectives": [
+      "Use event delegation and custom events",
+      "Update the DOM efficiently",
+      "Use browser APIs such as storage, observers and workers"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Node.js programs",
+     "objectives": [
+      "Read and write files with fs/promises and streams",
+      "Build an HTTP server and call APIs with fetch",
+      "Handle environment variables, processes and signals"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "TypeScript essentials",
+     "objectives": [
+      "Add types to functions, objects and unions",
+      "Use generics and type narrowing",
+      "Configure the TypeScript compiler for a project"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Professional JavaScript",
+   "lessons": [
+    {
+     "title": "Testing JavaScript",
+     "objectives": [
+      "Write unit tests with node:test or Vitest",
+      "Mock dependencies and test async code",
+      "Measure coverage and test DOM code"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Performance, memory and security",
+     "objectives": [
+      "Profile CPU and memory with developer tools",
+      "Find and fix memory leaks",
+      "Prevent XSS, prototype pollution and supply-chain risks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Read and explain unfamiliar JavaScript",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

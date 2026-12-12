@@ -1,0 +1,21 @@
+{
+  "title": "Final quiz: JavaScript in Depth",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Where does fs.readFile come from?", "options": ["ECMAScript", "The browser", "Node.js", "npm"], "correct": 2, "explanation": "A runtime API."},
+    {"type": "single", "prompt": "What is \"3\" * \"4\"?", "options": ["\"34\"", "12", "NaN", "TypeError"], "correct": 1, "explanation": "* converts to numbers."},
+    {"type": "single", "prompt": "Which operator replaces only null and undefined with a default?", "options": ["||", "??", "&&", "?."], "correct": 1, "explanation": "|| also replaces 0 and \"\"."},
+    {"type": "single", "prompt": "A function that keeps access to variables from where it was created is a:", "options": ["Prototype", "Closure", "Generator", "Module"], "correct": 1, "explanation": "Lexical scope."},
+    {"type": "single", "prompt": "Inside an arrow function, this is:", "options": ["The arrow itself", "Inherited from the surrounding scope", "Always globalThis", "The first argument"], "correct": 1, "explanation": "Arrows have no own this."},
+    {"type": "single", "prompt": "Class methods live:", "options": ["In each instance", "On the class prototype", "In global scope", "In package.json"], "correct": 1, "explanation": "Shared by instances."},
+    {"type": "single", "prompt": "Which array method returns a sorted copy without changing the original?", "options": ["sort", "toSorted", "reverse", "splice"], "correct": 1, "explanation": "ES2023."},
+    {"type": "single", "prompt": "Which collection is best for checking membership quickly?", "options": ["Array", "Set", "String", "Arguments"], "correct": 1, "explanation": "Set.has is fast."},
+    {"type": "single", "prompt": "How do you keep the original error when wrapping it?", "options": ["new Error(msg, { cause: err })", "throw err.message", "console.error", "delete err"], "correct": 0, "explanation": "Error cause."},
+    {"type": "single", "prompt": "Under ^1.4.0, which version can npm install?", "options": ["2.0.0", "1.9.3", "0.9.0", "1.3.9"], "correct": 1, "explanation": "Same major, at least 1.4.0."},
+    {"type": "single", "prompt": "Which runs first: a resolved promise's .then callback or a setTimeout(fn, 0) callback?", "options": ["setTimeout", "The .then callback", "Random", "Both at once"], "correct": 1, "explanation": "Microtasks before the next task."},
+    {"type": "single", "prompt": "Which combinator returns all outcomes even when some fail?", "options": ["Promise.all", "Promise.allSettled", "Promise.race", "Promise.any"], "correct": 1, "explanation": "Status per promise."},
+    {"type": "single", "prompt": "Which API cancels an in-flight fetch?", "options": ["clearInterval", "AbortController", "Promise.reject", "break"], "correct": 1, "explanation": "Pass its signal."},
+    {"type": "single", "prompt": "What does TypeScript do with types at runtime?", "options": ["Validates all input", "Erases them", "Converts them to classes", "Sends them to the server"], "correct": 1, "explanation": "Validate external data separately."},
+    {"type": "single", "prompt": "Which prevents XSS when displaying user comments?", "options": ["innerHTML", "textContent", "eval", "document.write"], "correct": 1, "explanation": "Text, not HTML."}
+  ]
+}

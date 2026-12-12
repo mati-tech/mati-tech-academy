@@ -214,6 +214,9 @@ def test_real_content_is_valid():
     rs = contents["routing-and-switching"]
     assert len(rs.lessons) == 18 and all(l.quiz for l in rs.lessons) and rs.capstone
     assert sum(1 for l in rs.lessons if l.practice) == 6
+    js = contents["javascript-in-depth"]
+    assert len(js.lessons) == 18 and all(l.quiz for l in js.lessons) and js.capstone
+    assert sum(1 for l in js.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

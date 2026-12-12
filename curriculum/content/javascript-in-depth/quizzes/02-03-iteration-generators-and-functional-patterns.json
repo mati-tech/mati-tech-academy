@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: iteration and generators",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which method mutates the original array?", "options": ["map", "toSorted", "sort", "filter"], "correct": 2, "explanation": "Use toSorted for a copy."},
+    {"type": "single", "prompt": "[1,2,3].reduce((s, x) => s + x, 0) returns:", "options": ["[1,2,3]", "6", "0", "123"], "correct": 1, "explanation": "Sum with initial 0."},
+    {"type": "single", "prompt": "What makes an object usable in for...of?", "options": ["A length property", "A [Symbol.iterator] method", "Being an array only", "A toString method"], "correct": 1, "explanation": "The iteration protocol."},
+    {"type": "single", "prompt": "What does yield do in a generator?", "options": ["Ends the program", "Pauses and produces a value", "Throws an error", "Creates a thread"], "correct": 1, "explanation": "Resumes on next()."},
+    {"type": "single", "prompt": "Why can a generator represent an infinite sequence?", "options": ["It uses lots of memory", "Values are produced lazily, only when requested", "It runs in parallel", "It doesn't, it crashes"], "correct": 1, "explanation": "Take only what you need."},
+    {"type": "truefalse", "prompt": "[10, 1, 3].sort() returns [1, 3, 10].", "correct": false, "explanation": "Default sort compares strings: [1, 10, 3]."}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: modules and packages",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How often does an ES module's top-level code run when imported from several files?", "options": ["Once per import", "Once", "Never", "Every function call"], "correct": 1, "explanation": "Modules are cached."},
+    {"type": "single", "prompt": "Which syntax belongs to CommonJS?", "options": ["import x from 'y'", "require('y') and module.exports", "export default", "<script type=module>"], "correct": 1, "explanation": "Node's original system."},
+    {"type": "single", "prompt": "The range ^2.3.1 allows:", "options": ["Only 2.3.1", "2.x.x versions from 2.3.1 up, but not 3.0.0", "Any version", "Only 2.3.x"], "correct": 1, "explanation": "Caret: same major."},
+    {"type": "single", "prompt": "Which command installs exactly what's in the lockfile, ideal for CI?", "options": ["npm install", "npm ci", "npm update", "npm audit"], "correct": 1, "explanation": "Clean, reproducible install."},
+    {"type": "single", "prompt": "What does a major version bump signal in semver?", "options": ["Bug fixes", "New features only", "Breaking changes", "Nothing"], "correct": 2, "explanation": "Read the changelog."},
+    {"type": "truefalse", "prompt": "Static ES module imports enable bundlers to remove unused exports (tree-shaking).", "correct": true, "explanation": "They're analysed before running."}
+  ]
+}

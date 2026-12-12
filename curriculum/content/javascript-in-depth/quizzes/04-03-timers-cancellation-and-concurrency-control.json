@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: cancellation and concurrency",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which API cancels a fetch request?", "options": ["clearTimeout", "AbortController and its signal", "Promise.race", "break"], "correct": 1, "explanation": "Pass signal to fetch."},
+    {"type": "single", "prompt": "Which errors should normally be retried?", "options": ["400 Bad Request", "404 Not Found", "503 and timeouts", "Validation errors"], "correct": 2, "explanation": "Transient failures only."},
+    {"type": "single", "prompt": "Why add jitter to retry delays?", "options": ["To make retries faster", "So many clients don't retry at the same moment", "It's required by HTTP", "To cancel requests"], "correct": 1, "explanation": "Avoids thundering herds."},
+    {"type": "single", "prompt": "Why limit concurrency when processing 10,000 URLs?", "options": ["JavaScript can't run them", "To avoid overloading servers and your own resources", "Promises expire", "To use more memory"], "correct": 1, "explanation": "Use a pool."},
+    {"type": "single", "prompt": "Which loop consumes an async iterable?", "options": ["for...in", "for await...of", "forEach", "while(true) only"], "correct": 1, "explanation": "Streams and paginated APIs."},
+    {"type": "truefalse", "prompt": "Retrying a payment request without an idempotency key can charge a customer twice.", "correct": true, "explanation": "Only retry idempotent operations safely."}
+  ]
+}

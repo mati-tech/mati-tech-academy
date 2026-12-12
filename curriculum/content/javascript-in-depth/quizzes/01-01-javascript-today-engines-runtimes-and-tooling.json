@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: engines, runtimes and tooling",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which engine does Node.js use?", "options": ["SpiderMonkey", "V8", "JavaScriptCore", "Chakra only"], "correct": 1, "explanation": "Same as Chrome."},
+    {"type": "single", "prompt": "Where does document.querySelector come from?", "options": ["The ECMAScript language", "The browser runtime", "Node.js", "npm"], "correct": 1, "explanation": "The DOM is a browser API."},
+    {"type": "single", "prompt": "What does \"type\": \"module\" in package.json do?", "options": ["Installs TypeScript", "Treats .js files as ES modules", "Disables npm", "Enables JSX"], "correct": 1, "explanation": "import/export syntax."},
+    {"type": "single", "prompt": "Which file should be committed to version control?", "options": ["node_modules", "package-lock.json", ".DS_Store", "Build caches"], "correct": 1, "explanation": "It pins exact versions."},
+    {"type": "single", "prompt": "In strict mode, assigning to an undeclared variable:", "options": ["Creates a global", "Throws a ReferenceError", "Is ignored", "Creates a constant"], "correct": 1, "explanation": "Catches typos."},
+    {"type": "truefalse", "prompt": "ECMAScript is updated every year by the TC39 committee.", "correct": true, "explanation": "ES2015 onward has yearly editions."}
+  ]
+}

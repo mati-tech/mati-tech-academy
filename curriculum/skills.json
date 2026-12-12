@@ -964,5 +964,47 @@
   "school": "networking-telecommunications",
   "description": "Manages switches and routers securely: CLI, configuration backups, ACLs, NAT, monitoring with SNMP and syslog, and Python automation.",
   "evidence": "Secures device management, backs up configurations automatically and documents a network."
+ },
+ {
+  "slug": "js-language-core",
+  "name": "JavaScript language core",
+  "school": "programming-languages",
+  "description": "Explains and uses JavaScript types, coercion, scope, closures, this, prototypes, classes, iterators, generators and modules.",
+  "evidence": "Predicts the output of tricky snippets and refactors code using closures, classes and modules correctly."
+ },
+ {
+  "slug": "js-async-programming",
+  "name": "Asynchronous JavaScript",
+  "school": "programming-languages",
+  "description": "Writes correct asynchronous code with the event loop, promises, async/await, cancellation, timeouts and concurrency limits.",
+  "evidence": "Builds a robust concurrent data fetcher with timeouts, retries, cancellation and error handling."
+ },
+ {
+  "slug": "js-professional-practice",
+  "name": "Professional JavaScript practice",
+  "school": "programming-languages",
+  "description": "Builds Node.js programs, adds TypeScript types, writes tests and profiles and secures JavaScript applications.",
+  "evidence": "Ships a typed, tested Node.js tool with documented security and performance checks."
+ },
+ {
+  "slug": "csharp-fundamentals",
+  "name": "C# fundamentals",
+  "school": "programming-languages",
+  "description": "Writes C# programs with types, control flow, pattern matching, methods, strings and safe input using the .NET CLI.",
+  "evidence": "Builds a console program that parses input safely and uses methods and pattern matching cleanly."
+ },
+ {
+  "slug": "csharp-oop-linq",
+  "name": "Object-oriented C# and LINQ",
+  "school": "programming-languages",
+  "description": "Designs code with classes, interfaces, records, nullable types, generics, lambdas, collections and LINQ.",
+  "evidence": "Models a domain with classes, interfaces and records, and answers questions about the data with LINQ."
+ },
+ {
+  "slug": "dotnet-application-development",
+  "name": ".NET application development",
+  "school": "programming-languages",
+  "description": "Builds tested .NET applications using exceptions, files, JSON, async, xUnit, ASP.NET Core and EF Core.",
+  "evidence": "Ships a tested ASP.NET Core web API backed by EF Core."
  }
 ]
