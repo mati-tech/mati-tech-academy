@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: dependencies and structure",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does Depends(pagination) do in an endpoint parameter?", "options": ["Imports a module", "FastAPI calls pagination first and passes its result to the endpoint", "Creates a database table", "Runs after the response"], "correct": 1,
+     "explanation": "Dependencies can have their own parameters."},
+    {"type": "single", "prompt": "How can a dependency stop an unauthenticated request?", "options": ["return None", "raise HTTPException(status_code=401)", "print an error", "It can't"], "correct": 1,
+     "explanation": "The endpoint never runs."},
+    {"type": "single", "prompt": "What happens if a required field in a pydantic-settings Settings class is missing from the environment?", "options": ["It defaults to an empty string", "The application fails at start-up with a validation error", "The first request fails", "Nothing"], "correct": 1,
+     "explanation": "Fail fast, not mid-request."},
+    {"type": "single", "prompt": "What does APIRouter(prefix=\"/items\", tags=[\"items\"]) give you?", "options": ["A database", "A group of endpoints under /items, grouped in /docs", "Authentication", "A cache"], "correct": 1,
+     "explanation": "Include it in the app with include_router."},
+    {"type": "single", "prompt": "Where should business logic like discount calculations live?", "options": ["Inside every endpoint", "In plain functions or a service module, testable without HTTP", "In the database only", "In the client"], "correct": 1,
+     "explanation": "Keep endpoints thin."},
+    {"type": "truefalse", "prompt": "Dependencies can be replaced in tests with app.dependency_overrides.", "correct": true,
+     "explanation": "Lesson 5.1 uses this for a test database."}
+  ]
+}

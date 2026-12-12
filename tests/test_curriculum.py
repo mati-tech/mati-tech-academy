@@ -175,6 +175,9 @@ def test_real_content_is_valid():
     arch = contents["computer-architecture-and-assembly"]
     assert len(arch.lessons) == 18 and all(l.quiz for l in arch.lessons) and arch.capstone
     assert sum(1 for l in arch.lessons if l.practice) == 6
+    api = contents["web-apis-with-python-and-fastapi"]
+    assert len(api.lessons) == 18 and all(l.quiz for l in api.lessons) and api.capstone
+    assert sum(1 for l in api.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

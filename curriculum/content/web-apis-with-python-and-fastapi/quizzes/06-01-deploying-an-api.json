@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: deploying an API",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command runs FastAPI for production?", "options": ["fastapi dev main.py", "fastapi run main.py (or uvicorn without --reload)", "python main.py --debug", "pytest"], "correct": 1,
+     "explanation": "dev and --reload are for development."},
+    {"type": "single", "prompt": "Where should SECRET_KEY come from in production?", "options": ["The Dockerfile", "The platform's environment or secret settings", "A public config file in Git", "The client"], "correct": 1,
+     "explanation": "Never bake secrets into images or code."},
+    {"type": "single", "prompt": "When should database migrations run?", "options": ["In every worker at start-up", "Once per release, before the new version serves traffic", "Never", "After users complain"], "correct": 1,
+     "explanation": "Use a pre-deploy command."},
+    {"type": "single", "prompt": "Why does the platform need a /health endpoint?", "options": ["For SEO", "To decide whether an instance is healthy and should receive traffic", "To store logs", "To create users"], "correct": 1,
+     "explanation": "Broken instances can then be replaced."},
+    {"type": "single", "prompt": "Behind a reverse proxy, why use --proxy-headers?", "options": ["To disable HTTPS", "So the app sees the real client IP and scheme", "To add CORS", "To compress responses"], "correct": 1,
+     "explanation": "Otherwise every request seems to come from the proxy."},
+    {"type": "truefalse", "prompt": "Inside a container, the API must listen on 0.0.0.0, not 127.0.0.1.", "correct": true,
+     "explanation": "fastapi run does this by default."}
+  ]
+}

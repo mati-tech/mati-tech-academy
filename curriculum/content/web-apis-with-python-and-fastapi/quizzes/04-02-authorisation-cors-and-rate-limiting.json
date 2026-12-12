@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: authorisation, CORS and rate limiting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A logged-in user changes /orders/1017 to /orders/1018 and sees someone else's order. What's the vulnerability?", "options": ["SQL injection", "Broken object level authorisation", "CORS misconfiguration", "Weak hashing"], "correct": 1,
+     "explanation": "Check ownership for every object."},
+    {"type": "single", "prompt": "Where should owner_id come from when creating an order?", "options": ["The request body", "The authenticated user", "A query parameter", "A cookie set by JavaScript"], "correct": 1,
+     "explanation": "Never trust client-supplied ownership."},
+    {"type": "single", "prompt": "What does CORS control?", "options": ["Whether attackers can call your API", "Whether browsers let JavaScript from other origins read your responses", "Database access", "Rate limits"], "correct": 1,
+     "explanation": "It's a browser protection, not API security."},
+    {"type": "single", "prompt": "Which status code means a client exceeded the rate limit?", "options": ["403", "409", "429", "503"], "correct": 2,
+     "explanation": "With a Retry-After header."},
+    {"type": "single", "prompt": "Why use Redis for rate-limit counters when running several instances?", "options": ["It's faster than Python", "So all instances share the same counts", "Redis encrypts requests", "It's required by FastAPI"], "correct": 1,
+     "explanation": "Otherwise each instance allows the full limit."},
+    {"type": "truefalse", "prompt": "Using random UUIDs as IDs removes the need for ownership checks.", "correct": false,
+     "explanation": "IDs leak in logs, links and responses; always check."}
+  ]
+}

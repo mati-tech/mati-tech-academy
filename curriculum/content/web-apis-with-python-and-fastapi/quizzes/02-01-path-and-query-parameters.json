@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: parameters",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "With def get_product(product_id: int), what does GET /products/abc return?", "options": ["200 with null", "422 validation error", "404", "500"], "correct": 1,
+     "explanation": "FastAPI rejects it before calling your function."},
+    {"type": "single", "prompt": "Which argument is a required query parameter?", "options": ["q: str | None = None", "limit: int = 20", "q: str (no default, not in the path)", "product_id in the path"], "correct": 2,
+     "explanation": "No default means required."},
+    {"type": "single", "prompt": "Why define /products/featured before /products/{product_id}?", "options": ["Alphabetical order is required", "Otherwise featured is matched as a product_id", "It's faster", "FastAPI forbids it otherwise"], "correct": 1,
+     "explanation": "The first matching route wins."},
+    {"type": "single", "prompt": "How do you limit limit to between 1 and 100?", "options": ["limit: int = 100", "limit: Annotated[int, Query(ge=1, le=100)] = 20", "A comment", "if limit > 100: limit = 100 only"], "correct": 1,
+     "explanation": "Constraints are validated and documented."},
+    {"type": "single", "prompt": "Where should API keys and passwords NOT be sent?", "options": ["Authorization header", "Query string", "Request body over HTTPS", "Secure cookies"], "correct": 1,
+     "explanation": "URLs end up in logs and history."},
+    {"type": "truefalse", "prompt": "An Enum path parameter makes /docs show a list of allowed values.", "correct": true,
+     "explanation": "Invalid values get a 422 listing the options."}
+  ]
+}

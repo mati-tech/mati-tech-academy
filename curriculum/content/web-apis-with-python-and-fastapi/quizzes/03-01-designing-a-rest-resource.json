@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: REST design",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which URL follows REST conventions for deleting product 42?", "options": ["POST /deleteProduct?id=42", "DELETE /products/42", "GET /products/42/delete", "DELETE /product-delete/42"], "correct": 1,
+     "explanation": "The method is the verb; the path names the resource."},
+    {"type": "single", "prompt": "Why should list endpoints always paginate?", "options": ["HTTP requires it", "Unbounded lists get slower and larger as data grows", "Clients can't read lists", "For SEO"], "correct": 1,
+     "explanation": "Enforce a maximum limit too."},
+    {"type": "single", "prompt": "What is an advantage of cursor-based pagination?", "options": ["Simpler URLs", "Stable pages when data changes and fast seeks on large tables", "No need for limits", "It returns everything"], "correct": 1,
+     "explanation": "Offsets skip rows and shift when rows are added."},
+    {"type": "single", "prompt": "Why whitelist sortable fields?", "options": ["To save bandwidth", "Passing user input into ORDER BY invites errors and SQL injection", "Sorting is not allowed in REST", "To make URLs shorter"], "correct": 1,
+     "explanation": "Map allowed names to columns explicitly."},
+    {"type": "single", "prompt": "How would you model cancelling order 1017?", "options": ["GET /cancelOrder/1017", "POST /orders/1017/cancellation or PATCH the order's status", "DELETE /orders (all)", "PUT /cancel"], "correct": 1,
+     "explanation": "A sub-resource or a state change."},
+    {"type": "truefalse", "prompt": "Designing and reviewing an API before coding helps avoid breaking changes later.", "correct": true,
+     "explanation": "Published APIs are hard to change."}
+  ]
+}

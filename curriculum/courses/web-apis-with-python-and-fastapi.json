@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "web-apis-with-python-and-fastapi",
+ "title": "Web APIs with Python and FastAPI",
+ "division": "web-engineering",
+ "level": "intermediate",
+ "summary": "Design, build, secure, test and deploy web APIs in Python with FastAPI: HTTP, REST design, Pydantic validation, databases, dependencies, authentication with tokens, OWASP API risks, async code, documentation, Docker and deployment.",
+ "audience": "Python programmers (our Programming Fundamentals with Python course) who want to build the back end of web and mobile apps. Knowing how the web works (our Web Foundations course) and some SQL helps.",
+ "outcomes": [
+  "Explain how web APIs use HTTP methods, status codes, headers and JSON",
+  "Design clear, resource-oriented REST APIs with pagination, errors and versioning",
+  "Build APIs with FastAPI, validating data with Pydantic models",
+  "Store data in a database and structure larger projects with dependencies and routers",
+  "Secure APIs with hashed passwords, tokens, authorisation checks, CORS and rate limits",
+  "Test, document, containerise and deploy an API, and consume other APIs reliably"
+ ],
+ "tools": [
+  "Python 3.11 or newer",
+  "FastAPI and Uvicorn (pip install \"fastapi[standard]\")",
+  "A code editor such as VS Code",
+  "curl or an API client such as Bruno, Insomnia or Postman",
+  "Docker (for the deployment lesson)"
+ ],
+ "tags": [
+  "api",
+  "rest",
+  "fastapi",
+  "python",
+  "pydantic",
+  "http",
+  "json",
+  "jwt",
+  "openapi",
+  "backend",
+  "sqlmodel",
+  "testing",
+  "docker"
+ ],
+ "duration_hours": [
+  30,
+  45
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python"
+ ],
+ "sources": [
+  {
+   "title": "FastAPI documentation",
+   "url": "https://fastapi.tiangolo.com/"
+  },
+  {
+   "title": "Pydantic documentation",
+   "url": "https://docs.pydantic.dev/latest/"
+  },
+  {
+   "title": "MDN: HTTP",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
+  {
+   "title": "OWASP API Security Top 10 (2023)",
+   "url": "https://owasp.org/API-Security/editions/2023/en/0x11-t10/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "APIs and HTTP",
+   "description": "What APIs are, HTTP for API developers, and a first FastAPI app.",
+   "lessons": [
+    {
+     "title": "What web APIs are",
+     "objectives": [
+      "Explain what an API is and who uses it",
+      "Compare REST, GraphQL and RPC styles"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "HTTP for API developers",
+     "objectives": [
+      "Use methods, status codes and headers correctly",
+      "Call APIs with curl"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Your first FastAPI app",
+     "objectives": [
+      "Create and run a FastAPI app",
+      "Use the interactive documentation"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Building endpoints",
+   "description": "Parameters, validated bodies and responses.",
+   "lessons": [
+    {
+     "title": "Path and query parameters",
+     "objectives": [
+      "Read path and query parameters",
+      "Validate them with types"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Request bodies and validation with Pydantic",
+     "objectives": [
+      "Define Pydantic models",
+      "Validate and serialise data"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Responses, status codes and errors",
+     "objectives": [
+      "Return the right status codes",
+      "Use response models and consistent errors"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Data and structure",
+   "description": "REST design, databases and project structure.",
+   "lessons": [
+    {
+     "title": "Designing a REST resource",
+     "objectives": [
+      "Design CRUD endpoints",
+      "Add pagination, filtering and sorting"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Storing data in a database",
+     "objectives": [
+      "Connect FastAPI to a database with SQLModel",
+      "Implement CRUD operations"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Dependencies and project structure",
+     "objectives": [
+      "Use dependency injection",
+      "Split an app into routers and modules"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "description": "Authentication, authorisation and API risks.",
+   "lessons": [
+    {
+     "title": "Authentication with passwords and tokens",
+     "objectives": [
+      "Hash passwords",
+      "Issue and verify JWT access tokens"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Authorisation, CORS and rate limiting",
+     "objectives": [
+      "Enforce object-level authorisation",
+      "Configure CORS and rate limits"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "API security risks",
+     "objectives": [
+      "Recognise the OWASP API Top 10 risks",
+      "Apply defences"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Quality",
+   "description": "Testing, async code and documentation.",
+   "lessons": [
+    {
+     "title": "Testing APIs",
+     "objectives": [
+      "Write tests with TestClient and pytest",
+      "Use a test database"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Async, background tasks and performance",
+     "objectives": [
+      "Use async endpoints correctly",
+      "Run background tasks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Documentation and versioning",
+     "objectives": [
+      "Improve the OpenAPI documentation",
+      "Version and evolve an API"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Shipping",
+   "description": "Deployment, consuming APIs and the final check.",
+   "lessons": [
+    {
+     "title": "Deploying an API",
+     "objectives": [
+      "Configure an API with environment variables",
+      "Containerise and deploy it"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Consuming APIs and webhooks",
+     "objectives": [
+      "Call other APIs with timeouts and retries",
+      "Receive and verify webhooks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Pass the final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

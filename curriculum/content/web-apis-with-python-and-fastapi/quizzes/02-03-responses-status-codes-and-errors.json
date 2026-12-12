@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: responses and errors",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How do you return 404 from a FastAPI handler?", "options": ["return 404", "raise HTTPException(status_code=404, detail=\"Item not found\")", "print(404)", "return None"], "correct": 1,
+     "explanation": "It stops the function and sends the error response."},
+    {"type": "single", "prompt": "The stored record has an internal_note field, but response_model=ItemPublic doesn't declare it. What does the client get?", "options": ["All fields", "Only the fields in ItemPublic", "An error", "Only internal_note"], "correct": 1,
+     "explanation": "Response models filter output."},
+    {"type": "single", "prompt": "Which status code fits a successful DELETE with no body?", "options": ["200", "201", "204", "404"], "correct": 2,
+     "explanation": "No Content."},
+    {"type": "single", "prompt": "What should an error response never contain?", "options": ["A message", "A machine-readable code", "Stack traces, SQL or secrets", "The status code"], "correct": 2,
+     "explanation": "Log details on the server instead."},
+    {"type": "single", "prompt": "What happens when a handler raises an unexpected exception?", "options": ["200 with null", "500 Internal Server Error, with the traceback in the server log", "The server shuts down", "404"], "correct": 1,
+     "explanation": "Handle expected cases with explicit 4xx responses."},
+    {"type": "truefalse", "prompt": "Using one consistent error format across the API makes clients simpler.", "correct": true,
+     "explanation": "For example RFC 9457 problem details."}
+  ]
+}

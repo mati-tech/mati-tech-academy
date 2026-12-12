@@ -913,9 +913,7 @@
      "optional": true
     },
     {
-     "title": "Web APIs with Python and FastAPI",
-     "division": "web-engineering",
-     "note": "Coming soon."
+     "course": "web-apis-with-python-and-fastapi"
     },
     {
      "course": "software-testing-fundamentals"
@@ -1030,9 +1028,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Web APIs with Python and FastAPI",
-     "division": "web-engineering",
-     "note": "Coming soon."
+     "course": "web-apis-with-python-and-fastapi"
     },
     {
      "course": "containers-with-docker"
@@ -1202,9 +1198,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Web APIs with Python and FastAPI",
-     "division": "web-engineering",
-     "note": "Coming soon.",
+     "course": "web-apis-with-python-and-fastapi",
      "optional": true
     },
     {
@@ -2007,9 +2001,7 @@
      "optional": true
     },
     {
-     "title": "Web APIs with Python and FastAPI",
-     "division": "web-engineering",
-     "note": "Coming soon."
+     "course": "web-apis-with-python-and-fastapi"
     },
     {
      "title": "Building applications with large language models",
@@ -3306,9 +3298,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Web APIs with Python and FastAPI",
-     "division": "web-engineering",
-     "note": "Coming soon."
+     "course": "web-apis-with-python-and-fastapi"
     },
     {
      "title": "Building financial software",
@@ -3354,9 +3344,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Web APIs with Python and FastAPI",
-     "division": "web-engineering",
-     "note": "Coming soon."
+     "course": "web-apis-with-python-and-fastapi"
     },
     {
      "title": "Software for healthcare",

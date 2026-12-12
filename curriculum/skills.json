@@ -670,5 +670,33 @@
   "school": "computer-hardware-architecture",
   "description": "Writes, builds and debugs x86-64 assembly programs and functions that follow the System V calling convention and interoperate with C.",
   "evidence": "Implements and tests an assembly function called from C, and reads compiler-generated assembly."
+ },
+ {
+  "slug": "http-api-design",
+  "name": "HTTP API design",
+  "school": "web-engineering",
+  "description": "Designs resource-oriented HTTP APIs with correct methods, status codes, pagination, errors and versioning.",
+  "evidence": "Produces an API design with endpoints, status codes and error formats that another developer can implement without questions."
+ },
+ {
+  "slug": "fastapi-development",
+  "name": "FastAPI development",
+  "school": "web-engineering",
+  "description": "Builds APIs with FastAPI: routing, validation with Pydantic, dependencies, databases and documentation.",
+  "evidence": "Builds a working CRUD API with validated input, a database and automatic OpenAPI documentation."
+ },
+ {
+  "slug": "api-security",
+  "name": "API security",
+  "school": "web-engineering",
+  "description": "Implements authentication, authorisation, CORS and rate limiting, and defends against the OWASP API Security Top 10 risks.",
+  "evidence": "Secures an API with hashed passwords and tokens, and shows that users can't access each other's data."
+ },
+ {
+  "slug": "api-testing-deployment",
+  "name": "API testing and deployment",
+  "school": "web-engineering",
+  "description": "Tests APIs automatically, documents them, and deploys them with containers and environment-based configuration.",
+  "evidence": "Ships an API with an automated test suite, a Docker image and a live deployment."
  }
 ]

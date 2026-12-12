@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: first FastAPI app",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does @app.get(\"/health\") do?", "options": ["Calls the URL /health", "Registers the function below as the handler for GET /health", "Creates a database table", "Starts the server"], "correct": 1,
+     "explanation": "It's a decorator."},
+    {"type": "single", "prompt": "Where is FastAPI's interactive documentation by default?", "options": ["/help", "/docs", "/api", "/swagger.json"], "correct": 1,
+     "explanation": "/redoc and /openapi.json also exist."},
+    {"type": "single", "prompt": "What happens when a handler returns a Python dictionary?", "options": ["An error", "It's converted to a JSON response", "It's printed in the terminal only", "It's saved to a file"], "correct": 1,
+     "explanation": "Status 200 by default."},
+    {"type": "single", "prompt": "Which status code is returned for POST /health if only GET is defined?", "options": ["404", "405", "500", "200"], "correct": 1,
+     "explanation": "The path exists but not for that method."},
+    {"type": "single", "prompt": "Which libraries is FastAPI built on?", "options": ["Django and Flask", "Starlette and Pydantic", "NumPy and pandas", "requests and BeautifulSoup"], "correct": 1,
+     "explanation": "Starlette for the web layer, Pydantic for validation."},
+    {"type": "truefalse", "prompt": "fastapi dev is meant for production servers.", "correct": false,
+     "explanation": "Use fastapi run or Uvicorn with production settings."}
+  ]
+}

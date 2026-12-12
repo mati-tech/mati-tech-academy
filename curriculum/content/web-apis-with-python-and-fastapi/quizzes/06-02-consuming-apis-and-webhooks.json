@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: consuming APIs and webhooks",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why always set a timeout when calling another API?", "options": ["It's faster", "A hanging service would otherwise tie up your workers", "HTTP requires it", "To retry automatically"], "correct": 1,
+     "explanation": "Never wait forever."},
+    {"type": "single", "prompt": "Which errors are generally worth retrying?", "options": ["400 and 422", "Timeouts, 502, 503 and 429", "401 and 403", "404"], "correct": 1,
+     "explanation": "Client errors won't fix themselves."},
+    {"type": "single", "prompt": "What does an idempotency key do?", "options": ["Encrypts the request", "Lets the server return the original result for a repeated request instead of acting twice", "Speeds up retries", "Replaces authentication"], "correct": 1,
+     "explanation": "Essential for payments."},
+    {"type": "single", "prompt": "How do you know a webhook really came from the provider?", "options": ["Its IP address looks right", "Verify its signature (and timestamp) with the shared secret", "It has JSON", "It arrives quickly"], "correct": 1,
+     "explanation": "Anyone can send requests to your URL."},
+    {"type": "single", "prompt": "The same webhook event arrives twice. What should your handler do?", "options": ["Process it twice", "Recognise the event ID and skip the duplicate, returning 200", "Return 500", "Disable webhooks"], "correct": 1,
+     "explanation": "Providers retry, so handlers must be idempotent."},
+    {"type": "truefalse", "prompt": "Data from a well-known partner API can be trusted without validation.", "correct": false,
+     "explanation": "OWASP API10: validate third-party data."}
+  ]
+}

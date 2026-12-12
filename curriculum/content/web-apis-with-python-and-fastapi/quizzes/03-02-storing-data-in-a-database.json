@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: databases with SQLModel",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does table=True do in a SQLModel class?", "options": ["Makes it read-only", "Makes the class a database table", "Disables validation entirely", "Creates an index"], "correct": 1,
+     "explanation": "Input still goes through non-table models like ItemCreate."},
+    {"type": "single", "prompt": "Why is get_session written with yield and used through Depends?", "options": ["For speed", "FastAPI opens a session per request and closes it after the response", "It's required by SQLite", "To cache sessions forever"], "correct": 1,
+     "explanation": "Code after yield runs after the request."},
+    {"type": "single", "prompt": "You call session.add(item) but data disappears. What's missing?", "options": ["session.refresh()", "session.commit()", "create_all()", "A response model"], "correct": 1,
+     "explanation": "Commit writes the changes."},
+    {"type": "single", "prompt": "How should production code get the database connection string?", "options": ["Hard-coded in main.py", "From an environment variable such as DATABASE_URL", "From the client", "From a public Git file"], "correct": 1,
+     "explanation": "Keep secrets out of code."},
+    {"type": "single", "prompt": "You add a column to a model in production. What should you use?", "options": ["create_all() again", "An Alembic migration", "Delete the database", "Nothing"], "correct": 1,
+     "explanation": "create_all() never alters existing tables."},
+    {"type": "truefalse", "prompt": "Query builders like select(...).where(...) use parameters, which protects against SQL injection.", "correct": true,
+     "explanation": "Never format user input into SQL strings."}
+  ]
+}

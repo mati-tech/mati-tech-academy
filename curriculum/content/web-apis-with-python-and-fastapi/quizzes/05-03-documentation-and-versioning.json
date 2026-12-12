@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: documentation and versioning",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does Field(examples=[\"Desk lamp\"]) add?", "options": ["Validation", "An example value shown in the docs and \"Try it out\"", "A default value", "A database index"], "correct": 1,
+     "explanation": "Examples make docs easier to use."},
+    {"type": "single", "prompt": "Which change is breaking?", "options": ["Adding a new endpoint", "Adding a field to a response", "Renaming a response field", "Adding an optional query parameter"], "correct": 2,
+     "explanation": "Clients reading the old name break."},
+    {"type": "single", "prompt": "What can you generate from /openapi.json?", "options": ["Database tables", "Client libraries in other languages", "TLS certificates", "Passwords"], "correct": 1,
+     "explanation": "Also tool imports and contract tests."},
+    {"type": "single", "prompt": "How does FastAPI show an endpoint as deprecated in /docs?", "options": ["deprecated=True on the decorator", "A comment", "Removing it", "Status code 410"], "correct": 0,
+     "explanation": "Also send Deprecation and Sunset headers."},
+    {"type": "single", "prompt": "Why retire old API versions on schedule?", "options": ["To save disk space only", "Forgotten old versions become unpatched security risks", "HTTP requires it", "Clients prefer breaking changes"], "correct": 1,
+     "explanation": "OWASP API9: improper inventory management."},
+    {"type": "truefalse", "prompt": "Clients should ignore unknown fields in responses so servers can add fields safely.", "correct": true,
+     "explanation": "That keeps additions non-breaking."}
+  ]
+}

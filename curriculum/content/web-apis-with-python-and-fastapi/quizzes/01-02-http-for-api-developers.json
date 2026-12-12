@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: HTTP for APIs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which method should never change data?", "options": ["POST", "GET", "PATCH", "DELETE"], "correct": 1,
+     "explanation": "GET is safe; crawlers and caches call it freely."},
+    {"type": "single", "prompt": "Which status code fits a successful POST that created a resource?", "options": ["200", "201", "204", "302"], "correct": 1,
+     "explanation": "With a Location header."},
+    {"type": "single", "prompt": "A request has no token. Which status code?", "options": ["401", "403", "404", "500"], "correct": 0,
+     "explanation": "403 is for authenticated users who aren't allowed."},
+    {"type": "single", "prompt": "Which method is idempotent?", "options": ["POST", "PUT", "Neither", "Both"], "correct": 1,
+     "explanation": "Replacing a resource twice gives the same result."},
+    {"type": "single", "prompt": "What does 422 mean in FastAPI?", "options": ["Server crash", "The request was well-formed but the data failed validation", "Rate limited", "Not found"], "correct": 1,
+     "explanation": "FastAPI returns details of each invalid field."},
+    {"type": "truefalse", "prompt": "Returning 200 OK with {\"error\": \"not found\"} in the body is good practice.", "correct": false,
+     "explanation": "Use the matching 4xx status code."}
+  ]
+}

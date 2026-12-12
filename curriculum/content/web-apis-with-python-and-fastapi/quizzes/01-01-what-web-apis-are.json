@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: web APIs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a web API?", "options": ["A website design", "A contract that lets programs interact over HTTP", "A database", "A programming language"], "correct": 1,
+     "explanation": "The client doesn't need to know how the server works inside."},
+    {"type": "single", "prompt": "Which is valid JSON?", "options": ["{name: 'Ali'}", "{\"name\": \"Ali\", \"age\": 30}", "<name>Ali</name>", "name=Ali&age=30"], "correct": 1,
+     "explanation": "JSON uses double-quoted keys and strings."},
+    {"type": "single", "prompt": "In REST, what is GET /orders/17 most likely to do?", "options": ["Delete order 17", "Return order 17", "Create order 17", "Update all orders"], "correct": 1,
+     "explanation": "GET reads a resource."},
+    {"type": "single", "prompt": "What is a webhook?", "options": ["A browser plugin", "The server calls your URL when an event happens", "A type of database", "A JSON schema"], "correct": 1,
+     "explanation": "For example a payment provider notifying you."},
+    {"type": "single", "prompt": "Which style lets the client request exactly the fields it wants from one endpoint?", "options": ["REST", "GraphQL", "Webhooks", "FTP"], "correct": 1,
+     "explanation": "The query describes the fields."},
+    {"type": "truefalse", "prompt": "Internal APIs don't need authentication because only your own apps use them.", "correct": false,
+     "explanation": "Attackers inside the network, or mistakes, can still reach them."}
+  ]
+}

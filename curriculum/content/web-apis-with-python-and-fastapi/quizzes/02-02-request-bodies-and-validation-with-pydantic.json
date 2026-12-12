@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Pydantic validation",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does Pydantic do with price=\"29.90\" for a float field?", "options": ["Rejects it", "Converts it to 29.9", "Stores it as text", "Crashes"], "correct": 1,
+     "explanation": "Compatible input is converted."},
+    {"type": "single", "prompt": "Which Field constraint requires a number greater than zero?", "options": ["ge=0", "gt=0", "min_length=0", "le=0"], "correct": 1,
+     "explanation": "ge=0 would allow zero."},
+    {"type": "single", "prompt": "In a FastAPI 422 error, what does \"loc\": [\"body\", \"price\"] mean?", "options": ["The server's location", "The invalid value was the price field in the request body", "A database column", "A log file"], "correct": 1,
+     "explanation": "loc starts with body, query, path or header."},
+    {"type": "single", "prompt": "Why use separate ItemCreate and ItemPublic models?", "options": ["Pydantic requires it", "Clients shouldn't set server-controlled fields, and internal fields shouldn't leak in responses", "It's faster", "For alphabetical order"], "correct": 1,
+     "explanation": "This prevents mass assignment and data leaks."},
+    {"type": "single", "prompt": "For a PATCH update, which call returns only the fields the client sent?", "options": ["model_dump()", "model_dump(exclude_unset=True)", "dict(model)", "model_json()"], "correct": 1,
+     "explanation": "Otherwise defaults overwrite existing values."},
+    {"type": "truefalse", "prompt": "By default, Pydantic rejects unknown fields in the input.", "correct": false,
+     "explanation": "It ignores them unless you set extra=\"forbid\"."}
+  ]
+}

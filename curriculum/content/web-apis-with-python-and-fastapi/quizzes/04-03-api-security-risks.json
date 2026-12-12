@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: API security risks",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which risk is number 1 in the OWASP API Security Top 10 (2023)?", "options": ["SQL injection", "Broken Object Level Authorization", "Cross-site scripting", "Weak TLS"], "correct": 1,
+     "explanation": "Accessing other users' objects by changing IDs."},
+    {"type": "single", "prompt": "A PATCH endpoint copies every field from a dict onto the user, so clients can set role=\"admin\". Which risk is this?", "options": ["SSRF", "Broken Object Property Level Authorization (mass assignment)", "Improper inventory", "Unsafe consumption"], "correct": 1,
+     "explanation": "Use an update model with allowed fields only."},
+    {"type": "single", "prompt": "An \"import from URL\" feature can be pointed at internal cloud metadata addresses. This is:", "options": ["SSRF", "BOLA", "CORS", "Rate limiting"], "correct": 0,
+     "explanation": "Allow-list destinations and block private ranges."},
+    {"type": "single", "prompt": "Which defence addresses Unrestricted Resource Consumption?", "options": ["Hashing passwords", "Limits on page size, body size, timeouts and request rates", "Longer tokens", "UUIDs"], "correct": 1,
+     "explanation": "Protect the server from huge or endless requests."},
+    {"type": "single", "prompt": "A forgotten old API version still runs unpatched. Which risk?", "options": ["API9 Improper Inventory Management", "API7 SSRF", "API1 BOLA", "API2 Broken Authentication"], "correct": 0,
+     "explanation": "Keep an inventory and retire old versions."},
+    {"type": "truefalse", "prompt": "Hiding admin buttons in the front end is enough to protect admin functions.", "correct": false,
+     "explanation": "The API itself must enforce roles."}
+  ]
+}

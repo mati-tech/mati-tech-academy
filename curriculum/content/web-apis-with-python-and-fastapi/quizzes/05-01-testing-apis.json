@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: testing APIs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does FastAPI's TestClient do?", "options": ["Deploys the app", "Calls the app in memory without starting a server", "Generates documentation", "Load-tests production"], "correct": 1,
+     "explanation": "It's built on httpx."},
+    {"type": "single", "prompt": "How do tests avoid touching the real database?", "options": ["They don't", "By overriding the session dependency with a test database", "By deleting the real database first", "By using production with care"], "correct": 1,
+     "explanation": "app.dependency_overrides[get_session] = ..."},
+    {"type": "single", "prompt": "Which test is the most valuable security test?", "options": ["GET /health returns 200", "User B gets 404 when requesting user A's order", "The docs page loads", "The server starts"], "correct": 1,
+     "explanation": "Prove what users can't do."},
+    {"type": "single", "prompt": "Why does the login test use data= instead of json=?", "options": ["JSON is not supported", "The OAuth2 password flow sends a form", "It's faster", "TestClient requires it"], "correct": 1,
+     "explanation": "OAuth2PasswordRequestForm reads form fields."},
+    {"type": "single", "prompt": "Why should tests be independent?", "options": ["To run slower", "So each test's result doesn't depend on other tests' data or order", "pytest requires alphabetical order", "To share fixtures"], "correct": 1,
+     "explanation": "Each test creates its own data."},
+    {"type": "truefalse", "prompt": "Checking that internal fields like password_hash are absent from responses is a useful test.", "correct": true,
+     "explanation": "It guards against data leaks."}
+  ]
+}

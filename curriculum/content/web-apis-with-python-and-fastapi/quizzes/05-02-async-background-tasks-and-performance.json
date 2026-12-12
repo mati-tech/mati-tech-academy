@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: async and performance",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What happens if an async def endpoint calls time.sleep(2)?", "options": ["Nothing special", "The event loop is blocked, so other requests on that worker wait", "FastAPI moves it to a thread", "It raises an error"], "correct": 1,
+     "explanation": "Use await asyncio.sleep() or a plain def endpoint."},
+    {"type": "single", "prompt": "How does FastAPI run a plain def endpoint?", "options": ["On the event loop", "In a thread pool", "In a separate server", "Only once"], "correct": 1,
+     "explanation": "So blocking libraries are safe there."},
+    {"type": "single", "prompt": "Does async make CPU-heavy work like image resizing faster?", "options": ["Yes, always", "No, async helps with waiting, not computing", "Only with Pydantic", "Only on Windows"], "correct": 1,
+     "explanation": "Move heavy work to workers."},
+    {"type": "single", "prompt": "Which is best for generating and emailing large monthly reports?", "options": ["BackgroundTasks", "A job queue with separate workers", "A GET endpoint", "The client's browser"], "correct": 1,
+     "explanation": "Jobs survive restarts and can be retried."},
+    {"type": "single", "prompt": "Loading 50 orders and then querying each order's items separately is called:", "options": ["Caching", "The N+1 query problem", "Pagination", "Indexing"], "correct": 1,
+     "explanation": "Load related data in one query."},
+    {"type": "truefalse", "prompt": "If you're unsure whether a library is async-safe, a plain def endpoint is the safe choice.", "correct": true,
+     "explanation": "It runs in the thread pool."}
+  ]
+}
