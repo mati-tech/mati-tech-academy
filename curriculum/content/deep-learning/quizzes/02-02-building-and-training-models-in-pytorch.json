@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: models and training loops",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does nn.CrossEntropyLoss expect as model output?", "options": ["Probabilities after softmax", "Raw logits", "Class labels", "One-hot vectors only"], "correct": 1,
+     "explanation": "It applies log-softmax internally."},
+    {"type": "single", "prompt": "What is the correct order inside the training step?", "options": ["step, backward, zero_grad", "zero_grad, forward, loss, backward, step", "backward, forward, step", "forward, step, backward"], "correct": 1,
+     "explanation": "Reset, compute, differentiate, update."},
+    {"type": "single", "prompt": "Which loss suits binary classification with one output logit?", "options": ["MSELoss", "BCEWithLogitsLoss", "CrossEntropyLoss with one class", "L1Loss"], "correct": 1,
+     "explanation": "Targets are floats 0.0 or 1.0."},
+    {"type": "single", "prompt": "What does model.eval() do?", "options": ["Evaluates the accuracy", "Switches layers like dropout and batch norm to inference behaviour", "Freezes weights forever", "Saves the model"], "correct": 1,
+     "explanation": "Combine with torch.no_grad() for validation."},
+    {"type": "single", "prompt": "A two-class model starts with a loss of about 0.69. What does that mean?", "options": ["It's broken", "It's guessing: ln 2 is the cross-entropy of a 50/50 prediction", "It's perfect", "It's overfitting"], "correct": 1,
+     "explanation": "A good sanity check at the start of training."},
+    {"type": "truefalse", "prompt": "Layers created in __init__ register their parameters automatically.", "correct": true,
+     "explanation": "model.parameters() returns them for the optimiser."}
+  ]
+}

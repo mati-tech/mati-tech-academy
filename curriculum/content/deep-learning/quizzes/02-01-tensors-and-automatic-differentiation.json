@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: tensors and autograd",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What shape convention does PyTorch use for a batch of images?", "options": ["(height, width, channels)", "(batch, channels, height, width)", "(channels, batch, width, height)", "(width, height)"], "correct": 1,
+     "explanation": "NCHW."},
+    {"type": "single", "prompt": "x = torch.tensor(3.0, requires_grad=True); y = x**2; y.backward(). What is x.grad?", "options": ["3", "6", "9", "2"], "correct": 1,
+     "explanation": "dy/dx = 2x = 6."},
+    {"type": "single", "prompt": "Why call optimizer.zero_grad() in each training step?", "options": ["To reset the model", "Because gradients accumulate across backward calls", "To free the GPU", "To change the learning rate"], "correct": 1,
+     "explanation": "Otherwise they keep growing."},
+    {"type": "single", "prompt": "What does with torch.no_grad(): do?", "options": ["Deletes gradients", "Stops recording operations for gradients, saving time and memory", "Trains faster", "Moves data to the GPU"], "correct": 1,
+     "explanation": "Use it for evaluation and inference."},
+    {"type": "single", "prompt": "Error: \"Expected all tensors to be on the same device\". Likely cause?", "options": ["Wrong dtype", "The model is on the GPU but the data is on the CPU (or the reverse)", "Too much data", "A missing activation"], "correct": 1,
+     "explanation": "Move both with .to(device)."},
+    {"type": "truefalse", "prompt": "To convert a GPU tensor that requires grad to NumPy, use tensor.detach().cpu().numpy().", "correct": true,
+     "explanation": "Detach from the graph, move to the CPU, then convert."}
+  ]
+}

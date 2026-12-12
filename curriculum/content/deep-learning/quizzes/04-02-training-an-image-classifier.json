@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: training an image classifier",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which data should be augmented?", "options": ["Training, validation and test", "Only the training set", "Only the test set", "None"], "correct": 1,
+     "explanation": "Evaluation data stays unchanged."},
+    {"type": "single", "prompt": "Which augmentation is NOT safe for traffic signs with arrows?", "options": ["Small brightness change", "Horizontal flip", "Small crop", "Slight blur"], "correct": 1,
+     "explanation": "Flipping a left arrow changes its meaning (and label)."},
+    {"type": "single", "prompt": "How should you choose which epoch's weights to keep?", "options": ["The one with the best test accuracy", "The one with the best validation accuracy", "Always the last one", "The first one"], "correct": 1,
+     "explanation": "The test set is used once at the end."},
+    {"type": "single", "prompt": "What accuracy does random guessing give on balanced 10-class data?", "options": ["50%", "10%", "1%", "0%"], "correct": 1,
+     "explanation": "One in ten."},
+    {"type": "single", "prompt": "Why look at misclassified images?", "options": ["To find mislabelled data, ambiguous cases and patterns that guide improvement", "To increase accuracy automatically", "It's required by PyTorch", "To delete them from the test set"], "correct": 0,
+     "explanation": "Error analysis tells you what to fix."},
+    {"type": "truefalse", "prompt": "torchvision's ImageFolder expects one subfolder per class.", "correct": true,
+     "explanation": "The folder name becomes the label."}
+  ]
+}

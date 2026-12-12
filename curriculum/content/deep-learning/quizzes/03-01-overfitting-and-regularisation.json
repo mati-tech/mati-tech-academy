@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: overfitting and regularisation",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Training loss keeps falling while validation loss starts rising. This is:", "options": ["Underfitting", "Overfitting", "A good fit", "A data loading error"], "correct": 1,
+     "explanation": "The model starts fitting noise."},
+    {"type": "single", "prompt": "What does weight decay do?", "options": ["Deletes weights", "Penalises large weights, encouraging smoother functions", "Increases the learning rate", "Adds layers"], "correct": 1,
+     "explanation": "Use AdamW in PyTorch."},
+    {"type": "single", "prompt": "What does dropout do in model.eval() mode?", "options": ["Drops more neurons", "Nothing: it's only active during training", "Drops all neurons", "Doubles the outputs"], "correct": 1,
+     "explanation": "That's why eval() matters."},
+    {"type": "single", "prompt": "In the experiment, weight decay 10.0 gave train 0.58 and test 0.42. Why?", "options": ["Overfitting", "Too strong regularisation caused underfitting", "A bug", "Too much data"], "correct": 1,
+     "explanation": "Strength must be tuned."},
+    {"type": "single", "prompt": "Which augmentation is wrong for digit recognition?", "options": ["Small rotations", "Small shifts", "Rotating 180° (turning a 6 into a 9)", "Slight blur"], "correct": 2,
+     "explanation": "Augmentations must keep the label correct."},
+    {"type": "truefalse", "prompt": "Regularisation strength should be tuned on the test set.", "correct": false,
+     "explanation": "Use a validation set; keep the test set for the final estimate."}
+  ]
+}

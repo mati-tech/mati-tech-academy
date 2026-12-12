@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: embeddings and sequence models",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a subword tokeniser do with a rare word?", "options": ["Deletes it", "Splits it into known pieces", "Replaces it with a random word", "Crashes"], "correct": 1,
+     "explanation": "For example un + happi + ness."},
+    {"type": "single", "prompt": "Why use an embedding layer instead of raw token IDs?", "options": ["IDs are labels with no meaningful size; embeddings are learned vectors that carry meaning", "Embeddings are smaller", "IDs can't be stored", "It's required for images"], "correct": 0,
+     "explanation": "ID 512 isn't 'more' than ID 7."},
+    {"type": "single", "prompt": "Cosine similarity of 1 between two embeddings means:", "options": ["They are unrelated", "They point in the same direction", "They are opposites", "One is zero"], "correct": 1,
+     "explanation": "0 means unrelated, −1 opposite."},
+    {"type": "single", "prompt": "What problem do LSTMs and GRUs address compared with plain RNNs?", "options": ["Image classification", "Remembering information over longer sequences (vanishing gradients)", "Tokenisation", "GPU memory"], "correct": 1,
+     "explanation": "Gates control what to keep and forget."},
+    {"type": "single", "prompt": "What is an attention mask used for in a padded batch?", "options": ["Marking which positions are real tokens and which are padding", "Hiding the labels", "Encrypting text", "Choosing the learning rate"], "correct": 0,
+     "explanation": "Padding must be ignored."},
+    {"type": "truefalse", "prompt": "RNNs process the tokens of a sequence in parallel, all at once.", "correct": false,
+     "explanation": "They go step by step, which is slow; transformers fix this."}
+  ]
+}

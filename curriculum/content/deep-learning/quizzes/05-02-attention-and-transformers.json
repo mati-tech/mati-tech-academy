@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: attention and transformers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the formula for scaled dot-product attention?", "options": ["softmax(Q·Kᵀ / √d) · V", "Q + K + V", "ReLU(Q·V)", "softmax(V) · K"], "correct": 0,
+     "explanation": "Scores from queries and keys weight the values."},
+    {"type": "single", "prompt": "Why divide the scores by √d?", "options": ["To save memory", "To keep scores from getting too large, which would make softmax too sharp", "To add positional information", "To apply the mask"], "correct": 1,
+     "explanation": "Large dot products saturate softmax."},
+    {"type": "single", "prompt": "What does a causal mask do?", "options": ["Hides padding only", "Stops each token attending to later tokens", "Removes the first token", "Doubles the attention heads"], "correct": 1,
+     "explanation": "Needed for next-token prediction in decoders."},
+    {"type": "single", "prompt": "Why do transformers need positional information?", "options": ["Attention by itself ignores token order", "To reduce parameters", "To tokenise text", "They don't"], "correct": 0,
+     "explanation": "Shuffling inputs would just shuffle outputs."},
+    {"type": "single", "prompt": "Which family suits classifying customer messages into topics?", "options": ["Encoder (BERT-like)", "Pure image CNN", "Decoder only with no fine-tuning ever", "Encoder-decoder speech model"], "correct": 0,
+     "explanation": "Encoders produce representations of the whole input."},
+    {"type": "single", "prompt": "If the sequence length doubles, attention scores per head grow by about:", "options": ["2×", "4×", "Not at all", "√2×"], "correct": 1,
+     "explanation": "Cost grows with the square of the length."}
+  ]
+}

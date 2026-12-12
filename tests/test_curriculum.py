@@ -181,6 +181,9 @@ def test_real_content_is_valid():
     sh = contents["shell-scripting-and-automation"]
     assert len(sh.lessons) == 18 and all(l.quiz for l in sh.lessons) and sh.capstone
     assert sum(1 for l in sh.lessons if l.practice) == 6
+    dl = contents["deep-learning"]
+    assert len(dl.lessons) == 18 and all(l.quiz for l in dl.lessons) and dl.capstone
+    assert sum(1 for l in dl.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

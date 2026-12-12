@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: data loaders and GPUs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What must a custom Dataset implement?", "options": ["forward and backward", "__len__ and __getitem__", "train and eval", "save and load"], "correct": 1,
+     "explanation": "DataLoader uses them to build batches."},
+    {"type": "single", "prompt": "Which loader should shuffle?", "options": ["The validation loader", "The training loader", "Both always", "Neither"], "correct": 1,
+     "explanation": "Shuffling training data each epoch helps learning."},
+    {"type": "single", "prompt": "50,000 examples with batch_size=100: how many steps per epoch?", "options": ["100", "500", "50,000", "1"], "correct": 1,
+     "explanation": "50,000 / 100."},
+    {"type": "single", "prompt": "\"CUDA out of memory\" during training. A first fix?", "options": ["Increase the batch size", "Reduce the batch size or use mixed precision", "Remove the optimiser", "Use more epochs"], "correct": 1,
+     "explanation": "Smaller batches use less memory."},
+    {"type": "single", "prompt": "What should you save to resume training later?", "options": ["Only the print output", "The model's and optimiser's state_dicts plus the epoch", "The Python file only", "Nothing"], "correct": 1,
+     "explanation": "Keep the model code too."},
+    {"type": "truefalse", "prompt": "It's safe to torch.load checkpoint files from unknown sources.", "correct": false,
+     "explanation": "Malicious files can execute code; load only trusted files."}
+  ]
+}

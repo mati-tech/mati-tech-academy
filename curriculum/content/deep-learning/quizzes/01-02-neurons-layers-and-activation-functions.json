@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: neurons and layers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "X has shape (32, 10) and W has shape (10, 64). What is the shape of X @ W?", "options": ["(10, 64)", "(32, 64)", "(32, 10)", "(64, 32)"], "correct": 1,
+     "explanation": "One row per example, one column per neuron."},
+    {"type": "single", "prompt": "How many parameters does a dense layer from 100 inputs to 10 neurons have?", "options": ["1,000", "1,010", "110", "10"], "correct": 1,
+     "explanation": "100 × 10 weights + 10 biases."},
+    {"type": "single", "prompt": "Why do networks need non-linear activations between layers?", "options": ["To make them faster", "Without them, stacked layers collapse into one linear function", "To reduce parameters", "For numerical stability only"], "correct": 1,
+     "explanation": "X W1 W2 = X (W1 W2)."},
+    {"type": "single", "prompt": "Which activation is the usual default for hidden layers?", "options": ["Softmax", "ReLU (or a ReLU-like function)", "Sigmoid", "None"], "correct": 1,
+     "explanation": "Sigmoid and tanh saturate."},
+    {"type": "single", "prompt": "Which output activation suits classification into 10 classes?", "options": ["ReLU", "Softmax", "None", "tanh"], "correct": 1,
+     "explanation": "It gives probabilities that sum to 1."},
+    {"type": "truefalse", "prompt": "A regression network usually has no activation on its output layer.", "correct": true,
+     "explanation": "So it can output any value."}
+  ]
+}

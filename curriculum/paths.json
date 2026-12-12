@@ -1884,9 +1884,7 @@
      "course": "machine-learning-foundations"
     },
     {
-     "title": "Deep learning",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon."
+     "course": "deep-learning"
     },
     {
      "course": "containers-with-docker"
@@ -1941,9 +1939,7 @@
      "course": "machine-learning-foundations"
     },
     {
-     "title": "Deep learning",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon."
+     "course": "deep-learning"
     },
     {
      "title": "Building applications with large language models",
@@ -2040,9 +2036,7 @@
      "course": "machine-learning-foundations"
     },
     {
-     "title": "Deep learning",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon."
+     "course": "deep-learning"
     },
     {
      "title": "Research methods and scientific writing",
@@ -2094,9 +2088,7 @@
      "course": "machine-learning-foundations"
     },
     {
-     "title": "Deep learning",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon."
+     "course": "deep-learning"
     },
     {
      "title": "Natural language processing",
@@ -2144,9 +2136,7 @@
      "course": "machine-learning-foundations"
     },
     {
-     "title": "Deep learning",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon."
+     "course": "deep-learning"
     },
     {
      "title": "Computer vision",

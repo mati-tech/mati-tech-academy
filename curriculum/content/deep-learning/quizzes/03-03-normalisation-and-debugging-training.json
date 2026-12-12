@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: normalisation and debugging",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which normalisation is standard in transformers?", "options": ["Batch normalisation", "Layer normalisation", "No normalisation", "Min-max scaling of weights"], "correct": 1,
+     "explanation": "It's independent of batch size."},
+    {"type": "single", "prompt": "What does a residual connection compute?", "options": ["block(x) only", "x + block(x)", "x × block(x)", "block(block(x))"], "correct": 1,
+     "explanation": "Information and gradients can flow straight through."},
+    {"type": "single", "prompt": "What initial loss do you expect for a balanced 10-class classifier?", "options": ["0", "About 2.30 (ln 10)", "10", "100"], "correct": 1,
+     "explanation": "That's the cross-entropy of a uniform guess."},
+    {"type": "single", "prompt": "Why overfit a tiny batch first?", "options": ["To get a good test score", "If the model can't drive the loss near zero on 32 examples, there's a bug in the model, loss or loop", "To save time on the full training", "It's required by PyTorch"], "correct": 1,
+     "explanation": "A fast sanity check."},
+    {"type": "single", "prompt": "Where should input normalisation statistics come from?", "options": ["All data", "The training set only", "The test set", "Random values"], "correct": 1,
+     "explanation": "Otherwise information leaks from validation and test data."},
+    {"type": "truefalse", "prompt": "Batch normalisation behaves the same in training and evaluation mode.", "correct": false,
+     "explanation": "It uses batch statistics in training and running averages in eval."}
+  ]
+}

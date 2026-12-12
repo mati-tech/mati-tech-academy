@@ -712,5 +712,33 @@
   "school": "operating-systems",
   "description": "Makes scripts safe and reliable with strict mode, traps, locking, logging, linting and tests, and schedules them with cron or systemd timers.",
   "evidence": "Automates a recurring task that runs unattended, logs its results, alerts on failure and can't run twice at once."
+ },
+ {
+  "slug": "neural-network-fundamentals",
+  "name": "Neural network fundamentals",
+  "school": "machine-learning-deep-learning",
+  "description": "Explains neurons, layers, activations, loss functions and backpropagation, and implements a small network from scratch.",
+  "evidence": "Trains a two-layer network in NumPy on a non-linear problem and explains each gradient."
+ },
+ {
+  "slug": "pytorch-training",
+  "name": "Training models with PyTorch",
+  "school": "machine-learning-deep-learning",
+  "description": "Builds, trains, regularises and debugs neural networks in PyTorch with datasets, data loaders, optimisers and GPUs.",
+  "evidence": "Trains a classifier with a clean training loop, validation curves and a saved checkpoint."
+ },
+ {
+  "slug": "computer-vision-dl",
+  "name": "Deep learning for vision",
+  "school": "machine-learning-deep-learning",
+  "description": "Uses convolutional networks and transfer learning with pretrained models for image tasks.",
+  "evidence": "Fine-tunes a pretrained model on a small image dataset and reports honest test accuracy."
+ },
+ {
+  "slug": "sequence-models-transformers",
+  "name": "Sequence models and transformers",
+  "school": "machine-learning-deep-learning",
+  "description": "Explains embeddings, attention and transformers, and uses pretrained language models responsibly.",
+  "evidence": "Implements scaled dot-product attention and fine-tunes a small pretrained text model."
  }
 ]

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: what deep learning is",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does \"deep\" mean in deep learning?", "options": ["Very accurate", "Networks with many layers", "Trained for a long time", "Using GPUs"], "correct": 1,
+     "explanation": "Each layer builds on the previous one's features."},
+    {"type": "single", "prompt": "What does a single neuron compute?", "options": ["A sort", "A weighted sum of inputs plus a bias, passed through an activation function", "A database query", "A random number"], "correct": 1,
+     "explanation": "Weights and bias are learned."},
+    {"type": "single", "prompt": "For 20,000 rows of tabular customer data, what's a sensible first model?", "options": ["A large transformer", "Gradient-boosted trees or logistic regression", "A CNN", "No model"], "correct": 1,
+     "explanation": "Classical ML often wins on tabular data."},
+    {"type": "single", "prompt": "Where does deep learning shine?", "options": ["Tiny spreadsheets", "Images, audio and text, especially with pretrained models", "Simple arithmetic", "Sorting lists"], "correct": 1,
+     "explanation": "Unstructured data."},
+    {"type": "single", "prompt": "How are the weights of a neural network learned?", "options": ["Set by hand", "By gradient descent, with gradients from backpropagation", "Randomly forever", "By sorting the data"], "correct": 1,
+     "explanation": "As in the Mathematics for ML course."},
+    {"type": "truefalse", "prompt": "You should always compare a deep learning model with a simple baseline.", "correct": true,
+     "explanation": "Otherwise you can't tell if the complexity is worth it."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: evaluating, exporting and serving",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why evaluate on slices (per class, region, device)?", "options": ["A good overall score can hide poor performance for important groups", "It increases accuracy", "It's required by ONNX", "It reduces model size"], "correct": 0,
+     "explanation": "92% overall can be 70% for one group."},
+    {"type": "single", "prompt": "What is the most common production bug for ML models?", "options": ["Too many GPUs", "Preprocessing in serving that differs from training", "Using ONNX", "Logging too much"], "correct": 1,
+     "explanation": "Same size, normalisation and tokenizer everywhere."},
+    {"type": "single", "prompt": "About how much smaller is an int8-quantised model than float32?", "options": ["Same size", "About 2×", "About 4×", "About 100×"], "correct": 2,
+     "explanation": "8 bits instead of 32 per weight."},
+    {"type": "single", "prompt": "Where should a serving API load the model?", "options": ["Inside every request", "Once at startup", "From the user's browser", "It doesn't matter"], "correct": 1,
+     "explanation": "Loading per request is very slow."},
+    {"type": "single", "prompt": "What is data drift?", "options": ["A GPU fault", "Inputs in production changing compared with the training data", "Dropout during training", "A learning-rate schedule"], "correct": 1,
+     "explanation": "New cameras, seasons or user behaviour."},
+    {"type": "truefalse", "prompt": "Loading an untrusted pickle-based checkpoint file can run arbitrary code.", "correct": true,
+     "explanation": "Use weights_only=True or safetensors, and only trusted files."}
+  ]
+}

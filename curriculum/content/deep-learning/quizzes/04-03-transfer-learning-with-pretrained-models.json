@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: transfer learning",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why does transfer learning work well with small datasets?", "options": ["Pretrained layers already contain general visual features", "It uses no training", "Small datasets are easier", "It removes overfitting entirely"], "correct": 0,
+     "explanation": "Only the task-specific part has to be learned from your data."},
+    {"type": "single", "prompt": "In feature extraction, what is trained?", "options": ["The whole network from scratch", "Only the new head; the backbone is frozen", "Only the first layer", "Nothing"], "correct": 1,
+     "explanation": "requires_grad = False for the backbone."},
+    {"type": "single", "prompt": "Which learning rate suits fine-tuning a pretrained backbone?", "options": ["1.0", "1e-2 or higher", "Around 1e-4", "0"], "correct": 2,
+     "explanation": "Small updates keep the pretrained features."},
+    {"type": "single", "prompt": "Why use weights.transforms() (the model's preprocessing)?", "options": ["It's faster", "The model expects inputs resized and normalised as in its training", "It adds labels", "It's optional decoration"], "correct": 1,
+     "explanation": "Mismatched preprocessing hurts accuracy."},
+    {"type": "single", "prompt": "Which model family is designed for phones and edge devices?", "options": ["ResNet-152", "MobileNetV3", "ViT-Huge", "GPT"], "correct": 1,
+     "explanation": "Small and fast."},
+    {"type": "truefalse", "prompt": "Photos from the same patient appearing in both training and test sets can inflate test results.", "correct": true,
+     "explanation": "Split by patient, field or session."}
+  ]
+}

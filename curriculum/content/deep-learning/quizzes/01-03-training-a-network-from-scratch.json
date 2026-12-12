@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: training from scratch",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What are the steps of one training iteration?", "options": ["Backward pass, then forward pass", "Forward pass, loss, backward pass, parameter update", "Update, loss, forward pass", "Only the forward pass"], "correct": 1,
+     "explanation": "Repeat until the loss stops improving."},
+    {"type": "single", "prompt": "With sigmoid output and binary cross-entropy, the gradient with respect to the output score is:", "options": ["p · y", "(p − y) / n", "y / p", "log(p)"], "correct": 1,
+     "explanation": "The two combine into a simple form."},
+    {"type": "single", "prompt": "In the backward pass, what is ReLU's derivative?", "options": ["Always 1", "1 where the input was positive, 0 elsewhere", "The sigmoid", "0 everywhere"], "correct": 1,
+     "explanation": "That's the (z1 > 0) mask."},
+    {"type": "single", "prompt": "Why not initialise all weights to zero?", "options": ["It's slower", "Every hidden neuron would stay identical and learn the same thing", "NumPy forbids it", "Zero is too large"], "correct": 1,
+     "explanation": "Random starts break the symmetry."},
+    {"type": "single", "prompt": "Training accuracy is 98.7% and test accuracy 93.3%. What does the gap suggest?", "options": ["A bug", "Some overfitting", "Underfitting", "Perfect generalisation"], "correct": 1,
+     "explanation": "Module 3 shows how to reduce it."},
+    {"type": "truefalse", "prompt": "Removing the ReLU from the hidden layer brings accuracy down to roughly the linear baseline.", "correct": true,
+     "explanation": "The network becomes linear."}
+  ]
+}

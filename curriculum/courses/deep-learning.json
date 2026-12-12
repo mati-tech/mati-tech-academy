@@ -1,0 +1,245 @@
+{
+ "schema": 1,
+ "slug": "deep-learning",
+ "title": "Deep Learning",
+ "division": "machine-learning-deep-learning",
+ "level": "intermediate",
+ "summary": "Understand and build neural networks: neurons, backpropagation from scratch, PyTorch training loops, regularisation and optimisation, convolutional networks and transfer learning, embeddings, attention and transformers, deployment and responsible use.",
+ "audience": "Learners who know Python and the basics of machine learning (our Machine Learning Foundations course) and want to build neural networks. Our Mathematics for Machine Learning course is ideal preparation. A GPU helps but isn't required: free cloud notebooks work.",
+ "outcomes": [
+  "Explain how neural networks compute and learn, and implement a small one from scratch",
+  "Build and train models in PyTorch with tensors, autograd, datasets and data loaders",
+  "Diagnose training problems and apply regularisation, normalisation and learning-rate schedules",
+  "Build convolutional networks and fine-tune pretrained vision models",
+  "Explain embeddings, attention and transformers, and fine-tune pretrained language models",
+  "Evaluate, export and serve models, and consider fairness, privacy, cost and safety"
+ ],
+ "tools": [
+  "Python 3 with NumPy and Matplotlib",
+  "PyTorch and torchvision (pip install torch torchvision)",
+  "Jupyter, or a free cloud notebook with a GPU (such as Google Colab or Kaggle)",
+  "Hugging Face transformers (for module 5)"
+ ],
+ "tags": [
+  "deep learning",
+  "neural networks",
+  "pytorch",
+  "backpropagation",
+  "cnn",
+  "transformers",
+  "attention",
+  "transfer learning",
+  "computer vision",
+  "nlp",
+  "ai"
+ ],
+ "duration_hours": [
+  40,
+  60
+ ],
+ "prerequisites": [
+  "machine-learning-foundations"
+ ],
+ "sources": [
+  {
+   "title": "Goodfellow, Bengio and Courville: Deep Learning (free online)",
+   "url": "https://www.deeplearningbook.org/"
+  },
+  {
+   "title": "PyTorch tutorials",
+   "url": "https://docs.pytorch.org/tutorials/"
+  },
+  {
+   "title": "Zhang, Lipton, Li and Smola: Dive into Deep Learning (free online)",
+   "url": "https://d2l.ai/"
+  },
+  {
+   "title": "Hugging Face course",
+   "url": "https://huggingface.co/learn"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Neural networks from scratch",
+   "description": "What deep learning is, neurons and layers, and training by hand.",
+   "lessons": [
+    {
+     "title": "What deep learning is",
+     "objectives": [
+      "Explain what makes learning deep",
+      "Know where deep learning works well"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Neurons, layers and activation functions",
+     "objectives": [
+      "Compute a forward pass",
+      "Choose activation functions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Training a network from scratch",
+     "objectives": [
+      "Implement backpropagation in NumPy",
+      "Train a network on a non-linear problem"
+     ],
+     "minutes": 35
+    }
+   ]
+  },
+  {
+   "title": "PyTorch",
+   "description": "Tensors, autograd, models and data.",
+   "lessons": [
+    {
+     "title": "Tensors and automatic differentiation",
+     "objectives": [
+      "Work with PyTorch tensors",
+      "Compute gradients with autograd"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Building and training models in PyTorch",
+     "objectives": [
+      "Define models with nn.Module",
+      "Write a training and validation loop"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Datasets, data loaders and GPUs",
+     "objectives": [
+      "Load data in batches",
+      "Train on a GPU and save checkpoints"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Training well",
+   "description": "Overfitting, optimisation and debugging.",
+   "lessons": [
+    {
+     "title": "Overfitting and regularisation",
+     "objectives": [
+      "Read learning curves",
+      "Use dropout, weight decay, augmentation and early stopping"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Optimisers, learning rates and initialisation",
+     "objectives": [
+      "Choose optimisers and schedules",
+      "Explain initialisation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Normalisation and debugging training",
+     "objectives": [
+      "Use batch and layer normalisation",
+      "Debug models that won't learn"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Computer vision",
+   "description": "Convolutions, image classifiers and transfer learning.",
+   "lessons": [
+    {
+     "title": "Convolutional neural networks",
+     "objectives": [
+      "Explain convolution and pooling",
+      "Read a CNN architecture"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Training an image classifier",
+     "objectives": [
+      "Train a CNN in PyTorch",
+      "Evaluate it honestly"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Transfer learning with pretrained models",
+     "objectives": [
+      "Fine-tune a pretrained model",
+      "Choose between feature extraction and fine-tuning"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Sequences and transformers",
+   "description": "Embeddings, attention and language models.",
+   "lessons": [
+    {
+     "title": "Embeddings and sequence models",
+     "objectives": [
+      "Represent tokens as embeddings",
+      "Explain recurrent networks and their limits"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Attention and transformers",
+     "objectives": [
+      "Implement scaled dot-product attention",
+      "Describe the transformer architecture"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Pretrained language models and fine-tuning",
+     "objectives": [
+      "Use pretrained models with Hugging Face",
+      "Fine-tune efficiently"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Deep learning in practice",
+   "description": "Deployment, responsibility and the final check.",
+   "lessons": [
+    {
+     "title": "Evaluating, exporting and serving models",
+     "objectives": [
+      "Export a trained model",
+      "Serve predictions behind an API"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Responsible deep learning",
+     "objectives": [
+      "Assess bias, privacy and misuse risks",
+      "Consider cost and energy"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Pass the final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

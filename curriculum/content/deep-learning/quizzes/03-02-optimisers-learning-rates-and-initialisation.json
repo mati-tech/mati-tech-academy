@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: optimisers and learning rates",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which optimiser is a robust default for most new projects?", "options": ["Plain SGD without momentum", "AdamW", "No optimiser", "Newton's method"], "correct": 1,
+     "explanation": "Adam with correctly decoupled weight decay."},
+    {"type": "single", "prompt": "The loss becomes nan after a few steps. What do you change first?", "options": ["Add layers", "Lower the learning rate (and consider gradient clipping)", "Increase the learning rate", "Remove the validation set"], "correct": 1,
+     "explanation": "Steps that are too large diverge."},
+    {"type": "single", "prompt": "What is learning-rate warm-up?", "options": ["Heating the GPU", "Starting with a small rate and increasing it over the first steps", "Using the highest rate first", "Training without a rate"], "correct": 1,
+     "explanation": "It stabilises early training of large models."},
+    {"type": "single", "prompt": "Which learning rate is typical for fine-tuning a pretrained transformer?", "options": ["1.0", "0.1", "Around 2e-5 to 5e-5", "0"], "correct": 2,
+     "explanation": "Large rates destroy pretrained knowledge."},
+    {"type": "single", "prompt": "Why do initialisation schemes scale weights by the number of inputs?", "options": ["To save memory", "To keep activations and gradients from exploding or vanishing through layers", "To make training slower", "It's arbitrary"], "correct": 1,
+     "explanation": "He initialisation for ReLU, Xavier for tanh."},
+    {"type": "truefalse", "prompt": "clip_grad_norm_ is called after loss.backward() and before optimizer.step().", "correct": true,
+     "explanation": "It limits the gradients before they're applied."}
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "title": "Final quiz: Deep Learning",
+  "pass_mark": 70,
+  "questions": [
+    {
+      "type": "single",
+      "prompt": "A neuron computes:",
+      "options": [
+        "A weighted sum of inputs plus a bias, passed through an activation function",
+        "Only the maximum input",
+        "A random number",
+        "The loss"
+      ],
+      "correct": 0,
+      "explanation": "z = w·x + b, then an activation."
+    },
+    {
+      "type": "single",
+      "prompt": "Why are non-linear activation functions needed?",
+      "options": [
+        "To speed up training",
+        "Without them, stacked layers collapse into one linear function",
+        "To normalise inputs",
+        "To reduce parameters"
+      ],
+      "correct": 1,
+      "explanation": "Non-linearity lets networks learn curved boundaries."
+    },
+    {
+      "type": "single",
+      "prompt": "What does loss.backward() do in PyTorch?",
+      "options": [
+        "Updates the weights",
+        "Computes gradients of the loss with respect to the parameters",
+        "Loads data",
+        "Resets the model"
+      ],
+      "correct": 1,
+      "explanation": "optimizer.step() applies the update."
+    },
+    {
+      "type": "single",
+      "prompt": "Why call optimizer.zero_grad() each step?",
+      "options": [
+        "Gradients accumulate by default",
+        "It speeds up the GPU",
+        "It saves the model",
+        "It changes the learning rate"
+      ],
+      "correct": 0,
+      "explanation": "Otherwise gradients from earlier batches are added."
+    },
+    {
+      "type": "single",
+      "prompt": "Training accuracy 99%, validation 70%. What is happening?",
+      "options": [
+        "Underfitting",
+        "Overfitting",
+        "Perfect generalisation",
+        "A GPU error"
+      ],
+      "correct": 1,
+      "explanation": "Use regularisation, augmentation, more data or early stopping."
+    },
+    {
+      "type": "single",
+      "prompt": "Which is NOT a regularisation technique?",
+      "options": [
+        "Dropout",
+        "Weight decay",
+        "Data augmentation",
+        "Increasing the learning rate until the loss is nan"
+      ],
+      "correct": 3,
+      "explanation": "That's divergence, not regularisation."
+    },
+    {
+      "type": "single",
+      "prompt": "For a balanced 10-class problem, the initial cross-entropy loss should be about:",
+      "options": [
+        "0",
+        "2.30",
+        "10",
+        "0.5"
+      ],
+      "correct": 1,
+      "explanation": "ln(10) ≈ 2.30."
+    },
+    {
+      "type": "single",
+      "prompt": "How many parameters does nn.Conv2d(3, 16, kernel_size=3) have?",
+      "options": [
+        "432",
+        "448",
+        "144",
+        "16"
+      ],
+      "correct": 1,
+      "explanation": "16 × 27 + 16 = 448."
+    },
+    {
+      "type": "single",
+      "prompt": "You have 400 labelled images of 4 classes. The best starting approach is:",
+      "options": [
+        "Train a large CNN from scratch",
+        "Transfer learning from a pretrained model",
+        "Use a fully connected network on raw pixels",
+        "Use an RNN"
+      ],
+      "correct": 1,
+      "explanation": "Pretrained features work well with little data."
+    },
+    {
+      "type": "single",
+      "prompt": "Which learning rate suits fine-tuning a pretrained transformer?",
+      "options": [
+        "About 2e-5",
+        "1.0",
+        "0.5",
+        "10"
+      ],
+      "correct": 0,
+      "explanation": "Large rates destroy pretrained knowledge."
+    },
+    {
+      "type": "single",
+      "prompt": "In attention, what are the weights for each query computed from?",
+      "options": [
+        "softmax of query–key dot products divided by √d",
+        "The values only",
+        "Random numbers",
+        "The labels"
+      ],
+      "correct": 0,
+      "explanation": "Then a weighted average of the values."
+    },
+    {
+      "type": "single",
+      "prompt": "Which model family generates text one token at a time with a causal mask?",
+      "options": [
+        "Encoder (BERT)",
+        "Decoder (GPT-style)",
+        "CNN",
+        "Autoencoder for images only"
+      ],
+      "correct": 1,
+      "explanation": "Decoders predict the next token."
+    },
+    {
+      "type": "single",
+      "prompt": "A model scores well in testing but badly with users' photos. Most likely cause?",
+      "options": [
+        "Too few epochs",
+        "Data drift or a preprocessing mismatch between training and serving",
+        "Too many GPUs",
+        "The loss function name"
+      ],
+      "correct": 1,
+      "explanation": "Check inputs and preprocessing first."
+    },
+    {
+      "type": "single",
+      "prompt": "What does int8 quantisation mainly give you?",
+      "options": [
+        "Higher accuracy always",
+        "A model about 4× smaller and often faster, with a small accuracy loss",
+        "Better explanations",
+        "More training data"
+      ],
+      "correct": 1,
+      "explanation": "Re-measure accuracy after quantising."
+    },
+    {
+      "type": "single",
+      "prompt": "Which belongs in a responsible release of a model?",
+      "options": [
+        "A model card with intended use, data, per-group results and limitations",
+        "Only the overall accuracy",
+        "Hiding known failures",
+        "Removing human review"
+      ],
+      "correct": 0,
+      "explanation": "Document and monitor."
+    }
+  ]
+}

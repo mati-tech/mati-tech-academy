@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: pretrained language models",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which learning rate is typical for fine-tuning a BERT-like model?", "options": ["2e-5", "0.5", "1.0", "10"], "correct": 0,
+     "explanation": "Around 1e-5 to 5e-5."},
+    {"type": "single", "prompt": "What does LoRA train?", "options": ["All weights from scratch", "Small low-rank update matrices while the original weights stay frozen", "Only the tokenizer", "Nothing; it's a prompt technique"], "correct": 1,
+     "explanation": "Often under 1% of parameters."},
+    {"type": "single", "prompt": "You have no labelled data and need a quick prototype. What do you try first?", "options": ["Train a transformer from scratch", "Prompting a pretrained LLM (zero- or few-shot)", "LoRA fine-tuning", "Collect a million labels"], "correct": 1,
+     "explanation": "Then measure on a small labelled test set."},
+    {"type": "single", "prompt": "What is the retrieval step in RAG based on?", "options": ["Random documents", "Similarity between query and document embeddings", "Alphabetical order", "File size"], "correct": 1,
+     "explanation": "Embed, then find the nearest documents."},
+    {"type": "single", "prompt": "Users write in Pashto and English. Which choice is better?", "options": ["An English-only model", "A multilingual model such as XLM-RoBERTa", "A CNN for images", "No model"], "correct": 1,
+     "explanation": "Check the model card's languages."},
+    {"type": "truefalse", "prompt": "Sending customers' personal data to an external LLM API needs permission and a data agreement.", "correct": true,
+     "explanation": "Privacy and law apply."}
+  ]
+}

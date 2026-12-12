@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: convolutional neural networks",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why do CNNs need far fewer parameters than fully connected layers on images?", "options": ["They ignore colour", "Small filters are shared across all positions", "They use fewer images", "They don't use weights"], "correct": 1,
+     "explanation": "Weight sharing and local connections."},
+    {"type": "single", "prompt": "A 28×28 input passes through a 3×3 convolution with padding 0 and stride 1. What is the output width?", "options": ["28", "26", "25", "14"], "correct": 1,
+     "explanation": "(28 − 3)/1 + 1 = 26."},
+    {"type": "single", "prompt": "How many parameters does nn.Conv2d(3, 8, kernel_size=3) have?", "options": ["27", "216", "224", "72"], "correct": 2,
+     "explanation": "8 × (3 × 3 × 3) + 8 biases = 224."},
+    {"type": "single", "prompt": "What tensor layout does PyTorch expect for images?", "options": ["(height, width, channels)", "(batch, channels, height, width)", "(channels, batch, height, width)", "(width, height)"], "correct": 1,
+     "explanation": "N, C, H, W."},
+    {"type": "single", "prompt": "What does 2×2 max pooling do?", "options": ["Doubles the image size", "Keeps the largest value in each 2×2 window, halving width and height", "Adds two channels", "Averages all channels"], "correct": 1,
+     "explanation": "It downsamples the feature map."},
+    {"type": "truefalse", "prompt": "In a CNN, filter weights such as edge detectors are learned from data, not designed by hand.", "correct": true,
+     "explanation": "Backpropagation learns them."}
+  ]
+}

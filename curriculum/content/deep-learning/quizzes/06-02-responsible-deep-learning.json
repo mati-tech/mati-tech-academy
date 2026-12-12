@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: responsible deep learning",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Gender isn't an input, yet the model treats women unfairly. How?", "options": ["It can't happen", "Other features act as proxies for gender", "GPUs are biased", "Because of dropout"], "correct": 1,
+     "explanation": "Names, colleges or wording can stand in for gender."},
+    {"type": "single", "prompt": "What is a good first step to measure bias?", "options": ["Look only at overall accuracy", "Report error rates per group", "Delete the test set", "Increase the learning rate"], "correct": 1,
+     "explanation": "Disaggregated metrics."},
+    {"type": "single", "prompt": "Grad-CAM shows a model looking at a hospital's text marker on X-rays. This is:", "options": ["Good, the model is efficient", "A shortcut that will fail on other hospitals' scans", "Proof the model is fair", "Unrelated to accuracy"], "correct": 1,
+     "explanation": "The model learned a spurious cue."},
+    {"type": "single", "prompt": "What is an adversarial example?", "options": ["A badly labelled image", "An input slightly changed to cause a wrong prediction", "A test-set image", "A competitor's model"], "correct": 1,
+     "explanation": "Often invisible to people."},
+    {"type": "single", "prompt": "Which belongs in a model card?", "options": ["Intended use, training data, per-group evaluation and limitations", "Only the accuracy", "The developer's salary", "Nothing; models don't need documentation"], "correct": 0,
+     "explanation": "So users know when to trust it."},
+    {"type": "truefalse", "prompt": "An explanation heatmap proves that a model's decision is correct.", "correct": false,
+     "explanation": "Explanations help find problems but can be misleading."}
+  ]
+}
