@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: embedded systems",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is firmware?", "options": ["A cloud service", "Software stored in a device's non-volatile memory that runs it", "A type of hardware", "A web browser"], "correct": 1,
+     "explanation": "It starts when power is applied."},
+    {"type": "single", "prompt": "How much RAM does an Arduino Uno's ATmega328P have?", "options": ["2 GB", "2 MB", "2 KB", "32 KB"], "correct": 2,
+     "explanation": "32 KB is its flash program memory."},
+    {"type": "single", "prompt": "What does a microcontroller combine on one chip?", "options": ["Only a CPU", "A processor, memory and input/output peripherals", "A screen and keyboard", "A GPU and SSD"], "correct": 1,
+     "explanation": "That's what makes small, cheap devices possible."},
+    {"type": "single", "prompt": "In an Arduino sketch, when does loop() run?", "options": ["Once at start-up", "Repeatedly, forever, after setup()", "Only when a button is pressed", "Never"], "correct": 1,
+     "explanation": "setup() runs once first."},
+    {"type": "multiple", "prompt": "Which constraints typically shape embedded software? (Choose all that apply.)", "options": ["Very limited memory", "Timing requirements", "Power use", "Unlimited disk space"], "correct": [0, 1, 2],
+     "explanation": "Also reliability, safety and cost."},
+    {"type": "truefalse", "prompt": "Most microcontroller firmware runs on top of Windows or Linux.", "correct": false,
+     "explanation": "Usually bare metal or a small RTOS."}
+  ]
+}

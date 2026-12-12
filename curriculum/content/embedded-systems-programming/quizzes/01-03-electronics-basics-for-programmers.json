@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: electronics basics",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which formula is Ohm's law?", "options": ["P = V / I", "V = I × R", "R = V × I", "I = R / V"], "correct": 1,
+     "explanation": "Rearranged: R = V / I."},
+    {"type": "single", "prompt": "A red LED (Vf = 2 V) on a 5 V pin should draw 15 mA. Which resistor do you calculate?", "options": ["20 Ω", "200 Ω", "2 kΩ", "333 Ω"], "correct": 1,
+     "explanation": "(5 − 2) / 0.015 = 200 Ω; use 220 Ω."},
+    {"type": "single", "prompt": "Can a Uno pin power a small DC motor directly?", "options": ["Yes", "No, it needs a driver such as a transistor, and often a separate supply", "Only at night", "Only with PWM"], "correct": 1,
+     "explanation": "Pins supply only about 20 mA safely."},
+    {"type": "single", "prompt": "On a breadboard, which holes are connected?", "options": ["All holes", "Each short row of 5 on one side of the gap, and each long power rail", "Only the corners", "None"], "correct": 1,
+     "explanation": "Rails may be split in the middle on some boards."},
+    {"type": "single", "prompt": "A sensor module powered by its own supply gives nonsense readings. A common cause?", "options": ["Too many resistors", "No common ground between the module and the board", "The LED is on", "The code is too short"], "correct": 1,
+     "explanation": "Signals need a shared 0 V reference."},
+    {"type": "truefalse", "prompt": "Connecting 5 V directly to GND is a harmless way to test the power supply.", "correct": false,
+     "explanation": "It's a short circuit."}
+  ]
+}

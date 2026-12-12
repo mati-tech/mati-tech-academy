@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: the ADC",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What range does analogRead() return on an Arduino Uno?", "options": ["0–255", "0–1023", "0–4095", "0–5"], "correct": 1,
+     "explanation": "10 bits give 1024 steps."},
+    {"type": "single", "prompt": "analogRead(A0) returns 512 with a 5 V reference. The voltage is about:", "options": ["1.25 V", "2.5 V", "5 V", "512 V"], "correct": 1,
+     "explanation": "512 × 5 / 1023 ≈ 2.5 V."},
+    {"type": "single", "prompt": "Why is raw * 5 / 1023 a bug in C/C++?", "options": ["It's too slow", "Integer division drops the decimals", "It overflows the ADC", "It returns negative values"], "correct": 1,
+     "explanation": "Use 5.0 / 1023.0."},
+    {"type": "single", "prompt": "What does a voltage divider with two equal resistors do to 9 V?", "options": ["Doubles it to 18 V", "Halves it to 4.5 V", "Keeps it at 9 V", "Makes it negative"], "correct": 1,
+     "explanation": "Vout = Vin × R2/(R1 + R2)."},
+    {"type": "single", "prompt": "Summing 64 readings of up to 1023 into an AVR int may:", "options": ["Be exactly right", "Overflow, because int is 16 bits", "Crash the ADC", "Round to zero"], "correct": 1,
+     "explanation": "Use long for the sum."},
+    {"type": "truefalse", "prompt": "Averaging several readings reduces noise.", "correct": true,
+     "explanation": "So does exponential smoothing."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: interrupts",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "When is an interrupt better than polling?", "options": ["For slow, bouncy buttons", "For short, fast events that could be missed between loop passes", "Never", "For printing text"], "correct": 1,
+     "explanation": "Like encoder or flow-sensor pulses."},
+    {"type": "single", "prompt": "Why must a variable shared with an ISR be volatile?", "options": ["To save memory", "So the compiler reads it from memory every time instead of caching it", "To make it constant", "To make it faster"], "correct": 1,
+     "explanation": "Otherwise updates from the ISR may never be seen."},
+    {"type": "single", "prompt": "On an 8-bit AVR, why disable interrupts briefly while copying a shared unsigned long?", "options": ["To speed it up", "Because the 4-byte read can be interrupted halfway and produce a corrupted value", "Because unsigned long is illegal in ISRs", "To reset millis()"], "correct": 1,
+     "explanation": "Keep the window as short as possible."},
+    {"type": "single", "prompt": "Which belongs inside an ISR?", "options": ["Serial.println() of a report", "delay(100)", "Incrementing a counter or setting a flag", "A long calculation"], "correct": 2,
+     "explanation": "Do the real work in loop()."},
+    {"type": "single", "prompt": "Which Uno pins support attachInterrupt()?", "options": ["Any pin", "2 and 3", "A0–A5", "13 only"], "correct": 1,
+     "explanation": "Other chips are often more flexible."},
+    {"type": "truefalse", "prompt": "millis() keeps increasing while your ISR is running.", "correct": false,
+     "explanation": "Its timer interrupt can't run while yours does."}
+  ]
+}

@@ -2781,9 +2781,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Embedded systems programming",
-     "division": "robotics-embedded-systems",
-     "note": "Coming soon."
+     "course": "embedded-systems-programming"
     },
     {
      "course": "git-development-workflow",
@@ -2826,9 +2824,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Embedded systems programming",
-     "division": "robotics-embedded-systems",
-     "note": "Coming soon."
+     "course": "embedded-systems-programming"
     },
     {
      "title": "Firmware development",
@@ -2877,9 +2873,7 @@
      "course": "c-programming"
     },
     {
-     "title": "Embedded systems programming",
-     "division": "robotics-embedded-systems",
-     "note": "Coming soon."
+     "course": "embedded-systems-programming"
     },
     {
      "title": "IoT systems and edge computing",
@@ -2935,9 +2929,7 @@
      "course": "linear-algebra-for-computing"
     },
     {
-     "title": "Embedded systems programming",
-     "division": "robotics-embedded-systems",
-     "note": "Coming soon."
+     "course": "embedded-systems-programming"
     },
     {
      "title": "Robotics fundamentals with ROS 2",
@@ -2995,9 +2987,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Embedded systems programming",
-     "division": "robotics-embedded-systems",
-     "note": "Coming soon.",
+     "course": "embedded-systems-programming",
      "optional": true
     }
    ]
@@ -3419,9 +3409,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Embedded systems programming",
-     "division": "robotics-embedded-systems",
-     "note": "Coming soon.",
+     "course": "embedded-systems-programming",
      "optional": true
     },
     {
@@ -3469,9 +3457,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Embedded systems programming",
-     "division": "robotics-embedded-systems",
-     "note": "Coming soon."
+     "course": "embedded-systems-programming"
     },
     {
      "title": "Automotive software systems",

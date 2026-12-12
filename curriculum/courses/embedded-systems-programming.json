@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "embedded-systems-programming",
+ "title": "Embedded Systems Programming",
+ "division": "robotics-embedded-systems",
+ "level": "beginner",
+ "summary": "Program microcontrollers in C and C++: digital and analogue input and output, PWM, timing without delay, interrupts, registers and bit manipulation, state machines, UART, I2C and SPI, power, watchdogs and testing, with an Arduino Uno and a free online simulator.",
+ "audience": "Learners who know basic C (our C Programming course) and want to make hardware do things: students, makers, and developers moving towards firmware, IoT or robotics. No electronics experience is needed; real hardware is optional thanks to a simulator.",
+ "outcomes": [
+  "Explain what embedded systems are and how microcontrollers differ from computers",
+  "Build safe basic circuits with LEDs, resistors, buttons and sensors",
+  "Read digital and analogue inputs and drive digital and PWM outputs",
+  "Write non-blocking firmware with timers, interrupts and state machines",
+  "Use registers, bit manipulation, fixed-width types and ring buffers in C",
+  "Communicate over UART, I2C and SPI, design for low power and reliability, and test firmware logic on a PC"
+ ],
+ "tools": [
+  "An Arduino Uno (or compatible) board, or the free Wokwi online simulator",
+  "Arduino IDE 2 (or PlatformIO in VS Code)",
+  "A breadboard, LEDs, resistors, push buttons and a potentiometer (optional with the simulator)",
+  "A C compiler on your computer (gcc or clang) for host-side exercises"
+ ],
+ "tags": [
+  "embedded",
+  "microcontroller",
+  "arduino",
+  "avr",
+  "c",
+  "c++",
+  "firmware",
+  "iot",
+  "electronics",
+  "interrupts",
+  "i2c",
+  "spi",
+  "uart",
+  "pwm"
+ ],
+ "duration_hours": [
+  30,
+  45
+ ],
+ "prerequisites": [
+  "c-programming"
+ ],
+ "sources": [
+  {
+   "title": "Arduino documentation",
+   "url": "https://docs.arduino.cc/"
+  },
+  {
+   "title": "Microchip: ATmega328P datasheet",
+   "url": "https://www.microchip.com/en-us/product/ATmega328P"
+  },
+  {
+   "title": "Wokwi documentation",
+   "url": "https://docs.wokwi.com/"
+  },
+  {
+   "title": "Raspberry Pi Pico documentation",
+   "url": "https://www.raspberrypi.com/documentation/microcontrollers/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Getting started",
+   "description": "What embedded systems are, the tools, and the electronics you need.",
+   "lessons": [
+    {
+     "title": "What embedded systems are",
+     "objectives": [
+      "Define embedded systems",
+      "Compare microcontrollers and computers"
+     ],
+     "minutes": 20
+    },
+    {
+     "title": "Boards, tools and your first sketch",
+     "objectives": [
+      "Choose a board and toolchain",
+      "Upload and simulate a first program"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Electronics basics for programmers",
+     "objectives": [
+      "Use voltage, current and Ohm's law",
+      "Wire LEDs and resistors safely"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Digital input and output",
+   "description": "Pins, buttons and the registers behind them.",
+   "lessons": [
+    {
+     "title": "Digital outputs",
+     "objectives": [
+      "Drive LEDs with digital pins",
+      "Know pin current limits"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Digital inputs, pull-ups and debouncing",
+     "objectives": [
+      "Read buttons with pull-up resistors",
+      "Debounce inputs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Registers and bit manipulation",
+     "objectives": [
+      "Set, clear, toggle and test bits",
+      "Control pins through registers"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Analogue signals and time",
+   "description": "ADC, PWM and non-blocking timing.",
+   "lessons": [
+    {
+     "title": "Analogue input and the ADC",
+     "objectives": [
+      "Read analogue sensors",
+      "Convert ADC values to units"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "PWM: dimming LEDs and driving motors",
+     "objectives": [
+      "Use PWM outputs",
+      "Drive loads with transistors safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Timing without delay",
+     "objectives": [
+      "Use millis() for non-blocking timing",
+      "Handle timer overflow"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Structuring firmware",
+   "description": "Interrupts, state machines and memory.",
+   "lessons": [
+    {
+     "title": "Interrupts and volatile",
+     "objectives": [
+      "Use external and timer interrupts",
+      "Share data safely with ISRs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "State machines",
+     "objectives": [
+      "Design a state machine",
+      "Implement it in C"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Memory, ring buffers and constraints",
+     "objectives": [
+      "Understand flash, SRAM and EEPROM",
+      "Implement a ring buffer"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Communication",
+   "description": "UART, I2C, SPI and networks.",
+   "lessons": [
+    {
+     "title": "Serial communication and debugging",
+     "objectives": [
+      "Use UART to print and receive data",
+      "Debug with serial output"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "I2C and SPI",
+     "objectives": [
+      "Read a sensor over I2C",
+      "Compare I2C and SPI"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Connected devices and IoT",
+     "objectives": [
+      "Connect a microcontroller to Wi-Fi",
+      "Send data with MQTT securely"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Reliable devices",
+   "description": "Power, robustness, testing and the final check.",
+   "lessons": [
+    {
+     "title": "Power, sleep and the watchdog",
+     "objectives": [
+      "Estimate battery life",
+      "Use sleep modes and a watchdog"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Testing embedded software",
+     "objectives": [
+      "Unit-test firmware logic on a PC",
+      "Plan hardware-in-the-loop tests"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Pass the final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

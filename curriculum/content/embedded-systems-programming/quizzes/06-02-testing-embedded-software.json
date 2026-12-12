@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: testing embedded software",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What design makes firmware logic testable on a PC?", "options": ["Calling digitalRead() everywhere", "Keeping hardware access thin and passing readings and time into pure logic functions", "Using delay()", "Global variables only"], "correct": 1,
+     "explanation": "Then tests can pass in any values."},
+    {"type": "single", "prompt": "Why use int32_t instead of int for intermediate values in tested firmware code?", "options": ["It's faster on AVR", "int is 32 bits on a PC but 16 on AVR, so results could differ", "int can't be negative", "Tests require it"], "correct": 1,
+     "explanation": "Fixed-width types behave the same everywhere."},
+    {"type": "multiple", "prompt": "Which are good edge cases to test? (Choose all that apply.)", "options": ["Minimum and maximum sensor readings", "Invalid values", "millis() overflow", "Only the most typical value"], "correct": [0, 1, 2],
+     "explanation": "The happy path alone misses most bugs."},
+    {"type": "single", "prompt": "What is hardware-in-the-loop testing?", "options": ["Testing only in a simulator", "Running firmware on a real board with automated inputs and output checks", "Manual testing by users", "Code review"], "correct": 1,
+     "explanation": "It catches problems simulators miss."},
+    {"type": "single", "prompt": "What does a soak test look for?", "options": ["Water damage", "Rare failures that appear only after running for a long time", "Syntax errors", "Wrong colours"], "correct": 1,
+     "explanation": "Memory leaks and overflows often show up late."},
+    {"type": "truefalse", "prompt": "Unit tests on a PC can replace all testing on real hardware.", "correct": false,
+     "explanation": "Electrical, timing and environmental issues need real hardware."}
+  ]
+}

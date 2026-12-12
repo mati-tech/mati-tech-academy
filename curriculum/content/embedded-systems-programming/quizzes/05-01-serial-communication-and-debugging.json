@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: serial and debugging",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "The Serial Monitor shows random characters. The most likely cause?", "options": ["The LED is broken", "The baud rate doesn't match", "The ADC is noisy", "Too much flash used"], "correct": 1,
+     "explanation": "Both sides must use the same speed."},
+    {"type": "single", "prompt": "How are two UART devices wired?", "options": ["TX to TX, RX to RX", "TX to RX, RX to TX, and GND to GND", "Only TX", "Through a resistor to 5 V"], "correct": 1,
+     "explanation": "Transmit goes to receive."},
+    {"type": "single", "prompt": "Why avoid Serial.readString() in a responsive device?", "options": ["It uses EEPROM", "It waits for a timeout, blocking the loop", "It's not available on the Uno", "It only reads numbers"], "correct": 1,
+     "explanation": "Read characters as they arrive instead."},
+    {"type": "single", "prompt": "What does the bounds check in the command reader prevent?", "options": ["Wrong baud rates", "Writing past the end of the buffer", "Slow printing", "Power loss"], "correct": 1,
+     "explanation": "A buffer overflow can corrupt memory."},
+    {"type": "single", "prompt": "Which tool decodes UART, I2C and SPI signals on the wires?", "options": ["A multimeter", "A logic analyser", "A breadboard", "A potentiometer"], "correct": 1,
+     "explanation": "Cheap USB logic analysers are very useful."},
+    {"type": "truefalse", "prompt": "Heavy debug printing can change a program's timing.", "correct": true,
+     "explanation": "Print state changes, not every loop pass."}
+  ]
+}

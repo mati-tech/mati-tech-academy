@@ -628,5 +628,33 @@
   "school": "cloud-computing",
   "description": "Monitors cloud resources, plans backups and recovery, automates with infrastructure as code, and controls costs.",
   "evidence": "Produces a cost estimate, budget alert and backup plan with stated RPO and RTO for a small workload."
+ },
+ {
+  "slug": "microcontroller-io",
+  "name": "Microcontroller input and output",
+  "school": "robotics-embedded-systems",
+  "description": "Reads buttons and sensors and drives LEDs, PWM outputs and actuators safely with digital, analogue and PWM pins.",
+  "evidence": "Builds a debounced button and sensor circuit that controls outputs correctly in a simulator or on a board."
+ },
+ {
+  "slug": "embedded-c-techniques",
+  "name": "Embedded C techniques",
+  "school": "robotics-embedded-systems",
+  "description": "Uses fixed-width types, bit manipulation, registers, volatile, interrupts, state machines and ring buffers in resource-constrained code.",
+  "evidence": "Writes non-blocking firmware with an interrupt, a state machine and a ring buffer, and explains its memory use."
+ },
+ {
+  "slug": "embedded-communication",
+  "name": "Embedded communication protocols",
+  "school": "robotics-embedded-systems",
+  "description": "Uses UART, I2C and SPI to talk to sensors and other devices, and connects devices to networks.",
+  "evidence": "Reads a sensor over I2C, prints validated readings over serial and explains the bus signals."
+ },
+ {
+  "slug": "embedded-reliability-testing",
+  "name": "Embedded reliability and testing",
+  "school": "robotics-embedded-systems",
+  "description": "Designs for low power and robustness with watchdogs and safe states, and tests firmware logic on a host computer.",
+  "evidence": "Unit-tests firmware logic on a PC and documents how the device recovers from faults."
  }
 ]

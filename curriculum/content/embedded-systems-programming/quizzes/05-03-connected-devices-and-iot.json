@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: IoT",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In MQTT, what does the broker do?", "options": ["Measures temperature", "Receives published messages and forwards them to subscribers", "Stores firmware", "Assigns IP addresses"], "correct": 1,
+     "explanation": "Devices and apps connect to it."},
+    {"type": "single", "prompt": "Which subscription receives home/kitchen/temperature and home/garage/temperature?", "options": ["home/temperature", "home/+/temperature", "home/kitchen/#", "+/+"], "correct": 1,
+     "explanation": "+ matches one level; # matches the rest."},
+    {"type": "single", "prompt": "What is a retained message?", "options": ["A message that is deleted", "The last message on a topic, kept by the broker for new subscribers", "An encrypted message", "A message with QoS 2"], "correct": 1,
+     "explanation": "Useful for current states."},
+    {"type": "single", "prompt": "How should an IoT device send data over the internet?", "options": ["Plain MQTT on port 1883", "Encrypted, for example MQTT over TLS", "By email", "Unauthenticated HTTP"], "correct": 1,
+     "explanation": "Plain MQTT is only for isolated labs."},
+    {"type": "single", "prompt": "Where should Wi-Fi credentials go in a project?", "options": ["Hard-coded in the main sketch committed to GitHub", "A secrets file excluded from Git", "A public MQTT topic", "The device's label"], "correct": 1,
+     "explanation": "Never commit secrets."},
+    {"type": "truefalse", "prompt": "A device's reconnect loop should never block the rest of the firmware indefinitely.", "correct": true,
+     "explanation": "Retry with delays while other tasks keep running."}
+  ]
+}

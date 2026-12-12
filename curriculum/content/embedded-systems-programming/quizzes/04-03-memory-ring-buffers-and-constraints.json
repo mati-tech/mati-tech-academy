@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: memory and ring buffers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Where are global variables stored on the ATmega328P?", "options": ["Flash", "SRAM", "EEPROM", "The USB chip"], "correct": 1,
+     "explanation": "Flash holds code and constants."},
+    {"type": "single", "prompt": "What does Serial.println(F(\"Hello\")) do on AVR?", "options": ["Prints faster", "Keeps the string in flash instead of copying it to RAM", "Formats a float", "Writes to EEPROM"], "correct": 1,
+     "explanation": "Saves precious SRAM."},
+    {"type": "single", "prompt": "Why avoid creating many String objects in loop() on small MCUs?", "options": ["They are slow to type", "Heap allocation fragments memory and can cause failures", "Strings are illegal", "They use EEPROM"], "correct": 1,
+     "explanation": "Prefer fixed char buffers."},
+    {"type": "single", "prompt": "A ring buffer with 8 slots (one kept empty) holds at most:", "options": ["8 items", "7 items", "16 items", "Unlimited items"], "correct": 1,
+     "explanation": "So full and empty can be told apart."},
+    {"type": "single", "prompt": "How many writes can an EEPROM cell typically survive?", "options": ["About 100", "About 100,000", "Unlimited", "Exactly 1"], "correct": 1,
+     "explanation": "Write only when values change."},
+    {"type": "truefalse", "prompt": "A ring buffer is a good way to pass bytes from an ISR to the main loop without dynamic allocation.", "correct": true,
+     "explanation": "Serial ports use exactly this."}
+  ]
+}

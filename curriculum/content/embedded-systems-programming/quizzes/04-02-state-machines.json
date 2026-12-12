@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: state machines",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a transition in a state machine?", "options": ["A sensor", "A change from one state to another caused by an event", "A delay", "A pin"], "correct": 1,
+     "explanation": "Often with an action."},
+    {"type": "single", "prompt": "In the crossing example, a button is pressed during WALK. What happens?", "options": ["The walk phase restarts", "Nothing: WALK doesn't handle that event", "The lights turn off", "The program crashes"], "correct": 1,
+     "explanation": "Unlisted events are ignored in that state."},
+    {"type": "single", "prompt": "How are timeouts measured in the example?", "options": ["With delay()", "From the time the current state was entered", "From when the board started", "From the last button press only"], "correct": 1,
+     "explanation": "now − entered_ms."},
+    {"type": "single", "prompt": "Why set outputs in one place per state (such as an enter() function)?", "options": ["It uses less flash", "So outputs always match the state", "It's required by C", "It makes states faster"], "correct": 1,
+     "explanation": "Scattered output changes get out of sync."},
+    {"type": "single", "prompt": "Which C features are commonly used to implement an FSM?", "options": ["malloc and free", "enum for states and switch for behaviour", "goto only", "Recursion"], "correct": 1,
+     "explanation": "Simple and readable."},
+    {"type": "truefalse", "prompt": "State machine logic can be tested on a PC if time and inputs are passed in as parameters.", "correct": true,
+     "explanation": "Lesson 6.2 builds on this."}
+  ]
+}

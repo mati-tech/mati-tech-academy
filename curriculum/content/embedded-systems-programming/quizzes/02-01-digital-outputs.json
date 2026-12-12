@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: digital outputs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What must you call before driving a pin as an output?", "options": ["analogRead()", "pinMode(pin, OUTPUT)", "Serial.begin()", "delay()"], "correct": 1,
+     "explanation": "Usually in setup()."},
+    {"type": "single", "prompt": "An LED is wired 5 V → resistor → LED → pin. Which pin state turns it on?", "options": ["HIGH", "LOW", "Either", "Neither"], "correct": 1,
+     "explanation": "The pin sinks current: active-low."},
+    {"type": "single", "prompt": "Why avoid pins 0 and 1 on the Uno for LEDs at first?", "options": ["They are broken", "They are used for serial communication and uploads", "They are analogue only", "They are 3.3 V"], "correct": 1,
+     "explanation": "Using them can break uploads and serial output."},
+    {"type": "single", "prompt": "An LED glows only faintly after digitalWrite(pin, HIGH). Likely cause?", "options": ["The resistor is too small", "pinMode(pin, OUTPUT) was forgotten", "The LED is green", "The loop is too fast"], "correct": 1,
+     "explanation": "Without OUTPUT mode, HIGH only enables a weak pull-up."},
+    {"type": "single", "prompt": "You need to control 40 LEDs. A good approach?", "options": ["One pin each straight from the Uno", "Shift registers, an LED driver or addressable LEDs with their own supply", "Connect them all to 5 V", "Use delay() more"], "correct": 1,
+     "explanation": "Respect pin and chip current limits."},
+    {"type": "truefalse", "prompt": "Giving pins names like const int RED = 10; makes code easier to read and change.", "correct": true,
+     "explanation": "Avoid magic numbers."}
+  ]
+}

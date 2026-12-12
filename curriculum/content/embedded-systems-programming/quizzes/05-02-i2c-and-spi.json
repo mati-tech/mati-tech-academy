@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: I2C and SPI",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which two lines does I2C use?", "options": ["TX and RX", "SDA and SCL", "MOSI and MISO", "CS and SCK"], "correct": 1,
+     "explanation": "Data and clock, plus GND and power."},
+    {"type": "single", "prompt": "Why do I2C lines need pull-up resistors?", "options": ["To limit current to LEDs", "Devices only pull lines low; resistors pull them high", "To increase the address range", "They don't"], "correct": 1,
+     "explanation": "Most modules include them."},
+    {"type": "single", "prompt": "How does an SPI controller choose which device to talk to?", "options": ["7-bit addresses", "By pulling that device's chip-select line LOW", "By baud rate", "By voltage"], "correct": 1,
+     "explanation": "One CS line per device."},
+    {"type": "single", "prompt": "Reading the BME280 register 0xD0 returns 0x60. What does that prove?", "options": ["The temperature is 60 °C", "The wiring and address are correct and it's a BME280", "The sensor is broken", "SPI is active"], "correct": 1,
+     "explanation": "It's the fixed chip ID."},
+    {"type": "single", "prompt": "Which bus is usually better for a fast colour display?", "options": ["I2C at 100 kHz", "SPI", "UART at 9600 baud", "A single analogue pin"], "correct": 1,
+     "explanation": "SPI runs at MHz speeds."},
+    {"type": "truefalse", "prompt": "Two I2C devices with the same address can share a bus without problems.", "correct": false,
+     "explanation": "Addresses must be unique; change one or use a multiplexer."}
+  ]
+}

@@ -169,6 +169,9 @@ def test_real_content_is_valid():
     cloud = contents["cloud-fundamentals"]
     assert len(cloud.lessons) == 18 and all(l.quiz for l in cloud.lessons) and cloud.capstone
     assert sum(1 for l in cloud.lessons if l.practice) == 6
+    emb = contents["embedded-systems-programming"]
+    assert len(emb.lessons) == 18 and all(l.quiz for l in emb.lessons) and emb.capstone
+    assert sum(1 for l in emb.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

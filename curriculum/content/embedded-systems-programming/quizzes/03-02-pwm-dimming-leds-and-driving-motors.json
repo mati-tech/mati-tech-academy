@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: PWM and motors",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a 25% duty cycle mean?", "options": ["The signal is HIGH a quarter of each period", "The voltage is 25 V", "The frequency is 25 Hz", "The LED is off"], "correct": 0,
+     "explanation": "The average is about a quarter of the supply voltage."},
+    {"type": "single", "prompt": "Which value range does analogWrite() take on the Uno?", "options": ["0–1023", "0–255", "0–100", "0–5"], "correct": 1,
+     "explanation": "8-bit PWM."},
+    {"type": "single", "prompt": "Which of these Uno pins supports PWM?", "options": ["2", "9", "13", "A0"], "correct": 1,
+     "explanation": "PWM pins: 3, 5, 6, 9, 10, 11."},
+    {"type": "single", "prompt": "Why use a flyback diode with a motor?", "options": ["To make it faster", "To absorb the voltage spike when it switches off", "To reverse it", "To measure speed"], "correct": 1,
+     "explanation": "The spike can damage the transistor."},
+    {"type": "single", "prompt": "A servo makes the Arduino reset when it moves. Likely cause?", "options": ["Wrong angle", "Powered from the board's 5 V, causing a voltage drop", "Too much PWM", "The Servo library is wrong"], "correct": 1,
+     "explanation": "Use a separate supply with a common ground."},
+    {"type": "truefalse", "prompt": "analogWrite() produces a true analogue voltage on the Uno.", "correct": false,
+     "explanation": "It produces PWM."}
+  ]
+}

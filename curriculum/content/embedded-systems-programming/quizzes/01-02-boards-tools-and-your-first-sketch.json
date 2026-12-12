@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: boards and tools",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the logic voltage of an Arduino Uno R3?", "options": ["1.8 V", "3.3 V", "5 V", "12 V"], "correct": 2,
+     "explanation": "Pico and ESP32 boards use 3.3 V."},
+    {"type": "single", "prompt": "What does a cross-compiler do?", "options": ["Compiles code for the same PC it runs on", "Produces machine code for a different processor, such as the AVR", "Translates C to Python", "Uploads code over Wi-Fi"], "correct": 1,
+     "explanation": "avr-gcc runs on your PC but targets the AVR chip."},
+    {"type": "single", "prompt": "Upload fails with a port error. Which is a likely cause?", "options": ["Too much RAM", "Wrong port selected or the port is in use by another program", "The LED is broken", "The loop is too long"], "correct": 1,
+     "explanation": "Also check the board selection and the cable."},
+    {"type": "single", "prompt": "What is the bootloader?", "options": ["The Arduino IDE", "A small program on the chip that writes new firmware into flash", "A USB cable", "A sensor"], "correct": 1,
+     "explanation": "It runs briefly after reset."},
+    {"type": "single", "prompt": "Why be careful connecting a 5 V module to a Raspberry Pi Pico?", "options": ["The Pico is 3.3 V and its pins can be damaged by 5 V signals", "The Pico doesn't support modules", "5 V is faster", "It's not a problem"], "correct": 0,
+     "explanation": "Use level shifting where needed."},
+    {"type": "truefalse", "prompt": "You can complete this course's exercises in a browser simulator without hardware.", "correct": true,
+     "explanation": "Wokwi simulates the boards and parts used."}
+  ]
+}

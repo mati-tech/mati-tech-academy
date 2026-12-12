@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: inputs and debouncing",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "An unconnected input pin reads random values. Why?", "options": ["The chip is broken", "It's floating and picks up noise", "It's set to OUTPUT", "The loop is too slow"], "correct": 1,
+     "explanation": "Use a pull-up or pull-down."},
+    {"type": "single", "prompt": "With INPUT_PULLUP and a button to GND, what does a pressed button read?", "options": ["HIGH", "LOW", "512", "Random"], "correct": 1,
+     "explanation": "Pressed connects the pin to GND."},
+    {"type": "single", "prompt": "You want to count presses. What should you detect?", "options": ["The level", "The edge from released to pressed", "The voltage", "The current"], "correct": 1,
+     "explanation": "Otherwise holding the button counts many times."},
+    {"type": "single", "prompt": "What is contact bounce?", "options": ["The button springing back", "Rapid on/off transitions for a few milliseconds when contacts change", "A software bug", "A type of resistor"], "correct": 1,
+     "explanation": "Debounce it."},
+    {"type": "single", "prompt": "Which debounce time is typical?", "options": ["2 µs", "20–50 ms", "2 seconds", "1 minute"], "correct": 1,
+     "explanation": "Long enough for bounce to end, short enough to feel instant."},
+    {"type": "truefalse", "prompt": "Debouncing with delay(50) after every reading is the best approach.", "correct": false,
+     "explanation": "delay() blocks all other work; use millis()-based timing."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: timing without delay",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the main problem with delay(1000) in a device that also reads a button?", "options": ["It uses too much flash", "The processor can't do anything else, so presses are missed", "It's inaccurate by seconds", "It turns off the LED"], "correct": 1,
+     "explanation": "delay() blocks."},
+    {"type": "single", "prompt": "After about how long does millis() wrap around to 0?", "options": ["32.7 seconds", "71.6 minutes", "49.7 days", "Never"], "correct": 2,
+     "explanation": "2³² milliseconds."},
+    {"type": "single", "prompt": "Which comparison is correct across a millis() wrap?", "options": ["now >= last + interval", "now - last >= interval", "now > interval", "last - now >= interval"], "correct": 1,
+     "explanation": "Unsigned subtraction wraps the same way as the counter."},
+    {"type": "single", "prompt": "Why is int a bad type for millis() timestamps on AVR?", "options": ["It's unsigned", "It's 16 bits and overflows after 32.7 seconds", "It's slower", "It's 64 bits"], "correct": 1,
+     "explanation": "Use unsigned long or uint32_t."},
+    {"type": "single", "prompt": "In cooperative multitasking, what must every task do?", "options": ["Use delay()", "Return quickly without blocking", "Run forever", "Disable interrupts"], "correct": 1,
+     "explanation": "Otherwise it stalls all the others."},
+    {"type": "truefalse", "prompt": "Writing lastToggle += INTERVAL instead of lastToggle = now avoids drift in the average period.", "correct": true,
+     "explanation": "Late passes don't push the schedule back."}
+  ]
+}

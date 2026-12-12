@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: power and the watchdog",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "A device averages 0.5 mA. About how long does a 2000 mAh battery last?", "options": ["40 hours", "400 hours", "4,000 hours", "40,000 hours"], "correct": 2,
+     "explanation": "2000 / 0.5 = 4000 hours, before real-world losses."},
+    {"type": "single", "prompt": "Why is a standard Arduino Uno board a poor choice for a battery product?", "options": ["It can't sleep", "Its USB chip, regulator and LED draw tens of mA even when the MCU sleeps", "It has no ADC", "It is 3.3 V"], "correct": 1,
+     "explanation": "Use a bare MCU or a low-power board."},
+    {"type": "single", "prompt": "What does a watchdog timer do?", "options": ["Counts button presses", "Resets the chip if the firmware stops feeding it", "Measures battery voltage", "Speeds up the CPU"], "correct": 1,
+     "explanation": "It recovers from hangs."},
+    {"type": "single", "prompt": "Where should the watchdog be fed?", "options": ["Inside a timer ISR", "Once in the main loop when everything is healthy", "Inside every waiting loop", "Nowhere"], "correct": 1,
+     "explanation": "Feeding from an ISR hides main-loop hangs."},
+    {"type": "single", "prompt": "What should firmware do first in setup() for a heater controller?", "options": ["Connect to Wi-Fi", "Set the outputs to a safe state (heater off)", "Print a banner", "Read EEPROM"], "correct": 1,
+     "explanation": "Resets and power-ups must never cause harm."},
+    {"type": "truefalse", "prompt": "On a battery device that sleeps most of the time, the sleep current can matter as much as the active current.", "correct": true,
+     "explanation": "Sleep lasts much longer."}
+  ]
+}
