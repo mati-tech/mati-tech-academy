@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: observability as code and cost",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why keep dashboards and alert rules in Git?", "options": ["Grafana requires it", "They're reviewable, versioned, reproducible and not lost when tools are rebuilt", "It's cheaper", "To hide them"], "correct": 1,
+     "explanation": "Deploy them automatically."},
+    {"type": "single", "prompt": "Which command tests Prometheus alert rules against sample data?", "options": ["promtool test rules", "kubectl apply", "amtool silence", "k6 run"], "correct": 0,
+     "explanation": "Run it in CI."},
+    {"type": "single", "prompt": "What is usually the main driver of metrics cost?", "options": ["Dashboard colours", "Cardinality: the number of time series", "Number of Grafana users", "Alert names"], "correct": 1,
+     "explanation": "Labels with many values multiply series."},
+    {"type": "single", "prompt": "Which reduces log costs?", "options": ["Logging every request body", "Dropping debug and health-check noise and setting retention per stream", "Keeping everything forever", "Disabling compression"], "correct": 1,
+     "explanation": "Filter in the agent."},
+    {"type": "single", "prompt": "What helps keep backend choices open?", "options": ["Vendor-specific agents everywhere", "OpenTelemetry instrumentation and Collectors", "No instrumentation", "Screenshots"], "correct": 1,
+     "explanation": "Instrument once, export anywhere."},
+    {"type": "truefalse", "prompt": "Self-hosting observability means you must also monitor the monitoring system.", "correct": true,
+     "explanation": "And run it reliably."}
+  ]
+}

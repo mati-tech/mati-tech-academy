@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: infrastructure monitoring",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which exporter provides Linux host metrics?", "options": ["node_exporter", "kube-state-metrics", "blackbox_exporter", "Alertmanager"], "correct": 0,
+     "explanation": "windows_exporter for Windows."},
+    {"type": "single", "prompt": "Which component exposes desired vs available replicas of Deployments?", "options": ["cAdvisor", "kube-state-metrics", "node_exporter", "Grafana"], "correct": 1,
+     "explanation": "It turns object state into metrics."},
+    {"type": "single", "prompt": "In the Prometheus Operator, how do you tell Prometheus to scrape a Service?", "options": ["Edit prometheus.yml on the Pod", "Create a ServiceMonitor", "Add a ConfigMap to the app", "Restart the node"], "correct": 1,
+     "explanation": "Its labels must match Prometheus's selector."},
+    {"type": "single", "prompt": "Which query predicts a filesystem filling within 4 hours?", "options": ["rate(node_filesystem_avail_bytes[5m])", "predict_linear(node_filesystem_avail_bytes[1h], 4*3600) < 0", "up == 0", "sum(node_cpu_seconds_total)"], "correct": 1,
+     "explanation": "Linear extrapolation from the last hour."},
+    {"type": "single", "prompt": "Which tool monitors routers, switches and UPS units?", "options": ["snmp_exporter", "postgres_exporter", "OpenTelemetry auto-instrumentation", "kubectl top"], "correct": 0,
+     "explanation": "Via SNMP."},
+    {"type": "truefalse", "prompt": "You should also monitor Prometheus and Alertmanager themselves.", "correct": true,
+     "explanation": "Silent monitoring is the worst failure."}
+  ]
+}

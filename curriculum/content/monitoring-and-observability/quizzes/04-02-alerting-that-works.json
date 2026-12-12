@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: alerting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which should page an engineer at night?", "options": ["CPU at 80% on one node", "Checkout error rate burning the error budget fast", "A certificate expiring in 3 weeks", "One Pod restart"], "correct": 1,
+     "explanation": "Urgent, user-impacting, actionable."},
+    {"type": "single", "prompt": "With a 99.9% SLO, an error ratio of 1.44% is a burn rate of:", "options": ["1.44", "14.4", "0.1", "99.9"], "correct": 1,
+     "explanation": "1.44% / 0.1% = 14.4."},
+    {"type": "single", "prompt": "Why combine a long and a short window in burn-rate alerts?", "options": ["To fire on significant problems and stop quickly after recovery", "To use more memory", "Prometheus requires two windows", "To avoid runbooks"], "correct": 0,
+     "explanation": "The short window resets fast."},
+    {"type": "single", "prompt": "What does Alertmanager grouping do?", "options": ["Deletes alerts", "Combines related alerts into one notification", "Creates dashboards", "Scrapes targets"], "correct": 1,
+     "explanation": "One message for 30 failing Pods."},
+    {"type": "single", "prompt": "What should every paging alert include?", "options": ["A joke", "A runbook link and an owner", "Raw logs", "Nothing"], "correct": 1,
+     "explanation": "So the responder knows what to do."},
+    {"type": "truefalse", "prompt": "A silence in Alertmanager should have an end time and a reason.", "correct": true,
+     "explanation": "Forgotten silences hide real problems."}
+  ]
+}

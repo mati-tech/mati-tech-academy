@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: synthetic and real-user monitoring",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What can synthetic checks catch that server metrics miss?", "options": ["Nothing", "DNS, TLS certificate and CDN problems before requests reach your servers", "Database locks", "CPU usage"], "correct": 1,
+     "explanation": "They test from outside."},
+    {"type": "single", "prompt": "Which tool probes HTTP endpoints for Prometheus?", "options": ["node_exporter", "blackbox_exporter", "kube-state-metrics", "Loki"], "correct": 1,
+     "explanation": "Via the /probe endpoint."},
+    {"type": "single", "prompt": "Which Core Web Vital measures responsiveness to user input?", "options": ["LCP", "INP", "CLS", "TTFB"], "correct": 1,
+     "explanation": "Interaction to Next Paint."},
+    {"type": "single", "prompt": "What's a good LCP target?", "options": ["≤ 2.5 s at p75", "≤ 30 s", "≤ 10 ms always", "Any"], "correct": 0,
+     "explanation": "Measured at the 75th percentile."},
+    {"type": "single", "prompt": "Why run probes from several locations?", "options": ["It's cheaper", "A problem may affect only some regions or networks, and one probe's own network may fail", "Prometheus requires it", "To create orders"], "correct": 1,
+     "explanation": "Alert when several locations fail."},
+    {"type": "truefalse", "prompt": "RUM only works when real users are active.", "correct": true,
+     "explanation": "Synthetics cover quiet periods."}
+  ]
+}

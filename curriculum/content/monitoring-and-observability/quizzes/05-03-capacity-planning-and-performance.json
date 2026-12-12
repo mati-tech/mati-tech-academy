@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: capacity and performance",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why keep utilisation well below 100% at peak?", "options": ["To waste money", "Latency rises sharply as utilisation approaches 100% because of queueing", "Servers break at 100%", "Monitoring requires it"], "correct": 1,
+     "explanation": "Time in system ≈ service time / (1 − utilisation)."},
+    {"type": "single", "prompt": "Which test runs for hours at normal load to find leaks?", "options": ["Spike test", "Soak test", "Unit test", "Smoke test"], "correct": 1,
+     "explanation": "Memory leaks and connection exhaustion show up over time."},
+    {"type": "single", "prompt": "What should capacity forecasts be based on?", "options": ["Average daily traffic only", "Peak traffic trends plus known events and seasonality", "Guesses", "The number of developers"], "correct": 1,
+     "explanation": "Plan for peaks."},
+    {"type": "single", "prompt": "Why test on a production-like environment?", "options": ["It looks better", "Data size and configuration strongly affect performance", "Staging is always faster", "It's required by k6"], "correct": 1,
+     "explanation": "A tiny database hides real bottlenecks."},
+    {"type": "single", "prompt": "Which tools show which code uses the CPU?", "options": ["Profilers such as py-spy or Pyroscope", "DNS logs", "Uptime checks", "Alertmanager"], "correct": 0,
+     "explanation": "Traces show which span; profiles show which function."},
+    {"type": "truefalse", "prompt": "It's fine to load-test a third-party payment provider's production API without asking.", "correct": false,
+     "explanation": "Use sandboxes or mocks, with permission."}
+  ]
+}

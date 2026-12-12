@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: instrumenting applications",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which label value is best for an HTTP request metric?", "options": ["The full URL with query string", "The route template such as /orders/<id>", "The user's email", "The request body"], "correct": 1,
+     "explanation": "Bounded cardinality."},
+    {"type": "single", "prompt": "Which name follows Prometheus conventions?", "options": ["PaymentCount", "payments_processed_total", "payments-500", "latencyMs"], "correct": 1,
+     "explanation": "snake_case with _total for counters."},
+    {"type": "single", "prompt": "Which unit should duration metrics use?", "options": ["Milliseconds", "Seconds (base unit)", "Minutes", "Any"], "correct": 1,
+     "explanation": "Suffix _seconds."},
+    {"type": "single", "prompt": "How can you alert that a batch job stopped succeeding?", "options": ["Count log lines", "A last-success timestamp gauge and an alert on its age", "CPU usage", "It can't be done"], "correct": 1,
+     "explanation": "time() - last_success > threshold."},
+    {"type": "single", "prompt": "What does a Pushgateway help with?", "options": ["Short-lived jobs that can't be scraped", "Encrypting metrics", "Dashboards", "Tracing"], "correct": 0,
+     "explanation": "Use it only for that case."},
+    {"type": "truefalse", "prompt": "Error messages make good metric label values.", "correct": false,
+     "explanation": "Unbounded; put them in logs."}
+  ]
+}

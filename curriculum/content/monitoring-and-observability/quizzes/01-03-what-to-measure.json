@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: what to measure",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which are the four golden signals?", "options": ["CPU, memory, disk, network", "Latency, traffic, errors, saturation", "Rate, errors, duration, cost", "Uptime, logs, traces, alerts"], "correct": 1,
+     "explanation": "From Google's SRE practice."},
+    {"type": "single", "prompt": "The RED method measures, for each service:", "options": ["Rate, errors, duration", "Reads, edits, deletes", "RAM, energy, disk", "Requests, endpoints, DNS"], "correct": 0,
+     "explanation": "USE is for resources."},
+    {"type": "single", "prompt": "Why are averages misleading for latency?", "options": ["They're hard to compute", "A slow tail can hide behind a typical-looking average that describes no real user", "Averages are always too high", "They need traces"], "correct": 1,
+     "explanation": "Use p50, p95, p99."},
+    {"type": "single", "prompt": "In the USE method, what is saturation?", "options": ["Percentage of time busy", "Work waiting because the resource is full, such as queue length", "Number of errors", "Network speed"], "correct": 1,
+     "explanation": "Load average, swap, queue depth."},
+    {"type": "single", "prompt": "Which is the best measure of a payment feature working?", "options": ["The /health endpoint returns 200", "Successful payments per minute and checkout error rate", "Server CPU", "Number of log lines"], "correct": 1,
+     "explanation": "Measure the user journey."},
+    {"type": "truefalse", "prompt": "You can average the p99 latencies of several servers to get the overall p99.", "correct": false,
+     "explanation": "Compute percentiles from combined histograms."}
+  ]
+}

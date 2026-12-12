@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Grafana dashboards",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should the top of a service dashboard answer first?", "options": ["Disk model", "Are users affected? (errors, latency, traffic)", "Team members", "Code coverage"], "correct": 1,
+     "explanation": "RED at the top."},
+    {"type": "single", "prompt": "What does a $service variable allow?", "options": ["One dashboard template for every service via a drop-down", "Encrypting queries", "Faster scrapes", "Alert routing"], "correct": 0,
+     "explanation": "Consistency across services."},
+    {"type": "single", "prompt": "Why add deployment annotations?", "options": ["Decoration", "To see at a glance whether a change coincides with a problem", "They speed up Grafana", "They replace alerts"], "correct": 1,
+     "explanation": "Many incidents follow changes."},
+    {"type": "single", "prompt": "Which is a dashboard mistake?", "options": ["Setting units", "Panels without units and with raw counters", "Using percentiles", "Linking to runbooks"], "correct": 1,
+     "explanation": "Use rate() and units."},
+    {"type": "single", "prompt": "How should dashboards be maintained?", "options": ["Hand-edited in production only", "As JSON or code in Git, provisioned automatically", "Printed", "Never changed"], "correct": 1,
+     "explanation": "Observability as code."},
+    {"type": "truefalse", "prompt": "Grafana can show metrics, logs and traces from different data sources on one dashboard.", "correct": true,
+     "explanation": "Prometheus, Loki, Tempo and more."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: on-call and incidents",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the incident commander's main job?", "options": ["Debug the code personally", "Coordinate the response and make decisions", "Write the postmortem alone", "Update the status page only"], "correct": 1,
+     "explanation": "Others investigate and communicate."},
+    {"type": "single", "prompt": "Users can't pay after a deployment. What comes first?", "options": ["Find the root cause in the code", "Mitigate, for example roll back the deployment", "Write a postmortem", "Wait for more reports"], "correct": 1,
+     "explanation": "Restore service, then investigate."},
+    {"type": "single", "prompt": "What's the first question to ask in most incidents?", "options": ["Who is to blame?", "What changed?", "How old is the server?", "Which language is it written in?"], "correct": 1,
+     "explanation": "Deployments, config, traffic, dependencies."},
+    {"type": "single", "prompt": "How often should status updates go out during a major incident?", "options": ["Only at the end", "At a regular interval, even with no news", "Never", "Every second"], "correct": 1,
+     "explanation": "Predictable communication builds trust."},
+    {"type": "single", "prompt": "Why is a two-person on-call rotation a problem?", "options": ["It's too expensive", "People are on call too often and burn out", "Alerts can't reach two people", "It's illegal everywhere"], "correct": 1,
+     "explanation": "Aim for at least 4–6 people."},
+    {"type": "truefalse", "prompt": "Runbooks should be written so someone unfamiliar with the service can follow them.", "correct": true,
+     "explanation": "That's who often responds at 3 a.m."}
+  ]
+}

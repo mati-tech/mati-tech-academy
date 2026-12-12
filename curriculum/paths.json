@@ -285,9 +285,7 @@
      "optional": true
     },
     {
-     "title": "Monitoring and observability",
-     "division": "performance-reliability-engineering",
-     "note": "Coming soon.",
+     "course": "monitoring-and-observability",
      "optional": true
     }
    ]
@@ -664,9 +662,7 @@
      "course": "infrastructure-as-code"
     },
     {
-     "title": "Monitoring and observability",
-     "division": "performance-reliability-engineering",
-     "note": "Coming soon."
+     "course": "monitoring-and-observability"
     }
    ]
   },
@@ -719,9 +715,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Monitoring and observability",
-     "division": "performance-reliability-engineering",
-     "note": "Coming soon."
+     "course": "monitoring-and-observability"
     }
    ]
   },
@@ -766,9 +760,7 @@
      "course": "kubernetes-fundamentals"
     },
     {
-     "title": "Monitoring and observability",
-     "division": "performance-reliability-engineering",
-     "note": "Coming soon."
+     "course": "monitoring-and-observability"
     },
     {
      "title": "Site reliability engineering practice",
@@ -1498,9 +1490,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Monitoring and observability",
-     "division": "performance-reliability-engineering",
-     "note": "Coming soon."
+     "course": "monitoring-and-observability"
     },
     {
      "title": "Advanced database design and performance",

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: postmortems",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why are postmortems blameless?", "options": ["To avoid paperwork", "So people share what really happened and the system's weaknesses get fixed", "Because nobody makes mistakes", "It's a legal requirement"], "correct": 1,
+     "explanation": "Blame hides information."},
+    {"type": "single", "prompt": "Which is the best root-cause statement?", "options": ["Human error", "Manual certificate renewal with no expiry alert let a missed reminder become an outage", "Bad luck", "The server was old"], "correct": 1,
+     "explanation": "Describe system conditions."},
+    {"type": "single", "prompt": "Which action item is strongest?", "options": ["Be more careful next time", "Enable automatic canary analysis that rolls back faulty releases", "Write a reminder email", "Hold a meeting"], "correct": 1,
+     "explanation": "It prevents a class of problems."},
+    {"type": "single", "prompt": "What must every action item have?", "options": ["An owner and a due date", "A joke", "A new tool", "Approval from every engineer"], "correct": 0,
+     "explanation": "And a priority, tracked in the backlog."},
+    {"type": "single", "prompt": "What does a timeline in a postmortem help show?", "options": ["Who to blame", "Detection, diagnosis and recovery times and the decisions made", "The office layout", "Salaries"], "correct": 1,
+     "explanation": "Where response can improve."},
+    {"type": "truefalse", "prompt": "Near misses can be worth a postmortem.", "correct": true,
+     "explanation": "Learn without paying the full cost."}
+  ]
+}

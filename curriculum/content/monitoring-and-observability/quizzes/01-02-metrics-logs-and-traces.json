@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: metrics, logs and traces",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which signal is cheapest to keep for months for alerting and trends?", "options": ["Logs", "Metrics", "Traces", "Screenshots"], "correct": 1,
+     "explanation": "A few bytes per sample."},
+    {"type": "single", "prompt": "Why shouldn't user_id be a metric label?", "options": ["Labels can't contain numbers", "It creates a huge number of time series (high cardinality)", "Prometheus forbids it", "It's too short"], "correct": 1,
+     "explanation": "Keep labels bounded."},
+    {"type": "single", "prompt": "Which signal best shows which service makes a request slow?", "options": ["A CPU metric", "A trace", "An uptime check", "A log of server starts"], "correct": 1,
+     "explanation": "Spans show where time goes."},
+    {"type": "single", "prompt": "What is context propagation?", "options": ["Copying logs to disk", "Passing the trace ID from service to service so spans join one trace", "Replicating databases", "Sending alerts"], "correct": 1,
+     "explanation": "W3C traceparent header."},
+    {"type": "single", "prompt": "To find out why order A-1043 failed, you would search:", "options": ["Metrics by order ID", "Logs by order ID, then its trace", "Node CPU", "DNS records"], "correct": 1,
+     "explanation": "Logs can hold high-cardinality fields."},
+    {"type": "truefalse", "prompt": "Traces are often sampled because recording every request is expensive.", "correct": true,
+     "explanation": "Keep all errors and slow requests, sample the rest."}
+  ]
+}

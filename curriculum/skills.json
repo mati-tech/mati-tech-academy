@@ -817,5 +817,26 @@
   "school": "virtualization-containers",
   "description": "Secures clusters with RBAC, Pod Security and NetworkPolicies, troubleshoots, and delivers with Helm and GitOps.",
   "evidence": "Restricts a namespace with RBAC and NetworkPolicies and deploys it from Git with Argo CD."
+ },
+ {
+  "slug": "metrics-monitoring",
+  "name": "Metrics and monitoring",
+  "school": "performance-reliability-engineering",
+  "description": "Collects, queries and visualises metrics with Prometheus, PromQL and Grafana, and instruments applications.",
+  "evidence": "Instruments a service and builds a RED dashboard from PromQL queries."
+ },
+ {
+  "slug": "logging-tracing",
+  "name": "Logging and tracing",
+  "school": "performance-reliability-engineering",
+  "description": "Produces structured logs, runs log pipelines and traces requests with OpenTelemetry.",
+  "evidence": "Traces a request across two services and finds its logs from the trace ID."
+ },
+ {
+  "slug": "slo-alerting-incidents",
+  "name": "SLOs, alerting and incident response",
+  "school": "performance-reliability-engineering",
+  "description": "Defines SLOs and error budgets, writes burn-rate alerts and runs incidents and postmortems.",
+  "evidence": "Sets an SLO with multi-window burn-rate alerts and writes a blameless postmortem."
  }
 ]

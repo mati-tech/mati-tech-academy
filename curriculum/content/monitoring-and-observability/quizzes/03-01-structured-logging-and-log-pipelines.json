@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: structured logging",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Where should containerised applications write logs?", "options": ["Files inside the container", "stdout/stderr, collected by an agent", "The database", "Email"], "correct": 1,
+     "explanation": "Twelve-factor style."},
+    {"type": "single", "prompt": "Which field lets you jump from a trace to related logs?", "options": ["hostname", "trace_id", "level", "message length"], "correct": 1,
+     "explanation": "Add trace and span IDs to every line."},
+    {"type": "single", "prompt": "Which should never be logged?", "options": ["Order IDs", "Passwords and API tokens", "HTTP status", "Duration"], "correct": 1,
+     "explanation": "Also full card numbers and ID numbers."},
+    {"type": "single", "prompt": "What does Loki index?", "options": ["Every word", "Only labels; content is filtered at query time", "Nothing", "Only errors"], "correct": 1,
+     "explanation": "That keeps it cheap."},
+    {"type": "single", "prompt": "Which level suits a retry that succeeded?", "options": ["error", "warn", "debug only", "fatal"], "correct": 1,
+     "explanation": "Unexpected but handled."},
+    {"type": "truefalse", "prompt": "Counting every successful request is usually cheaper with metrics than with logs.", "correct": true,
+     "explanation": "Logs are for detail about events."}
+  ]
+}

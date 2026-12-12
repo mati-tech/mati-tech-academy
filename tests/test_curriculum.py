@@ -193,6 +193,9 @@ def test_real_content_is_valid():
     k8s = contents["kubernetes-fundamentals"]
     assert len(k8s.lessons) == 18 and all(l.quiz for l in k8s.lessons) and k8s.capstone
     assert sum(1 for l in k8s.lessons if l.practice) == 6
+    obs = contents["monitoring-and-observability"]
+    assert len(obs.lessons) == 18 and all(l.quiz for l in obs.lessons) and obs.capstone
+    assert sum(1 for l in obs.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

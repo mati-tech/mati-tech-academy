@@ -1,0 +1,186 @@
+{
+  "title": "Final quiz: Monitoring and Observability",
+  "pass_mark": 70,
+  "questions": [
+    {
+      "type": "single",
+      "prompt": "Monitoring differs from observability because monitoring:",
+      "options": [
+        "Uses no data",
+        "Checks known conditions, while observability lets you investigate new questions",
+        "Only works in the cloud",
+        "Replaces logging"
+      ],
+      "correct": 1,
+      "explanation": "Observability is a property of rich telemetry."
+    },
+    {
+      "type": "single",
+      "prompt": "Which signal is cheapest for long-term trends and alerts?",
+      "options": [
+        "Logs",
+        "Metrics",
+        "Traces",
+        "Screenshots"
+      ],
+      "correct": 1,
+      "explanation": "Small numeric samples."
+    },
+    {
+      "type": "single",
+      "prompt": "Why use percentiles for latency?",
+      "options": [
+        "They're easier to compute",
+        "Averages hide slow tails that real users experience",
+        "Prometheus can't compute averages",
+        "They use less storage"
+      ],
+      "correct": 1,
+      "explanation": "Report p50, p95, p99."
+    },
+    {
+      "type": "single",
+      "prompt": "Which PromQL is correct for requests per second per service?",
+      "options": [
+        "rate(sum(http_requests_total)[5m])",
+        "sum by (service) (rate(http_requests_total[5m]))",
+        "avg(http_requests_total)",
+        "http_requests_total"
+      ],
+      "correct": 1,
+      "explanation": "rate first, then sum."
+    },
+    {
+      "type": "single",
+      "prompt": "Which label is a cardinality problem?",
+      "options": [
+        "status=\"5xx\"",
+        "route=\"/orders/:id\"",
+        "user_id=\"98123\"",
+        "method=\"GET\""
+      ],
+      "correct": 2,
+      "explanation": "Unbounded values create many series."
+    },
+    {
+      "type": "single",
+      "prompt": "What links a log line to a trace?",
+      "options": [
+        "The level",
+        "A trace_id field",
+        "The file name",
+        "The host's IP"
+      ],
+      "correct": 1,
+      "explanation": "Add trace and span IDs to logs."
+    },
+    {
+      "type": "single",
+      "prompt": "What does the OpenTelemetry Collector do?",
+      "options": [
+        "Runs dashboards",
+        "Receives, processes and exports telemetry",
+        "Stores metrics forever",
+        "Pages on-call"
+      ],
+      "correct": 1,
+      "explanation": "Also scrubs and samples."
+    },
+    {
+      "type": "single",
+      "prompt": "Tail sampling lets you:",
+      "options": [
+        "Keep all error and slow traces",
+        "Delete logs",
+        "Avoid propagation",
+        "Remove metrics"
+      ],
+      "correct": 0,
+      "explanation": "It decides after a trace completes."
+    },
+    {
+      "type": "single",
+      "prompt": "With a 99.9% SLO, the error budget is:",
+      "options": [
+        "99.9%",
+        "0.1% of events",
+        "1%",
+        "Unlimited"
+      ],
+      "correct": 1,
+      "explanation": "1 − SLO."
+    },
+    {
+      "type": "single",
+      "prompt": "A 14.4x burn rate on a 30-day SLO means:",
+      "options": [
+        "The budget would last 14 months",
+        "The budget would be used in about 2 days",
+        "Everything is fine",
+        "The SLO is 14.4%"
+      ],
+      "correct": 1,
+      "explanation": "Page on it."
+    },
+    {
+      "type": "single",
+      "prompt": "Which should page at night?",
+      "options": [
+        "CPU at 80% on one node",
+        "Checkout error budget burning fast",
+        "A certificate expiring in 3 weeks",
+        "One Pod restart"
+      ],
+      "correct": 1,
+      "explanation": "Urgent and user-impacting."
+    },
+    {
+      "type": "single",
+      "prompt": "In an incident, what comes before root-cause analysis?",
+      "options": [
+        "Writing the postmortem",
+        "Mitigation, such as rolling back",
+        "Blaming",
+        "Buying tools"
+      ],
+      "correct": 1,
+      "explanation": "Restore service first."
+    },
+    {
+      "type": "single",
+      "prompt": "Which tool probes websites from outside for Prometheus?",
+      "options": [
+        "blackbox_exporter",
+        "node_exporter",
+        "kube-state-metrics",
+        "Loki"
+      ],
+      "correct": 0,
+      "explanation": "Including certificate expiry."
+    },
+    {
+      "type": "single",
+      "prompt": "Why keep utilisation well below 100% at peak?",
+      "options": [
+        "To waste money",
+        "Queueing makes latency rise sharply near full utilisation",
+        "It's required by Kubernetes",
+        "Monitoring stops at 100%"
+      ],
+      "correct": 1,
+      "explanation": "Keep headroom."
+    },
+    {
+      "type": "single",
+      "prompt": "A good postmortem focuses on:",
+      "options": [
+        "Who made the mistake",
+        "System conditions and owned, dated action items",
+        "Punishment",
+        "Hiding details"
+      ],
+      "correct": 1,
+      "explanation": "Blameless learning."
+    }
+  ]
+}

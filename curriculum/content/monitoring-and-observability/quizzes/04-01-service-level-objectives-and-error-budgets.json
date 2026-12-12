@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: SLOs and error budgets",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which is a good SLI?", "options": ["Server CPU usage", "Proportion of checkout requests that succeed", "Number of servers", "Lines of code"], "correct": 1,
+     "explanation": "Good events / all events, from the user's view."},
+    {"type": "single", "prompt": "With an SLO of 99.9%, the error budget is:", "options": ["99.9%", "0.1% of events", "1%", "Zero"], "correct": 1,
+     "explanation": "1 − SLO."},
+    {"type": "single", "prompt": "How should an SLA relate to the internal SLO?", "options": ["Stricter than the SLO", "Looser than the SLO, to leave a safety margin", "Identical", "Unrelated"], "correct": 1,
+     "explanation": "Notice problems before you owe penalties."},
+    {"type": "single", "prompt": "The error budget is nearly exhausted. A typical policy says:", "options": ["Ship more features faster", "Pause risky releases and prioritise reliability work", "Delete the SLO", "Ignore it"], "correct": 1,
+     "explanation": "Agreed in advance with the business."},
+    {"type": "single", "prompt": "About how much downtime does 99.99% allow in 30 days?", "options": ["43 minutes", "4.3 minutes", "7 hours", "None"], "correct": 1,
+     "explanation": "Each nine is ten times harder."},
+    {"type": "truefalse", "prompt": "A 100% availability SLO is a sensible target for most services.", "correct": false,
+     "explanation": "It's unachievable and blocks all change."}
+  ]
+}

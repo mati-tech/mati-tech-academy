@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: Prometheus and PromQL",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How does Prometheus usually get metrics?", "options": ["Applications push to it", "It scrapes (pulls) /metrics endpoints at an interval", "From log files", "From email"], "correct": 1,
+     "explanation": "Targets come from static lists or service discovery."},
+    {"type": "single", "prompt": "Which metric type only goes up (except on restart)?", "options": ["Gauge", "Counter", "Summary", "Label"], "correct": 1,
+     "explanation": "Use rate() on counters."},
+    {"type": "single", "prompt": "Which query gives requests per second per route across instances?", "options": ["rate(sum(http_requests_total)[5m])", "sum by (route) (rate(http_requests_total[5m]))", "http_requests_total", "avg(http_requests_total)"], "correct": 1,
+     "explanation": "rate first, then sum."},
+    {"type": "single", "prompt": "Why prefer histograms over summaries?", "options": ["They're smaller", "Histograms can be aggregated across instances to compute percentiles", "Summaries don't exist", "Histograms need no buckets"], "correct": 1,
+     "explanation": "Client-side summary quantiles can't be combined."},
+    {"type": "single", "prompt": "What must stay in the by clause for histogram_quantile?", "options": ["instance", "le", "job", "Nothing"], "correct": 1,
+     "explanation": "The bucket boundary label."},
+    {"type": "truefalse", "prompt": "Every scrape target gets an up metric that is 1 when the scrape succeeds.", "correct": true,
+     "explanation": "Useful for target-down alerts."}
+  ]
+}

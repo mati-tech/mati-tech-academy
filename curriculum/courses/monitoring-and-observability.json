@@ -1,0 +1,245 @@
+{
+ "schema": 1,
+ "slug": "monitoring-and-observability",
+ "title": "Monitoring and Observability",
+ "division": "performance-reliability-engineering",
+ "level": "intermediate",
+ "summary": "Know what your systems are doing and fix them fast: metrics with Prometheus and Grafana, structured logs, distributed tracing with OpenTelemetry, SLOs and error budgets, alerts people trust, on-call and incident response, monitoring hosts, containers and users, and observability as code.",
+ "audience": "Developers, system administrators, DevOps and SRE learners who run services and want to detect, understand and prevent problems. You should be comfortable with Linux, basic networking and one programming language (examples use Python); our Linux and Networking Fundamentals courses help.",
+ "outcomes": [
+  "Explain monitoring and observability and choose what to measure with the golden signals, RED and USE methods",
+  "Collect, query and visualise metrics with Prometheus, PromQL and Grafana, and instrument applications",
+  "Produce structured logs, run a log pipeline and trace requests across services with OpenTelemetry",
+  "Define SLIs, SLOs and error budgets and build symptom-based, burn-rate alerts",
+  "Run on-call and incident response with runbooks and blameless postmortems",
+  "Monitor infrastructure, Kubernetes and real users, plan capacity, and manage observability as code"
+ ],
+ "tools": [
+  "Docker and Docker Compose (for Prometheus, Grafana, Loki and Jaeger locally)",
+  "Python 3 with prometheus-client and OpenTelemetry packages",
+  "A Linux machine or VM",
+  "A code editor"
+ ],
+ "tags": [
+  "monitoring",
+  "observability",
+  "prometheus",
+  "grafana",
+  "opentelemetry",
+  "logging",
+  "tracing",
+  "slo",
+  "sre",
+  "alerting"
+ ],
+ "duration_hours": [
+  25,
+  40
+ ],
+ "prerequisites": [
+  "linux-fundamentals",
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "Google SRE book: Monitoring Distributed Systems",
+   "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+  },
+  {
+   "title": "Prometheus documentation",
+   "url": "https://prometheus.io/docs/introduction/overview/"
+  },
+  {
+   "title": "OpenTelemetry documentation",
+   "url": "https://opentelemetry.io/docs/"
+  },
+  {
+   "title": "Grafana documentation",
+   "url": "https://grafana.com/docs/grafana/latest/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Foundations",
+   "description": "Why we observe systems and what to measure.",
+   "lessons": [
+    {
+     "title": "Why monitoring and observability matter",
+     "objectives": [
+      "Explain the difference between monitoring and observability",
+      "Describe what good observability enables"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Metrics, logs and traces",
+     "objectives": [
+      "Compare the three main signal types",
+      "Choose the right signal for a question"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "What to measure",
+     "objectives": [
+      "Apply the golden signals, RED and USE methods",
+      "Use percentiles instead of averages for latency"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Metrics",
+   "description": "Prometheus, PromQL and dashboards.",
+   "lessons": [
+    {
+     "title": "Prometheus and PromQL",
+     "objectives": [
+      "Explain how Prometheus scrapes and stores metrics",
+      "Query counters, gauges and histograms with PromQL"
+     ],
+     "minutes": 40
+    },
+    {
+     "title": "Instrumenting applications",
+     "objectives": [
+      "Add metrics to an application with a client library",
+      "Choose metric types, names and labels well"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Dashboards with Grafana",
+     "objectives": [
+      "Build useful dashboards from PromQL queries",
+      "Design dashboards for different audiences"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Logs and traces",
+   "description": "Events and request paths.",
+   "lessons": [
+    {
+     "title": "Structured logging and log pipelines",
+     "objectives": [
+      "Write structured, useful logs",
+      "Collect, ship and query logs centrally"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Distributed tracing with OpenTelemetry",
+     "objectives": [
+      "Explain traces, spans and context propagation",
+      "Instrument a service with OpenTelemetry"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Correlating signals",
+     "objectives": [
+      "Link metrics, logs and traces with shared identifiers",
+      "Investigate a problem across signals"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "SLOs, alerting and incidents",
+   "description": "From data to action.",
+   "lessons": [
+    {
+     "title": "Service level objectives and error budgets",
+     "objectives": [
+      "Define SLIs and SLOs from user needs",
+      "Use error budgets to guide decisions"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Alerting that works",
+     "objectives": [
+      "Alert on symptoms with burn-rate rules",
+      "Route, group and silence alerts with Alertmanager"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "On-call and incident response",
+     "objectives": [
+      "Run an incident with clear roles and communication",
+      "Write runbooks that help at 3 a.m."
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Infrastructure and users",
+   "description": "Hosts, containers, Kubernetes and real users.",
+   "lessons": [
+    {
+     "title": "Monitoring hosts, containers and Kubernetes",
+     "objectives": [
+      "Monitor hosts with node_exporter and the USE method",
+      "Monitor containers and Kubernetes workloads"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Synthetic and real-user monitoring",
+     "objectives": [
+      "Check availability from outside with probes",
+      "Measure real users' experience with Core Web Vitals"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Capacity planning and performance",
+     "objectives": [
+      "Forecast resource needs from trends",
+      "Load test and find bottlenecks"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Running observability",
+   "description": "Code, cost and learning from failure.",
+   "lessons": [
+    {
+     "title": "Observability as code and cost control",
+     "objectives": [
+      "Manage dashboards, alerts and collectors as code",
+      "Control cardinality, retention and cost"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Postmortems and continuous improvement",
+     "objectives": [
+      "Write blameless postmortems",
+      "Turn incidents into lasting improvements"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

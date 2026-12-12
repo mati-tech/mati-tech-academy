@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: distributed tracing",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which HTTP header carries W3C trace context?", "options": ["X-Request-Time", "traceparent", "Authorization", "Content-Type"], "correct": 1,
+     "explanation": "version-traceid-parentid-flags."},
+    {"type": "single", "prompt": "What does the OpenTelemetry Collector do?", "options": ["Stores traces forever", "Receives, processes and exports telemetry to backends", "Replaces Prometheus queries", "Runs applications"], "correct": 1,
+     "explanation": "Batching, scrubbing, sampling, routing."},
+    {"type": "single", "prompt": "Why are some service calls separate traces instead of child spans?", "options": ["Too much memory", "Context wasn't propagated on that call", "The service is fast", "Sampling at 100%"], "correct": 1,
+     "explanation": "Instrument the client or fix the proxy."},
+    {"type": "single", "prompt": "Which sampling keeps all error and slow traces?", "options": ["Head sampling at 10%", "Tail sampling", "No sampling at all is required", "Random deletion"], "correct": 1,
+     "explanation": "It decides after the trace completes."},
+    {"type": "single", "prompt": "Which environment variable names the service in OpenTelemetry?", "options": ["SERVICE", "OTEL_SERVICE_NAME", "APP_ID", "TRACE_NAME"], "correct": 1,
+     "explanation": "Otherwise unknown_service."},
+    {"type": "truefalse", "prompt": "Span attributes are a good place for customers' personal data.", "correct": false,
+     "explanation": "Avoid personal data; scrub in the Collector."}
+  ]
+}

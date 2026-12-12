@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: monitoring and observability",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the main difference between monitoring and observability?", "options": ["They're the same", "Monitoring checks known conditions; observability lets you investigate new, unexpected questions", "Observability is only for hardware", "Monitoring needs no data"], "correct": 1,
+     "explanation": "Observability is a property of the system's telemetry."},
+    {"type": "single", "prompt": "What does MTTR measure?", "options": ["Mean time to restore service", "Maximum traffic rate", "Memory usage", "Monthly cost"], "correct": 0,
+     "explanation": "MTTD is mean time to detect."},
+    {"type": "single", "prompt": "What is OpenTelemetry?", "options": ["A dashboard tool", "A vendor-neutral standard and toolkit for producing and shipping telemetry", "A database", "A cloud provider"], "correct": 1,
+     "explanation": "Instrument once, send anywhere."},
+    {"type": "single", "prompt": "Which should a team monitor first for a user-facing app?", "options": ["Only CPU", "What users experience: availability, errors and latency", "The office printer", "Code coverage"], "correct": 1,
+     "explanation": "Then infrastructure causes."},
+    {"type": "single", "prompt": "Which is a common mistake?", "options": ["Monitoring user-facing errors", "Collecting everything with no plan, causing noise and cost", "Reviewing alerts", "Owning services"], "correct": 1,
+     "explanation": "Be deliberate."},
+    {"type": "truefalse", "prompt": "Blameless incident reviews are part of a good observability culture.", "correct": true,
+     "explanation": "People share what really happened."}
+  ]
+}

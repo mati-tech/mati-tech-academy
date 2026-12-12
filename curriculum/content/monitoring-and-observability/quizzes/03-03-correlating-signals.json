@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: correlating signals",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is an exemplar?", "options": ["A dashboard template", "A sample trace ID attached to a metric observation", "A log level", "An alert rule"], "correct": 1,
+     "explanation": "Click from a latency graph to a trace."},
+    {"type": "single", "prompt": "Why use the same service and environment names in metrics, logs and traces?", "options": ["Tools require it", "So one filter works everywhere and links between tools work", "It saves storage", "It's faster to type"], "correct": 1,
+     "explanation": "Consistent resource attributes."},
+    {"type": "single", "prompt": "What links a log line to its trace?", "options": ["The log level", "A trace_id field", "The host name only", "The file name"], "correct": 1,
+     "explanation": "Add trace and span IDs to logs."},
+    {"type": "single", "prompt": "Which is often the fastest clue in an incident?", "options": ["A deployment annotation at the time the problem started", "Disk model", "Office temperature", "Number of dashboards"], "correct": 0,
+     "explanation": "Most incidents follow changes."},
+    {"type": "single", "prompt": "What should an error page show so support can find a request?", "options": ["Stack trace", "A request or trace ID", "The database password", "Nothing"], "correct": 1,
+     "explanation": "Never internal details or secrets."},
+    {"type": "truefalse", "prompt": "Using UTC timestamps in all tools helps correlate events.", "correct": true,
+     "explanation": "Avoids time-zone confusion."}
+  ]
+}
