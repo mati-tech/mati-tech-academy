@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: CDNs",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a CDN mainly reduce?", "options": ["Code size", "Latency for distant users and load and bandwidth on the origin", "Database writes", "The number of developers"], "correct": 1,
+     "explanation": "Content served from nearby edges."},
+    {"type": "single", "prompt": "Which header suits a hashed static file like app.3f9c2a.js?", "options": ["no-store", "public, max-age=31536000, immutable", "private", "max-age=0"], "correct": 1,
+     "explanation": "A new version gets a new name."},
+    {"type": "single", "prompt": "Which header should a user's account settings page have?", "options": ["public, max-age=3600", "private, no-store", "s-maxage=600", "immutable"], "correct": 1,
+     "explanation": "Never in shared caches."},
+    {"type": "single", "prompt": "How should users upload large files?", "options": ["Through every API server", "Directly to object storage with a pre-signed URL", "By email", "Into the database"], "correct": 1,
+     "explanation": "Keeps servers out of the data path."},
+    {"type": "single", "prompt": "What can destroy a CDN's hit ratio?", "options": ["Compression", "Tracking query strings in the cache key", "HTTPS", "Image optimisation"], "correct": 1,
+     "explanation": "Each variation is a separate cache entry."},
+    {"type": "truefalse", "prompt": "Many CDNs also provide DDoS protection and a web application firewall.", "correct": true,
+     "explanation": "Edge security features."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: designing for failure",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why does every network call need a timeout?", "options": ["To make it faster", "So a hung dependency can't hold threads and connections until the service collapses", "HTTP requires it", "To save memory only"], "correct": 1,
+     "explanation": "Prevents cascading failures."},
+    {"type": "single", "prompt": "Why add jitter to retry backoff?", "options": ["Security", "So many clients don't retry at the same moments", "To make retries longer", "It's not useful"], "correct": 1,
+     "explanation": "Spreads retry load."},
+    {"type": "single", "prompt": "Four layers each retry 3 times. One user request can become up to:", "options": ["12 calls", "81 calls", "4 calls", "3 calls"], "correct": 1,
+     "explanation": "3⁴ = 81: retry amplification."},
+    {"type": "single", "prompt": "What does an open circuit breaker do?", "options": ["Retries faster", "Fails fast without calling the failing dependency", "Restarts the server", "Sends more traffic"], "correct": 1,
+     "explanation": "Then half-open tests recovery."},
+    {"type": "single", "prompt": "Recommendations are down. Graceful degradation means:", "options": ["Show an error page", "Show the product page without recommendations", "Retry forever", "Turn off the site"], "correct": 1,
+     "explanation": "Keep core features working."},
+    {"type": "truefalse", "prompt": "A disaster recovery plan that has never been tested is likely to fail.", "correct": true,
+     "explanation": "Run restores and failover drills."}
+  ]
+}

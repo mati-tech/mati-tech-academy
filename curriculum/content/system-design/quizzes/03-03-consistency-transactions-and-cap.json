@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: consistency and transactions",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which data needs strong consistency?", "options": ["Like counts", "Account balances during transfers", "News feed order", "View counters"], "correct": 1,
+     "explanation": "Money must be exact."},
+    {"type": "single", "prompt": "CAP says that during a network partition a system must choose between:", "options": ["Cost and performance", "Consistency and availability", "SQL and NoSQL", "Latency and throughput"], "correct": 1,
+     "explanation": "PACELC adds latency vs consistency otherwise."},
+    {"type": "single", "prompt": "How do you prevent two buyers taking the last item?", "options": ["Read stock, then update in application code", "An atomic conditional update or a row lock in a transaction", "A longer cache TTL", "Eventual consistency"], "correct": 1,
+     "explanation": "Or a unique constraint, or serializable isolation."},
+    {"type": "single", "prompt": "What problem does the transactional outbox solve?", "options": ["Slow queries", "Saving data and publishing an event reliably together", "Caching", "Authentication"], "correct": 1,
+     "explanation": "The event is written in the same transaction."},
+    {"type": "single", "prompt": "In a saga, what happens when a later step fails?", "options": ["A global rollback", "Compensating actions undo earlier steps", "Nothing", "The database restarts"], "correct": 1,
+     "explanation": "For example refund a payment."},
+    {"type": "truefalse", "prompt": "Event consumers in sagas should be idempotent because events may be delivered more than once.", "correct": true,
+     "explanation": "At-least-once delivery is common."}
+  ]
+}

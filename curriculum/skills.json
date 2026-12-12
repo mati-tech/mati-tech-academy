@@ -838,5 +838,26 @@
   "school": "performance-reliability-engineering",
   "description": "Defines SLOs and error budgets, writes burn-rate alerts and runs incidents and postmortems.",
   "evidence": "Sets an SLO with multi-window burn-rate alerts and writes a blameless postmortem."
+ },
+ {
+  "slug": "system-design-fundamentals",
+  "name": "System design fundamentals",
+  "school": "software-engineering",
+  "description": "Turns requirements and estimates into architectures with load balancing, caching and CDNs, explaining trade-offs.",
+  "evidence": "Presents a design for a web-scale service with estimates and a component diagram."
+ },
+ {
+  "slug": "scalable-data-design",
+  "name": "Scalable data design",
+  "school": "software-engineering",
+  "description": "Chooses databases and scales them with replication, partitioning and appropriate consistency.",
+  "evidence": "Designs the data layer for a high-traffic service, including sharding and consistency choices."
+ },
+ {
+  "slug": "distributed-systems-reliability",
+  "name": "Distributed systems reliability",
+  "school": "software-engineering",
+  "description": "Connects services with APIs and queues and designs for failure with retries, idempotency, circuit breakers and rate limits.",
+  "evidence": "Designs an asynchronous workflow that survives failures without losing or duplicating work."
  }
 ]

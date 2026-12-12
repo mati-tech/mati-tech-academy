@@ -1,0 +1,242 @@
+{
+ "schema": 1,
+ "slug": "system-design",
+ "title": "System Design",
+ "division": "software-engineering",
+ "level": "intermediate",
+ "summary": "Design software systems that scale and stay reliable: requirements and load estimates, load balancing, caching and CDNs, choosing and scaling databases, consistency, APIs, queues and microservices, designing for failure, rate limiting and security, with real case studies.",
+ "audience": "Developers who can build a web application with a database and want to design larger systems, prepare for system design interviews, or move towards senior and architect roles. You should know a programming language, HTTP APIs and SQL; our Web APIs and SQL courses help.",
+ "outcomes": [
+  "Turn vague product ideas into clear functional and non-functional requirements with load estimates",
+  "Scale web applications with stateless services, load balancers, caches and CDNs",
+  "Choose suitable databases and scale them with replication, partitioning and sensible consistency guarantees",
+  "Connect services with APIs, queues and event streams, and decide between monoliths and microservices",
+  "Design for failure with timeouts, retries, idempotency, circuit breakers and rate limiting, and build in security",
+  "Present and defend a complete system design with clear trade-offs"
+ ],
+ "tools": [
+  "A diagramming tool (Excalidraw, draw.io or paper)",
+  "Python 3 for small simulations",
+  "Docker (optional, for experiments with Redis, PostgreSQL and queues)"
+ ],
+ "tags": [
+  "system design",
+  "architecture",
+  "scalability",
+  "distributed systems",
+  "databases",
+  "caching",
+  "microservices",
+  "interviews"
+ ],
+ "duration_hours": [
+  25,
+  40
+ ],
+ "prerequisites": [
+  "sql-database-fundamentals",
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "Martin Kleppmann: Designing Data-Intensive Applications",
+   "url": "https://dataintensive.net/"
+  },
+  {
+   "title": "AWS Well-Architected Framework",
+   "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+  },
+  {
+   "title": "The System Design Primer (GitHub)",
+   "url": "https://github.com/donnemartin/system-design-primer"
+  },
+  {
+   "title": "Google SRE book",
+   "url": "https://sre.google/sre-book/table-of-contents/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Foundations",
+   "description": "Requirements, estimates and building blocks.",
+   "lessons": [
+    {
+     "title": "What system design is",
+     "objectives": [
+      "Explain what system design covers and why trade-offs matter",
+      "Follow a repeatable design process"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Requirements and estimation",
+     "objectives": [
+      "Write functional and non-functional requirements",
+      "Estimate traffic, storage and bandwidth"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "The building blocks",
+     "objectives": [
+      "Describe the common components of web-scale systems",
+      "Sketch a first architecture"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Scaling the application tier",
+   "description": "Stateless services, load balancing, caching and the edge.",
+   "lessons": [
+    {
+     "title": "Scaling web applications",
+     "objectives": [
+      "Scale vertically and horizontally with stateless services",
+      "Use load balancers and health checks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Caching",
+     "objectives": [
+      "Choose caching strategies and eviction policies",
+      "Handle invalidation, stampedes and consistency"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "CDNs and the edge",
+     "objectives": [
+      "Serve static and dynamic content from CDNs",
+      "Use edge caching, compression and object storage"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Data at scale",
+   "description": "Databases, replication, partitioning and consistency.",
+   "lessons": [
+    {
+     "title": "Choosing a database",
+     "objectives": [
+      "Compare relational, document, key-value, wide-column, search and graph stores",
+      "Match data models to access patterns"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Replication and partitioning",
+     "objectives": [
+      "Scale reads with replicas and writes with sharding",
+      "Use consistent hashing and avoid hot spots"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Consistency, transactions and CAP",
+     "objectives": [
+      "Explain consistency models and the CAP and PACELC trade-offs",
+      "Keep data correct across services with transactions, outbox and sagas"
+     ],
+     "minutes": 35
+    }
+   ]
+  },
+  {
+   "title": "Communication between services",
+   "description": "APIs, queues, streams and architecture styles.",
+   "lessons": [
+    {
+     "title": "APIs and protocols",
+     "objectives": [
+      "Choose between REST, gRPC, GraphQL, WebSockets and webhooks",
+      "Design paginated, versioned APIs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Queues and event streams",
+     "objectives": [
+      "Decouple work with message queues",
+      "Use event streams and handle ordering and duplicates"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Monoliths, microservices and modular design",
+     "objectives": [
+      "Decide when to split a system",
+      "Draw service boundaries"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Reliability and protection",
+   "description": "Designing for failure, limits and security.",
+   "lessons": [
+    {
+     "title": "Designing for failure",
+     "objectives": [
+      "Use timeouts, retries with backoff, idempotency and circuit breakers",
+      "Plan redundancy and disaster recovery"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Rate limiting and backpressure",
+     "objectives": [
+      "Implement token-bucket and sliding-window limits",
+      "Protect systems from overload"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Security and privacy by design",
+     "objectives": [
+      "Build authentication, authorisation, encryption and secrets into designs",
+      "Design for privacy and abuse prevention"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Case studies",
+   "description": "Putting it all together.",
+   "lessons": [
+    {
+     "title": "Case study: a URL shortener",
+     "objectives": [
+      "Design a complete system end to end",
+      "Justify each component and trade-off"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Case study: a messaging system",
+     "objectives": [
+      "Design real-time delivery, storage and fan-out",
+      "Handle presence, offline users and scale"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

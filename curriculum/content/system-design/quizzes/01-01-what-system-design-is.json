@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: what system design is",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you do first when designing a system?", "options": ["Pick technologies", "Clarify functional and non-functional requirements", "Draw the database schema", "Choose a cloud provider"], "correct": 1,
+     "explanation": "Requirements drive everything else."},
+    {"type": "single", "prompt": "Which is a non-functional requirement?", "options": ["Users can upload photos", "95% of page loads finish within 300 ms", "Admins can delete posts", "Users can reset passwords"], "correct": 1,
+     "explanation": "It describes how well, not what."},
+    {"type": "single", "prompt": "What is the main reason designs differ?", "options": ["Fashion", "Different requirements lead to different trade-offs", "Only one design is correct", "Programming language"], "correct": 1,
+     "explanation": "There's no perfect design."},
+    {"type": "single", "prompt": "An internal tool for 50 staff should usually be:", "options": ["Multi-region microservices", "A simple application and database with backups", "Built on a blockchain", "Sharded across 20 databases"], "correct": 1,
+     "explanation": "Avoid over-engineering."},
+    {"type": "single", "prompt": "Why do estimates matter?", "options": ["Interviewers like maths", "Numbers show whether you need one server or hundreds, and justify choices", "They replace requirements", "They don't"], "correct": 1,
+     "explanation": "Next lesson covers estimation."},
+    {"type": "truefalse", "prompt": "Strong consistency across distant regions usually costs extra latency.", "correct": true,
+     "explanation": "Coordination across regions takes time."}
+  ]
+}

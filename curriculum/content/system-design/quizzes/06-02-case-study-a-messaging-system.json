@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: messaging system",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "When should the server acknowledge 'sent' to the sender?", "options": ["Before storing", "After the message is durably stored", "After all recipients read it", "Never"], "correct": 1,
+     "explanation": "That's the durability promise."},
+    {"type": "single", "prompt": "How should messages in a conversation be ordered?", "options": ["Device timestamps", "Server-assigned per-conversation sequence numbers", "Alphabetically", "Message size"], "correct": 1,
+     "explanation": "Device clocks disagree."},
+    {"type": "single", "prompt": "How does an app catch up after being offline?", "options": ["Asks for messages after its last sequence number per conversation", "Downloads everything again", "Waits for new messages only", "Uses DNS"], "correct": 0,
+     "explanation": "Gap-free and ordered."},
+    {"type": "single", "prompt": "How do you store messages for a 1,000-member group?", "options": ["One copy per member", "Once per conversation, delivered to members", "Only in caches", "In push notifications"], "correct": 1,
+     "explanation": "Fan out on delivery, not storage."},
+    {"type": "single", "prompt": "What tells the backend which server holds a user's connection?", "options": ["The CDN", "A session registry such as Redis", "The message store", "DNS"], "correct": 1,
+     "explanation": "Updated on connect and disconnect."},
+    {"type": "truefalse", "prompt": "End-to-end encryption limits server-side features such as message search and spam filtering.", "correct": true,
+     "explanation": "A product trade-off to state."}
+  ]
+}

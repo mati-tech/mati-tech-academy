@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: scaling web applications",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is horizontal scaling?", "options": ["A bigger server", "More servers behind a load balancer", "A faster disk", "More code"], "correct": 1,
+     "explanation": "Scale out."},
+    {"type": "single", "prompt": "Why do users get logged out after adding a second server with in-memory sessions?", "options": ["DNS is broken", "The other server doesn't know their session", "The load balancer encrypts cookies", "The database is full"], "correct": 1,
+     "explanation": "Move sessions to Redis or use tokens."},
+    {"type": "single", "prompt": "Which algorithm suits requests with very different costs?", "options": ["Round robin", "Least outstanding requests", "Random", "Alphabetical"], "correct": 1,
+     "explanation": "Busy servers get fewer new requests."},
+    {"type": "single", "prompt": "What does a health check do?", "options": ["Measures user happiness", "Lets the load balancer stop sending traffic to failing instances", "Backs up data", "Encrypts traffic"], "correct": 1,
+     "explanation": "It should reflect real readiness."},
+    {"type": "single", "prompt": "Why run instances in at least two availability zones?", "options": ["Lower cost", "To survive one data centre failing", "Required by HTTP", "Faster DNS"], "correct": 1,
+     "explanation": "Cheap redundancy within a region."},
+    {"type": "truefalse", "prompt": "Uploaded files should be stored in object storage rather than on application servers' disks.", "correct": true,
+     "explanation": "Keeps servers stateless."}
+  ]
+}

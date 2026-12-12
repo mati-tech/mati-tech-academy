@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: building blocks",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which component serves images close to users around the world?", "options": ["Load balancer", "CDN", "Message queue", "Relational database"], "correct": 1,
+     "explanation": "Content delivery network."},
+    {"type": "single", "prompt": "Where should thumbnail generation after an upload happen?", "options": ["In the upload request before responding", "In background workers via a queue", "In the CDN", "In DNS"], "correct": 1,
+     "explanation": "The user gets a fast response."},
+    {"type": "single", "prompt": "Why should application servers be stateless?", "options": ["They use less CPU", "So any server can handle any request and servers can be added or removed freely", "Databases require it", "To avoid TLS"], "correct": 1,
+     "explanation": "State goes to databases and caches."},
+    {"type": "single", "prompt": "What is the role of a cache?", "options": ["Source of truth", "Fast in-memory reads of hot data", "Long-term backups", "Load balancing"], "correct": 1,
+     "explanation": "The database remains the source of truth."},
+    {"type": "single", "prompt": "A good first architecture for a new product is:", "options": ["Twenty microservices", "One app and database with backups, growing as measurements require", "Multi-region active-active", "Kafka for everything"], "correct": 1,
+     "explanation": "Add components when needed."},
+    {"type": "truefalse", "prompt": "An API gateway can handle authentication and rate limiting for many services.", "correct": true,
+     "explanation": "Cross-cutting concerns at the entry point."}
+  ]
+}

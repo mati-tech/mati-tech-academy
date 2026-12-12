@@ -196,6 +196,9 @@ def test_real_content_is_valid():
     obs = contents["monitoring-and-observability"]
     assert len(obs.lessons) == 18 and all(l.quiz for l in obs.lessons) and obs.capstone
     assert sum(1 for l in obs.lessons if l.practice) == 6
+    sd = contents["system-design"]
+    assert len(sd.lessons) == 18 and all(l.quiz for l in sd.lessons) and sd.capstone
+    assert sum(1 for l in sd.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

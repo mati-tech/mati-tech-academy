@@ -599,9 +599,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "System design",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "system-design"
     },
     {
      "course": "communication-and-teamwork-for-engineers"
@@ -1099,9 +1097,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "System design",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "system-design"
     },
     {
      "title": "Security architecture",
@@ -3558,9 +3554,7 @@
      "course": "cloud-fundamentals"
     },
     {
-     "title": "System design",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "system-design"
     },
     {
      "title": "Solutions architecture",
@@ -3664,9 +3658,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "System design",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "system-design"
     },
     {
      "title": "Technical leadership",

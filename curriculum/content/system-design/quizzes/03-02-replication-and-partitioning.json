@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: replication and partitioning",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What do read replicas mainly help with?", "options": ["Write throughput", "Read capacity and failover", "Full-text search", "Schema changes"], "correct": 1,
+     "explanation": "Writes still go to the leader."},
+    {"type": "single", "prompt": "A user updates their profile and sees the old value. The likely cause:", "options": ["Cache hit rate", "Replication lag on an asynchronous replica", "DNS", "TLS"], "correct": 1,
+     "explanation": "Use read-your-own-writes."},
+    {"type": "single", "prompt": "Why is hash(key) mod N a problem when adding nodes?", "options": ["It's slow", "Changing N moves most keys to different nodes", "It can't spread load", "It needs SQL"], "correct": 1,
+     "explanation": "Consistent hashing moves about 1/N."},
+    {"type": "single", "prompt": "What makes a good partition key?", "options": ["Spreads load evenly and keeps data queried together on one shard", "Always the creation date", "A random value with no relation to queries", "The country"], "correct": 0,
+     "explanation": "For example tenant_id or user_id."},
+    {"type": "single", "prompt": "What is the trade-off of synchronous replication?", "options": ["Data loss on failover", "Slower writes, but no loss of acknowledged writes on failover", "No failover", "Inconsistent reads only"], "correct": 1,
+     "explanation": "The leader waits for a standby to confirm."},
+    {"type": "truefalse", "prompt": "Virtual nodes help consistent hashing spread keys more evenly.", "correct": true,
+     "explanation": "Many ring points per server."}
+  ]
+}

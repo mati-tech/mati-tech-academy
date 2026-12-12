@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: URL shortener",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why are sequential short codes a problem?", "options": ["They're too long", "Anyone can enumerate all links", "They collide often", "They can't be stored"], "correct": 1,
+     "explanation": "Use random or scrambled codes."},
+    {"type": "single", "prompt": "About how many codes do 7 base62 characters give?", "options": ["3.5 million", "3.5 billion", "3.5 trillion", "62"], "correct": 2,
+     "explanation": "62⁷ ≈ 3.5 × 10¹²."},
+    {"type": "single", "prompt": "Why use 302 redirects in most shorteners?", "options": ["They're faster", "Browsers don't cache them permanently, so clicks can be counted and destinations changed", "301 is deprecated", "302 is encrypted"], "correct": 1,
+     "explanation": "301 is cached by browsers."},
+    {"type": "single", "prompt": "How should click counting be done?", "options": ["Synchronously in the redirect before responding", "Asynchronously via events to analytics workers", "Not at all", "By the browser"], "correct": 1,
+     "explanation": "Keeps redirects fast."},
+    {"type": "single", "prompt": "How do you handle a viral link?", "options": ["Shard by link", "Serve it from cache and CDN", "Block it", "Add more primaries"], "correct": 1,
+     "explanation": "A hot key in the cache."},
+    {"type": "truefalse", "prompt": "Checking destinations against malware and phishing lists is part of a responsible shortener design.", "correct": true,
+     "explanation": "Otherwise the domain gets blocked and users get hurt."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: queues and streams",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a main benefit of a queue between an API and workers?", "options": ["Stronger consistency", "Fast responses and absorbing spikes while workers process at their own pace", "No need for monitoring", "Smaller databases"], "correct": 1,
+     "explanation": "Decoupling and load levelling."},
+    {"type": "single", "prompt": "Which keeps messages for replay by many independent consumers?", "options": ["A simple task queue", "An event log such as Kafka", "A cache", "A load balancer"], "correct": 1,
+     "explanation": "Retention plus consumer groups."},
+    {"type": "single", "prompt": "With at-least-once delivery, consumers must be:", "options": ["Fast", "Idempotent", "Written in Java", "Single-threaded"], "correct": 1,
+     "explanation": "Duplicates happen."},
+    {"type": "single", "prompt": "How do you keep events for one order in order in Kafka?", "options": ["Use one partition for everything", "Use the order ID as the message key", "Sort them later", "Use a cache"], "correct": 1,
+     "explanation": "Same key, same partition, ordered."},
+    {"type": "single", "prompt": "Where do messages that always fail go?", "options": ["They're retried forever", "A dead-letter queue after N attempts", "Deleted silently", "Back to the producer"], "correct": 1,
+     "explanation": "Alert on it and investigate."},
+    {"type": "truefalse", "prompt": "Acknowledging a message before processing it can lose work if the consumer crashes.", "correct": true,
+     "explanation": "Acknowledge after successful processing."}
+  ]
+}

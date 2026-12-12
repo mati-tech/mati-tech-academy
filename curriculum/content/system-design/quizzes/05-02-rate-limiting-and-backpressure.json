@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: rate limiting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a token bucket allow?", "options": ["No bursts at all", "Short bursts up to the capacity while enforcing an average rate", "Unlimited requests", "Only one request per minute"], "correct": 1,
+     "explanation": "Capacity for bursts, refill rate for the average."},
+    {"type": "single", "prompt": "What is the weakness of fixed windows?", "options": ["Too slow", "Bursts at window edges can double the allowed rate briefly", "They need machine learning", "They can't be distributed"], "correct": 1,
+     "explanation": "Sliding windows smooth this."},
+    {"type": "single", "prompt": "Where can counters live when many API servers enforce one limit?", "options": ["Each server's memory, unshared", "A shared store such as Redis, or the API gateway", "Log files", "The CDN's cache only"], "correct": 1,
+     "explanation": "Atomic increments or Lua scripts."},
+    {"type": "single", "prompt": "Why can per-IP limits be unfair?", "options": ["IPs change every second", "Many users can share one IP, such as a school or mobile carrier NAT", "IPs are secret", "They're always fair"], "correct": 1,
+     "explanation": "Prefer user or API key for authenticated traffic."},
+    {"type": "single", "prompt": "What is load shedding?", "options": ["Deleting data", "Rejecting some requests early to protect the system under overload", "Adding servers", "Compressing responses"], "correct": 1,
+     "explanation": "Start with the least important traffic."},
+    {"type": "truefalse", "prompt": "A 429 response should include Retry-After so clients know when to try again.", "correct": true,
+     "explanation": "Prevents immediate retry storms."}
+  ]
+}

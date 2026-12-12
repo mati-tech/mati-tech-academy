@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: security and privacy by design",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Where must authorisation be enforced?", "options": ["Only in the mobile app", "On every request in the service that owns the data", "Only at the CDN", "Nowhere if users are logged in"], "correct": 1,
+     "explanation": "Broken access control is the top OWASP risk."},
+    {"type": "single", "prompt": "Where should databases live in the network design?", "options": ["Public subnets with open ports", "Private, isolated subnets with no internet access", "On developers' laptops", "Behind the CDN publicly"], "correct": 1,
+     "explanation": "Only the edge is public."},
+    {"type": "single", "prompt": "What does zero trust mean?", "options": ["Trust no users at all", "Verify every request regardless of whether it comes from inside the network", "Disable all access", "Use no passwords"], "correct": 1,
+     "explanation": "Internal networks aren't automatically safe."},
+    {"type": "single", "prompt": "Where should service credentials be stored?", "options": ["In the Git repository", "In a secrets manager, injected at runtime and rotated", "In logs", "In the container image"], "correct": 1,
+     "explanation": "Never in code or images."},
+    {"type": "single", "prompt": "Which is a privacy-by-design principle?", "options": ["Collect everything just in case", "Collect only what's needed and delete it when no longer required", "Share data with all services", "Store data forever"], "correct": 1,
+     "explanation": "Data minimisation and retention."},
+    {"type": "truefalse", "prompt": "Account deletion must also consider search indexes, analytics copies and third-party processors.", "correct": true,
+     "explanation": "Design data flows to support it."}
+  ]
+}

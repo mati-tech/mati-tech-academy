@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: APIs and protocols",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which protocol suits high-volume internal calls between services?", "options": ["Webhooks", "gRPC", "Email", "FTP"], "correct": 1,
+     "explanation": "Fast, typed, generated clients."},
+    {"type": "single", "prompt": "Why is cursor pagination better than ?page=500 for large, changing data?", "options": ["It's prettier", "It's fast with indexes and doesn't skip or repeat items when data changes", "It needs no database", "Offsets are illegal"], "correct": 1,
+     "explanation": "WHERE id < cursor uses an index."},
+    {"type": "single", "prompt": "How do you make POST /payments safe to retry?", "options": ["Tell users not to retry", "An idempotency key stored with the result", "Use GET instead", "Disable timeouts"], "correct": 1,
+     "explanation": "Repeated keys return the stored result."},
+    {"type": "single", "prompt": "How should a merchant's system learn that a payment succeeded?", "options": ["A webhook from your system", "It polls every millisecond", "Email", "WebSockets from the browser"], "correct": 0,
+     "explanation": "Signed webhooks with retries."},
+    {"type": "single", "prompt": "Which is a breaking change requiring a new API version?", "options": ["Adding an optional field to responses", "Removing a field clients use", "Adding a new endpoint", "Improving performance"], "correct": 1,
+     "explanation": "Additive changes are safe."},
+    {"type": "truefalse", "prompt": "Server-sent events are a good fit for one-way live updates such as scores or streaming text.", "correct": true,
+     "explanation": "Simpler than WebSockets when the client doesn't send much."}
+  ]
+}

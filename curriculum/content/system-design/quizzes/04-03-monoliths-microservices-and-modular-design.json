@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: monoliths and microservices",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a modular monolith?", "options": ["Many services sharing one database", "One deployable with strict internal modules owning their data", "A monolith with no tests", "Microservices on one server"], "correct": 1,
+     "explanation": "A strong default for most teams."},
+    {"type": "single", "prompt": "Which is a good reason to split out a microservice?", "options": ["It's modern", "Separate teams constantly block each other, or the part needs different scaling or compliance", "The team has three people", "To use more servers"], "correct": 1,
+     "explanation": "Evidence-based reasons."},
+    {"type": "single", "prompt": "How should microservices share data?", "options": ["Through a shared database", "Through each other's APIs or events; each owns its data", "By copying files", "They can't share data"], "correct": 1,
+     "explanation": "Shared databases create a distributed monolith."},
+    {"type": "single", "prompt": "How should services be divided?", "options": ["By technical layer", "By business capability", "By programming language", "Alphabetically"], "correct": 1,
+     "explanation": "Catalogue, ordering, payments, shipping…"},
+    {"type": "single", "prompt": "What is the strangler fig pattern?", "options": ["A big-bang rewrite", "Gradually routing parts of a system to new services behind a gateway", "Deleting old code", "A caching strategy"], "correct": 1,
+     "explanation": "The old system shrinks over time."},
+    {"type": "truefalse", "prompt": "Microservices make debugging and testing simpler than a monolith.", "correct": false,
+     "explanation": "Distributed systems are harder to test and debug."}
+  ]
+}

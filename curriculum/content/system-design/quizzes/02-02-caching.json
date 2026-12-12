@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: caching",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In cache-aside, what happens on a miss?", "options": ["Return an error", "Load from the database, store in the cache, return the value", "Write to the cache only", "Restart the cache"], "correct": 1,
+     "explanation": "The application manages the cache."},
+    {"type": "single", "prompt": "Why does a small cache often give a high hit rate?", "options": ["Caches compress data", "Traffic is skewed: a few items get most requests", "Databases are slow", "It doesn't"], "correct": 1,
+     "explanation": "Popular items stay in the cache."},
+    {"type": "single", "prompt": "What is a cache stampede?", "options": ["Too many cache servers", "Many requests missing at once and overloading the database", "A slow network", "A full disk"], "correct": 1,
+     "explanation": "Use locking, early refresh and jitter."},
+    {"type": "single", "prompt": "Why add random jitter to TTLs?", "options": ["Security", "So many keys don't expire at the same moment", "To save memory", "It's required by Redis"], "correct": 1,
+     "explanation": "Spreads reloads over time."},
+    {"type": "single", "prompt": "Which data should usually not be served from a cache?", "options": ["Product descriptions", "An account balance used for a payment decision", "Country lists", "Article text"], "correct": 1,
+     "explanation": "Exact data comes from the source of truth."},
+    {"type": "truefalse", "prompt": "Write-behind caching risks losing writes if the cache fails before flushing.", "correct": true,
+     "explanation": "Rarely right for important data."}
+  ]
+}

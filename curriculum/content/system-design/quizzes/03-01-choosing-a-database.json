@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: choosing a database",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which store suits bank transfers between accounts?", "options": ["A search engine", "A relational database with ACID transactions", "A cache", "Object storage"], "correct": 1,
+     "explanation": "Money needs transactions."},
+    {"type": "single", "prompt": "Which store suits full-text product search with typo tolerance?", "options": ["Redis", "A search engine such as OpenSearch or Meilisearch", "A graph database", "Object storage"], "correct": 1,
+     "explanation": "Inverted indexes."},
+    {"type": "single", "prompt": "What should drive the choice of database first?", "options": ["Popularity", "Access patterns and consistency requirements", "Logo colour", "The newest technology"], "correct": 1,
+     "explanation": "Then scale and team skills."},
+    {"type": "single", "prompt": "In polyglot persistence, a search index is usually:", "options": ["The source of truth", "A derived store fed from the source of truth and rebuildable", "Never updated", "Where payments live"], "correct": 1,
+     "explanation": "One source of truth per piece of data."},
+    {"type": "single", "prompt": "In DynamoDB or Cassandra, what decides what you can query efficiently?", "options": ["Column names", "The partition (and sort) key design", "The number of tables", "Indexes on every column"], "correct": 1,
+     "explanation": "Design tables around queries."},
+    {"type": "truefalse", "prompt": "A relational database is a sensible default for most new products.", "correct": true,
+     "explanation": "Add specialised stores when needed."}
+  ]
+}

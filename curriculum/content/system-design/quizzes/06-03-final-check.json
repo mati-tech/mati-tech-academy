@@ -1,0 +1,186 @@
+{
+  "title": "Final quiz: System Design",
+  "pass_mark": 70,
+  "questions": [
+    {
+      "type": "single",
+      "prompt": "What should come first in a design?",
+      "options": [
+        "Choosing Kafka",
+        "Clarifying requirements and scope",
+        "Drawing the database",
+        "Picking a cloud"
+      ],
+      "correct": 1,
+      "explanation": "Requirements drive everything."
+    },
+    {
+      "type": "single",
+      "prompt": "5 million users × 10 requests a day is about how many requests per second?",
+      "options": [
+        "58",
+        "580",
+        "5,800",
+        "58,000"
+      ],
+      "correct": 1,
+      "explanation": "50 M / 86,400 ≈ 580."
+    },
+    {
+      "type": "single",
+      "prompt": "Why make application servers stateless?",
+      "options": [
+        "Less code",
+        "Any instance can serve any request, so they scale and fail over easily",
+        "Databases require it",
+        "For TLS"
+      ],
+      "correct": 1,
+      "explanation": "Sessions and files move to shared stores."
+    },
+    {
+      "type": "single",
+      "prompt": "What is a cache stampede?",
+      "options": [
+        "Too many caches",
+        "Many requests missing at once and overloading the database",
+        "A CDN outage",
+        "A slow DNS"
+      ],
+      "correct": 1,
+      "explanation": "Use locks, early refresh and TTL jitter."
+    },
+    {
+      "type": "single",
+      "prompt": "Which header suits a hashed static asset?",
+      "options": [
+        "private, no-store",
+        "public, max-age=31536000, immutable",
+        "max-age=0",
+        "no-cache"
+      ],
+      "correct": 1,
+      "explanation": "A new version gets a new name."
+    },
+    {
+      "type": "single",
+      "prompt": "Which store suits account balances?",
+      "options": [
+        "A cache",
+        "A relational database with transactions",
+        "A search engine",
+        "Object storage"
+      ],
+      "correct": 1,
+      "explanation": "Money needs ACID."
+    },
+    {
+      "type": "single",
+      "prompt": "What problem does consistent hashing solve?",
+      "options": [
+        "Encryption",
+        "Moving few keys when nodes are added or removed",
+        "Full-text search",
+        "Rate limiting"
+      ],
+      "correct": 1,
+      "explanation": "hash mod N moves most keys."
+    },
+    {
+      "type": "single",
+      "prompt": "A user doesn't see their own update right after saving. Likely cause:",
+      "options": [
+        "CDN",
+        "Replication lag on a read replica",
+        "Rate limiting",
+        "TLS"
+      ],
+      "correct": 1,
+      "explanation": "Use read-your-own-writes."
+    },
+    {
+      "type": "single",
+      "prompt": "What does the transactional outbox guarantee?",
+      "options": [
+        "Faster queries",
+        "Data changes and their events are saved together and published reliably",
+        "Exactly-once delivery everywhere",
+        "Stronger passwords"
+      ],
+      "correct": 1,
+      "explanation": "Same transaction, then relay."
+    },
+    {
+      "type": "single",
+      "prompt": "How do you make payment creation safe to retry?",
+      "options": [
+        "Disable retries",
+        "Idempotency keys",
+        "Use GET",
+        "Longer timeouts"
+      ],
+      "correct": 1,
+      "explanation": "Repeated keys return the stored result."
+    },
+    {
+      "type": "single",
+      "prompt": "With at-least-once delivery, consumers must be:",
+      "options": [
+        "Fast",
+        "Idempotent",
+        "Stateless only",
+        "Written in Go"
+      ],
+      "correct": 1,
+      "explanation": "Duplicates happen."
+    },
+    {
+      "type": "single",
+      "prompt": "When is splitting a monolith into microservices justified?",
+      "options": [
+        "Always",
+        "When teams block each other or parts have distinct scaling, reliability or compliance needs",
+        "For a team of three",
+        "Never"
+      ],
+      "correct": 1,
+      "explanation": "Evidence, not fashion."
+    },
+    {
+      "type": "single",
+      "prompt": "Four layers each retry 3 times. The bottom service may see up to:",
+      "options": [
+        "12 calls",
+        "81 calls per user request",
+        "3 calls",
+        "4 calls"
+      ],
+      "correct": 1,
+      "explanation": "Retry amplification."
+    },
+    {
+      "type": "single",
+      "prompt": "Which algorithm allows short bursts while enforcing an average rate?",
+      "options": [
+        "Fixed window",
+        "Token bucket",
+        "Round robin",
+        "LRU"
+      ],
+      "correct": 1,
+      "explanation": "Capacity plus refill rate."
+    },
+    {
+      "type": "single",
+      "prompt": "In a chat system, when should 'sent' be acknowledged?",
+      "options": [
+        "Before storing",
+        "After durably storing the message",
+        "After it's read",
+        "Never"
+      ],
+      "correct": 1,
+      "explanation": "The durability promise."
+    }
+  ]
+}

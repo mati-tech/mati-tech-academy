@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: requirements and estimation",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "About how many seconds are in a day, for estimates?", "options": ["10³", "10⁵ (86,400)", "10⁷", "3,600"], "correct": 1,
+     "explanation": "Round to 10⁵ for quick maths."},
+    {"type": "single", "prompt": "5 million users each make 10 requests a day. Average requests per second is about:", "options": ["58", "580", "5,800", "50,000"], "correct": 1,
+     "explanation": "50 million / 86,400 ≈ 580."},
+    {"type": "single", "prompt": "A system has a 50:1 read/write ratio. What does the design focus on?", "options": ["Faster writes", "Optimising reads: caching, replicas, CDNs, precomputation", "Fewer servers", "Removing the database"], "correct": 1,
+     "explanation": "Reads dominate."},
+    {"type": "single", "prompt": "Where should hundreds of terabytes of photos be stored?", "options": ["In the relational database as blobs", "In object storage, with metadata in the database", "On the web servers' disks", "In the cache"], "correct": 1,
+     "explanation": "Object storage scales cheaply."},
+    {"type": "single", "prompt": "Which is fastest?", "options": ["A round trip Europe ↔ US", "A database query over the network", "Reading from RAM", "Reading from SSD"], "correct": 2,
+     "explanation": "Nanoseconds versus milliseconds."},
+    {"type": "truefalse", "prompt": "Estimates should be precise to several decimal places.", "correct": false,
+     "explanation": "The order of magnitude matters."}
+  ]
+}
