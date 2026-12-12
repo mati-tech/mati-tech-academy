@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: cloud attacks",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the most common way attackers first get into cloud accounts?", "options": ["Breaking into data centres", "Leaked or stolen credentials and misconfigured public services", "Hypervisor zero-days", "Satellite hacking"], "correct": 1,
+     "explanation": "Simple weaknesses dominate."},
+    {"type": "single", "prompt": "How did the Capital One attacker obtain credentials?", "options": ["Phishing the CEO", "SSRF to the instance metadata service returning role credentials", "Guessing a password", "Physical theft"], "correct": 1,
+     "explanation": "IMDSv2 and least privilege help."},
+    {"type": "single", "prompt": "Which IAM permission combination often enables privilege escalation?", "options": ["s3:GetObject only", "iam:PassRole plus creating compute that uses a powerful role", "ec2:DescribeInstances", "logs:GetLogEvents"], "correct": 1,
+     "explanation": "The new resource runs with the powerful role."},
+    {"type": "single", "prompt": "Leaked keys are often used for:", "options": ["Improving performance", "Launching crypto-mining instances in many regions", "Writing documentation", "Nothing"], "correct": 1,
+     "explanation": "Budgets, region guardrails and no long-lived keys."},
+    {"type": "single", "prompt": "Which control stops attackers deleting audit logs?", "options": ["Longer passwords", "Guardrails denying log changes and a central immutable log archive", "More regions", "Public buckets"], "correct": 1,
+     "explanation": "Logs out of the attacker's reach."},
+    {"type": "truefalse", "prompt": "The 2024 Snowflake customer breaches involved accounts without MFA and stolen credentials.", "correct": true,
+     "explanation": "Enforce MFA everywhere."}
+  ]
+}

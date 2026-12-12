@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: governance and posture",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does CSPM do?", "options": ["Writes application code", "Continuously scans cloud configurations against security baselines", "Encrypts disks", "Replaces IAM"], "correct": 1,
+     "explanation": "Security Hub, Defender for Cloud, Prowler."},
+    {"type": "single", "prompt": "Which is a preventive guardrail?", "options": ["A weekly report", "An SCP denying the disabling of audit logging", "An email alert", "A dashboard"], "correct": 1,
+     "explanation": "Blocks the action."},
+    {"type": "single", "prompt": "How should findings be prioritised?", "options": ["Alphabetically", "By severity and exposure, such as internet-facing resources with sensitive data", "Oldest first only", "Randomly"], "correct": 1,
+     "explanation": "Real risk first."},
+    {"type": "single", "prompt": "What should every exception have?", "options": ["No documentation", "An owner, compensating controls and an expiry date", "Admin rights", "Public access"], "correct": 1,
+     "explanation": "Revisit it."},
+    {"type": "single", "prompt": "Which is part of a minimal cloud baseline?", "options": ["Root user access keys", "Audit logging in all regions to a protected archive", "Open SSH to the internet", "No MFA"], "correct": 1,
+     "explanation": "Visibility is foundational."},
+    {"type": "truefalse", "prompt": "Fixing a misconfigured template at the source is better than fixing hundreds of resulting findings one by one.", "correct": true,
+     "explanation": "Root causes, then guardrails."}
+  ]
+}

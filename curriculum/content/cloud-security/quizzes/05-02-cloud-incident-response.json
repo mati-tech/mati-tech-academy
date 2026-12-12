@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: cloud incident response",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you do first with a leaked access key?", "options": ["Delete all logs", "Deactivate the key (keep it for investigation)", "Wait and watch", "Email the attacker"], "correct": 1,
+     "explanation": "Then investigate its activity."},
+    {"type": "single", "prompt": "How do you invalidate stolen temporary role credentials?", "options": ["Change the role name", "Revoke active sessions with a deny policy on token issue time", "Restart DNS", "Nothing can be done"], "correct": 1,
+     "explanation": "Revoke active sessions."},
+    {"type": "single", "prompt": "Why snapshot a compromised instance before terminating it?", "options": ["To save money", "To preserve evidence for forensic analysis", "AWS requires it", "To speed it up"], "correct": 1,
+     "explanation": "Analyse in an isolated forensics account."},
+    {"type": "single", "prompt": "Besides the leaked key, what must you hunt for?", "options": ["Nothing else", "Persistence: new users, keys, roles, trust changes, functions", "New DNS names", "Faster instances"], "correct": 1,
+     "explanation": "Attackers create backdoors."},
+    {"type": "single", "prompt": "What's the right way to recover a compromised server?", "options": ["Clean it manually", "Rebuild from a clean image and rotate its secrets", "Reboot it", "Ignore it"], "correct": 1,
+     "explanation": "You can't be sure a cleaned host is clean."},
+    {"type": "truefalse", "prompt": "Incident response roles should be prepared and tested before an incident.", "correct": true,
+     "explanation": "Waiting for permissions costs hours."}
+  ]
+}

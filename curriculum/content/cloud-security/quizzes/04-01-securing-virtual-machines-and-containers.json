@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: VMs and containers",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What's the preferred way to patch stateless VMs?", "options": ["SSH in and patch by hand", "Rebuild golden images and replace instances", "Never patch", "Patch only after incidents"], "correct": 1,
+     "explanation": "Immutable infrastructure."},
+    {"type": "single", "prompt": "How should pods call cloud APIs?", "options": ["With the node's instance role", "With per-pod workload identity", "With access keys in ConfigMaps", "Anonymously"], "correct": 1,
+     "explanation": "Least privilege per workload."},
+    {"type": "single", "prompt": "Why can a secret deleted in a later Dockerfile layer still leak?", "options": ["It can't", "Earlier layers still contain it", "Docker copies it to the registry name", "It's printed in logs"], "correct": 1,
+     "explanation": "Never put secrets in images."},
+    {"type": "single", "prompt": "What does runtime detection such as Falco alert on?", "options": ["Code style", "Suspicious behaviour like shells in containers or unexpected outbound connections", "Billing", "DNS records"], "correct": 1,
+     "explanation": "Catches what prevention misses."},
+    {"type": "single", "prompt": "How should the Kubernetes API endpoint be exposed?", "options": ["Public to everyone", "Private or restricted by IP, with IAM authentication and RBAC", "Without authentication", "Via a public dashboard"], "correct": 1,
+     "explanation": "Reduce the attack surface."},
+    {"type": "truefalse", "prompt": "Prioritising vulnerabilities by exploitability and internet exposure is better than by CVSS score alone.", "correct": true,
+     "explanation": "Real risk first."}
+  ]
+}

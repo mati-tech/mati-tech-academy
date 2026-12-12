@@ -1,0 +1,245 @@
+{
+ "schema": 1,
+ "slug": "cloud-security",
+ "title": "Cloud Security",
+ "division": "cybersecurity",
+ "level": "intermediate",
+ "summary": "Protect cloud environments end to end: shared responsibility, IAM and least privilege, secrets and workload identity, data and network protection, securing containers, serverless and pipelines, threat detection, incident response, posture management and compliance, with real breach analysis.",
+ "audience": "Security learners, cloud and DevOps engineers and developers who run workloads in AWS, Azure or Google Cloud and want to secure them. You should know cloud basics and core security concepts; our Cloud Fundamentals and Introduction to Cybersecurity courses help.",
+ "outcomes": [
+  "Explain the shared responsibility model and the main cloud attack paths",
+  "Design least-privilege IAM for people and workloads and manage secrets safely",
+  "Protect data and networks with encryption, key management, segmentation and edge defences",
+  "Secure compute, containers, serverless functions, APIs and delivery pipelines",
+  "Detect threats from cloud logs and respond to cloud incidents",
+  "Manage security posture and map controls to compliance frameworks"
+ ],
+ "tools": [
+  "A free-tier cloud account (AWS in examples; Azure and Google Cloud equivalents shown)",
+  "The cloud CLI",
+  "Python 3",
+  "Open-source tools such as Prowler, Trivy, Checkov and ScoutSuite"
+ ],
+ "tags": [
+  "cloud security",
+  "iam",
+  "aws",
+  "azure",
+  "google cloud",
+  "cspm",
+  "devsecops",
+  "incident response",
+  "compliance",
+  "zero trust"
+ ],
+ "duration_hours": [
+  25,
+  40
+ ],
+ "prerequisites": [
+  "cloud-fundamentals",
+  "introduction-to-cybersecurity"
+ ],
+ "sources": [
+  {
+   "title": "Cloud Security Alliance: Security Guidance v5",
+   "url": "https://cloudsecurityalliance.org/research/guidance"
+  },
+  {
+   "title": "AWS Security Reference Architecture",
+   "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/welcome.html"
+  },
+  {
+   "title": "Microsoft cloud security benchmark",
+   "url": "https://learn.microsoft.com/en-us/security/benchmark/azure/introduction"
+  },
+  {
+   "title": "CIS Benchmarks",
+   "url": "https://www.cisecurity.org/cis-benchmarks"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Cloud security foundations",
+   "description": "Responsibility, threats and governance.",
+   "lessons": [
+    {
+     "title": "Cloud security fundamentals",
+     "objectives": [
+      "Apply the shared responsibility model to IaaS, PaaS and SaaS",
+      "Name the main differences from on-premises security"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "How cloud environments are attacked",
+     "objectives": [
+      "Describe common cloud attack paths",
+      "Learn from real cloud breaches"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Security governance and posture",
+     "objectives": [
+      "Use frameworks and benchmarks to set a baseline",
+      "Measure posture with CSPM tools"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Identity and access",
+   "description": "The new perimeter.",
+   "lessons": [
+    {
+     "title": "Cloud IAM in depth",
+     "objectives": [
+      "Read and write IAM policies",
+      "Explain how policies are evaluated"
+     ],
+     "minutes": 40
+    },
+    {
+     "title": "Least privilege and privileged access",
+     "objectives": [
+      "Reduce permissions systematically",
+      "Protect administrators and break-glass accounts"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Workload identities and secrets",
+     "objectives": [
+      "Give workloads identities instead of keys",
+      "Store, rotate and audit secrets"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Data and network protection",
+   "description": "Encryption, segmentation and storage.",
+   "lessons": [
+    {
+     "title": "Encryption and key management",
+     "objectives": [
+      "Choose key ownership models",
+      "Design key policies and rotation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Network security in the cloud",
+     "objectives": [
+      "Segment networks with security groups, firewalls and private endpoints",
+      "Defend the edge with WAF and DDoS protection"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Securing storage and databases",
+     "objectives": [
+      "Prevent public exposure of buckets and databases",
+      "Detect sensitive data and control access"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Securing workloads",
+   "description": "Compute, containers, serverless and pipelines.",
+   "lessons": [
+    {
+     "title": "Securing virtual machines and containers",
+     "objectives": [
+      "Harden images and hosts and manage vulnerabilities",
+      "Secure Kubernetes and container runtimes"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Serverless and API security",
+     "objectives": [
+      "Secure functions and their permissions",
+      "Protect APIs from common attacks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Secure delivery and infrastructure as code",
+     "objectives": [
+      "Scan IaC and images before deployment",
+      "Secure CI/CD pipelines and supply chains"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Detection and response",
+   "description": "Logs, threats and incidents.",
+   "lessons": [
+    {
+     "title": "Cloud logging and threat detection",
+     "objectives": [
+      "Collect the right cloud logs",
+      "Detect suspicious activity with managed services and queries"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Cloud incident response",
+     "objectives": [
+      "Prepare for and contain cloud incidents",
+      "Investigate and recover with cloud tooling"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Vulnerability and posture management",
+     "objectives": [
+      "Prioritise findings across a cloud estate",
+      "Automate remediation safely"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Compliance and practice",
+   "description": "Frameworks and real-world analysis.",
+   "lessons": [
+    {
+     "title": "Compliance in the cloud",
+     "objectives": [
+      "Map controls to ISO 27001, SOC 2, PCI DSS and privacy laws",
+      "Use provider compliance tooling and evidence"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Case study: analysing a cloud breach",
+     "objectives": [
+      "Reconstruct an attack path from evidence",
+      "Propose controls that would have prevented it"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

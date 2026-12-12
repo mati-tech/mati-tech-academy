@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: serverless and API security",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Changing an ID in a URL shows another user's data. This is:", "options": ["SQL injection", "Broken object-level authorisation (BOLA)", "DDoS", "CSRF"], "correct": 1,
+     "explanation": "Check ownership per object."},
+    {"type": "single", "prompt": "Where must object-level authorisation be checked?", "options": ["Only in the API gateway", "In the service that knows who owns each object", "In the mobile app", "In DNS"], "correct": 1,
+     "explanation": "Gateways don't know ownership."},
+    {"type": "single", "prompt": "What is denial of wallet?", "options": ["Stolen credit cards", "Driving up pay-per-use costs with excessive invocations", "A payment API", "Budget alerts"], "correct": 1,
+     "explanation": "Use concurrency and rate limits."},
+    {"type": "single", "prompt": "Which input should a function treat as untrusted?", "options": ["Only HTTP requests", "All event sources: HTTP, queue messages, file names, database streams", "Nothing from AWS", "Only emails"], "correct": 1,
+     "explanation": "Validate everything."},
+    {"type": "single", "prompt": "What permissions should a thumbnail function have?", "options": ["s3:* on all buckets", "Write access to the thumbnails prefix (and read of originals) only", "Administrator", "None"], "correct": 1,
+     "explanation": "One least-privilege role per function."},
+    {"type": "truefalse", "prompt": "Forgotten old API versions without new protections are a recognised API risk.", "correct": true,
+     "explanation": "Improper inventory management (API9)."}
+  ]
+}

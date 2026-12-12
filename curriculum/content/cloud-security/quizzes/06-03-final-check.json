@@ -1,0 +1,186 @@
+{
+  "title": "Final quiz: Cloud Security",
+  "pass_mark": 70,
+  "questions": [
+    {
+      "type": "single",
+      "prompt": "In IaaS, who patches the guest operating system?",
+      "options": [
+        "The provider",
+        "The customer",
+        "Nobody",
+        "The hardware vendor"
+      ],
+      "correct": 1,
+      "explanation": "The OS is yours in IaaS."
+    },
+    {
+      "type": "single",
+      "prompt": "Which responsibility is always the customer's?",
+      "options": [
+        "Physical security",
+        "Hypervisor",
+        "Identity, data and service configuration",
+        "Data centre power"
+      ],
+      "correct": 2,
+      "explanation": "In every service model."
+    },
+    {
+      "type": "single",
+      "prompt": "In AWS IAM, an explicit Deny and an Allow both match. The result is:",
+      "options": [
+        "Allow",
+        "Deny",
+        "Depends on order",
+        "Random"
+      ],
+      "correct": 1,
+      "explanation": "Explicit deny wins."
+    },
+    {
+      "type": "single",
+      "prompt": "What does a permission boundary set?",
+      "options": [
+        "Minimum permissions",
+        "Maximum permissions a role can have",
+        "Billing limits",
+        "Network rules"
+      ],
+      "correct": 1,
+      "explanation": "Allows must fall within it."
+    },
+    {
+      "type": "single",
+      "prompt": "Best credentials for a pod calling cloud APIs:",
+      "options": [
+        "Access keys in a Secret",
+        "Per-pod workload identity",
+        "The node role",
+        "Root keys"
+      ],
+      "correct": 1,
+      "explanation": "Short-lived, least privilege."
+    },
+    {
+      "type": "single",
+      "prompt": "How should CI/CD authenticate to the cloud?",
+      "options": [
+        "Stored admin keys",
+        "OIDC federation scoped to repo and branch",
+        "Shared passwords",
+        "Public access"
+      ],
+      "correct": 1,
+      "explanation": "No long-lived secrets."
+    },
+    {
+      "type": "single",
+      "prompt": "What does separation of duties for KMS keys mean?",
+      "options": [
+        "Admins can decrypt everything",
+        "Key admins manage keys; applications use them",
+        "One key for all",
+        "No key policies"
+      ],
+      "correct": 1,
+      "explanation": "Neither side has both powers."
+    },
+    {
+      "type": "single",
+      "prompt": "What prevents accidental public buckets organisation-wide?",
+      "options": [
+        "Naming rules",
+        "Block public access settings/guardrails",
+        "Bigger buckets",
+        "Longer passwords"
+      ],
+      "correct": 1,
+      "explanation": "Overrides individual mistakes."
+    },
+    {
+      "type": "single",
+      "prompt": "Where should a production database be reachable from?",
+      "options": [
+        "The internet",
+        "Only the application tier over private networks",
+        "All laptops",
+        "Partners directly"
+      ],
+      "correct": 1,
+      "explanation": "Isolated subnets."
+    },
+    {
+      "type": "single",
+      "prompt": "What does egress filtering stop?",
+      "options": [
+        "Slow DNS",
+        "Data exfiltration and connections to attacker servers",
+        "Logins",
+        "Backups"
+      ],
+      "correct": 1,
+      "explanation": "Allow-list destinations."
+    },
+    {
+      "type": "single",
+      "prompt": "Changing an ID in an API URL shows another user's data. This is:",
+      "options": [
+        "XSS",
+        "Broken object-level authorisation",
+        "DDoS",
+        "Clickjacking"
+      ],
+      "correct": 1,
+      "explanation": "Check ownership per object."
+    },
+    {
+      "type": "single",
+      "prompt": "Which event should always trigger a critical alert?",
+      "options": [
+        "DescribeInstances",
+        "StopLogging / DeleteTrail",
+        "GetObject by the app",
+        "ListBuckets by monitoring"
+      ],
+      "correct": 1,
+      "explanation": "Defence evasion."
+    },
+    {
+      "type": "single",
+      "prompt": "First step with a leaked access key:",
+      "options": [
+        "Delete all logs",
+        "Deactivate it, then investigate its activity",
+        "Wait",
+        "Create a new one with the same rights"
+      ],
+      "correct": 1,
+      "explanation": "Preserve evidence."
+    },
+    {
+      "type": "single",
+      "prompt": "How should vulnerability findings be prioritised?",
+      "options": [
+        "CVSS only",
+        "Exploitability, exposure, impact and attack paths",
+        "Alphabetically",
+        "By age"
+      ],
+      "correct": 1,
+      "explanation": "Real risk first."
+    },
+    {
+      "type": "single",
+      "prompt": "Provider certifications cover:",
+      "options": [
+        "Your whole workload",
+        "The provider's layers of the shared model",
+        "Nothing",
+        "Only SaaS"
+      ],
+      "correct": 1,
+      "explanation": "You must evidence your controls."
+    }
+  ]
+}

@@ -205,6 +205,9 @@ def test_real_content_is_valid():
     ca = contents["cloud-architecture-and-design"]
     assert len(ca.lessons) == 18 and all(l.quiz for l in ca.lessons) and ca.capstone
     assert sum(1 for l in ca.lessons if l.practice) == 6
+    cs = contents["cloud-security"]
+    assert len(cs.lessons) == 18 and all(l.quiz for l in cs.lessons) and cs.capstone
+    assert sum(1 for l in cs.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

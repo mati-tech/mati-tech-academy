@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: cloud IAM",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In AWS, what happens when one policy allows an action and another explicitly denies it?", "options": ["Allowed", "Denied: explicit deny always wins", "Depends on order", "Random"], "correct": 1,
+     "explanation": "Explicit deny overrides allows."},
+    {"type": "single", "prompt": "If no policy mentions an action, the request is:", "options": ["Allowed", "Implicitly denied", "Logged only", "Allowed for admins"], "correct": 1,
+     "explanation": "Default deny."},
+    {"type": "single", "prompt": "What does a permission boundary do?", "options": ["Grants all permissions", "Sets the maximum permissions a role can have", "Encrypts data", "Creates users"], "correct": 1,
+     "explanation": "Allows must also be within the boundary."},
+    {"type": "single", "prompt": "Which condition key restricts access to principals in your organisation?", "options": ["aws:SourceIp", "aws:PrincipalOrgID", "aws:CurrentTime", "aws:UserAgent"], "correct": 1,
+     "explanation": "Useful in resource policies."},
+    {"type": "single", "prompt": "In Azure, access is granted by:", "options": ["Bucket policies", "RBAC role assignments of a role to a principal at a scope", "Security groups only", "SCPs"], "correct": 1,
+     "explanation": "Scopes: management group, subscription, resource group, resource."},
+    {"type": "truefalse", "prompt": "A resource policy with Principal '*' and no conditions can make a resource public.", "correct": true,
+     "explanation": "Avoid or restrict with conditions."}
+  ]
+}

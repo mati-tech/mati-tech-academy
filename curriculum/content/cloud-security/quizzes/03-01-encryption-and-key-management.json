@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: encryption and keys",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In envelope encryption, what does KMS protect directly?", "options": ["All your data", "The data keys used to encrypt the data", "Network traffic", "Passwords"], "correct": 1,
+     "explanation": "Data is encrypted locally with data keys."},
+    {"type": "single", "prompt": "What does separation of duties for keys mean?", "options": ["One person does everything", "Key administrators can manage keys but not use them to decrypt data", "Keys are shared", "No logs"], "correct": 1,
+     "explanation": "Applications use; admins manage."},
+    {"type": "single", "prompt": "What happens to data if its KMS key is deleted?", "options": ["Nothing", "It becomes permanently unreadable", "It's decrypted automatically", "It moves to another region"], "correct": 1,
+     "explanation": "Protect and alert on deletion."},
+    {"type": "single", "prompt": "Which protects national ID numbers from database administrators?", "options": ["Disk encryption only", "Application-level field encryption with a key DBAs can't use", "Longer passwords", "A bigger database"], "correct": 1,
+     "explanation": "DBAs see ciphertext."},
+    {"type": "single", "prompt": "When do external key managers fit best?", "options": ["Every small app", "Strict sovereignty requirements where keys must stay outside the provider", "Never", "Test environments"], "correct": 1,
+     "explanation": "Highest effort and availability dependence."},
+    {"type": "truefalse", "prompt": "'Encrypted at rest' doesn't protect data from a compromised role that has decrypt permission.", "correct": true,
+     "explanation": "Access control on keys matters."}
+  ]
+}

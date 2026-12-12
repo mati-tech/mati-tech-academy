@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: logging and detection",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which log shows who changed cloud resources?", "options": ["Application logs", "Control-plane audit logs such as CloudTrail or Activity Log", "CDN logs", "DNS logs only"], "correct": 1,
+     "explanation": "Enable organisation-wide, all regions."},
+    {"type": "single", "prompt": "Where should audit logs be stored?", "options": ["In each workload account, deletable by admins", "In a central log archive account with immutability", "On laptops", "Nowhere"], "correct": 1,
+     "explanation": "Out of an attacker's reach."},
+    {"type": "single", "prompt": "Which event should always trigger a critical alert?", "options": ["DescribeInstances", "StopLogging or DeleteTrail", "GetObject by the app role", "ListBuckets by monitoring"], "correct": 1,
+     "explanation": "Defence evasion."},
+    {"type": "single", "prompt": "Why alert on activity in unused regions?", "options": ["It's expensive", "Attackers often operate where nobody is watching, e.g. crypto-mining", "Regions are illegal", "It slows DNS"], "correct": 1,
+     "explanation": "Also block with guardrails."},
+    {"type": "single", "prompt": "What does a SIEM add?", "options": ["Faster CPUs", "Correlation of logs and alerts across cloud, identity, endpoints and network", "Encryption", "Backups"], "correct": 1,
+     "explanation": "With routing and runbooks."},
+    {"type": "truefalse", "prompt": "Managed threat detection should be enabled in every account and region of the organisation.", "correct": true,
+     "explanation": "Gaps are where attackers go."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: secure delivery",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "When is the cheapest time to fix a misconfigured security group defined in Terraform?", "options": ["After an incident", "In the pull request, caught by IaC scanning", "During the annual audit", "Never"], "correct": 1,
+     "explanation": "Shift left."},
+    {"type": "single", "prompt": "Why back pipeline checks with organisation guardrails?", "options": ["Pipelines are slow", "Changes can bypass pipelines, e.g. manual console edits", "Guardrails replace code review", "They're free"], "correct": 1,
+     "explanation": "Defence in depth."},
+    {"type": "single", "prompt": "Which credential model suits CI/CD deployments to the cloud?", "options": ["Long-lived admin keys", "OIDC federation with roles scoped by repo, branch and environment", "Root credentials", "Shared passwords"], "correct": 1,
+     "explanation": "No stored secrets."},
+    {"type": "single", "prompt": "How do you introduce a new IaC scanner into an old repository?", "options": ["Block every finding immediately", "Report first, block new high findings, fix the backlog with owners", "Disable it", "Ignore findings"], "correct": 1,
+     "explanation": "Gradual gating."},
+    {"type": "single", "prompt": "What does admission control in Kubernetes enforce?", "options": ["Billing", "Policies on resources as they're created, such as signed images only", "DNS records", "Node sizes"], "correct": 1,
+     "explanation": "Kyverno or Gatekeeper."},
+    {"type": "truefalse", "prompt": "Whoever controls the deployment pipeline effectively controls the cloud environment.", "correct": true,
+     "explanation": "Secure it like production."}
+  ]
+}

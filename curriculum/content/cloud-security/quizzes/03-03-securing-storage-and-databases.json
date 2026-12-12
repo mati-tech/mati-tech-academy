@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: storage and databases",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the most effective control against accidentally public buckets?", "options": ["Naming conventions", "Block public access at the account or organisation level", "Strong passwords", "Bigger buckets"], "correct": 1,
+     "explanation": "Overrides individual mistakes."},
+    {"type": "single", "prompt": "How should a partner get temporary access to one file?", "options": ["Make the bucket public", "A short-lived pre-signed URL", "Share the root password", "Email the access key"], "correct": 1,
+     "explanation": "Minimal scope and time."},
+    {"type": "single", "prompt": "Where should a production database be reachable from?", "options": ["The internet", "Only private networks, from the application tier", "Any developer laptop", "Partners directly"], "correct": 1,
+     "explanation": "Isolated subnets."},
+    {"type": "single", "prompt": "Which tool discovers sensitive data in S3?", "options": ["Amazon Macie", "Route 53", "CloudFront", "EC2"], "correct": 0,
+     "explanation": "Purview and Sensitive Data Protection on other clouds."},
+    {"type": "single", "prompt": "Why monitor snapshot sharing?", "options": ["Snapshots are small", "Attackers can copy all data by sharing snapshots with their own account", "It affects DNS", "It's required for backups"], "correct": 1,
+     "explanation": "Alert and block public sharing."},
+    {"type": "truefalse", "prompt": "Copying production personal data to test environments is a good practice for realistic tests.", "correct": false,
+     "explanation": "Use synthetic or masked data."}
+  ]
+}

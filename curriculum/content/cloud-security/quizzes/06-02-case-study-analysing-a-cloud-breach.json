@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: breach analysis",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What was EduPay's initial access?", "options": ["A zero-day", "A long-lived access key committed to a public repository", "Physical theft", "DNS hijacking"], "correct": 1,
+     "explanation": "Prevent with no long-lived keys and secret scanning."},
+    {"type": "single", "prompt": "Which control worked during the attack?", "options": ["Budget alerts", "The SCP blocking StopLogging", "GuardDuty routing", "Least privilege"], "correct": 1,
+     "explanation": "Logs stayed intact."},
+    {"type": "single", "prompt": "Why did GuardDuty not help in time?", "options": ["It was disabled", "Its finding wasn't routed to anyone", "It can't detect mining", "It only works on Azure"], "correct": 1,
+     "explanation": "Findings need owners and on-call routing."},
+    {"type": "single", "prompt": "Which guardrail would have stopped the snapshot exfiltration?", "options": ["Longer passwords", "An SCP denying snapshot sharing outside the organisation", "More regions", "Bigger instances"], "correct": 1,
+     "explanation": "Plus an alert on sharing attempts."},
+    {"type": "single", "prompt": "What is the main lesson of the case?", "options": ["One control is enough", "Several layered controls each could have broken the attack chain", "Breaches can't be prevented", "Blame the developer"], "correct": 1,
+     "explanation": "Defence in depth."},
+    {"type": "truefalse", "prompt": "The downloaded export files with parent and student data make this a personal data breach requiring legal assessment.", "correct": true,
+     "explanation": "Notification duties may apply."}
+  ]
+}

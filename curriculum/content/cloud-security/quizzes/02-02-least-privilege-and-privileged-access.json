@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: least privilege",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How do you find which permissions a role actually uses?", "options": ["Guess", "Access analysis from activity logs (Access Analyzer, last accessed, IAM Recommender)", "Grant admin and wait", "Ask the attacker"], "correct": 1,
+     "explanation": "Then reduce the policy."},
+    {"type": "single", "prompt": "How should people sign in to cloud accounts?", "options": ["Shared IAM users", "Federation from the corporate identity provider with MFA", "Root accounts", "Access keys in email"], "correct": 1,
+     "explanation": "No local users with long-lived credentials."},
+    {"type": "single", "prompt": "What is just-in-time access?", "options": ["Permanent admin", "Time-limited elevation on request, with approval and logging", "Access only on Fridays", "Anonymous access"], "correct": 1,
+     "explanation": "Azure PIM, AWS temporary elevated access."},
+    {"type": "single", "prompt": "Which permission enables privilege escalation if unrestricted?", "options": ["s3:ListBucket", "iam:PassRole", "cloudwatch:GetMetricData", "ec2:DescribeImages"], "correct": 1,
+     "explanation": "Pass a powerful role to new compute."},
+    {"type": "single", "prompt": "What should root/global admin accounts have?", "options": ["Access keys for automation", "Hardware-key MFA, no access keys, alerts on use", "Shared passwords", "Daily use"], "correct": 1,
+     "explanation": "Used only for tasks that require them."},
+    {"type": "truefalse", "prompt": "Break-glass accounts should be tested and monitored periodically.", "correct": true,
+     "explanation": "Otherwise they may fail when needed."}
+  ]
+}

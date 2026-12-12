@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: cloud security fundamentals",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Who is responsible for patching the guest OS on an IaaS virtual machine?", "options": ["The provider", "The customer", "Nobody", "The hardware vendor"], "correct": 1,
+     "explanation": "In IaaS the guest OS is yours."},
+    {"type": "single", "prompt": "Which responsibility stays with the customer in every service model?", "options": ["Physical security", "Hypervisor patching", "Identity, data and service configuration", "Hardware replacement"], "correct": 2,
+     "explanation": "Even in SaaS."},
+    {"type": "single", "prompt": "What causes most cloud breaches?", "options": ["Provider data centre break-ins", "Customer misconfigurations and leaked credentials", "Hardware faults", "Solar flares"], "correct": 1,
+     "explanation": "Public buckets, leaked keys, excessive permissions."},
+    {"type": "single", "prompt": "Why is identity called the new perimeter?", "options": ["Firewalls don't exist in the cloud", "Cloud resources are controlled by API calls from anywhere with valid credentials", "Passwords are optional", "Networks are always public"], "correct": 1,
+     "explanation": "Protect credentials and permissions."},
+    {"type": "single", "prompt": "What provides visibility into who changed what in a cloud account?", "options": ["Network taps", "Audit logs such as CloudTrail or Activity Log", "Antivirus", "Email"], "correct": 1,
+     "explanation": "Turn them on everywhere."},
+    {"type": "truefalse", "prompt": "Using a managed database means the customer no longer controls who can access it.", "correct": false,
+     "explanation": "Access and configuration remain yours."}
+  ]
+}

@@ -547,9 +547,7 @@
      "course": "infrastructure-as-code"
     },
     {
-     "title": "Cloud security",
-     "division": "cybersecurity",
-     "note": "Coming soon.",
+     "course": "cloud-security",
      "optional": true
     }
    ]
@@ -590,9 +588,7 @@
      "course": "infrastructure-as-code"
     },
     {
-     "title": "Cloud security",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "cloud-security"
     },
     {
      "course": "system-design"
@@ -2243,9 +2239,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Cloud security",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "cloud-security"
     },
     {
      "title": "Secure coding and application security",
@@ -2399,9 +2393,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Cloud security",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "cloud-security"
     },
     {
      "title": "Security architecture",
@@ -2605,9 +2597,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Cloud security",
-     "division": "cybersecurity",
-     "note": "Coming soon.",
+     "course": "cloud-security",
      "optional": true
     }
    ]

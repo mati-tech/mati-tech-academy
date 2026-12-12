@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: network security",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How should the database security group allow traffic?", "options": ["From 0.0.0.0/0", "Only from the application tier's security group on the database port", "From the whole VPC on all ports", "Not at all"], "correct": 1,
+     "explanation": "Reference groups, specific ports."},
+    {"type": "single", "prompt": "What's a safer alternative to opening SSH to the internet?", "options": ["Use port 2222", "Session Manager, Bastion or an identity-aware proxy", "Disable logs", "Use a weak password"], "correct": 1,
+     "explanation": "No open inbound port."},
+    {"type": "single", "prompt": "What does egress filtering help prevent?", "options": ["Slow websites", "Data exfiltration and connections to attacker servers", "DNS caching", "Billing"], "correct": 1,
+     "explanation": "Allow-list destinations."},
+    {"type": "single", "prompt": "How should new WAF rules be introduced?", "options": ["Block mode immediately everywhere", "Count/log mode, tune, then block", "Never enable them", "Only at night"], "correct": 1,
+     "explanation": "Avoid blocking legitimate users."},
+    {"type": "single", "prompt": "What do flow logs provide?", "options": ["Application errors", "Records of accepted and rejected network connections", "User passwords", "Code coverage"], "correct": 1,
+     "explanation": "Visibility for investigations."},
+    {"type": "truefalse", "prompt": "In zero trust access, being on the corporate network grants access by itself.", "correct": false,
+     "explanation": "Every request is authenticated and authorised."}
+  ]
+}
