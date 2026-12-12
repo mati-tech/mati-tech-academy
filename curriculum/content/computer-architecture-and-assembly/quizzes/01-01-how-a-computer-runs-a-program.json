@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: how a computer runs a program",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does the program counter (rip on x86-64) hold?", "options": ["The result of the last addition", "The address of the next instruction", "The number of programs running", "The clock speed"], "correct": 1,
+     "explanation": "Jumps and calls change it."},
+    {"type": "single", "prompt": "In the von Neumann model, where are programs stored while they run?", "options": ["In separate program-only hardware", "In memory, alongside data", "Only on the SSD", "In the ALU"], "correct": 1,
+     "explanation": "Instructions are just numbers in memory."},
+    {"type": "single", "prompt": "Which is the correct order of the basic cycle?", "options": ["Execute, fetch, decode", "Fetch, decode, execute", "Decode, execute, fetch", "Fetch, execute, decode"], "correct": 1,
+     "explanation": "Then the program counter is updated."},
+    {"type": "single", "prompt": "Which is fastest to access?", "options": ["RAM", "SSD", "A register", "A network drive"], "correct": 2,
+     "explanation": "Registers are inside the CPU."},
+    {"type": "single", "prompt": "Why isn't clock speed alone a good measure of performance?", "options": ["Clocks are inaccurate", "Instructions per cycle, memory waits and cores also matter", "GHz is a unit of memory", "All CPUs run at the same speed"], "correct": 1,
+     "explanation": "A memory access can cost hundreds of cycles."},
+    {"type": "truefalse", "prompt": "The ALU is the part of the CPU that performs arithmetic and logic operations.", "correct": true,
+     "explanation": "Arithmetic logic unit."}
+  ]
+}

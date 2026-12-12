@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: caches",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the typical size of a cache line on x86-64?", "options": ["8 bytes", "64 bytes", "4 KB", "1 MB"], "correct": 1,
+     "explanation": "Reading one int brings 64 bytes into the cache."},
+    {"type": "single", "prompt": "Reading array elements one after another mainly benefits from:", "options": ["Temporal locality", "Spatial locality", "Branch prediction", "Virtual memory"], "correct": 1,
+     "explanation": "Neighbouring data arrives in the same line."},
+    {"type": "single", "prompt": "Why is column-by-column traversal of a row-major C array slow?", "options": ["It does more additions", "Consecutive accesses are far apart, so almost every access misses the cache", "C forbids it", "The compiler removes the loop"], "correct": 1,
+     "explanation": "Same work, poor locality."},
+    {"type": "single", "prompt": "Roughly how much slower is a main-memory access than an L1 cache hit?", "options": ["About the same", "About 2×", "About 50–100×", "About 1,000,000×"], "correct": 2,
+     "explanation": "Around 1 ns versus 50–100 ns."},
+    {"type": "single", "prompt": "What is false sharing?", "options": ["Sharing passwords", "Threads writing different variables on the same cache line, slowing each other", "Reading uninitialised memory", "A cache that lies"], "correct": 1,
+     "explanation": "Separate hot per-thread data onto different lines."},
+    {"type": "truefalse", "prompt": "Two algorithms with the same big-O complexity always run at about the same speed.", "correct": false,
+     "explanation": "Memory access patterns can make a large difference."}
+  ]
+}

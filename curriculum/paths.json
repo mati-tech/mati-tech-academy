@@ -2584,9 +2584,7 @@
      "course": "c-programming"
     },
     {
-     "title": "Computer architecture and assembly",
-     "division": "computer-hardware-architecture",
-     "note": "Coming soon."
+     "course": "computer-architecture-and-assembly"
     },
     {
      "title": "Malware analysis in a safe lab",
@@ -2631,9 +2629,7 @@
      "course": "c-programming"
     },
     {
-     "title": "Computer architecture and assembly",
-     "division": "computer-hardware-architecture",
-     "note": "Coming soon."
+     "course": "computer-architecture-and-assembly"
     },
     {
      "title": "Reverse engineering fundamentals",
@@ -2776,9 +2772,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Computer architecture and assembly",
-     "division": "computer-hardware-architecture",
-     "note": "Coming soon."
+     "course": "computer-architecture-and-assembly"
     },
     {
      "course": "embedded-systems-programming"
@@ -2819,9 +2813,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Computer architecture and assembly",
-     "division": "computer-hardware-architecture",
-     "note": "Coming soon."
+     "course": "computer-architecture-and-assembly"
     },
     {
      "course": "embedded-systems-programming"
@@ -2977,9 +2969,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Computer architecture and assembly",
-     "division": "computer-hardware-architecture",
-     "note": "Coming soon."
+     "course": "computer-architecture-and-assembly"
     },
     {
      "title": "Hardware design with HDLs",

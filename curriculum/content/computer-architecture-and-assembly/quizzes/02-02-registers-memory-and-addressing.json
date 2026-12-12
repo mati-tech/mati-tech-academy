@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: registers and addressing",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which register is the lowest byte of rax?", "options": ["ah", "al", "ax", "eax"], "correct": 1,
+     "explanation": "ax is 16 bits, eax 32 bits."},
+    {"type": "single", "prompt": "What does mov eax, 5 do to the upper 32 bits of rax?", "options": ["Leaves them unchanged", "Sets them to zero", "Sets them to ones", "Copies eax into them"], "correct": 1,
+     "explanation": "Writing a 32-bit register zero-extends into the 64-bit register."},
+    {"type": "single", "prompt": "Which operand reads p[i] from an int array (p in rdi, i in rcx)?", "options": ["[rdi + rcx]", "[rdi + rcx*4]", "[rdi*4 + rcx]", "[rcx + 4]"], "correct": 1,
+     "explanation": "int is 4 bytes."},
+    {"type": "single", "prompt": "What does lea rax, [rdi + rdi*2] do?", "options": ["Loads memory at rdi*3", "Computes rdi × 3 into rax without accessing memory", "Stores rax", "Jumps"], "correct": 1,
+     "explanation": "lea only computes addresses."},
+    {"type": "single", "prompt": "Which instruction is invalid on x86-64?", "options": ["mov rax, [rbx]", "mov [rbx], rax", "mov [rax], [rbx]", "add rax, [rbx]"], "correct": 2,
+     "explanation": "At most one memory operand."},
+    {"type": "truefalse", "prompt": "In Intel syntax, the destination operand comes first.", "correct": true,
+     "explanation": "AT&T syntax reverses the order."}
+  ]
+}

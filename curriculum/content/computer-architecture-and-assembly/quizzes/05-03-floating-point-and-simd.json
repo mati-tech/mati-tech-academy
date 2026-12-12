@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: floating point and SIMD",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why is 0.1 + 0.2 == 0.3 false in C?", "options": ["A compiler bug", "0.1, 0.2 and 0.3 can't be represented exactly in binary, so rounding differs", "Doubles have no fractions", "== doesn't work on doubles"], "correct": 1,
+     "explanation": "Compare with a tolerance."},
+    {"type": "single", "prompt": "About how many significant decimal digits does a float have?", "options": ["3", "7", "15", "32"], "correct": 1,
+     "explanation": "double has about 15–16."},
+    {"type": "single", "prompt": "What is NaN == NaN?", "options": ["true", "false", "undefined", "1"], "correct": 1,
+     "explanation": "NaN is not equal to anything, including itself."},
+    {"type": "single", "prompt": "What does addps xmm0, xmm1 do?", "options": ["Adds one double", "Adds four packed floats in parallel", "Adds integers", "Adds a pointer"], "correct": 1,
+     "explanation": "p = packed, s = single precision."},
+    {"type": "single", "prompt": "Where does a function return a double in System V AMD64?", "options": ["rax", "xmm0", "the stack", "rdx"], "correct": 1,
+     "explanation": "Floating-point arguments go in xmm0–xmm7."},
+    {"type": "truefalse", "prompt": "Floating-point numbers are a good choice for exact money calculations.", "correct": false,
+     "explanation": "Use integer cents or decimal types."}
+  ]
+}

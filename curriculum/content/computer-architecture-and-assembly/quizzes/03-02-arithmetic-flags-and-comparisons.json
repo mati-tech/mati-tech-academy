@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: arithmetic and flags",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which flag signals unsigned overflow?", "options": ["ZF", "SF", "CF", "OF"], "correct": 2,
+     "explanation": "OF signals signed overflow."},
+    {"type": "single", "prompt": "What does cmp rax, rbx do?", "options": ["Copies rbx into rax", "Computes rax − rbx, sets flags and discards the result", "Swaps the registers", "Jumps if equal"], "correct": 1,
+     "explanation": "Then a conditional jump reads the flags."},
+    {"type": "single", "prompt": "Which jump should follow cmp for unsigned \"less than\"?", "options": ["jl", "jb", "jg", "jo"], "correct": 1,
+     "explanation": "Below/above are unsigned; less/greater are signed."},
+    {"type": "single", "prompt": "What is the usual way to check whether rax is zero?", "options": ["cmp rax, rax", "test rax, rax followed by jz/je", "mov rax, 0", "inc rax"], "correct": 1,
+     "explanation": "test ANDs the register with itself."},
+    {"type": "single", "prompt": "Before idiv rcx for a signed 64-bit division, what must you do?", "options": ["Clear rcx", "Sign-extend rax into rdx with cqo", "Set rdx to 1", "Nothing"], "correct": 1,
+     "explanation": "idiv divides rdx:rax."},
+    {"type": "truefalse", "prompt": "sar keeps the sign bit when shifting right, so it divides signed numbers by powers of two (rounding down).", "correct": true,
+     "explanation": "shr fills with zeros."}
+  ]
+}

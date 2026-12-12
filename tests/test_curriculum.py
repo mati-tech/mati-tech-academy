@@ -172,6 +172,9 @@ def test_real_content_is_valid():
     emb = contents["embedded-systems-programming"]
     assert len(emb.lessons) == 18 and all(l.quiz for l in emb.lessons) and emb.capstone
     assert sum(1 for l in emb.lessons if l.practice) == 6
+    arch = contents["computer-architecture-and-assembly"]
+    assert len(arch.lessons) == 18 and all(l.quiz for l in arch.lessons) and arch.capstone
+    assert sum(1 for l in arch.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

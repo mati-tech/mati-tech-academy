@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: first assembly program",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Where does a Linux x86-64 program without the C library start?", "options": ["main", "_start", "init", "start.c"], "correct": 1,
+     "explanation": "It must be declared global."},
+    {"type": "single", "prompt": "Which register holds the system call number?", "options": ["rdi", "rax", "rsp", "rip"], "correct": 1,
+     "explanation": "Arguments go in rdi, rsi, rdx, r10, r8, r9."},
+    {"type": "single", "prompt": "What does len equ $ - msg compute?", "options": ["The address of msg", "The number of bytes between msg and the current position: the string's length", "The exit status", "A system call number"], "correct": 1,
+     "explanation": "$ is the current address."},
+    {"type": "single", "prompt": "What happens if a program never calls exit?", "options": ["It exits normally", "The CPU runs whatever bytes follow and the program usually crashes", "It loops forever safely", "The assembler adds exit automatically"], "correct": 1,
+     "explanation": "Always end with the exit system call."},
+    {"type": "single", "prompt": "Which commands build hello.asm into an executable?", "options": ["gcc hello.asm", "nasm -f elf64 hello.asm -o hello.o and ld hello.o -o hello", "as -intel hello.asm", "make hello"], "correct": 1,
+     "explanation": "NASM assembles, ld links."},
+    {"type": "truefalse", "prompt": "xor edi, edi is a common way to set rdi to zero.", "correct": true,
+     "explanation": "Writing edi also clears the upper half of rdi."}
+  ]
+}

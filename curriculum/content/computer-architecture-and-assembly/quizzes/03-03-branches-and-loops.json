@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: branches and loops",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "To implement if (x > 10) { … } with signed x, compilers usually emit:", "options": ["cmp x, 10 / jg then-part", "cmp x, 10 / jle skip-then-part", "jmp then-part", "test x, 10"], "correct": 1,
+     "explanation": "Jump on the opposite condition to skip the body."},
+    {"type": "single", "prompt": "What is a NASM local label?", "options": ["A label in .data", "A label starting with a dot, scoped to the previous non-dot label", "A label exported with global", "A comment"], "correct": 1,
+     "explanation": "So each function can have its own .loop and .end."},
+    {"type": "single", "prompt": "In the factorial loop, why can jnz follow dec directly?", "options": ["jnz ignores flags", "dec sets ZF when the counter reaches zero", "dec sets CF", "jnz compares with 5"], "correct": 1,
+     "explanation": "No separate cmp needed."},
+    {"type": "single", "prompt": "A program exits with status 720. What does the shell show?", "options": ["720", "208", "0", "255"], "correct": 1,
+     "explanation": "Exit statuses are one byte: 720 mod 256 = 208."},
+    {"type": "single", "prompt": "Which gdb command executes one machine instruction?", "options": ["next", "stepi", "finish", "run"], "correct": 1,
+     "explanation": "Also written si."},
+    {"type": "truefalse", "prompt": "Compilers often place the loop test at the bottom of the loop to save a jump per iteration.", "correct": true,
+     "explanation": "With a check before entering the loop."}
+  ]
+}

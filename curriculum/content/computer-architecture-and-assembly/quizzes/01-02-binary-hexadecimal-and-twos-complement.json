@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: binary and two's complement",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is 0x2F in decimal?", "options": ["32", "47", "215", "29"], "correct": 1,
+     "explanation": "2 × 16 + 15."},
+    {"type": "single", "prompt": "What is the 8-bit two's complement pattern of −1?", "options": ["0000 0001", "1000 0001", "1111 1111", "1111 1110"], "correct": 2,
+     "explanation": "Invert 0000 0001 and add 1."},
+    {"type": "single", "prompt": "What is the range of an 8-bit signed (two's complement) integer?", "options": ["0 to 255", "−127 to 127", "−128 to 127", "−256 to 255"], "correct": 2,
+     "explanation": "The top bit has weight −128."},
+    {"type": "single", "prompt": "uint8_t x = 250; x = x + 10; What is x?", "options": ["260", "4", "255", "Undefined"], "correct": 1,
+     "explanation": "Unsigned arithmetic wraps modulo 256."},
+    {"type": "single", "prompt": "On x86-64, how is 0x12345678 stored in memory from the lowest address?", "options": ["12 34 56 78", "78 56 34 12", "87 65 43 21", "34 12 78 56"], "correct": 1,
+     "explanation": "Little-endian: least significant byte first."},
+    {"type": "truefalse", "prompt": "In C, signed integer overflow is well-defined and always wraps around.", "correct": false,
+     "explanation": "It's undefined behaviour; unsigned overflow wraps."}
+  ]
+}

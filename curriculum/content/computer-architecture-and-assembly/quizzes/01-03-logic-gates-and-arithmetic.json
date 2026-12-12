@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: gates and adders",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is 1 XOR 1?", "options": ["0", "1", "2", "Undefined"], "correct": 0,
+     "explanation": "XOR is 1 only when the inputs differ."},
+    {"type": "single", "prompt": "In a half adder, which gate produces the carry?", "options": ["OR", "XOR", "AND", "NOT"], "correct": 2,
+     "explanation": "The sum is A XOR B."},
+    {"type": "single", "prompt": "Why is NAND called universal?", "options": ["It's the fastest gate", "Any logic circuit can be built from NAND gates alone", "It works in every country", "It has three inputs"], "correct": 1,
+     "explanation": "Nand2Tetris builds a computer from it."},
+    {"type": "single", "prompt": "Adding 100 + 50 as 8-bit signed numbers gives −106. Which flag shows the problem?", "options": ["Carry", "Overflow", "Zero", "None"], "correct": 1,
+     "explanation": "Two positives produced a negative."},
+    {"type": "single", "prompt": "Why do real CPUs avoid simple ripple-carry adders for 64-bit numbers?", "options": ["They give wrong results", "Each bit waits for the previous carry, which is slow", "They use too little power", "They can't handle negative numbers"], "correct": 1,
+     "explanation": "Carry-lookahead computes carries in parallel."},
+    {"type": "truefalse", "prompt": "The same adder circuit works for both signed and unsigned numbers.", "correct": true,
+     "explanation": "That's a key advantage of two's complement."}
+  ]
+}

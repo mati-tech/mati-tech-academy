@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: from C to machine code",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which gcc option stops after producing assembly?", "options": ["-E", "-S", "-c", "-o"], "correct": 1,
+     "explanation": "-E preprocesses only; -c produces an object file."},
+    {"type": "single", "prompt": "What does the linker do?", "options": ["Expands macros", "Combines object files and libraries and resolves addresses", "Optimises loops", "Runs the program"], "correct": 1,
+     "explanation": "Undefined symbols are filled in."},
+    {"type": "single", "prompt": "Which command disassembles an object file in Intel syntax?", "options": ["gcc -E file.o", "objdump -d -M intel file.o", "nm -intel file.o", "ld -S file.o"], "correct": 1,
+     "explanation": "nm lists symbols."},
+    {"type": "single", "prompt": "Why can -O3 code be longer than -O1 code but faster?", "options": ["It adds debug code", "It may vectorise loops, handling several elements per instruction plus leftovers", "It removes optimisations", "It's never faster"], "correct": 1,
+     "explanation": "Shorter isn't always faster."},
+    {"type": "single", "prompt": "In the sum example, where does the function receive its first argument?", "options": ["rax", "rdi", "rsp", "the stack"], "correct": 1,
+     "explanation": "System V: rdi, rsi, rdx, rcx, r8, r9."},
+    {"type": "truefalse", "prompt": "Benchmarks should be done on code compiled without optimisation.", "correct": false,
+     "explanation": "-O0 code is deliberately simple and slow."}
+  ]
+}

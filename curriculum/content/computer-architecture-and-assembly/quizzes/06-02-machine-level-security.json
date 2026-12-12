@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: machine-level security",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why is a stack buffer overflow dangerous?", "options": ["It uses too much RAM", "It can overwrite saved registers and the return address, changing where ret jumps", "It slows the CPU", "It deletes files"], "correct": 1,
+     "explanation": "Locals sit below the return address."},
+    {"type": "single", "prompt": "What does a stack canary do?", "options": ["Encrypts the stack", "Detects that the area before the return address was overwritten, and aborts", "Makes the stack executable", "Randomises addresses"], "correct": 1,
+     "explanation": "It turns silent corruption into a safe stop."},
+    {"type": "single", "prompt": "What does NX (non-executable memory) prevent?", "options": ["Reading data", "Executing bytes placed in data areas such as the stack", "System calls", "Function calls"], "correct": 1,
+     "explanation": "Page permissions forbid execution."},
+    {"type": "single", "prompt": "What does ASLR do?", "options": ["Checks array bounds", "Loads code, libraries, heap and stack at random addresses each run", "Speeds up memory", "Disables interrupts"], "correct": 1,
+     "explanation": "Attackers can't rely on fixed addresses."},
+    {"type": "single", "prompt": "Which tool finds out-of-bounds accesses during testing?", "options": ["objdump", "AddressSanitizer (-fsanitize=address)", "nm", "ld"], "correct": 1,
+     "explanation": "It reports the exact line and variable."},
+    {"type": "truefalse", "prompt": "With canaries, NX and ASLR enabled, buffer overflow bugs no longer need fixing.", "correct": false,
+     "explanation": "They are mitigations; the bug still crashes the program or may be exploitable."}
+  ]
+}

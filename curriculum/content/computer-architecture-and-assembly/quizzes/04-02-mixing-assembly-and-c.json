@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: assembly and C",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What makes an assembly function callable from C?", "options": ["extern in the .asm file", "global in the .asm file and a matching declaration in C", "A comment", "Putting it in .data"], "correct": 1,
+     "explanation": "Then link both object files together."},
+    {"type": "single", "prompt": "Why use lea rdi, [fmt] with default rel instead of mov rdi, fmt in a PIE program?", "options": ["It's shorter", "PIE requires addresses relative to rip; absolute addresses cause relocation errors", "mov can't load addresses", "lea reads memory"], "correct": 1,
+     "explanation": "The program can be loaded at any address."},
+    {"type": "single", "prompt": "Why set eax to 0 before calling printf from assembly?", "options": ["It's the return value", "For variadic calls, al holds the number of vector registers used for arguments", "To clear the stack", "printf requires eax = format length"], "correct": 1,
+     "explanation": "Here no floating-point arguments are passed."},
+    {"type": "single", "prompt": "What does call printf wrt ..plt do?", "options": ["Calls printf through the procedure linkage table", "Writes to a file", "Inlines printf", "Disables PIE"], "correct": 0,
+     "explanation": "The dynamic linker resolves it at run time."},
+    {"type": "single", "prompt": "Which gdb command shows the chain of active function calls?", "options": ["stepi", "bt", "x", "info flags"], "correct": 1,
+     "explanation": "Back-trace."},
+    {"type": "truefalse", "prompt": "When you link with gcc, your assembly can define main instead of _start.", "correct": true,
+     "explanation": "The C runtime's start-up code calls main."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: pipelines and branches",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does pipelining do?", "options": ["Runs one instruction at a time from start to finish", "Overlaps the stages of several instructions", "Doubles the clock speed", "Adds more memory"], "correct": 1,
+     "explanation": "Like doing laundry in overlapping loads."},
+    {"type": "single", "prompt": "What happens when a branch is mispredicted?", "options": ["The program crashes", "Speculative work is discarded and the pipeline restarts on the correct path", "The branch is skipped", "Nothing"], "correct": 1,
+     "explanation": "It costs roughly 15–20 cycles."},
+    {"type": "single", "prompt": "Why was the sorted data faster in the branchy version?", "options": ["Fewer elements", "The branch pattern became predictable", "Sorting moved data to registers", "The compiler skipped the loop"], "correct": 1,
+     "explanation": "Same work, fewer mispredictions."},
+    {"type": "single", "prompt": "Why did the -O2 build run equally fast on random and sorted data?", "options": ["-O2 disables the loop", "The compiler replaced the branch with branch-free code", "-O2 sorts the data", "Caches were larger"], "correct": 1,
+     "explanation": "For example conditional moves or vector instructions."},
+    {"type": "single", "prompt": "Which is a data hazard?", "options": ["An instruction needs a result that isn't ready yet", "Two programs running at once", "A cache line of 64 bytes", "A syscall"], "correct": 0,
+     "explanation": "Forwarding and out-of-order execution reduce its cost."},
+    {"type": "truefalse", "prompt": "Spectre and Meltdown exploited side effects of speculative execution.", "correct": true,
+     "explanation": "Mitigations now exist in hardware, OSes and compilers."}
+  ]
+}

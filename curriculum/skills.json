@@ -656,5 +656,19 @@
   "school": "robotics-embedded-systems",
   "description": "Designs for low power and robustness with watchdogs and safe states, and tests firmware logic on a host computer.",
   "evidence": "Unit-tests firmware logic on a PC and documents how the device recovers from faults."
+ },
+ {
+  "slug": "cpu-architecture",
+  "name": "Processor architecture",
+  "school": "computer-hardware-architecture",
+  "description": "Explains how processors execute instructions: registers, memory, instruction sets, pipelines, caches and privilege levels.",
+  "evidence": "Explains the performance difference between two versions of a program in terms of caches or branch prediction."
+ },
+ {
+  "slug": "assembly-programming",
+  "name": "Assembly programming",
+  "school": "computer-hardware-architecture",
+  "description": "Writes, builds and debugs x86-64 assembly programs and functions that follow the System V calling convention and interoperate with C.",
+  "evidence": "Implements and tests an assembly function called from C, and reads compiler-generated assembly."
  }
 ]

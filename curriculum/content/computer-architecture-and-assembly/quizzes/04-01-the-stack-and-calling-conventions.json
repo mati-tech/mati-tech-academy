@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: stack and calling convention",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does call f do?", "options": ["Jumps to f only", "Pushes the return address, then jumps to f", "Pops into rip", "Saves all registers"], "correct": 1,
+     "explanation": "ret pops that address back into rip."},
+    {"type": "single", "prompt": "In System V AMD64, where is the third integer argument?", "options": ["rcx", "rdx", "r8", "On the stack"], "correct": 1,
+     "explanation": "rdi, rsi, rdx, rcx, r8, r9."},
+    {"type": "single", "prompt": "Which register must a function restore before returning?", "options": ["rax", "rcx", "rbx", "rdi"], "correct": 2,
+     "explanation": "rbx, rbp and r12–r15 are callee-saved."},
+    {"type": "single", "prompt": "What alignment must rsp have at the moment of a call?", "options": ["4 bytes", "8 bytes", "16 bytes", "Any"], "correct": 2,
+     "explanation": "C library functions may crash otherwise."},
+    {"type": "single", "prompt": "A function pushes rbx at the start but forgets to pop it. What happens at ret?", "options": ["Nothing", "ret pops the saved rbx value as the return address and jumps to the wrong place", "The assembler fixes it", "rbx is reset"], "correct": 1,
+     "explanation": "Keep pushes and pops balanced."},
+    {"type": "truefalse", "prompt": "The x86-64 stack grows towards lower addresses.", "correct": true,
+     "explanation": "push decreases rsp."}
+  ]
+}

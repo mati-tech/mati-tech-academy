@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: instruction sets",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does an ISA define?", "options": ["The chip's cache sizes", "The instructions, registers, encodings and memory model visible to software", "The price of the processor", "The operating system"], "correct": 1,
+     "explanation": "Cache sizes belong to the microarchitecture."},
+    {"type": "single", "prompt": "Intel Core and AMD Ryzen processors can run the same programs because they share:", "options": ["The same microarchitecture", "The same ISA (x86-64)", "The same factory", "The same cache"], "correct": 1,
+     "explanation": "Their internal designs differ."},
+    {"type": "single", "prompt": "Which is typical of a RISC load–store architecture?", "options": ["Arithmetic directly on memory operands", "Only load and store instructions access memory", "Instructions up to 15 bytes long", "No registers"], "correct": 1,
+     "explanation": "x86 can operate on memory directly."},
+    {"type": "single", "prompt": "Which ISA is an open standard without licence fees?", "options": ["x86-64", "Arm", "RISC-V", "AVR"], "correct": 2,
+     "explanation": "Anyone can implement RISC-V."},
+    {"type": "single", "prompt": "How can x86-64 programs run on an Arm-based Mac?", "options": ["They run natively", "Through binary translation such as Rosetta 2, or by recompiling", "Only in a browser", "They can't at all"], "correct": 1,
+     "explanation": "Different ISAs need translation or recompilation."},
+    {"type": "truefalse", "prompt": "Modern x86 processors internally break complex instructions into simpler micro-operations.", "correct": true,
+     "explanation": "That's one reason the CISC/RISC distinction has blurred."}
+  ]
+}

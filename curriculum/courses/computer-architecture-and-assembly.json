@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "slug": "computer-architecture-and-assembly",
+ "title": "Computer Architecture and Assembly",
+ "division": "computer-hardware-architecture",
+ "level": "intermediate",
+ "summary": "How computers really run programs: binary data, logic, processors, instruction sets, x86-64 assembly with NASM, the stack and calling conventions, C interoperability, caches, pipelines, SIMD, privilege levels and machine-level security.",
+ "audience": "Programmers who know C (our C Programming course) and want to understand what happens underneath: students of computer science or engineering, future systems, embedded and security engineers. You need a Linux environment (a VM, WSL or a cloud machine) on an x86-64 computer.",
+ "outcomes": [
+  "Represent integers, characters and floating-point numbers in binary and hexadecimal",
+  "Explain how logic gates build arithmetic and how a processor executes instructions",
+  "Compare instruction set architectures and read compiler-generated assembly",
+  "Write, build and debug x86-64 assembly programs with NASM and gdb",
+  "Write assembly functions that follow the System V calling convention and work with C",
+  "Explain caches, pipelines, branch prediction, SIMD, privilege levels and machine-level security protections"
+ ],
+ "tools": [
+  "A Linux environment on x86-64 (Ubuntu or Debian in a VM, WSL 2, or a cloud machine)",
+  "NASM, gcc, ld, objdump and gdb (sudo apt install nasm build-essential gdb)",
+  "A text editor",
+  "Compiler Explorer (godbolt.org) in a browser"
+ ],
+ "tags": [
+  "computer architecture",
+  "assembly",
+  "x86-64",
+  "nasm",
+  "cpu",
+  "binary",
+  "two's complement",
+  "calling convention",
+  "cache",
+  "pipeline",
+  "simd",
+  "gdb",
+  "systems programming"
+ ],
+ "duration_hours": [
+  35,
+  50
+ ],
+ "prerequisites": [
+  "c-programming"
+ ],
+ "sources": [
+  {
+   "title": "Intel 64 and IA-32 Architectures Software Developer's Manuals",
+   "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html"
+  },
+  {
+   "title": "System V AMD64 ABI",
+   "url": "https://gitlab.com/x86-psABIs/x86-64-ABI"
+  },
+  {
+   "title": "NASM documentation",
+   "url": "https://www.nasm.us/docs.php"
+  },
+  {
+   "title": "Bryant and O'Hallaron: Computer Systems, A Programmer's Perspective (book site)",
+   "url": "https://csapp.cs.cmu.edu/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Inside a computer",
+   "description": "How programs run, how data is represented, and how logic computes.",
+   "lessons": [
+    {
+     "title": "How a computer runs a program",
+     "objectives": [
+      "Describe the CPU, memory and buses",
+      "Explain the fetch–decode–execute cycle"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Binary, hexadecimal and two's complement",
+     "objectives": [
+      "Convert between number bases",
+      "Represent negative numbers and detect overflow"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Logic gates and arithmetic",
+     "objectives": [
+      "Build adders from logic gates",
+      "Relate gates to CPU arithmetic"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "The processor",
+   "description": "Instruction sets, registers and how C becomes machine code.",
+   "lessons": [
+    {
+     "title": "Instruction set architectures",
+     "objectives": [
+      "Compare CISC and RISC",
+      "Place x86-64, Arm and RISC-V"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Registers, memory and addressing",
+     "objectives": [
+      "Name the x86-64 registers",
+      "Use addressing modes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "From C to machine code",
+     "objectives": [
+      "Follow compiling, assembling and linking",
+      "Read compiler output and disassembly"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Assembly basics",
+   "description": "First programs, arithmetic, flags and control flow.",
+   "lessons": [
+    {
+     "title": "Your first assembly program",
+     "objectives": [
+      "Build and run a NASM program",
+      "Make Linux system calls"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Arithmetic, flags and comparisons",
+     "objectives": [
+      "Use arithmetic and logic instructions",
+      "Read the flags"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Branches and loops",
+     "objectives": [
+      "Write conditional jumps",
+      "Translate if, while and for into assembly"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Functions and memory",
+   "description": "The stack, calling conventions, C interoperability and data structures.",
+   "lessons": [
+    {
+     "title": "The stack and calling conventions",
+     "objectives": [
+      "Explain call, ret and stack frames",
+      "Follow the System V AMD64 convention"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Mixing assembly and C",
+     "objectives": [
+      "Call assembly from C and C from assembly",
+      "Debug with gdb"
+     ],
+     "minutes": 35
+    },
+    {
+     "title": "Arrays, pointers and strings in assembly",
+     "objectives": [
+      "Walk arrays and strings",
+      "Use scaled addressing"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Performance",
+   "description": "Caches, pipelines and parallel instructions.",
+   "lessons": [
+    {
+     "title": "The memory hierarchy and caches",
+     "objectives": [
+      "Explain locality and cache lines",
+      "Measure cache effects"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Pipelines and branch prediction",
+     "objectives": [
+      "Explain pipelining and hazards",
+      "Understand branch prediction"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Floating point and SIMD",
+     "objectives": [
+      "Explain IEEE 754 floating point",
+      "Use SIMD registers"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "The machine and the system",
+   "description": "Privilege, memory protection, security and the final check.",
+   "lessons": [
+    {
+     "title": "Privilege levels, interrupts and virtual memory",
+     "objectives": [
+      "Explain user and kernel mode",
+      "Explain virtual memory and page faults"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Machine-level security",
+     "objectives": [
+      "Explain memory-safety bugs",
+      "Describe stack canaries, NX and ASLR"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the course",
+      "Pass the final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: privilege and virtual memory",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "In which mode do ordinary programs run on x86-64 Linux?", "options": ["Ring 0 (kernel mode)", "Ring 3 (user mode)", "Real mode", "Supervisor mode"], "correct": 1,
+     "explanation": "The kernel runs in ring 0."},
+    {"type": "single", "prompt": "How does a program request a service from the kernel?", "options": ["By jumping to a kernel address", "With a system call (syscall instruction)", "By disabling interrupts", "By writing to page tables"], "correct": 1,
+     "explanation": "The kernel controls the entry point."},
+    {"type": "single", "prompt": "What does the MMU do?", "options": ["Manages Wi-Fi", "Translates virtual addresses to physical addresses using page tables", "Multiplies matrices", "Schedules processes"], "correct": 1,
+     "explanation": "The TLB caches translations."},
+    {"type": "single", "prompt": "A program first touches a newly allocated heap page. What usually happens?", "options": ["Segmentation fault", "A page fault that the kernel handles by mapping a page, then the program continues", "The program restarts", "Nothing at all"], "correct": 1,
+     "explanation": "Many page faults are normal."},
+    {"type": "single", "prompt": "A program exits with status 139. What happened?", "options": ["It returned 139", "It was killed by signal 11 (SIGSEGV)", "It ran out of disk", "A system call succeeded"], "correct": 1,
+     "explanation": "128 + 11."},
+    {"type": "truefalse", "prompt": "Two processes can use the same virtual address for different data.", "correct": true,
+     "explanation": "Each has its own address space."}
+  ]
+}

@@ -1,0 +1,186 @@
+{
+ "title": "Final quiz: Computer Architecture and Assembly",
+ "pass_mark": 70,
+ "questions": [
+  {
+   "type": "single",
+   "prompt": "What does the instruction pointer (rip) hold?",
+   "options": [
+    "The last result",
+    "The address of the next instruction",
+    "The stack top",
+    "The flags"
+   ],
+   "correct": 1,
+   "explanation": "Jumps, calls and returns change it."
+  },
+  {
+   "type": "single",
+   "prompt": "What is −6 as an 8-bit two's complement number?",
+   "options": [
+    "1000 0110",
+    "1111 1010",
+    "1111 1001",
+    "0000 0110"
+   ],
+   "correct": 1,
+   "explanation": "Invert 0000 0110 to 1111 1001 and add 1."
+  },
+  {
+   "type": "single",
+   "prompt": "Which statement about ISAs is true?",
+   "options": [
+    "Intel and AMD x86-64 chips have the same microarchitecture",
+    "An ISA defines the instructions and registers visible to software; microarchitectures implement it",
+    "RISC means fewer registers",
+    "Programs run on any ISA unchanged"
+   ],
+   "correct": 1,
+   "explanation": "Different chips can implement the same ISA."
+  },
+  {
+   "type": "single",
+   "prompt": "Which operand reads element i (in rcx) of an int array at rdi?",
+   "options": [
+    "[rdi + rcx]",
+    "[rdi + rcx*4]",
+    "[rdi + rcx*8]",
+    "[rcx*4]"
+   ],
+   "correct": 1,
+   "explanation": "int is 4 bytes."
+  },
+  {
+   "type": "single",
+   "prompt": "Which gcc option produces assembly instead of an object file?",
+   "options": [
+    "-c",
+    "-S",
+    "-E",
+    "-g"
+   ],
+   "correct": 1,
+   "explanation": "Add -masm=intel for Intel syntax."
+  },
+  {
+   "type": "single",
+   "prompt": "Which register holds the system call number on Linux x86-64?",
+   "options": [
+    "rdi",
+    "rax",
+    "rsi",
+    "rsp"
+   ],
+   "correct": 1,
+   "explanation": "Arguments go in rdi, rsi, rdx, r10, r8, r9."
+  },
+  {
+   "type": "single",
+   "prompt": "After cmp eax, ebx with eax = −1 (0xFFFFFFFF) and ebx = 1, which of jl (signed less) and jb (unsigned below) jumps?",
+   "options": [
+    "jl only",
+    "jb only",
+    "Both",
+    "Neither"
+   ],
+   "correct": 0,
+   "explanation": "Signed, −1 < 1; unsigned, 0xFFFFFFFF is far above 1."
+  },
+  {
+   "type": "single",
+   "prompt": "In System V AMD64, which registers must a function preserve?",
+   "options": [
+    "rax, rcx, rdx",
+    "rbx, rbp, r12–r15",
+    "rdi, rsi",
+    "All registers"
+   ],
+   "correct": 1,
+   "explanation": "They are callee-saved."
+  },
+  {
+   "type": "single",
+   "prompt": "Why push one register at the start of a function that calls printf?",
+   "options": [
+    "printf needs it",
+    "To restore 16-byte stack alignment (entry rsp is 16n + 8)",
+    "To save rax",
+    "It's required by NASM"
+   ],
+   "correct": 1,
+   "explanation": "C functions can crash on a misaligned stack."
+  },
+  {
+   "type": "single",
+   "prompt": "What does default rel with lea reg, [label] help with?",
+   "options": [
+    "Faster loops",
+    "Position-independent code (PIE)",
+    "Floating point",
+    "System calls"
+   ],
+   "correct": 1,
+   "explanation": "Addresses relative to rip."
+  },
+  {
+   "type": "single",
+   "prompt": "Why is traversing a C 2-D array column by column slow?",
+   "options": [
+    "More additions",
+    "Poor spatial locality: almost every access misses the cache",
+    "The compiler forbids it",
+    "Branch mispredictions only"
+   ],
+   "correct": 1,
+   "explanation": "C arrays are row-major."
+  },
+  {
+   "type": "single",
+   "prompt": "Why can sorting data speed up a loop with an if inside?",
+   "options": [
+    "Fewer elements",
+    "The branch becomes predictable",
+    "Data moves to registers",
+    "It disables the cache"
+   ],
+   "correct": 1,
+   "explanation": "Mispredictions cost 15–20 cycles."
+  },
+  {
+   "type": "single",
+   "prompt": "What does addps do?",
+   "options": [
+    "Adds one double",
+    "Adds four packed single-precision floats",
+    "Adds pointers",
+    "Adds strings"
+   ],
+   "correct": 1,
+   "explanation": "A SIMD instruction."
+  },
+  {
+   "type": "single",
+   "prompt": "A program exits with status 139. What happened?",
+   "options": [
+    "It returned 139",
+    "It was killed by SIGSEGV (signal 11)",
+    "A page fault was handled normally",
+    "It ran out of stack only"
+   ],
+   "correct": 1,
+   "explanation": "128 + 11."
+  },
+  {
+   "type": "single",
+   "prompt": "Which protection detects stack overwrites before a function returns?",
+   "options": [
+    "ASLR",
+    "Stack canaries",
+    "NX",
+    "RELRO"
+   ],
+   "correct": 1,
+   "explanation": "The canary is checked before ret."
+  }
+ ]
+}

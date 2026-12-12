@@ -1,0 +1,18 @@
+{
+  "title": "Check yourself: arrays and strings",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "For long a[] at rdi and i in rcx, which operand reads a[i]?", "options": ["[rdi + rcx]", "[rdi + rcx*4]", "[rdi + rcx*8]", "[rcx + rdi*8]"], "correct": 2,
+     "explanation": "long is 8 bytes."},
+    {"type": "single", "prompt": "How does my_strlen know where the string ends?", "options": ["It's given the length", "It stops at the 0 byte", "At a newline", "At address 0"], "correct": 1,
+     "explanation": "C strings are null-terminated."},
+    {"type": "single", "prompt": "What does movzx edx, byte [rdi] do?", "options": ["Loads 4 bytes", "Loads one byte and fills the rest of edx (and rdx) with zeros", "Stores a byte", "Sign-extends a byte"], "correct": 1,
+     "explanation": "movsx would sign-extend."},
+    {"type": "single", "prompt": "A function's second parameter is a char. Which register holds it?", "options": ["al", "sil (low byte of rsi)", "dil", "cl"], "correct": 1,
+     "explanation": "The second argument is in rsi."},
+    {"type": "single", "prompt": "What does cmovg eax, edx do?", "options": ["Jumps if greater", "Copies edx into eax only if the last comparison was signed greater", "Compares eax and edx", "Moves always"], "correct": 1,
+     "explanation": "A conditional move without branching."},
+    {"type": "truefalse", "prompt": "Assembly code automatically checks array bounds.", "correct": false,
+     "explanation": "No bounds checks: reading past the end is your bug."}
+  ]
+}
