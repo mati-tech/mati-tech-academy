@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: why C# and .NET",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does the C# compiler produce?", "options": ["Python bytecode", "IL code in an assembly (.dll)", "JavaScript", "HTML"], "correct": 1, "explanation": "The CLR then JIT-compiles it."},
+    {"type": "single", "prompt": "Which runs on Linux and macOS as well as Windows?", "options": [".NET Framework 4.8", "Modern .NET (for example .NET 8 or 10)", "Neither", "Only Visual Basic"], "correct": 1, "explanation": "Modern .NET is cross-platform."},
+    {"type": "single", "prompt": "Static typing means:", "options": ["Variables never change", "Types are checked at compile time", "Programs are slow", "No objects"], "correct": 1, "explanation": "Errors are caught before running."},
+    {"type": "single", "prompt": "Which framework builds web APIs in .NET?", "options": ["Unity", "ASP.NET Core", "WPF", "Pandas"], "correct": 1, "explanation": "Fast, cross-platform web framework."},
+    {"type": "single", "prompt": "Which .NET versions are long-term support?", "options": ["Odd-numbered", "Even-numbered", "All", "None"], "correct": 1, "explanation": "LTS gets 3 years of support."},
+    {"type": "truefalse", "prompt": "C# frees unused memory automatically with a garbage collector.", "correct": true, "explanation": "The CLR manages memory."}
+  ]
+}

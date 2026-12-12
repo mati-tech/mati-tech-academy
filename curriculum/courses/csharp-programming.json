@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "csharp-programming",
+ "title": "C# Programming",
+ "division": "programming-languages",
+ "level": "beginner",
+ "summary": "Learn modern C# and .NET: types, control flow and pattern matching, methods, classes, interfaces, records and nullability, collections, LINQ, generics and lambdas, exceptions, files, JSON and async, unit tests, ASP.NET Core web APIs and EF Core.",
+ "audience": "Learners who know basic programming (for example from Programming Fundamentals with Python) and want to build applications, services or games with C# and .NET.",
+ "outcomes": [
+  "Write, build and run C# programs with the .NET CLI",
+  "Use types, control flow, pattern matching and methods confidently",
+  "Design object-oriented code with classes, interfaces, records and nullable types",
+  "Process data with collections, LINQ, generics and lambdas",
+  "Handle errors, files, JSON and asynchronous code, and write unit tests",
+  "Build a small ASP.NET Core web API with Entity Framework Core"
+ ],
+ "tools": [
+  ".NET SDK",
+  "Visual Studio Code with C# Dev Kit or Visual Studio",
+  "xUnit",
+  "ASP.NET Core",
+  "Entity Framework Core"
+ ],
+ "tags": [
+  "c#",
+  "dotnet",
+  "oop",
+  "linq",
+  "asp.net core"
+ ],
+ "duration_hours": [
+  35,
+  50
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python"
+ ],
+ "sources": [
+  {
+   "title": "Microsoft Learn: C# documentation",
+   "url": "https://learn.microsoft.com/en-us/dotnet/csharp/"
+  },
+  {
+   "title": "Microsoft Learn: .NET fundamentals",
+   "url": "https://learn.microsoft.com/en-us/dotnet/fundamentals/"
+  },
+  {
+   "title": "Microsoft Learn: ASP.NET Core",
+   "url": "https://learn.microsoft.com/en-us/aspnet/core/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Getting started with C#",
+   "lessons": [
+    {
+     "title": "Why C# and .NET",
+     "objectives": [
+      "Describe what C# and .NET are used for",
+      "Explain how C# code is compiled and run",
+      "Compare C# with Python"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Set up .NET and your first program",
+     "objectives": [
+      "Install the .NET SDK and an editor",
+      "Create, build and run a console project",
+      "Understand the project file and top-level statements"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Types, variables and operators",
+     "objectives": [
+      "Declare variables with built-in types and var",
+      "Convert between types safely",
+      "Use arithmetic, comparison and logical operators"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Control flow and methods",
+   "lessons": [
+    {
+     "title": "Decisions, loops and pattern matching",
+     "objectives": [
+      "Use if, switch statements and switch expressions",
+      "Write for, foreach, while and do loops",
+      "Apply pattern matching to simplify decisions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Methods and parameters",
+     "objectives": [
+      "Write methods with parameters and return values",
+      "Use optional, named, ref, out and params parameters",
+      "Overload methods and keep them small"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Strings, input and formatting",
+     "objectives": [
+      "Work with strings, interpolation and StringBuilder",
+      "Read and parse user input safely with TryParse",
+      "Format numbers, dates and cultures"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Object-oriented C#",
+   "lessons": [
+    {
+     "title": "Classes, objects and properties",
+     "objectives": [
+      "Define classes with fields, properties and constructors",
+      "Use encapsulation and access modifiers",
+      "Understand reference and value semantics"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Inheritance, interfaces and polymorphism",
+     "objectives": [
+      "Derive classes and override virtual members",
+      "Define and implement interfaces",
+      "Prefer composition and program to interfaces"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Records, structs, enums and nullability",
+     "objectives": [
+      "Use records for immutable data",
+      "Choose between classes, structs and records",
+      "Use enums and nullable reference types to prevent bugs"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Collections, LINQ and generics",
+   "lessons": [
+    {
+     "title": "Arrays, lists and dictionaries",
+     "objectives": [
+      "Use arrays, List<T>, Dictionary<TKey,TValue> and HashSet<T>",
+      "Choose the right collection",
+      "Iterate and modify collections safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "LINQ",
+     "objectives": [
+      "Filter, project, sort and group data with LINQ",
+      "Use method and query syntax",
+      "Understand deferred execution"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Generics, delegates and lambdas",
+     "objectives": [
+      "Write generic methods and classes with constraints",
+      "Use Func, Action and lambda expressions",
+      "Raise and handle events"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Building real programs",
+   "lessons": [
+    {
+     "title": "Exceptions and debugging",
+     "objectives": [
+      "Throw, catch and filter exceptions",
+      "Clean up with using and finally",
+      "Debug with breakpoints and the debugger"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Files, JSON and async",
+     "objectives": [
+      "Read and write files",
+      "Serialise objects with System.Text.Json",
+      "Call APIs with HttpClient using async and await"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Unit testing with xUnit",
+     "objectives": [
+      "Write unit tests with xUnit",
+      "Use theories and test data",
+      "Isolate dependencies with interfaces and fakes"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Building applications",
+   "lessons": [
+    {
+     "title": "Web APIs with ASP.NET Core",
+     "objectives": [
+      "Build minimal API endpoints",
+      "Use dependency injection and configuration",
+      "Validate input and return correct status codes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Data access with Entity Framework Core",
+     "objectives": [
+      "Model entities and a DbContext",
+      "Create and apply migrations",
+      "Query and update data with EF Core"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Read and explain C# programs",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

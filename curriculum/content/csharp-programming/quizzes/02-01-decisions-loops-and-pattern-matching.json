@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: decisions, loops and patterns",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Is if (count) valid C# when count is an int?", "options": ["Yes", "No, conditions must be bool", "Only in loops", "Only with var"], "correct": 1, "explanation": "Write if (count > 0)."},
+    {"type": "single", "prompt": "What does _ mean in a switch expression?", "options": ["An error", "The discard: matches anything else", "A variable named underscore", "Null only"], "correct": 1, "explanation": "The default arm."},
+    {"type": "single", "prompt": "What does obj is string text do?", "options": ["Converts any object to string", "Checks the type and, if it matches, assigns it to text", "Throws if not a string", "Compares strings"], "correct": 1, "explanation": "Type pattern."},
+    {"type": "single", "prompt": "Which loop is best for visiting each item when you don't need the index?", "options": ["for", "foreach", "do-while", "goto"], "correct": 1, "explanation": "Clear and safe."},
+    {"type": "single", "prompt": "Adding items to a List inside a foreach over that list:", "options": ["Works fine", "Throws InvalidOperationException", "Skips the items", "Sorts the list"], "correct": 1, "explanation": "Collection was modified."},
+    {"type": "truefalse", "prompt": "A switch expression returns a value.", "correct": true, "explanation": "Unlike a switch statement."}
+  ]
+}

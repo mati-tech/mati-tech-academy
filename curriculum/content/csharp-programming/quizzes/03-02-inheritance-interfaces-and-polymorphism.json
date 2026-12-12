@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: inheritance and interfaces",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "How many base classes can a C# class have?", "options": ["None", "One", "Two", "Unlimited"], "correct": 1, "explanation": "But many interfaces."},
+    {"type": "single", "prompt": "Which keyword lets a subclass replace a base method polymorphically?", "options": ["new", "override", "static", "sealed"], "correct": 1, "explanation": "The base must be virtual or abstract."},
+    {"type": "single", "prompt": "Can you create an instance of an abstract class?", "options": ["Yes", "No", "Only with new()", "Only in tests"], "correct": 1, "explanation": "Create subclasses."},
+    {"type": "single", "prompt": "Why does OrderService depend on INotifier instead of EmailNotifier?", "options": ["Interfaces are faster", "So any notifier, including test fakes, can be used", "Required by C#", "To avoid async"], "correct": 1, "explanation": "Depend on abstractions."},
+    {"type": "single", "prompt": "Which signals 'can do' capability that many unrelated classes share?", "options": ["Abstract class", "Interface", "Sealed class", "Static class"], "correct": 1, "explanation": "E.g. IDisposable."},
+    {"type": "truefalse", "prompt": "Long if/else chains checking an object's concrete type often indicate missing polymorphism.", "correct": true, "explanation": "Move behaviour into overrides."}
+  ]
+}

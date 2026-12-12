@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: exceptions and debugging",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which rethrows the current exception keeping its stack trace?", "options": ["throw ex;", "throw;", "return ex;", "catch;"], "correct": 1, "explanation": "throw ex; resets the trace."},
+    {"type": "single", "prompt": "In what order should catch blocks appear?", "options": ["General before specific", "Specific before general", "Alphabetical", "It doesn't matter"], "correct": 1, "explanation": "First match wins."},
+    {"type": "single", "prompt": "What does using var writer = new StreamWriter(...) guarantee?", "options": ["Faster writing", "Dispose is called at the end of the scope, even on exceptions", "The file is encrypted", "No exceptions"], "correct": 1, "explanation": "IDisposable cleanup."},
+    {"type": "single", "prompt": "For invalid user input such as \"abc\" for a number, prefer:", "options": ["try/catch around int.Parse", "int.TryParse", "Ignoring it", "A NullReferenceException"], "correct": 1, "explanation": "Expected failure, not exceptional."},
+    {"type": "single", "prompt": "Which debugger key steps into a method call?", "options": ["F10", "F11", "F5", "Ctrl+C"], "correct": 1, "explanation": "F10 steps over."},
+    {"type": "truefalse", "prompt": "Catching NullReferenceException is the recommended fix for null bugs.", "correct": false, "explanation": "Fix the null source; use nullable reference types."}
+  ]
+}

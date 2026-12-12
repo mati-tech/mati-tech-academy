@@ -1,0 +1,21 @@
+{
+  "title": "Final quiz: C# Programming",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does the C# compiler produce?", "options": ["Machine code only", "IL in an assembly, JIT-compiled by the CLR", "Python bytecode", "JavaScript"], "correct": 1, "explanation": "Native AOT is optional."},
+    {"type": "single", "prompt": "Which command builds and runs a project?", "options": ["dotnet new", "dotnet run", "dotnet sln", "dotnet add"], "correct": 1, "explanation": "dotnet run."},
+    {"type": "single", "prompt": "What is 9 / 4 with ints?", "options": ["2.25", "2", "3", "Error"], "correct": 1, "explanation": "Integer division."},
+    {"type": "single", "prompt": "Which type is best for prices?", "options": ["double", "float", "decimal", "long"], "correct": 2, "explanation": "Exact decimal fractions."},
+    {"type": "single", "prompt": "Which safely converts user text to an int?", "options": ["int.Parse", "int.TryParse", "(int)text", "Convert.ToChar"], "correct": 1, "explanation": "Returns false on bad input."},
+    {"type": "single", "prompt": "What does a switch expression's _ arm match?", "options": ["Nothing", "Anything not matched earlier", "Only null", "Only strings"], "correct": 1, "explanation": "The discard."},
+    {"type": "single", "prompt": "Class instances are:", "options": ["Value types", "Reference types", "Always immutable", "Stored in strings"], "correct": 1, "explanation": "Variables hold references."},
+    {"type": "single", "prompt": "Which keyword allows a subclass to replace a virtual method?", "options": ["new", "override", "sealed", "static"], "correct": 1, "explanation": "Polymorphism."},
+    {"type": "single", "prompt": "Two records with identical values compared with ==:", "options": ["Equal", "Not equal", "Compile error", "Random"], "correct": 0, "explanation": "Value equality."},
+    {"type": "single", "prompt": "Which collection gives fast lookup by key?", "options": ["List<T>", "Dictionary<TKey,TValue>", "Queue<T>", "Stack<T>"], "correct": 1, "explanation": "Hash-based."},
+    {"type": "single", "prompt": "When does a LINQ Where query run?", "options": ["When written", "When enumerated", "At compile time", "Never"], "correct": 1, "explanation": "Deferred execution."},
+    {"type": "single", "prompt": "Func<int, string> represents a function that:", "options": ["Takes a string, returns an int", "Takes an int, returns a string", "Returns nothing", "Takes no arguments"], "correct": 1, "explanation": "The last type is the result."},
+    {"type": "single", "prompt": "What should replace task.Result in async code?", "options": ["Thread.Sleep", "await task", "task.Wait()", "Nothing"], "correct": 1, "explanation": "Async all the way."},
+    {"type": "single", "prompt": "Which xUnit attribute runs one test with several inputs?", "options": ["[Fact]", "[Theory]", "[Skip]", "[Test]"], "correct": 1, "explanation": "With InlineData."},
+    {"type": "single", "prompt": "Which EF Core command applies pending migrations?", "options": ["dotnet ef migrations add", "dotnet ef database update", "dotnet build", "dotnet publish"], "correct": 1, "explanation": "Updates the schema."}
+  ]
+}

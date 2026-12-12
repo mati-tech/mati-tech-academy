@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: unit testing with xUnit",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which attribute marks a test that runs with several data sets?", "options": ["[Fact]", "[Theory] with [InlineData]", "[Test]", "[Data]"], "correct": 1, "explanation": "Parameterised tests."},
+    {"type": "single", "prompt": "How do you assert that code throws an ArgumentException?", "options": ["Assert.Equal", "Assert.Throws<ArgumentException>(() => ...)", "try/catch with no assert", "Assert.True(false)"], "correct": 1, "explanation": "Returns the exception for further checks."},
+    {"type": "single", "prompt": "Why does PriceCalculator take an IDiscountRepository?", "options": ["Interfaces are faster", "So tests can pass a fake instead of a database", "To use async", "Required by xUnit"], "correct": 1, "explanation": "Isolation."},
+    {"type": "single", "prompt": "What is the structure of a good test?", "options": ["Act, Arrange, Ignore", "Arrange, Act, Assert", "Assert, Assert, Assert", "Setup only"], "correct": 1, "explanation": "AAA."},
+    {"type": "single", "prompt": "How should code that depends on the current time be made testable?", "options": ["Call DateTime.Now directly", "Inject TimeProvider", "Sleep in tests", "Avoid testing it"], "correct": 1, "explanation": "Tests control time."},
+    {"type": "truefalse", "prompt": "xUnit creates a new instance of the test class for each test.", "correct": true, "explanation": "Fields are fresh per test."}
+  ]
+}

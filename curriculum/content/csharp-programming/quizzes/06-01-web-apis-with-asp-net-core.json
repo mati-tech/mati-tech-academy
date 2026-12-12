@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: Web APIs with ASP.NET Core",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which result should a successful POST that creates a resource return?", "options": ["200 OK", "201 Created with a Location", "204 No Content", "404 Not Found"], "correct": 1, "explanation": "Results.Created."},
+    {"type": "single", "prompt": "Where does ITodoStore come from in a handler parameter?", "options": ["The JSON body", "Dependency injection", "The query string", "A static field"], "correct": 1, "explanation": "Registered services are injected."},
+    {"type": "single", "prompt": "Which lifetime is typical for an EF Core DbContext?", "options": ["Singleton", "Scoped (per request)", "Transient", "Static"], "correct": 1, "explanation": "One per request."},
+    {"type": "single", "prompt": "Where should production secrets be stored?", "options": ["appsettings.json in Git", "Environment variables or a vault", "In code constants", "In the README"], "correct": 1, "explanation": "User Secrets in development."},
+    {"type": "single", "prompt": "Why does the in-memory store use a lock?", "options": ["For speed", "Requests run concurrently and List<T> isn't thread-safe", "Required by JSON", "To log requests"], "correct": 1, "explanation": "Singletons are shared by all requests."},
+    {"type": "truefalse", "prompt": "Invalid input should return 400 Bad Request (or a validation problem), not 200.", "correct": true, "explanation": "Status codes carry meaning."}
+  ]
+}

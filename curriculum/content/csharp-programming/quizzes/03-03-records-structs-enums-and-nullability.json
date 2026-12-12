@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: records, structs, enums, nullability",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Two records with the same property values compared with ==:", "options": ["Are equal", "Are not equal", "Throw", "Depend on the order created"], "correct": 0, "explanation": "Records use value equality."},
+    {"type": "single", "prompt": "What does a1 with { City = \"York\" } do?", "options": ["Changes a1", "Creates a copy with City changed", "Deletes City", "Compares records"], "correct": 1, "explanation": "Non-destructive mutation."},
+    {"type": "single", "prompt": "Which is a value type?", "options": ["class", "record", "struct", "string"], "correct": 2, "explanation": "Assignment copies the data."},
+    {"type": "single", "prompt": "Why use an enum for order status?", "options": ["Enums are strings", "To replace magic strings with a fixed, checked set of values", "To store prices", "Required for switch"], "correct": 1, "explanation": "Typos become compile errors."},
+    {"type": "single", "prompt": "string? email means:", "options": ["email must not be null", "email may be null", "email is optional in JSON only", "email is a char"], "correct": 1, "explanation": "Nullable reference type."},
+    {"type": "truefalse", "prompt": "The ! operator checks for null at runtime.", "correct": false, "explanation": "It only silences the compiler warning."}
+  ]
+}

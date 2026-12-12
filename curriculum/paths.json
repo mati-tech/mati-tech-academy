@@ -1254,9 +1254,7 @@
      "course": "git-development-workflow"
     },
     {
-     "title": "C# programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "csharp-programming"
     },
     {
      "title": "Desktop application development",
@@ -1302,9 +1300,7 @@
      "course": "git-development-workflow"
     },
     {
-     "title": "C# programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "csharp-programming"
     },
     {
      "course": "linear-algebra-for-computing"
@@ -2949,9 +2945,7 @@
      "course": "programming-fundamentals-python"
     },
     {
-     "title": "C# programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "csharp-programming"
     },
     {
      "course": "linear-algebra-for-computing"

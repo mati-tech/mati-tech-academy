@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: LINQ",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which operator filters a sequence?", "options": ["Select", "Where", "OrderBy", "Sum"], "correct": 1, "explanation": "Select transforms."},
+    {"type": "single", "prompt": "What does Select do?", "options": ["Filters", "Transforms each item into a new form", "Sorts", "Removes duplicates"], "correct": 1, "explanation": "Projection."},
+    {"type": "single", "prompt": "First() on an empty sequence:", "options": ["Returns null", "Throws InvalidOperationException", "Returns 0", "Returns an empty list"], "correct": 1, "explanation": "Use FirstOrDefault."},
+    {"type": "single", "prompt": "When does var q = list.Where(x => x > 1); actually run?", "options": ["Immediately", "When q is iterated, e.g. by ToList or foreach", "Never", "At compile time"], "correct": 1, "explanation": "Deferred execution."},
+    {"type": "single", "prompt": "Which groups orders and lets you sum per group?", "options": ["GroupBy then Select with Sum", "Distinct", "Skip", "Concat"], "correct": 0, "explanation": "g.Key and g.Sum(...)."},
+    {"type": "truefalse", "prompt": "Iterating the same deferred query twice executes it twice.", "correct": true, "explanation": "Materialise with ToList to avoid this."}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: classes and properties",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is the default access level of class members?", "options": ["public", "private", "internal", "protected"], "correct": 1, "explanation": "Members are private by default."},
+    {"type": "single", "prompt": "public string Owner { get; } can be set:", "options": ["Anywhere", "Only in the constructor or initialiser", "Never", "Only by subclasses"], "correct": 1, "explanation": "Read-only property."},
+    {"type": "single", "prompt": "var b = a; b.Deposit(5); where a is a class instance. Does a change?", "options": ["No", "Yes, both refer to the same object", "Only if a is static", "Compile error"], "correct": 1, "explanation": "Reference semantics."},
+    {"type": "single", "prompt": "Why make fields private and offer methods like Deposit?", "options": ["Speed", "To protect invariants such as no negative balance", "Required by C#", "To save memory"], "correct": 1, "explanation": "Encapsulation."},
+    {"type": "single", "prompt": "Which property can be set only during object creation?", "options": ["{ get; set; }", "{ get; init; }", "{ set; }", "{ get; private set; }"], "correct": 1, "explanation": "Init-only setter."},
+    {"type": "truefalse", "prompt": "Two different class objects with the same data are equal with == by default.", "correct": false, "explanation": "== compares references for classes."}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: arrays, lists and dictionaries",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which collection gives fast lookup by key?", "options": ["List<T>", "Dictionary<TKey,TValue>", "Array", "Queue<T>"], "correct": 1, "explanation": "Near constant-time lookup."},
+    {"type": "single", "prompt": "What happens with dict[\"missing\"] for a key not present?", "options": ["Returns null", "Throws KeyNotFoundException", "Returns 0", "Adds the key"], "correct": 1, "explanation": "Use TryGetValue."},
+    {"type": "single", "prompt": "Which is best for checking membership in a large set of unique values?", "options": ["List.Contains", "HashSet.Contains", "Array.IndexOf", "Stack.Peek"], "correct": 1, "explanation": "O(1) on average."},
+    {"type": "single", "prompt": "How do you safely remove all even numbers from a List<int>?", "options": ["Remove inside foreach", "list.RemoveAll(n => n % 2 == 0)", "Set them to null", "Clear the list"], "correct": 1, "explanation": "No modification during iteration."},
+    {"type": "single", "prompt": "Which collection processes items first in, first out?", "options": ["Stack<T>", "Queue<T>", "HashSet<T>", "SortedSet<T>"], "correct": 1, "explanation": "FIFO."},
+    {"type": "truefalse", "prompt": "A method that only needs to loop over items should accept IEnumerable<T>.", "correct": true, "explanation": "The most general interface needed."}
+  ]
+}

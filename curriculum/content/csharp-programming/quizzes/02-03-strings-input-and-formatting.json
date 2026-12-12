@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: strings, input and formatting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does int.TryParse(\"abc\", out int n) return?", "options": ["Throws FormatException", "false", "0", "null"], "correct": 1, "explanation": "n is set to 0 and the method returns false."},
+    {"type": "single", "prompt": "Why use StringBuilder in a loop?", "options": ["Strings are mutable", "To avoid creating many temporary strings", "It sorts text", "It parses numbers"], "correct": 1, "explanation": "Strings are immutable."},
+    {"type": "single", "prompt": "What does 1234.5m.ToString(\"F2\", CultureInfo.InvariantCulture) produce?", "options": ["1234.5", "1234.50", "1,234.50", "1.234,50"], "correct": 1, "explanation": "F2 = fixed, 2 decimals."},
+    {"type": "single", "prompt": "Which culture should be used for storing numbers in files and APIs?", "options": ["The user's current culture", "InvariantCulture", "de-DE", "It doesn't matter"], "correct": 1, "explanation": "Stable, machine-readable format."},
+    {"type": "single", "prompt": "What is \"Lovelace\"[^1]?", "options": ["'L'", "'e'", "'c'", "Error"], "correct": 1, "explanation": "Index from the end."},
+    {"type": "truefalse", "prompt": "string.IsNullOrWhiteSpace returns true for \"   \".", "correct": true, "explanation": "Whitespace only."}
+  ]
+}

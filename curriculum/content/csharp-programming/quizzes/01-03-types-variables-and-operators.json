@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: types, variables and operators",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does 7 / 2 evaluate to when both are int?", "options": ["3.5", "3", "4", "Error"], "correct": 1, "explanation": "Integer division drops the fraction."},
+    {"type": "single", "prompt": "Which type should store money?", "options": ["double", "float", "decimal", "int only"], "correct": 2, "explanation": "Exact decimal fractions."},
+    {"type": "single", "prompt": "After var city = \"Rome\"; what is city's type?", "options": ["dynamic", "object", "string", "var"], "correct": 2, "explanation": "Inferred, still static."},
+    {"type": "single", "prompt": "What is (int)3.99?", "options": ["4", "3", "3.99", "Error"], "correct": 1, "explanation": "Casting truncates."},
+    {"type": "single", "prompt": "What does Math.Round(2.5) return by default?", "options": ["3", "2", "2.5", "Error"], "correct": 1, "explanation": "Banker's rounding to even."},
+    {"type": "truefalse", "prompt": "int.MaxValue + 1 throws an exception by default.", "correct": false, "explanation": "It wraps around unless checked."}
+  ]
+}

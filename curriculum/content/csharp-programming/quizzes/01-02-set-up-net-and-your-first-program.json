@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: setting up .NET",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which command creates a new console project?", "options": ["dotnet run console", "dotnet new console", "dotnet build console", "csc new"], "correct": 1, "explanation": "Then dotnet run."},
+    {"type": "single", "prompt": "Which file holds the target framework and package references?", "options": ["Program.cs", "The .csproj file", "bin/", "README"], "correct": 1, "explanation": "Project file."},
+    {"type": "single", "prompt": "What are top-level statements?", "options": ["Comments at the top", "Code written without an explicit Main method", "Using directives", "Package names"], "correct": 1, "explanation": "The compiler generates Main."},
+    {"type": "single", "prompt": "What does $\"Hi {name}\" do?", "options": ["Creates a variable", "String interpolation inserting name", "Prints dollars", "A regular expression"], "correct": 1, "explanation": "Embedded expressions."},
+    {"type": "single", "prompt": "Which folders should not be committed?", "options": ["src", "bin and obj", "tests", "docs"], "correct": 1, "explanation": "Build output."},
+    {"type": "truefalse", "prompt": "Console.ReadLine() can return null, so its type is string?.", "correct": true, "explanation": "At end of input."}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: generics, delegates and lambdas",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does where T : IComparable<T> allow?", "options": ["T can be anything", "Calling CompareTo on T values", "T must be a string", "T must be a struct"], "correct": 1, "explanation": "A generic constraint."},
+    {"type": "single", "prompt": "Which delegate type takes an int and returns a bool?", "options": ["Action<int>", "Func<int, bool>", "Func<bool, int>", "EventHandler"], "correct": 1, "explanation": "Last type argument is the result."},
+    {"type": "single", "prompt": "Which delegate returns nothing?", "options": ["Func", "Action", "Predicate", "Comparison"], "correct": 1, "explanation": "Action."},
+    {"type": "single", "prompt": "What is x => x * 2?", "options": ["A comparison", "A lambda expression", "A generic class", "An event"], "correct": 1, "explanation": "Inline function."},
+    {"type": "single", "prompt": "How do you subscribe to an event?", "options": ["event = handler", "event += handler", "event.Add()", "new event()"], "correct": 1, "explanation": "Unsubscribe with -=."},
+    {"type": "truefalse", "prompt": "Generics avoid casting and keep type safety compared with using object.", "correct": true, "explanation": "Errors are caught at compile time."}
+  ]
+}

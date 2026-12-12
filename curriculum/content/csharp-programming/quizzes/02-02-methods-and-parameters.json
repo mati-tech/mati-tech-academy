@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: methods and parameters",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a void method return?", "options": ["null", "Nothing", "0", "An empty string"], "correct": 1, "explanation": "No return value."},
+    {"type": "single", "prompt": "Which feature lets a method accept any number of int arguments?", "options": ["ref int", "params int[]", "out int", "optional int"], "correct": 1, "explanation": "Sum(1, 2, 3)."},
+    {"type": "single", "prompt": "What is method overloading?", "options": ["Calling a method too often", "Several methods with the same name but different parameters", "A method that never ends", "Overriding in a subclass"], "correct": 1, "explanation": "Chosen by argument types."},
+    {"type": "single", "prompt": "Which is the clearest way to return a minimum and maximum?", "options": ["Two global variables", "A tuple (int Min, int Max)", "Printing them", "Two ref parameters always"], "correct": 1, "explanation": "Tuples are lightweight."},
+    {"type": "single", "prompt": "A method receives a List<string> and adds an item. Does the caller see it?", "options": ["No, it's a copy of the list", "Yes, the reference points to the same list", "Only with ref", "Only in Release builds"], "correct": 1, "explanation": "Reference types share the object."},
+    {"type": "truefalse", "prompt": "Named arguments such as Greet(\"Bob\", shout: true) can make calls clearer.", "correct": true, "explanation": "Especially for bool flags."}
+  ]
+}

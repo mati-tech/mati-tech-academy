@@ -217,6 +217,9 @@ def test_real_content_is_valid():
     js = contents["javascript-in-depth"]
     assert len(js.lessons) == 18 and all(l.quiz for l in js.lessons) and js.capstone
     assert sum(1 for l in js.lessons if l.practice) == 6
+    csx = contents["csharp-programming"]
+    assert len(csx.lessons) == 18 and all(l.quiz for l in csx.lessons) and csx.capstone
+    assert sum(1 for l in csx.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

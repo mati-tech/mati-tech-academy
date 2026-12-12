@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: files, JSON and async",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which reads a huge file line by line without loading it all?", "options": ["File.ReadAllText", "File.ReadLines", "File.ReadAllLines", "File.Copy"], "correct": 1, "explanation": "It streams lazily."},
+    {"type": "single", "prompt": "Which class serialises objects to JSON in modern .NET?", "options": ["XmlWriter", "JsonSerializer (System.Text.Json)", "BinaryFormatter", "StringBuilder"], "correct": 1, "explanation": "Fast and built in."},
+    {"type": "single", "prompt": "What should you avoid calling on a Task in async code?", "options": ["await", ".Result or .Wait()", "ConfigureAwait", "WhenAll"], "correct": 1, "explanation": "Blocking can deadlock."},
+    {"type": "single", "prompt": "How do you run two independent async calls concurrently?", "options": ["Await each in turn", "Task.WhenAll", "Thread.Sleep", "Parallel.For"], "correct": 1, "explanation": "Start both, await together."},
+    {"type": "single", "prompt": "Why reuse one HttpClient?", "options": ["It's required by JSON", "Creating one per request can exhaust sockets", "It caches files", "It's faster to type"], "correct": 1, "explanation": "Or use IHttpClientFactory."},
+    {"type": "truefalse", "prompt": "Async methods should normally return Task, not void.", "correct": true, "explanation": "async void only for event handlers."}
+  ]
+}

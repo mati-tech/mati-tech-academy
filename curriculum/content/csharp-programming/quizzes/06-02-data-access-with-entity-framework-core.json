@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: Entity Framework Core",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does EF Core do with a LINQ query on a DbSet?", "options": ["Runs it in memory on all rows", "Translates it to SQL that runs in the database", "Ignores it", "Writes it to a file"], "correct": 1, "explanation": "When materialised, e.g. ToListAsync."},
+    {"type": "single", "prompt": "Which command creates a migration from model changes?", "options": ["dotnet ef database drop", "dotnet ef migrations add Name", "dotnet run", "dotnet test"], "correct": 1, "explanation": "Then database update."},
+    {"type": "single", "prompt": "What is the N+1 query problem?", "options": ["Too many columns", "One extra query per item in a loop instead of one query", "Missing primary key", "Using SQLite"], "correct": 1, "explanation": "Use projections or Include."},
+    {"type": "single", "prompt": "Why use AsNoTracking for read-only queries?", "options": ["To allow updates", "It's faster because entities aren't tracked for changes", "It disables SQL", "Required for paging"], "correct": 1, "explanation": "Less overhead."},
+    {"type": "single", "prompt": "Why return DTOs instead of entities from an API?", "options": ["DTOs are required by EF", "To control exposed fields and avoid cycles", "Entities can't be serialised ever", "For speed only"], "correct": 1, "explanation": "API contract separate from the data model."},
+    {"type": "truefalse", "prompt": "EF Core parameterises values in LINQ queries, protecting against SQL injection.", "correct": true, "explanation": "Use FromSql with interpolation for raw SQL."}
+  ]
+}
