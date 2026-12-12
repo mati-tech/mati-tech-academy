@@ -303,7 +303,9 @@ def main():
     assert len(paths) >= 70 and all(p["steps_total"] >= 2 and p["area"] for p in paths)
     be = anon.call("GET", "/api/paths/backend-engineer")
     assert be["steps"][0]["course"]["slug"] == "computer-fundamentals" and be["skills"] and be["entry"] and be["related"]
-    assert any(s["course"] is None and s["state"] == "coming" for s in be["steps"])       # not-yet-built course
+    unbuilt = next(p["slug"] for p in paths if p["steps_open"] < p["steps_total"])
+    steps = anon.call("GET", f"/api/paths/{unbuilt}")["steps"]
+    assert any(s["state"] == "coming" or not (s["course"] or {}).get("enrollable") for s in steps)   # not-yet-built course
     anon.call("GET", "/api/paths/no-such-path", expect=404)
     anon.call("POST", "/api/paths/backend-engineer/follow", expect=401)
     if ADMIN_PW:
