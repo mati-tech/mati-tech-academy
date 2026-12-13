@@ -384,7 +384,7 @@ def test_blueprint_paths_are_all_present():
     paths, problems = load_paths(ROOT, {c.slug for c in courses}, {d.slug for d in divisions},
                                  {c.slug: c.prerequisites for c in courses})
     assert not problems
-    assert len(paths) == 76 and all(p.area and p.entry for p in paths)   # 75 career paths + "Start in tech"
+    assert len(paths) == 77 and all(p.area and p.entry for p in paths)   # 76 career paths + "Start in tech"
 
 
 def test_removed_path_is_retired_not_deleted(tmp_path):
