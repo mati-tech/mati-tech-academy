@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: visual language",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which shot best shows a character's emotion?", "options": ["Extreme wide", "Close-up", "Bird's-eye", "Establishing"], "correct": 1, "explanation": "Faces carry emotion."},
+    {"type": "single", "prompt": "A low-angle shot usually makes the subject look:", "options": ["Weak", "Powerful", "Distant", "Blurred"], "correct": 1, "explanation": "High angles make them look vulnerable."},
+    {"type": "single", "prompt": "Which camera move circles around a subject?", "options": ["Pan", "Orbit (arc)", "Tilt", "Static"], "correct": 1, "explanation": "Great for products."},
+    {"type": "single", "prompt": "Which lens range compresses backgrounds and flatters portraits?", "options": ["16–24mm", "35mm", "85–200mm telephoto", "Fisheye"], "correct": 2, "explanation": "Telephoto."},
+    {"type": "single", "prompt": "In three-point lighting, which light separates the subject from the background?", "options": ["Key", "Fill", "Back/rim", "Practical"], "correct": 2, "explanation": "It outlines the subject."},
+    {"type": "truefalse", "prompt": "You should decide the aspect ratio (16:9 or 9:16) before generating shots.", "correct": true, "explanation": "Cropping later can cut subjects off."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Final quiz: AI Video Creation",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which stage comes before generation in the AI video pipeline?", "options": ["Delivery", "Pre-production (storyboard, shot list, references)", "Colour grading", "Analytics"], "correct": 1, "explanation": "Plan before spending credits."},
+    {"type": "single", "prompt": "A close-up mainly shows:", "options": ["The whole location", "A face and emotion", "A crowd", "The sky"], "correct": 1, "explanation": "Emotion."},
+    {"type": "single", "prompt": "Which camera move circles a product for a hero moment?", "options": ["Pan", "Orbit", "Tilt", "Static"], "correct": 1, "explanation": "Arc around the subject."},
+    {"type": "single", "prompt": "What should a structured prompt usually start with?", "options": ["Quality keywords like 8k", "The most important elements: camera and subject/action", "The file name", "Negative words"], "correct": 1, "explanation": "Most important first."},
+    {"type": "single", "prompt": "Image-to-video gives more control because:", "options": ["It's free", "You design the first frame", "It has no limits", "It needs no prompt"], "correct": 1, "explanation": "Composition and character are fixed."},
+    {"type": "single", "prompt": "Which best keeps a recurring character consistent across many shots?", "options": ["New description each time", "References, an identical character block and a character LoRA", "Random seeds", "Longer clips"], "correct": 1, "explanation": "Consistency techniques."},
+    {"type": "single", "prompt": "What is a logline?", "options": ["A camera log", "A one-sentence story summary", "A subtitle line", "A file list"], "correct": 1, "explanation": "Who wants what, against what."},
+    {"type": "single", "prompt": "What is an animatic?", "options": ["A timed storyboard with temporary sound", "A cartoon filter", "A render preset", "A LoRA"], "correct": 0, "explanation": "Tests timing."},
+    {"type": "single", "prompt": "The 180-degree rule keeps:", "options": ["Credits low", "Characters on consistent sides of the screen", "Clips short", "Colours warm"], "correct": 1, "explanation": "Don't cross the line."},
+    {"type": "single", "prompt": "In ComfyUI, which node runs the generation steps?", "options": ["VAE Decode", "KSampler", "Save Image", "Load Image"], "correct": 1, "explanation": "Seed, steps, CFG."},
+    {"type": "single", "prompt": "Which tool joins clips and makes a 9:16 version from the command line?", "options": ["FFmpeg", "Excel", "Git", "Audacity only"], "correct": 0, "explanation": "Automatable."},
+    {"type": "single", "prompt": "What is ducking in audio mixing?", "options": ["Adding reverb", "Lowering music under speech", "Removing ambience", "Speeding up voice"], "correct": 1, "explanation": "Clear dialogue."},
+    {"type": "single", "prompt": "Correct order in the colour page:", "options": ["Grade then correct", "Correct then grade", "Only grade", "Only export"], "correct": 1, "explanation": "Match first, style second."},
+    {"type": "single", "prompt": "Which is required when publishing a realistic AI scene of an event that never happened on YouTube?", "options": ["Nothing", "Disclosing it as altered or synthetic content", "A 4K export", "Background music"], "correct": 1, "explanation": "Platform rules and the EU AI Act."},
+    {"type": "single", "prompt": "Which advert practice is not acceptable?", "options": ["A strong hook", "An AI person posing as a real customer with a genuine testimonial", "Multiple variations", "A clear call to action"], "correct": 1, "explanation": "Misleading endorsement."}
+  ]
+}

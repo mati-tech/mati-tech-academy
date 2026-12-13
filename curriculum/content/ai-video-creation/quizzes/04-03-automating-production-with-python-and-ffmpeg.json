@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: automation with Python and FFmpeg",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is FFmpeg?", "options": ["A video generator model", "A free command-line tool for processing video and audio", "A social network", "A colour grading app only"], "correct": 1, "explanation": "Trim, join, convert, subtitle."},
+    {"type": "single", "prompt": "Three 3-second clips joined with two 0.5-second crossfades last:", "options": ["9 s", "8 s", "7 s", "10 s"], "correct": 1, "explanation": "Each overlap removes 0.5 s."},
+    {"type": "single", "prompt": "Which tool checks a video's resolution and duration?", "options": ["ffprobe", "Audacity", "Git", "Notepad"], "correct": 0, "explanation": "Part of FFmpeg."},
+    {"type": "single", "prompt": "Where should API keys for generation services be kept?", "options": ["In the script", "In environment variables or a secret store", "In the video title", "In Git"], "correct": 1, "explanation": "Never commit them."},
+    {"type": "single", "prompt": "What should you do with an LLM-generated shot list?", "options": ["Use it unchanged", "Review and edit it", "Delete it", "Publish it"], "correct": 1, "explanation": "LLMs make mistakes and clichés."},
+    {"type": "truefalse", "prompt": "Prompts, workflows and scripts should be version-controlled, while large media files usually stay out of Git.", "correct": true, "explanation": "Keep the recipe, not every output."}
+  ]
+}

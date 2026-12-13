@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: continuity",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does the 180-degree rule prevent?", "options": ["Overexposure", "Characters appearing to swap sides on screen", "Long clips", "Credit waste"], "correct": 1, "explanation": "Keep the camera on one side of the line."},
+    {"type": "single", "prompt": "How can you continue a shot seamlessly into the next?", "options": ["Use a new random prompt", "Use the last frame of shot A as the first frame of shot B", "Change the style", "Add a fade"], "correct": 1, "explanation": "Or use scene extension."},
+    {"type": "single", "prompt": "What is a match cut?", "options": ["A cut between shots with similar shapes or motion", "A fade to black", "Removing audio", "A jump in time"], "correct": 0, "explanation": "E.g. coin to planet."},
+    {"type": "single", "prompt": "When selecting takes, what should you check first?", "options": ["File size", "Whether it tells the story the shot needs", "The seed", "The thumbnail"], "correct": 1, "explanation": "Story, then continuity, then artefacts."},
+    {"type": "single", "prompt": "Which transition should be used most?", "options": ["Spinning cube", "The simple hard cut", "Star wipe", "Generated morph"], "correct": 1, "explanation": "Transitions need purpose."},
+    {"type": "truefalse", "prompt": "In AI video, continuity happens automatically because the same model is used.", "correct": false, "explanation": "Each shot is generated independently."}
+  ]
+}

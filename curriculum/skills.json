@@ -1006,5 +1006,26 @@
   "school": "programming-languages",
   "description": "Builds tested .NET applications using exceptions, files, JSON, async, xUnit, ASP.NET Core and EF Core.",
   "evidence": "Ships a tested ASP.NET Core web API backed by EF Core."
+ },
+ {
+  "slug": "ai-video-generation",
+  "name": "AI video generation",
+  "school": "artificial-intelligence",
+  "description": "Writes structured prompts and uses text-to-video, image-to-video, references and ComfyUI workflows to generate consistent cinematic footage.",
+  "evidence": "Generates a consistent multi-shot sequence with a recurring character and a documented, reusable workflow."
+ },
+ {
+  "slug": "video-storytelling",
+  "name": "Video storytelling",
+  "school": "artificial-intelligence",
+  "description": "Plans short films and adverts with visual language, scripts, storyboards, shot lists and continuity.",
+  "evidence": "Turns a one-minute script into a storyboard and shot list that produce a coherent short film."
+ },
+ {
+  "slug": "video-post-production",
+  "name": "Video post-production",
+  "school": "artificial-intelligence",
+  "description": "Edits, sound-designs, grades, subtitles and exports videos for each platform, and publishes them responsibly with disclosure and correct licensing.",
+  "evidence": "Delivers a finished, disclosed video in 16:9 and 9:16 with clean audio, subtitles and licensed music."
  }
 ]

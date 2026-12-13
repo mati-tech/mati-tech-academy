@@ -220,6 +220,9 @@ def test_real_content_is_valid():
     csx = contents["csharp-programming"]
     assert len(csx.lessons) == 18 and all(l.quiz for l in csx.lessons) and csx.capstone
     assert sum(1 for l in csx.lessons if l.practice) == 6
+    av = contents["ai-video-creation"]
+    assert len(av.lessons) == 18 and all(l.quiz for l in av.lessons) and av.capstone
+    assert sum(1 for l in av.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

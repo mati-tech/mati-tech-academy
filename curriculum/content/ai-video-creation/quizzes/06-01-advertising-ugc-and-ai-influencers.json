@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: advertising and UGC",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should the first 3 seconds of a social ad do?", "options": ["Show a long logo animation", "Hook the viewer and stop the scroll", "List legal text", "Stay black"], "correct": 1, "explanation": "Most viewers decide within seconds."},
+    {"type": "single", "prompt": "Why use real product photos as references?", "options": ["They're cheaper", "So the advertised product matches what customers receive", "AI can't make objects", "To avoid music rights"], "correct": 1, "explanation": "Don't misrepresent products."},
+    {"type": "single", "prompt": "Which is not acceptable?", "options": ["A disclosed AI presenter explaining a product", "An AI person presented as a real customer with a genuine experience", "Real reviews used with permission", "A clearly fictional character"], "correct": 1, "explanation": "That's a fake testimonial."},
+    {"type": "single", "prompt": "What is a CTA?", "options": ["A camera type", "A call to action telling viewers what to do", "A colour grade", "A file format"], "correct": 1, "explanation": "E.g. 'Order today'."},
+    {"type": "single", "prompt": "What should you agree with a client before generating video?", "options": ["Nothing", "Brief, concepts and storyboard approval, revisions and formats", "Only the price of credits", "The seed"], "correct": 1, "explanation": "Avoid wasted work."},
+    {"type": "truefalse", "prompt": "Making several ad variations with different hooks helps find what performs best.", "correct": true, "explanation": "A/B testing."}
+  ]
+}

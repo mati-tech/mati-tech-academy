@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: text- and image-to-video",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why do professionals often prefer image-to-video?", "options": ["It's always free", "The first frame is controlled, so composition and consistency are better", "It has no artefacts", "It doesn't need prompts"], "correct": 1, "explanation": "Design the keyframe first."},
+    {"type": "single", "prompt": "What should a motion prompt describe?", "options": ["The whole image again", "Only what moves and how the camera moves", "The music", "The file name"], "correct": 1, "explanation": "The image already defines the look."},
+    {"type": "single", "prompt": "With 50 daily credits and 10 credits per clip, how many clips can you generate per day?", "options": ["5", "10", "50", "500"], "correct": 0, "explanation": "50 / 10 = 5."},
+    {"type": "single", "prompt": "Which is a common generation artefact?", "options": ["Correct shadows", "Morphing faces or extra fingers", "Stable backgrounds", "Accurate text"], "correct": 1, "explanation": "Review every take."},
+    {"type": "single", "prompt": "What does scene extension do?", "options": ["Adds subtitles", "Continues a clip from its last frame", "Changes aspect ratio", "Removes audio"], "correct": 1, "explanation": "Useful for longer shots."},
+    {"type": "truefalse", "prompt": "Text-to-video is a good choice for quick exploration and atmospheric establishing shots.", "correct": true, "explanation": "Less control matters less there."}
+  ]
+}

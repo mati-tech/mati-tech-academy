@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "slug": "ai-video-creation",
+ "title": "AI Video Creation",
+ "division": "artificial-intelligence",
+ "level": "beginner",
+ "summary": "Make cinematic films, ads and social videos with generative AI: visual language, prompting, text- and image-to-video, character consistency, storyboards, ComfyUI workflows, automation, editing in DaVinci Resolve, sound, publishing and responsible use.",
+ "audience": "Beginners and developers who want to produce AI-generated short films, advertisements and social media videos on a small budget, using cloud generation tools and a normal computer.",
+ "outcomes": [
+  "Describe shots with professional camera, lighting and composition language",
+  "Write structured prompts and generate consistent images and video clips",
+  "Plan short films and adverts with scripts, storyboards and shot lists",
+  "Build reusable generation workflows in ComfyUI and automate assembly with Python and FFmpeg",
+  "Edit, sound-design, grade and export finished videos for each platform",
+  "Publish AI video responsibly, with disclosure, licensing and a portfolio"
+ ],
+ "tools": [
+  "Google Flow",
+  "Kling or Higgsfield",
+  "ComfyUI (Comfy Cloud)",
+  "DaVinci Resolve",
+  "ElevenLabs or another voice tool",
+  "Audacity",
+  "FFmpeg"
+ ],
+ "tags": [
+  "generative ai",
+  "video",
+  "filmmaking",
+  "advertising",
+  "content creation"
+ ],
+ "duration_hours": [
+  36,
+  60
+ ],
+ "prerequisites": [
+  "computer-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "Google Flow Help",
+   "url": "https://support.google.com/flow/"
+  },
+  {
+   "title": "ComfyUI documentation",
+   "url": "https://docs.comfy.org/"
+  },
+  {
+   "title": "Blackmagic Design: DaVinci Resolve training",
+   "url": "https://www.blackmagicdesign.com/products/davinciresolve/training"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Foundations of AI video",
+   "lessons": [
+    {
+     "title": "What AI video creators do",
+     "objectives": [
+      "Describe the AI video production pipeline from idea to publishing",
+      "Compare the main generation tools and what each is good at",
+      "Plan a zero-budget cloud-first setup"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Visual language: shots, cameras and light",
+     "objectives": [
+      "Name shot sizes, angles, lenses and camera movements",
+      "Describe lighting setups and colour moods",
+      "Compose frames with intention"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Prompting for images and video",
+     "objectives": [
+      "Write structured prompts with subject, action, camera and style",
+      "Iterate on prompts systematically",
+      "Keep a prompt library"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Generating video",
+   "lessons": [
+    {
+     "title": "Text-to-video and image-to-video",
+     "objectives": [
+      "Choose between text-to-video and image-to-video",
+      "Generate keyframes and animate them",
+      "Manage credits and generation limits"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Camera movement and cinematic style",
+     "objectives": [
+      "Direct dolly, tracking, orbit and crane moves",
+      "Create a consistent visual style across clips",
+      "Avoid common AI motion artefacts"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Characters and consistency",
+     "objectives": [
+      "Design a reusable character with reference images",
+      "Keep faces, clothing and locations consistent",
+      "Animate characters, dialogue and lip-sync"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Storytelling",
+   "lessons": [
+    {
+     "title": "Writing short films and scripts",
+     "objectives": [
+      "Structure a story in 30 to 120 seconds",
+      "Write a short screenplay with action and dialogue",
+      "Turn an idea into a logline and beats"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Storyboards and shot lists",
+     "objectives": [
+      "Break a script into shots",
+      "Create a storyboard with AI keyframes",
+      "Write a shot list that drives generation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Continuity across scenes",
+     "objectives": [
+      "Keep lighting, props and positions consistent",
+      "Use scene extension and transitions",
+      "Select and assemble the best takes"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Advanced workflows",
+   "lessons": [
+    {
+     "title": "ComfyUI fundamentals",
+     "objectives": [
+      "Explain nodes, models and connections",
+      "Run and modify an image-generation workflow",
+      "Use Comfy Cloud without a powerful GPU"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Reference control, LoRAs and upscaling",
+     "objectives": [
+      "Guide generation with ControlNet and reference images",
+      "Use LoRAs for styles and characters",
+      "Upscale and interpolate video"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Automating production with Python and FFmpeg",
+     "objectives": [
+      "Generate shot lists and prompts with code and LLMs",
+      "Assemble clips, captions and formats with FFmpeg",
+      "Organise projects, prompts and assets"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Post-production",
+   "lessons": [
+    {
+     "title": "Editing in DaVinci Resolve",
+     "objectives": [
+      "Set up projects and timelines",
+      "Cut to music with good pacing",
+      "Use transitions and titles with restraint"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Voice, music and sound design",
+     "objectives": [
+      "Create voiceovers and character voices",
+      "Layer dialogue, music, ambience and effects",
+      "Use licensed music and sound safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Colour, subtitles and exports",
+     "objectives": [
+      "Match and grade shots for a consistent look",
+      "Add readable subtitles",
+      "Export for YouTube, Shorts, Reels and TikTok"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Commercial work and publishing",
+   "lessons": [
+    {
+     "title": "Advertising, UGC and AI influencers",
+     "objectives": [
+      "Structure ads with hooks, benefits and calls to action",
+      "Produce UGC-style and product videos",
+      "Create fictional influencers responsibly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Publishing, rights and responsible AI",
+     "objectives": [
+      "Disclose AI content as platforms and laws require",
+      "Check model, music and likeness rights for client work",
+      "Grow with analytics and a portfolio"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Critique an AI video production",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: editing in DaVinci Resolve",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you set before importing and editing?", "options": ["Export format only", "Timeline resolution and frame rate", "Thumbnail", "Colour grade"], "correct": 1, "explanation": "Changing later causes problems."},
+    {"type": "single", "prompt": "Which Resolve page is for audio mixing?", "options": ["Color", "Fairlight", "Fusion", "Media"], "correct": 1, "explanation": "Fairlight."},
+    {"type": "single", "prompt": "What is a J-cut?", "options": ["A jump in time", "Audio of the next shot starts before its picture", "A fade to black", "A colour effect"], "correct": 1, "explanation": "Sound leads the picture."},
+    {"type": "single", "prompt": "What does picture lock mean?", "options": ["The project is password protected", "Edit timing is final; sound and colour work begins", "The file is exported", "Clips are deleted"], "correct": 1, "explanation": "No more timing changes."},
+    {"type": "single", "prompt": "Why keep titles in the safe area of 9:16 videos?", "options": ["They render faster", "Platform buttons and captions cover edges", "It's a legal rule", "It saves credits"], "correct": 1, "explanation": "Especially bottom and right."},
+    {"type": "truefalse", "prompt": "You should keep an expensive generated shot long even if it slows the pacing.", "correct": false, "explanation": "Serve the film, not the cost."}
+  ]
+}

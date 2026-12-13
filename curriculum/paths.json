@@ -1927,6 +1927,49 @@
    ]
   },
   {
+   "slug": "ai-video-creator",
+   "title": "AI Video Creator",
+   "area": "AI and machine learning",
+   "level": "beginner",
+   "summary": "Make films, adverts and social videos with generative AI, from script to published portfolio.",
+   "description": "AI video creators plan stories, generate footage with AI tools, edit and sound-design it, and publish it responsibly for brands, clients and their own channels.",
+   "outcomes": [
+    "Plan short films and adverts with scripts, storyboards and shot lists",
+    "Generate consistent footage with AI video tools and ComfyUI",
+    "Edit, mix and export finished videos for every platform",
+    "Publish responsibly with disclosure and licensed assets"
+   ],
+   "entry": "No experience needed. Start with Computer Fundamentals.",
+   "related": [
+    "ai-application-engineer"
+   ],
+   "roles": [
+    "AI Video Creator"
+   ],
+   "steps": [
+    {
+     "course": "computer-fundamentals"
+    },
+    {
+     "course": "ai-video-creation"
+    },
+    {
+     "course": "programming-fundamentals-python",
+     "optional": true
+    },
+    {
+     "title": "Building applications with large language models",
+     "division": "artificial-intelligence",
+     "note": "Coming soon.",
+     "optional": true
+    },
+    {
+     "course": "communication-and-teamwork-for-engineers",
+     "optional": true
+    }
+   ]
+  },
+  {
    "slug": "ai-researcher",
    "title": "AI Researcher",
    "area": "AI and machine learning",

@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: prompting",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which prompt is more likely to give a directed shot?", "options": ["\"a sad woman\"", "\"Close-up, 85mm: a woman with tears on her cheek, soft window light, shallow depth of field\"", "\"8k masterpiece ultra detailed\"", "\"woman, sad, cinematic, best\""], "correct": 1, "explanation": "Concrete camera, light and visual details."},
+    {"type": "single", "prompt": "How many main actions should a 5–10 second clip contain?", "options": ["As many as possible", "One", "At least five", "None"], "correct": 1, "explanation": "Short clips can't hold a whole story."},
+    {"type": "single", "prompt": "Why change only one element between attempts?", "options": ["Tools require it", "To learn which change improved the result", "To use more credits", "It looks better"], "correct": 1, "explanation": "Experiment systematically."},
+    {"type": "single", "prompt": "What does a seed control?", "options": ["The price", "The random starting point, making results repeatable", "The aspect ratio", "The music"], "correct": 1, "explanation": "Same seed and prompt give similar results."},
+    {"type": "single", "prompt": "Where should logos and on-screen text usually be added?", "options": ["In the generation prompt", "In editing", "Never", "In the thumbnail only"], "correct": 1, "explanation": "Generated text is often unreliable."},
+    {"type": "truefalse", "prompt": "Reusing the same character and style descriptions across shot prompts helps consistency.", "correct": true, "explanation": "Consistent wording, consistent results."}
+  ]
+}

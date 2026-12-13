@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: colour, subtitles and exports",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What comes first: correction or grading?", "options": ["Grading", "Correction", "Either", "Neither"], "correct": 1, "explanation": "Neutralise and match, then style."},
+    {"type": "single", "prompt": "Which scope shows brightness levels?", "options": ["Vectorscope", "Waveform", "Histogram of audio", "Loudness meter"], "correct": 1, "explanation": "The vectorscope shows colour."},
+    {"type": "single", "prompt": "What resolution suits YouTube Shorts and Reels?", "options": ["1920×1080", "1080×1920", "1080×1080 only", "640×480"], "correct": 1, "explanation": "Vertical 9:16."},
+    {"type": "single", "prompt": "What is an SRT file?", "options": ["A video codec", "A subtitle file with timings", "A colour LUT", "A project backup"], "correct": 1, "explanation": "Text with timestamps."},
+    {"type": "single", "prompt": "Why export at a generous bitrate?", "options": ["Faster uploads", "Platforms recompress, so a better source keeps quality", "It removes artefacts", "Required for audio"], "correct": 1, "explanation": "Avoid double degradation."},
+    {"type": "truefalse", "prompt": "Burned-in captions help people who watch social videos without sound.", "correct": true, "explanation": "Many viewers watch muted."}
+  ]
+}

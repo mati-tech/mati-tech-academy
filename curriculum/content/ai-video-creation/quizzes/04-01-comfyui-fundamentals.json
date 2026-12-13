@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: ComfyUI fundamentals",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What is a ComfyUI workflow?", "options": ["A video file", "A graph of connected nodes saved as JSON", "A subscription plan", "A camera move"], "correct": 1, "explanation": "Reusable and shareable."},
+    {"type": "single", "prompt": "Which node performs the actual sampling (generation)?", "options": ["VAE Decode", "KSampler", "Save Image", "Load Checkpoint"], "correct": 1, "explanation": "Seed, steps, CFG."},
+    {"type": "single", "prompt": "What does CFG control?", "options": ["File format", "How strictly generation follows the prompt", "Frame rate", "GPU temperature"], "correct": 1, "explanation": "Classifier-free guidance."},
+    {"type": "single", "prompt": "How can you use ComfyUI with a weak laptop GPU?", "options": ["You can't", "Use Comfy Cloud or another hosted service", "Lower the screen resolution", "Use more RAM"], "correct": 1, "explanation": "Runs on server GPUs."},
+    {"type": "single", "prompt": "Why check a model's licence?", "options": ["Licences affect speed", "Some models don't allow commercial use", "To change the seed", "It's not needed"], "correct": 1, "explanation": "Important for client work."},
+    {"type": "truefalse", "prompt": "Dragging a ComfyUI-generated PNG into ComfyUI can restore the workflow that made it.", "correct": true, "explanation": "Stored in metadata."}
+  ]
+}

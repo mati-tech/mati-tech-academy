@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: characters and consistency",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What should you create before generating scenes with a character?", "options": ["The final edit", "A character sheet and reference images", "Thumbnails", "Subtitles"], "correct": 1, "explanation": "Fix the look first."},
+    {"type": "single", "prompt": "Which technique gives the most consistency across many shots?", "options": ["Random prompts", "Training a character LoRA plus references", "Changing styles", "Longer clips"], "correct": 1, "explanation": "Lesson 4.2."},
+    {"type": "single", "prompt": "Why keep dialogue lines short per clip?", "options": ["Credits", "Lip-sync and delivery break down in long lines", "Viewers dislike speech", "Tools ban dialogue"], "correct": 1, "explanation": "Cut between shorter lines."},
+    {"type": "single", "prompt": "Which is acceptable?", "options": ["Using a celebrity's face without consent", "An original fictional character, disclosed as AI where realistic", "Presenting an AI person as a real customer testimonial", "Cloning a friend's voice secretly"], "correct": 1, "explanation": "Respect likeness and don't deceive."},
+    {"type": "single", "prompt": "What does motion control transfer onto your character?", "options": ["Colour grading", "Movement from a reference video", "Subtitles", "Music"], "correct": 1, "explanation": "Natural gestures and moves."},
+    {"type": "truefalse", "prompt": "Pasting the same character description into every prompt improves consistency.", "correct": true, "explanation": "Consistent words, consistent results."}
+  ]
+}

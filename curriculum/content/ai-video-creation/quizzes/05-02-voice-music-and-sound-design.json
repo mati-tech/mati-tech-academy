@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: voice, music and sound",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Roughly how many words fit a 30-second voiceover?", "options": ["10–20", "65–80", "200", "500"], "correct": 1, "explanation": "About 130–160 words per minute."},
+    {"type": "single", "prompt": "What is ducking?", "options": ["Removing all music", "Automatically lowering music when the voice speaks", "Adding echo", "Changing pitch"], "correct": 1, "explanation": "Keeps speech clear."},
+    {"type": "single", "prompt": "Which is acceptable for voice cloning?", "options": ["A celebrity's voice for fun", "Your own voice, or someone's with written permission", "A colleague's voice secretly", "Any voice on YouTube"], "correct": 1, "explanation": "Consent is required."},
+    {"type": "single", "prompt": "What loudness do many streaming platforms normalise to?", "options": ["About −14 LUFS", "0 LUFS", "−40 LUFS", "+6 LUFS"], "correct": 0, "explanation": "Keep true peaks below −1 dBTP."},
+    {"type": "single", "prompt": "Why add continuous ambience under scenes?", "options": ["To fill file size", "It makes scenes feel real and hides cuts between separately generated clips", "It replaces dialogue", "Platforms require it"], "correct": 1, "explanation": "Sound continuity."},
+    {"type": "truefalse", "prompt": "Using a popular commercial song without a licence can get a video muted, blocked or claimed.", "correct": true, "explanation": "Use licensed music."}
+  ]
+}

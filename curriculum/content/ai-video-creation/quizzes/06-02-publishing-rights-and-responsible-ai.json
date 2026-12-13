@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: publishing, rights and responsible AI",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which YouTube upload needs an AI disclosure?", "options": ["A cartoon unicorn in a fantasy world", "A realistic generated scene of an event that never happened", "Colour correction only", "AI-written title ideas"], "correct": 1, "explanation": "Realistic synthetic content."},
+    {"type": "single", "prompt": "Since when do the EU AI Act's Article 50 transparency rules apply?", "options": ["2020", "2 August 2026", "2030", "They never apply"], "correct": 1, "explanation": "Deepfakes must be disclosed."},
+    {"type": "single", "prompt": "Before using free-tier outputs for a client, you should:", "options": ["Assume they're licensed", "Check the tool's terms for commercial use and watermarks", "Remove the watermark yourself", "Ask the platform for views"], "correct": 1, "explanation": "Terms vary by plan."},
+    {"type": "single", "prompt": "Which metric shows where viewers stop watching?", "options": ["Subscriber count", "Retention", "File size", "Upload time"], "correct": 1, "explanation": "Fix drop-off points."},
+    {"type": "single", "prompt": "What makes a portfolio convincing to clients?", "options": ["100 random clips", "A few strong, varied pieces with process breakdowns", "Only thumbnails", "Credit balances"], "correct": 1, "explanation": "Quality and process."},
+    {"type": "truefalse", "prompt": "Creating realistic AI videos of a real person without consent is acceptable if the video is funny.", "correct": false, "explanation": "Likeness rights and harm still apply."}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: camera movement and style",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which move best reveals a city skyline?", "options": ["Static close-up", "Crane up from street level", "Dutch angle", "Extreme close-up"], "correct": 1, "explanation": "Rising moves reveal scale."},
+    {"type": "single", "prompt": "Why combine only one camera move with one subject action per clip?", "options": ["Tools forbid more", "Multiple strong motions often cause artefacts", "It's cheaper", "To avoid sound"], "correct": 1, "explanation": "Simpler motion, cleaner results."},
+    {"type": "single", "prompt": "What keeps separate clips looking like one film?", "options": ["Different styles per shot", "A repeated style block, style references and a shared grade", "Random lenses", "More orbit shots"], "correct": 1, "explanation": "Consistency."},
+    {"type": "single", "prompt": "A subject runs left to right, then right to left in the next shot. This breaks:", "options": ["Aspect ratio", "Screen direction", "Depth of field", "The seed"], "correct": 1, "explanation": "Viewers may think they turned back."},
+    {"type": "single", "prompt": "Motion looks floaty and weightless. A good fix is:", "options": ["Add more keywords like 8k", "Describe weight and speed, shorten the clip, retime in editing", "Switch to 1:1", "Remove the subject"], "correct": 1, "explanation": "Direct the physics."},
+    {"type": "truefalse", "prompt": "Every shot in a cinematic scene should have a camera move.", "correct": false, "explanation": "Static shots give rhythm and calm."}
+  ]
+}

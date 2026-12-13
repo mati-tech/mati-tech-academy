@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: writing short films",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "What does a logline describe?", "options": ["The camera settings", "Who wants what and what stands in the way, in one sentence", "The music", "The credits"], "correct": 1, "explanation": "The story in a sentence."},
+    {"type": "single", "prompt": "Roughly what share of a short film is the confrontation?", "options": ["10%", "About half", "90%", "None"], "correct": 1, "explanation": "Setup and resolution about a quarter each."},
+    {"type": "single", "prompt": "What does 'show, don't tell' mean?", "options": ["Use narration for everything", "Convey feelings and information through images and action", "Never use sound", "Show the script on screen"], "correct": 1, "explanation": "Visual storytelling."},
+    {"type": "single", "prompt": "Which scene is easiest for current AI video models?", "options": ["A crowded sword fight", "One character walking through a simple environment", "Hands assembling a watch", "Ten people dancing in sync"], "correct": 1, "explanation": "Simple single actions."},
+    {"type": "single", "prompt": "What does INT. CAFÉ - DAY indicate in a script?", "options": ["A character name", "A scene heading: interior location and time", "Dialogue", "A transition"], "correct": 1, "explanation": "Screenplay format."},
+    {"type": "truefalse", "prompt": "Social videos should hook viewers in the first few seconds.", "correct": true, "explanation": "Otherwise they scroll away."}
+  ]
+}

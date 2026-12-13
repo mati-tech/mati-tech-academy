@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: control, LoRAs and upscaling",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which control keeps a character's body pose from a reference?", "options": ["Canny", "OpenPose", "Tile", "Seed"], "correct": 1, "explanation": "Pose skeleton."},
+    {"type": "single", "prompt": "What is a LoRA?", "options": ["A video format", "A small add-on file that adapts a base model to a character or style", "A camera lens", "An upscaler"], "correct": 1, "explanation": "Low-rank adaptation."},
+    {"type": "single", "prompt": "What happens if ControlNet strength is too high?", "options": ["Nothing", "Results look stiff and traced", "The video gets longer", "Colours invert"], "correct": 1, "explanation": "Leave the model room."},
+    {"type": "single", "prompt": "What does frame interpolation do?", "options": ["Removes frames", "Creates in-between frames for smoother or slow motion", "Adds subtitles", "Changes aspect ratio"], "correct": 1, "explanation": "E.g. RIFE or FILM."},
+    {"type": "single", "prompt": "Which images may you use to train a character LoRA?", "options": ["Any celebrity photos", "Images you own or have permission to use", "Random web images", "Competitors' adverts"], "correct": 1, "explanation": "Rights and consent."},
+    {"type": "truefalse", "prompt": "You should fix artefacts before upscaling footage.", "correct": true, "explanation": "Upscaling amplifies flaws."}
+  ]
+}

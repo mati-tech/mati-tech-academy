@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: what AI video creators do",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Which stage replaces filming in AI video production?", "options": ["Development", "Generation", "Delivery", "Colour grading"], "correct": 1, "explanation": "Clips are generated instead of shot."},
+    {"type": "single", "prompt": "Why test prompts as images before generating video?", "options": ["Images look better", "Images are cheaper, so you spend video credits only on the best frames", "Video can't use prompts", "It's required by law"], "correct": 1, "explanation": "Save credits."},
+    {"type": "single", "prompt": "What does your own PC mainly do in a cloud-first workflow?", "options": ["Run every video model", "Planning, editing and publishing", "Nothing", "Host the website"], "correct": 1, "explanation": "Generation runs in the cloud."},
+    {"type": "single", "prompt": "Which skill lasts longest as AI tools change?", "options": ["Memorising one tool's buttons", "Storytelling, camera language and editing", "Knowing credit prices", "Collecting models"], "correct": 1, "explanation": "Tools change; craft remains."},
+    {"type": "single", "prompt": "What is a realistic expectation for generated shots?", "options": ["Every take is usable", "Several takes per usable shot", "Only one take is allowed", "Takes never differ"], "correct": 1, "explanation": "Plan for a low hit rate."},
+    {"type": "truefalse", "prompt": "Free generation allowances can change, so you should check them before planning a project.", "correct": true, "explanation": "Providers update limits often."}
+  ]
+}

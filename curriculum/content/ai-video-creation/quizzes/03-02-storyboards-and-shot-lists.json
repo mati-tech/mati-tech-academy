@@ -1,0 +1,12 @@
+{
+  "title": "Check yourself: storyboards and shot lists",
+  "pass_mark": 70,
+  "questions": [
+    {"type": "single", "prompt": "Why storyboard before generating video?", "options": ["It's required by platforms", "To test the visual story and timing cheaply before spending video credits", "To replace editing", "To pick music"], "correct": 1, "explanation": "Fix problems early."},
+    {"type": "single", "prompt": "What is an animatic?", "options": ["A cartoon character", "Storyboard frames timed on a timeline with temporary sound", "A camera move", "A subtitle file"], "correct": 1, "explanation": "Tests pacing."},
+    {"type": "single", "prompt": "Roughly how many shots suit a one-minute short film?", "options": ["1–2", "8–15", "100", "500"], "correct": 1, "explanation": "3–8 seconds each."},
+    {"type": "single", "prompt": "Which column helps you regenerate a shot later?", "options": ["Tool, model, seed and chosen take", "The viewer count", "The thumbnail", "The price of coffee"], "correct": 0, "explanation": "A production log."},
+    {"type": "single", "prompt": "What is an insert shot?", "options": ["A drone shot", "A close shot of a detail such as hands or an object", "The title card", "A wide shot"], "correct": 1, "explanation": "Detail coverage."},
+    {"type": "truefalse", "prompt": "Storyboard frames can often be reused as keyframes for image-to-video.", "correct": true, "explanation": "The work isn't wasted."}
+  ]
+}
