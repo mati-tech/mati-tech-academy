@@ -1,5 +1,7 @@
 # mati-tech Academy
 
+> **AI agents:** start with [`agent.md`](agent.md): the phase plan, progress, infrastructure, workflow and the work log you must update after every task.
+
 The Academy's own learning platform. Teachers build courses from blocks; students learn, take quizzes, hand in homework and get feedback.
 
 Every course is a metro line and every lesson a station. Students see how far along the line they are; each subject gets its own line color.
