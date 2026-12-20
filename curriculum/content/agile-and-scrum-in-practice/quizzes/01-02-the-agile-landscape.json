@@ -1,0 +1,7 @@
+{"title":"Check yourself: the agile landscape","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which approach centres on limiting work in progress to improve flow?","options":["Scrum","Kanban","Waterfall","SAFe"],"correct":1,"explanation":"Visualise, limit WIP, manage flow."},
+{"type":"single","prompt":"Which practices come from Extreme Programming?","options":["Gantt charts","Pair programming, TDD and continuous integration","Stage gates","Annual planning"],"correct":1,"explanation":"Technical excellence."},
+{"type":"single","prompt":"What does Lean focus on?","options":["More documentation","Maximising value and removing waste","Longer releases","Fixed roles"],"correct":1,"explanation":"From the Toyota Production System."},
+{"type":"single","prompt":"Which suits an IT support team with continuous incoming tickets?","options":["Strict 4-week sprints only","Kanban","Waterfall","No process"],"correct":1,"explanation":"Continuous flow."},
+{"type":"single","prompt":"When should a scaled framework be introduced?","options":["Before any team works well","When several teams must coordinate on one product, after single teams work well","Never","Always first"],"correct":1,"explanation":"Fix teams first."},
+{"type":"truefalse","prompt":"Many teams combine Scrum events with XP engineering practices.","correct":true,"explanation":"A common, effective mix."}]}

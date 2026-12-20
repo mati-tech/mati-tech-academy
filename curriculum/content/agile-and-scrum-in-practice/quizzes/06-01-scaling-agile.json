@@ -1,0 +1,7 @@
+{"title":"Check yourself: scaling agile","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which team type needs less cross-team coordination?","options":["Component team","Feature team","QA team","Database team"],"correct":1,"explanation":"End-to-end delivery."},
+{"type":"single","prompt":"How many Product Backlogs should one product have in Nexus and LeSS?","options":["One per team","One","None","One per component"],"correct":1,"explanation":"Single source of work."},
+{"type":"single","prompt":"What is SAFe's periodic joint planning event called?","options":["Sprint Planning","PI Planning","Daily Scrum","Retrospective"],"correct":1,"explanation":"Every 8–12 weeks."},
+{"type":"single","prompt":"What does Conway's law say?","options":["Bigger teams are faster","Systems mirror the communication structure of organisations","WIP equals throughput","Velocity grows"],"correct":1,"explanation":"Design teams and architecture together."},
+{"type":"single","prompt":"What should you do before adopting a scaling framework?","options":["Add more teams","Make single teams effective and reduce dependencies","Buy a tool","Create new titles"],"correct":1,"explanation":"Fix the basics first."},
+{"type":"truefalse","prompt":"Spotify itself describes its squads-and-tribes model as a snapshot, not a framework to copy.","correct":true,"explanation":"Inspiration, not a recipe."}]}

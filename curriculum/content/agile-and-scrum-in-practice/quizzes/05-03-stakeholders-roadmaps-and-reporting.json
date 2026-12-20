@@ -1,0 +1,7 @@
+{"title":"Check yourself: stakeholders and roadmaps","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is the main regular touchpoint with stakeholders in Scrum?","options":["Daily Scrum","Sprint Review","Retrospective","Refinement only"],"correct":1,"explanation":"Inspect the increment together."},
+{"type":"single","prompt":"What does an outcome-based roadmap show?","options":["Exact feature dates for two years","Goals and measurable outcomes at decreasing certainty","Developer schedules","Budget lines"],"correct":1,"explanation":"Now, Next, Later."},
+{"type":"single","prompt":"Why prefer a burn-up chart over a burn-down?","options":["It's prettier","Scope changes are visible","It hides risk","It needs no data"],"correct":1,"explanation":"Total scope line."},
+{"type":"single","prompt":"With a fixed date, what should flex?","options":["Quality","Scope","Nothing","The date"],"correct":1,"explanation":"Most valuable first."},
+{"type":"single","prompt":"Which is a vanity metric?","options":["Share of orders paid online","Story points delivered","Customer retention","Time to restore service"],"correct":1,"explanation":"Doesn't show value."},
+{"type":"truefalse","prompt":"Promising fixed scope, date and budget together for uncertain work is low-risk.","correct":false,"explanation":"Quality or people pay the price."}]}

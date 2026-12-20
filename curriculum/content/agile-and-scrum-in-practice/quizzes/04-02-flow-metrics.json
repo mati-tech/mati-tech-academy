@@ -1,0 +1,7 @@
+{"title":"Check yourself: flow metrics","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is cycle time?","options":["Time from idea to backlog","Time from starting to finishing an item","Sprint length","Meeting time"],"correct":1,"explanation":"Started to done."},
+{"type":"single","prompt":"By Little's Law, WIP 20 and throughput 5 per week give an average cycle time of:","options":["1 week","4 weeks","25 weeks","100 weeks"],"correct":1,"explanation":"20 ÷ 5."},
+{"type":"single","prompt":"Why use percentiles for service expectations?","options":["They look scientific","'85% within N days' is a commitment you can keep; averages hide long tails","They're required","Averages are illegal"],"correct":1,"explanation":"Predictability."},
+{"type":"single","prompt":"A widening band in a cumulative flow diagram means:","options":["Faster delivery","A growing queue, often a bottleneck","Nothing","Fewer items"],"correct":1,"explanation":"Work piling up."},
+{"type":"single","prompt":"Which metric helps catch items getting stuck now?","options":["Throughput last year","Work item age","Team size","Story points"],"correct":1,"explanation":"Ageing work."},
+{"type":"truefalse","prompt":"Flow metrics should be used to rank individual developers.","correct":false,"explanation":"They describe the system, not people."}]}

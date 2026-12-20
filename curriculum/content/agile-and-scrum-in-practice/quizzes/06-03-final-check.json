@@ -1,0 +1,16 @@
+{"title":"Final quiz: Agile and Scrum in Practice","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is an Agile Manifesto value?","options":["Comprehensive documentation over working software","Responding to change over following a plan","Tools over individuals","Contracts over collaboration"],"correct":1,"explanation":"Left side valued more."},
+{"type":"single","prompt":"In which Cynefin domain is experimentation the best approach?","options":["Clear","Complicated","Complex","Chaotic"],"correct":2,"explanation":"Probe, sense, respond."},
+{"type":"single","prompt":"Who is accountable for the Product Backlog?","options":["Scrum Master","Product Owner","Developers","Project manager"],"correct":1,"explanation":"One person."},
+{"type":"single","prompt":"What is the Daily Scrum's timebox?","options":["5 minutes","15 minutes","1 hour","No limit"],"correct":1,"explanation":"Every working day."},
+{"type":"single","prompt":"Which commitment belongs to the Product Backlog?","options":["Sprint Goal","Definition of Done","Product Goal","Velocity"],"correct":2,"explanation":"Long-term objective."},
+{"type":"single","prompt":"What does the 'T' in INVEST mean?","options":["Timed","Testable","Technical","Tracked"],"correct":1,"explanation":"Clear acceptance criteria."},
+{"type":"single","prompt":"Which split is a vertical slice?","options":["Build the API only","A customer can pay by card from checkout to receipt","Design the database","Write the CSS"],"correct":1,"explanation":"Value through all layers."},
+{"type":"single","prompt":"WSJF prioritises by:","options":["Size alone","Cost of Delay divided by job size","Alphabetical order","Requester seniority"],"correct":1,"explanation":"Short, urgent, valuable first."},
+{"type":"single","prompt":"What does a Monte Carlo forecast give?","options":["One exact date","Probabilities from past throughput","Hours per task","Story points"],"correct":1,"explanation":"Simulated futures."},
+{"type":"single","prompt":"What should you do when a Kanban column hits its WIP limit?","options":["Start new work elsewhere","Help finish work in progress","Remove the limit","Add more people"],"correct":1,"explanation":"Stop starting, start finishing."},
+{"type":"single","prompt":"Little's Law: WIP 12 and throughput 4 per week give an average cycle time of:","options":["3 weeks","48 weeks","8 weeks","0.3 weeks"],"correct":0,"explanation":"12 ÷ 4."},
+{"type":"single","prompt":"Which practice merges and tests small changes at least daily?","options":["Hardening sprints","Continuous integration","Manual regression testing","Long-lived branches"],"correct":1,"explanation":"CI."},
+{"type":"single","prompt":"How many actions should a retrospective typically produce?","options":["One or two","Ten","None","Unlimited"],"correct":0,"explanation":"Small experiments."},
+{"type":"single","prompt":"With a fixed trade-fair date, what should flex?","options":["Quality","Scope","The date","Team health"],"correct":1,"explanation":"Most valuable first."},
+{"type":"single","prompt":"Which team design reduces dependencies at scale?","options":["Component teams","Stream-aligned feature teams","A QA department","More managers"],"correct":1,"explanation":"Team Topologies."}]}

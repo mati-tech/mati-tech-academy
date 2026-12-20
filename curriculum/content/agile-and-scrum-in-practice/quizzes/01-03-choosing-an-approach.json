@@ -1,0 +1,7 @@
+{"title":"Check yourself: choosing an approach","pass_mark":70,"questions":[
+{"type":"single","prompt":"In which Cynefin domain does agile experimentation fit best?","options":["Clear","Complicated","Complex","Chaotic"],"correct":2,"explanation":"Probe, sense, respond."},
+{"type":"single","prompt":"What's the right first response in a chaotic situation such as a major outage?","options":["Run a long analysis","Act to stabilise, then sense and respond","Plan a sprint","Write a specification"],"correct":1,"explanation":"Act first."},
+{"type":"single","prompt":"Which team is a good fit for Kanban?","options":["A new product team with regular reviews","An IT support team with unpredictable tickets","A team building a known bridge","Nobody"],"correct":1,"explanation":"Continuous incoming work."},
+{"type":"single","prompt":"Upgrading 200 laptops to a known OS version is mostly:","options":["Complex","Clear","Chaotic","Confused"],"correct":1,"explanation":"Best practice and automation."},
+{"type":"single","prompt":"What organisational factor often makes Scrum fail?","options":["Too many users","No Product Owner with real decision authority","Fast releases","Stable teams"],"correct":1,"explanation":"Someone must own the backlog."},
+{"type":"truefalse","prompt":"Hybrid approaches combining a project plan with agile software teams are common.","correct":true,"explanation":"See PMI's Agile Practice Guide."}]}

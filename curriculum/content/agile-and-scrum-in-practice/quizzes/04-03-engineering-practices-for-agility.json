@@ -1,0 +1,7 @@
+{"title":"Check yourself: engineering practices","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is continuous integration?","options":["Integrating at the end of the project","Merging small changes frequently with automated builds and tests","A meeting","Manual testing"],"correct":1,"explanation":"At least daily."},
+{"type":"single","prompt":"What does TDD's cycle look like?","options":["Code, deploy, test","Failing test, make it pass, refactor","Design, document, approve","Test only at the end"],"correct":1,"explanation":"Red, green, refactor."},
+{"type":"single","prompt":"How should technical debt be managed?","options":["Hidden","Made visible in the backlog with its impact, and repaid with reserved capacity","Ignored until a rewrite","Only by managers"],"correct":1,"explanation":"Visible debt can be planned."},
+{"type":"single","prompt":"Which DORA metric measures stability?","options":["Deployment frequency","Change failure rate","Velocity","Story points"],"correct":1,"explanation":"Also time to restore."},
+{"type":"single","prompt":"What do feature flags allow?","options":["Skipping tests","Turning features on or off without deploying","Unlimited WIP","Removing code review"],"correct":1,"explanation":"Release safely."},
+{"type":"truefalse","prompt":"Scrum events without good engineering practices often lead to slowing delivery.","correct":true,"explanation":"Quality enables speed."}]}

@@ -3404,9 +3404,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Agile and Scrum in practice",
-     "division": "project-program-management",
-     "note": "Coming soon."
+     "course": "agile-and-scrum-in-practice"
     },
     {
      "course": "communication-and-teamwork-for-engineers"
@@ -3443,9 +3441,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Agile and Scrum in practice",
-     "division": "project-program-management",
-     "note": "Coming soon."
+     "course": "agile-and-scrum-in-practice"
     },
     {
      "course": "communication-and-teamwork-for-engineers"
@@ -3669,9 +3665,7 @@
    ],
    "steps": [
     {
-     "title": "Agile and Scrum in practice",
-     "division": "project-program-management",
-     "note": "Coming soon."
+     "course": "agile-and-scrum-in-practice"
     },
     {
      "title": "IT project management",

@@ -1,0 +1,244 @@
+{
+ "schema": 1,
+ "slug": "agile-and-scrum-in-practice",
+ "title": "Agile and Scrum in Practice",
+ "division": "project-program-management",
+ "level": "beginner",
+ "summary": "Run software work the agile way: the Agile Manifesto, Scrum roles, events and artifacts, user stories and backlogs, estimation and forecasting, Kanban and flow metrics, engineering practices, retrospectives, stakeholders, scaling and common anti-patterns.",
+ "audience": "Developers, team leads, future Scrum Masters, product owners and project managers who want to plan and deliver software iteratively in a real team.",
+ "outcomes": [
+  "Explain agile values and choose a suitable approach for a team",
+  "Run Scrum events and maintain its artifacts and commitments",
+  "Write user stories with acceptance criteria and keep a healthy backlog",
+  "Estimate and forecast delivery with story points and flow data",
+  "Improve flow with Kanban, WIP limits and engineering practices",
+  "Facilitate retrospectives, work with stakeholders and avoid common anti-patterns"
+ ],
+ "tools": [
+  "A task board (Jira, YouTrack, GitHub Projects, Trello or a physical board)",
+  "A spreadsheet or Python for metrics",
+  "Miro or a whiteboard for workshops"
+ ],
+ "tags": [
+  "agile",
+  "scrum",
+  "kanban",
+  "project management",
+  "teamwork"
+ ],
+ "duration_hours": [
+  24,
+  36
+ ],
+ "prerequisites": [],
+ "sources": [
+  {
+   "title": "The Scrum Guide (2020)",
+   "url": "https://scrumguides.org/scrum-guide.html"
+  },
+  {
+   "title": "Manifesto for Agile Software Development",
+   "url": "https://agilemanifesto.org/"
+  },
+  {
+   "title": "The Kanban Guide",
+   "url": "https://kanbanguides.org/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Why agile",
+   "lessons": [
+    {
+     "title": "From plans to iterations",
+     "objectives": [
+      "Explain the problems agile responds to",
+      "Describe the Agile Manifesto's values and principles",
+      "Compare predictive and iterative delivery"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "The agile landscape",
+     "objectives": [
+      "Compare Scrum, Kanban, XP and Lean",
+      "Explain what frameworks share",
+      "Recognise what scaled frameworks add"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Choosing an approach",
+     "objectives": [
+      "Use the Cynefin framework to judge complexity",
+      "Choose between Scrum, Kanban and hybrid approaches",
+      "Know when a plan-driven approach fits better"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Scrum",
+   "lessons": [
+    {
+     "title": "Scrum theory and accountabilities",
+     "objectives": [
+      "Explain empiricism and the Scrum values",
+      "Describe the Product Owner, Scrum Master and Developers",
+      "Avoid common misunderstandings of the roles"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Scrum events",
+     "objectives": [
+      "Run Sprint Planning, Daily Scrum, Sprint Review and Retrospective",
+      "Keep events within their timeboxes and purpose",
+      "Handle cancelled sprints and interruptions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Artifacts and commitments",
+     "objectives": [
+      "Maintain the Product Backlog, Sprint Backlog and Increment",
+      "Set Product and Sprint Goals",
+      "Write and use a Definition of Done"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Backlogs and planning",
+   "lessons": [
+    {
+     "title": "User stories and acceptance criteria",
+     "objectives": [
+      "Write user stories with the INVEST criteria",
+      "Write acceptance criteria, including Given-When-Then",
+      "Split large stories into thin vertical slices"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Refinement and prioritisation",
+     "objectives": [
+      "Refine the backlog continuously",
+      "Prioritise with value, cost of delay, MoSCoW and WSJF",
+      "Map stories with story mapping"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Estimation and forecasting",
+     "objectives": [
+      "Estimate with story points and planning poker",
+      "Forecast with velocity ranges and Monte Carlo simulation",
+      "Explain the limits of estimates"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Flow and engineering",
+   "lessons": [
+    {
+     "title": "Kanban",
+     "objectives": [
+      "Visualise work on a Kanban board",
+      "Limit work in progress",
+      "Manage flow with explicit policies and classes of service"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Flow metrics",
+     "objectives": [
+      "Measure cycle time, throughput and WIP",
+      "Apply Little's Law",
+      "Read cumulative flow diagrams and ageing work"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Engineering practices for agility",
+     "objectives": [
+      "Explain how CI, TDD and pairing support agility",
+      "Manage technical debt visibly",
+      "Release small changes safely"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Team and stakeholders",
+   "lessons": [
+    {
+     "title": "Facilitation and the Scrum Master",
+     "objectives": [
+      "Facilitate meetings that reach decisions",
+      "Coach a team towards self-management",
+      "Remove impediments"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Retrospectives and improvement",
+     "objectives": [
+      "Plan and run retrospectives with varied formats",
+      "Turn insights into small experiments",
+      "Build psychological safety"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Stakeholders, roadmaps and reporting",
+     "objectives": [
+      "Engage stakeholders through reviews and roadmaps",
+      "Communicate progress honestly with forecasts",
+      "Handle fixed deadlines and budgets in agile work"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Agile at scale and in real life",
+   "lessons": [
+    {
+     "title": "Scaling agile",
+     "objectives": [
+      "Coordinate several teams on one product",
+      "Compare Nexus, LeSS, Scrum@Scale and SAFe",
+      "Reduce dependencies with team design"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Anti-patterns and agile transformation",
+     "objectives": [
+      "Recognise common agile anti-patterns",
+      "Introduce agile in an organisation step by step",
+      "Measure whether agility is improving outcomes"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Diagnose and improve a struggling team",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

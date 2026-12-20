@@ -229,6 +229,9 @@ def test_real_content_is_valid():
     dataviz = contents["data-visualisation-and-dashboards"]
     assert len(dataviz.lessons) == 18 and all(l.quiz for l in dataviz.lessons) and dataviz.capstone
     assert sum(1 for l in dataviz.lessons if l.practice) == 6
+    agilesc = contents["agile-and-scrum-in-practice"]
+    assert len(agilesc.lessons) == 18 and all(l.quiz for l in agilesc.lessons) and agilesc.capstone
+    assert sum(1 for l in agilesc.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

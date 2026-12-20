@@ -1,0 +1,7 @@
+{"title":"Check yourself: facilitation and the Scrum Master","pass_mark":70,"questions":[
+{"type":"single","prompt":"What should a facilitator stay neutral about?","options":["The timebox","The content of the decision","The agenda","Whether people speak"],"correct":1,"explanation":"They guide the process."},
+{"type":"single","prompt":"Why use silent writing before discussion?","options":["To save paper","So quieter people's ideas are heard too","To avoid decisions","It's faster to type"],"correct":1,"explanation":"Inclusive facilitation."},
+{"type":"single","prompt":"How does a coaching Scrum Master usually respond to a team problem?","options":["Solves it immediately","Asks open questions so the team finds options","Escalates to HR","Ignores it"],"correct":1,"explanation":"Build self-management."},
+{"type":"single","prompt":"What is an impediment?","options":["A user story","An obstacle the team can't easily remove itself","A sprint","A metric"],"correct":1,"explanation":"Make visible, escalate."},
+{"type":"single","prompt":"What helps impediment escalation succeed?","options":["Complaints","Evidence of the impact, such as days lost","Longer meetings","Anonymous emails"],"correct":1,"explanation":"Data persuades."},
+{"type":"truefalse","prompt":"A Scrum Master's role includes updating every team member's tickets for them.","correct":false,"explanation":"Not a secretary."}]}

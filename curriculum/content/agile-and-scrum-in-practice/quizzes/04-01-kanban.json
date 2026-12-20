@@ -1,0 +1,7 @@
+{"title":"Check yourself: Kanban","pass_mark":70,"questions":[
+{"type":"single","prompt":"What do WIP limits restrict?","options":["Team size","The number of items allowed in a workflow state","Meeting length","Sprint length"],"correct":1,"explanation":"Limit work in progress."},
+{"type":"single","prompt":"What should you do when a column is at its WIP limit?","options":["Start more work","Help finish or unblock work already in progress","Raise the limit immediately","Add a column"],"correct":1,"explanation":"Stop starting, start finishing."},
+{"type":"single","prompt":"Where does Kanban start?","options":["With new roles and events","With what you do now","With a two-week sprint","With an external consultant"],"correct":1,"explanation":"Evolutionary change."},
+{"type":"single","prompt":"Which class of service fits a payment outage?","options":["Standard","Expedite","Intangible","Fixed date"],"correct":1,"explanation":"Pulled immediately."},
+{"type":"single","prompt":"Why add 'waiting' columns to a board?","options":["Decoration","To make hidden queues visible","To slow work","To satisfy managers"],"correct":1,"explanation":"Queues are where time goes."},
+{"type":"truefalse","prompt":"Scrum teams can use Kanban practices such as WIP limits within sprints.","correct":true,"explanation":"Kanban Guide for Scrum Teams."}]}

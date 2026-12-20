@@ -1,0 +1,7 @@
+{"title":"Check yourself: Scrum events","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is the maximum length of a Sprint?","options":["Two weeks","One month","Three months","Unlimited"],"correct":1,"explanation":"One month or less."},
+{"type":"single","prompt":"What is the purpose of the Daily Scrum?","options":["Status report to the manager","Inspect progress toward the Sprint Goal and adapt the plan","Demo to stakeholders","Estimate the backlog"],"correct":1,"explanation":"15 minutes for the Developers."},
+{"type":"single","prompt":"Who can cancel a Sprint?","options":["The Scrum Master","The Product Owner","Any Developer","The CEO"],"correct":1,"explanation":"Only if the Sprint Goal becomes obsolete."},
+{"type":"single","prompt":"What happens in the Sprint Review?","options":["The team discusses its process","The team and stakeholders inspect the outcome and adapt the backlog","Tasks are assigned","Bugs are fixed"],"correct":1,"explanation":"A working session."},
+{"type":"single","prompt":"What are the three topics of Sprint Planning?","options":["Who, when, cost","Why, what, how","Risks, issues, actions","Past, present, future"],"correct":1,"explanation":"Sprint Goal, selection, plan."},
+{"type":"truefalse","prompt":"The 2020 Scrum Guide requires the three questions at the Daily Scrum.","correct":false,"explanation":"Any structure focused on the goal is fine."}]}

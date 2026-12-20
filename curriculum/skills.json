@@ -1069,5 +1069,26 @@
   "school": "data-science-analytics",
   "description": "Designs and builds dashboards in BI tools and code around audiences, KPIs, filters, performance and governance.",
   "evidence": "Delivers a documented dashboard that answers its audience's key questions and refreshes reliably."
+ },
+ {
+  "slug": "scrum-practice",
+  "name": "Scrum practice",
+  "school": "project-program-management",
+  "description": "Runs Scrum events, maintains its artifacts and commitments, and supports the Product Owner, Scrum Master and Developers in their accountabilities.",
+  "evidence": "Runs a full sprint with goals, a Definition of Done, review and retrospective, and documents improvements."
+ },
+ {
+  "slug": "agile-planning-forecasting",
+  "name": "Agile planning and forecasting",
+  "school": "project-program-management",
+  "description": "Writes user stories, refines and prioritises backlogs, estimates and forecasts delivery with ranges and probabilities.",
+  "evidence": "Produces a refined, prioritised backlog and a probabilistic release forecast from real data."
+ },
+ {
+  "slug": "kanban-flow-management",
+  "name": "Kanban and flow management",
+  "school": "project-program-management",
+  "description": "Visualises work, limits WIP and improves flow with cycle time, throughput and cumulative flow analysis.",
+  "evidence": "Improves a team's flow measurably using WIP limits and flow metrics."
  }
 ]

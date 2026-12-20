@@ -1,0 +1,7 @@
+{"title":"Check yourself: Scrum theory and accountabilities","pass_mark":70,"questions":[
+{"type":"single","prompt":"What are the three pillars of empiricism in Scrum?","options":["Plan, do, check","Transparency, inspection, adaptation","Speed, cost, quality","Roles, events, tools"],"correct":1,"explanation":"From the Scrum Guide."},
+{"type":"single","prompt":"Who is accountable for maximising the value of the product?","options":["Scrum Master","Product Owner","Head of department","Developers"],"correct":1,"explanation":"And for the Product Backlog."},
+{"type":"single","prompt":"What is the Scrum Master accountable for?","options":["Assigning tasks","The Scrum Team's effectiveness and establishing Scrum","Writing all code","The budget"],"correct":1,"explanation":"A leader who serves."},
+{"type":"single","prompt":"Who are the 'Developers' in Scrum?","options":["Only programmers","Everyone in the Scrum Team creating the Increment","Only testers","External contractors"],"correct":1,"explanation":"All skills needed."},
+{"type":"single","prompt":"Can the Product Owner be a committee?","options":["Yes","No, it's one person","Only in large companies","Only with SAFe"],"correct":1,"explanation":"Others influence; one person decides."},
+{"type":"truefalse","prompt":"The Scrum values are commitment, focus, openness, respect and courage.","correct":true,"explanation":"From the Scrum Guide."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: artifacts and commitments","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which commitment belongs to the Increment?","options":["Product Goal","Sprint Goal","Definition of Done","Velocity"],"correct":2,"explanation":"Quality standard."},
+{"type":"single","prompt":"Who owns the Sprint Backlog?","options":["Product Owner","Developers","Scrum Master","Stakeholders"],"correct":1,"explanation":"They update it daily."},
+{"type":"single","prompt":"Can an Increment be released before the Sprint Review?","options":["No, never","Yes, at any time","Only on Fridays","Only with management approval"],"correct":1,"explanation":"The Review isn't a release gate."},
+{"type":"single","prompt":"What happens to an item that doesn't meet the Definition of Done at the end of the sprint?","options":["It's released anyway","It returns to the Product Backlog","It's marked 90% done","It's deleted"],"correct":1,"explanation":"It isn't part of the Increment."},
+{"type":"single","prompt":"How do acceptance criteria differ from the Definition of Done?","options":["They're the same","Acceptance criteria are specific to one item; the DoD applies to all","The DoD is optional","Acceptance criteria are for managers"],"correct":1,"explanation":"Item-specific vs universal."},
+{"type":"truefalse","prompt":"A Product should have one Product Backlog as its single source of work.","correct":true,"explanation":"Transparency."}]}

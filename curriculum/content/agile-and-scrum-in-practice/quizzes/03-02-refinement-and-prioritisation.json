@@ -1,0 +1,7 @@
+{"title":"Check yourself: refinement and prioritisation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Who leads backlog refinement?","options":["The Scrum Master","The Product Owner, with the Developers","Stakeholders alone","The CEO"],"correct":1,"explanation":"PO accountable, team helps."},
+{"type":"single","prompt":"How is WSJF calculated?","options":["Value × size","Cost of Delay ÷ job size","Size − value","Effort ÷ risk"],"correct":1,"explanation":"Short, urgent, valuable first."},
+{"type":"single","prompt":"What's a common problem with MoSCoW?","options":["It's too complex","Everything ends up as Must","It ignores value","It requires software"],"correct":1,"explanation":"Discipline needed."},
+{"type":"single","prompt":"What does a story map's top row across the journey give you?","options":["A list of bugs","A minimal end-to-end release","The team roster","The budget"],"correct":1,"explanation":"Walking skeleton."},
+{"type":"single","prompt":"What does DEEP stand for in backlog terms?","options":["Detailed appropriately, Estimated, Emergent, Prioritised","Done, Easy, Elegant, Perfect","Deep, Exact, Extensive, Precise","Documented, Engineered, Executed, Published"],"correct":0,"explanation":"Roman Pichler's acronym."},
+{"type":"truefalse","prompt":"WSJF scores are relative judgements that structure discussion rather than objective truth.","correct":true,"explanation":"Use them as aids."}]}

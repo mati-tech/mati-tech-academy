@@ -1,0 +1,7 @@
+{"title":"Check yourself: user stories","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does the 'so that' part of a user story express?","options":["The technology","The benefit or reason","The deadline","The estimate"],"correct":1,"explanation":"Why it matters."},
+{"type":"single","prompt":"What does the 'S' in INVEST stand for?","options":["Secure","Small","Simple","Scalable"],"correct":1,"explanation":"Fits comfortably in a sprint."},
+{"type":"single","prompt":"Which is a vertical slice?","options":["Build the database tables for orders","Customers can pay for an order by card, from screen to receipt","Write all the CSS","Set up the server"],"correct":1,"explanation":"Delivers value through all layers."},
+{"type":"single","prompt":"What is a spike?","options":["A bug","A time-boxed investigation to reduce uncertainty","A big story","A release"],"correct":1,"explanation":"Research before estimating."},
+{"type":"single","prompt":"Which format structures scenarios as context, action and outcome?","options":["MoSCoW","Given-When-Then","INVEST","SMART"],"correct":1,"explanation":"Gherkin."},
+{"type":"truefalse","prompt":"A user story is a placeholder for a conversation, not a full specification.","correct":true,"explanation":"Card, Conversation, Confirmation."}]}

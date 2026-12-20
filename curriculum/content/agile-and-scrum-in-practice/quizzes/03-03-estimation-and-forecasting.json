@@ -1,0 +1,7 @@
+{"title":"Check yourself: estimation and forecasting","pass_mark":70,"questions":[
+{"type":"single","prompt":"What do story points measure?","options":["Hours exactly","Relative size, including effort, complexity and uncertainty","Developer performance","Money"],"correct":1,"explanation":"Relative estimation."},
+{"type":"single","prompt":"Why do players reveal planning poker cards at the same time?","options":["To save time","To avoid anchoring on others' estimates","It's a tradition","To pick a winner"],"correct":1,"explanation":"Independent judgements."},
+{"type":"single","prompt":"Why not set velocity targets?","options":["Velocity is secret","Teams inflate estimates to meet them","It's illegal","Velocity never changes"],"correct":1,"explanation":"Goodhart's law."},
+{"type":"single","prompt":"What does a Monte Carlo forecast provide?","options":["One exact date","Probabilities such as '85% likely within 9 sprints'","Story points","A Gantt chart"],"correct":1,"explanation":"Simulated futures from past data."},
+{"type":"single","prompt":"The date is fixed by a trade fair. What should you forecast?","options":["Nothing","How much scope can be done by then, with the most important items first","The exact hours","Velocity targets"],"correct":1,"explanation":"Fix date, flex scope."},
+{"type":"truefalse","prompt":"Comparing story point velocity between different teams is meaningful.","correct":false,"explanation":"Points are team-specific."}]}
