@@ -17,15 +17,15 @@ Last updated: 2026-12-16, by Claude (Anthropic), working for the owner, Mati.
 ## 1. Progress
 
 ```text
-Overall               [██████▋░░░░░░░░░░░░░]  33 %  done · 67 % left
+Overall               [███████▏░░░░░░░░░░░░]  36 %  done · 64 % left
 Platform (phases 0–10) [███████▎░░░░░░░░░░░░]  36 %  done · 64 % left
-Course catalogue      [██████▏░░░░░░░░░░░░░]  31 %  done · 69 % left   (35 of 113 courses built)
+Course catalogue      [███████▏░░░░░░░░░░░░]  35 %  done · 65 % left   (40 of 113 courses built)
 ```
 
 How the numbers are calculated (recalculate them whenever you change something):
 
 - **Platform** has 12 phases, each worth an equal share (section 3). Finished phases count 1. A partly finished phase counts its estimated fraction: Phase 3 counts 0.3. That gives (4 + 0.3) / 12 = 36 %.
-- **Course catalogue**: courses with full content in `curriculum/content/` divided by all courses the 77 learning paths need. That's 35 built plus 78 planned, so 35 / 113 = 31 %. `python tools/courses_to_build.py` prints both numbers.
+- **Course catalogue**: courses with full content in `curriculum/content/` divided by all courses the 77 learning paths need. That's 40 built plus 73 planned, so 40 / 113 = 35 %. `python tools/courses_to_build.py` prints both numbers.
 - **Overall** is the average of the two, at 50 % each.
 - **Bars**: 20 characters, each worth 5 %. Use █ for every full 5 %, one partial block (▏▎▍▌▋▊▉) for the remainder, and ░ for the rest.
 
@@ -125,9 +125,9 @@ Status key: ✅ done · 🟡 partly done · ⬜ not started. The plan comes from
 - [ ] Legal decision on where Russian students' personal data is stored (152-ФЗ; the data is currently in Frankfurt)
 - [ ] Backups and monitoring routine
 
-### Content track (runs alongside all phases): build every course 🟡 35 / 113
-- [x] 35 courses written in full and published (list in section 6)
-- [ ] 78 planned courses still to write. `docs/COURSES_TO_BUILD.md` is the ordered list (regenerate it with the tools in section 4).
+### Content track (runs alongside all phases): build every course 🟡 40 / 113
+- [x] 40 courses written in full (35 published; the 5 added on 2026-12-20 wait for Mati to publish them). List in section 6
+- [ ] 73 planned courses still to write. `docs/COURSES_TO_BUILD.md` is the ordered list (regenerate it with the tools in section 4).
 
 ## 4. How the repository is organised
 
@@ -174,7 +174,7 @@ agent.md                       this file
   Render deploys automatically only when CI is green. If CI fails, fix it straight away.
 - Database changes: add a new file in `app/migrations/` and append it to `MIGRATIONS` in `app/db.py`. Only add tables and columns.
 
-### Building a course (the routine used for all 35 so far)
+### Building a course (the routine used for all 40 so far)
 1. Pick the next course from the top of `docs/COURSES_TO_BUILD.md`. Mati usually asks for two at a time.
 2. Write the outline in `curriculum/courses/<slug>.json`. Fields: `schema` 1, slug, title, division, level, **summary of at most 300 characters**, audience, outcomes, tools, tags, `duration_hours` as `[min, max]`, prerequisites (existing course slugs), sources, and 6 modules of 3 lessons each `{title, objectives, minutes}`. Then `status: "outline"` and `language: "en"`. Copy an existing outline as a template.
 3. Add new skills to `curriculum/skills.json`: append, never reorder, `indent=1`, `ensure_ascii=False`, and a trailing newline. Then write `content/<slug>/skills.json`.
@@ -188,13 +188,16 @@ agent.md                       this file
    - `python tools/fill_outputs/javascript.py <lesson.md>` (runs through Node)
    - `python tools/fill_outputs/c.py <lesson.md>`
    - `python tools/fill_outputs/files_and_shell.py <lesson.md>`
+   - `python tools/fill_outputs/cpp.py <lesson.md>` (```cpp blocks, g++ -std=c++23 -Wall -Wextra; fails on any warning)
+
+   Run the Python filler from a scratch directory (for example `cd /tmp && python /path/to/tools/fill_outputs/python.py /abs/path/lesson.md`) so charts saved by examples don't land in the repo.
 
    If an example can't run here (no .NET, Kubernetes or Windows), say so in the work log and work the output out carefully by hand.
 8. Validate: `python -m app.curriculum validate`. The common errors:
    - any YAML value containing `: ` must be quoted;
    - raw `<T>` outside backticks is rejected as HTML;
    - a summary longer than 300 characters.
-9. Link the course into paths. In `tools/make_paths.py`, add `"key": "<slug>"` to `EXISTING`. The key must match the key in `PLANNED` that paths already use. Then run `python tools/make_paths.py` and `python tools/courses_to_build.py`. A new path also means updating the count in `tests/test_curriculum.py::test_blueprint_paths_are_all_present`.
+9. Link the course into paths. Shortcut for steps 9 and 10: `tools/link_course.sh <key> <slug> <testvar>` does both and regenerates the lists. By hand: in `tools/make_paths.py`, add `"key": "<slug>"` to `EXISTING`. The key must match the key in `PLANNED` that paths already use. Then run `python tools/make_paths.py` and `python tools/courses_to_build.py`. A new path also means updating the count in `tests/test_curriculum.py::test_blueprint_paths_are_all_present`.
 10. Add a test block in `tests/test_curriculum.py` after the last course's block. It checks 18 lessons, each with a quiz, 6 practice tasks and a capstone.
 11. Run pytest, commit, push and check CI. The import runs on the next deploy and creates the course as an outline with draft lessons. **Mati publishes it in the app** (Teach → Publish course), so tell him.
 
@@ -207,18 +210,21 @@ agent.md                       this file
 
 ## 6. What exists today
 
-### Courses built and published (35)
+### Courses built (40; 35 published)
 
 | Area | Courses |
 | --- | --- |
 | Foundations | Computer Fundamentals; Programming Fundamentals with Python; Web Foundations; Networking Fundamentals; Linux Fundamentals; SQL and Database Fundamentals; Introduction to Cybersecurity; Git and Software Development Workflow |
 | Professional skills, testing | Communication and Teamwork for Engineers; Software Testing Fundamentals |
-| Programming | C Programming; JavaScript in Depth; C# Programming; Shell Scripting and Automation; Web APIs with Python and FastAPI |
-| Maths and AI | Linear Algebra for Computing; Mathematics for Machine Learning; Machine Learning Foundations; Deep Learning; AI Video Creation |
-| Hardware, embedded | Computer Architecture and Assembly; Embedded Systems Programming; PC Hardware and Troubleshooting |
+| Programming | C Programming; C++ Programming*; JavaScript in Depth; C# Programming; Shell Scripting and Automation; Web APIs with Python and FastAPI |
+| Maths and AI | Linear Algebra for Computing; Mathematics for Machine Learning; Machine Learning Foundations; Deep Learning; AI Video Creation; Building Applications with LLMs* |
+| Data, management | Data Visualisation and Dashboards*; Agile and Scrum in Practice* |
+| Hardware, embedded | Computer Architecture and Assembly; Embedded Systems Programming; PC Hardware and Troubleshooting; Digital Electronics* |
 | Networking, security | Network Security and Monitoring; Routing and Switching; Cloud Security |
 | Cloud, DevOps | Cloud Fundamentals; Cloud Architecture and Design; Containers with Docker; Kubernetes Fundamentals; Infrastructure as Code; CI/CD Pipelines; Monitoring and Observability; System Design |
 | IT administration | Windows and Active Directory Administration |
+
+\* Built on 2026-12-20, not yet published in the app.
 
 Most have 18 lessons, 18 quizzes, 6 practice tasks and a capstone. A few early courses differ: Computer Fundamentals has 15 lessons, Git 13, Communication 16 and Linux 16.
 
@@ -227,17 +233,14 @@ Authoring with 11 block types; quizzes; homework with grading; gradebook; announ
 
 ## 7. Next tasks (in order)
 
+0. **Ask Mati to publish** the 5 courses built on 2026-12-20 (Teach → Publish course), then confirm on Neon that 40 are published.
 1. **Courses** (top of `docs/COURSES_TO_BUILD.md`), two at a time:
-   - Building applications with LLMs
-   - Data visualisation and dashboards
-   - Agile and Scrum in practice
-   - C++ programming
-   - Digital electronics
    - Identity and access management
    - Research methods and scientific writing
    - Security operations and incident response
    - Statistics for data analysis
-   - then the courses needed by 2 paths
+   - IT project management
+   - then the other courses needed by 2 paths
 2. **Phase 3**: in-app review workflow and content versioning, then new block types (math, table, code exercise and poll first).
 3. **Verify the C# course examples** with a real .NET SDK (`dotnet run`). They were written without a compiler and checked by hand only.
 4. Decide with Mati: a separate "Digital Media & Content Creation" school? (AI Video Creation is filed under Artificial Intelligence for now.)
@@ -251,6 +254,9 @@ Authoring with 11 block types; quizzes; homework with grading; gradebook; announ
 - `curriculum/paths.json` is generated: edit `tools/make_paths.py` instead.
 - Courses whose examples could not be run here:
   - C# Programming: no .NET SDK, outputs worked out by hand.
+  - Building Applications with LLMs: the Anthropic SDK isn't installed here, so API-calling examples weren't run (local logic such as chunking, retrieval and redaction was).
+  - Data Visualisation and Dashboards: Plotly and Streamlit aren't installed, so those examples weren't run (matplotlib, seaborn and pandas ones were).
+  - Digital Electronics: no Verilog simulator here, so the Verilog examples in 6.2 weren't simulated; they were checked by hand against the Python models. Run them in Icarus Verilog or EDA Playground.
   - Kubernetes, Infrastructure as Code and Windows/AD: kubectl, terraform, ansible and pwsh weren't available, so those examples follow official docs.
 - `tests/test_curriculum.py` asserts the exact number of paths (77). Update it when you add or remove a path.
 
@@ -266,6 +272,13 @@ Newest first. Every agent adds an entry for every task.
 - Not verified or left open:
 - Next:
 ```
+
+### 2026-12-20: Claude: 5 courses (LLM apps, data viz, Agile, C++, digital electronics)
+- What I did: built Building Applications with LLMs (`building-applications-with-llms`, key `llm`), Data Visualisation and Dashboards (`data-visualisation-and-dashboards`, `viz`), Agile and Scrum in Practice (`agile-and-scrum-in-practice`, `agile`), C++ Programming (`cpp-programming`, `cpp`) and Digital Electronics (`digital-electronics`, `electronics`). Each has 18 lessons, 18 quizzes, 6 practice tasks and a capstone, 15 new skills in total. Added `tools/link_course.sh` (links a course into paths and tests) and `tools/fill_outputs/cpp.py` (compiles and runs C++ examples).
+- Commits: f97dc9a (LLM apps), 7d2eda8 (data viz + tools), b267c30 (Agile), 669749d (C++), a6a4c4c (digital electronics), then this log update.
+- Checked: validator and 22 tests pass after each course; CI green for f97dc9a, 7d2eda8, b267c30 (check the last two runs).
+- Not verified or left open: Anthropic SDK, Plotly, Streamlit and Verilog examples weren't run (see section 8). All C++ examples compiled with g++ 13 and their outputs are real; the AddressSanitizer report in C++ 5.3 is real output, trimmed. The 5 courses are imported as outlines and need publishing in the app.
+- Next: Identity and access management, Research methods and scientific writing, Security operations and incident response, Statistics for data analysis.
 
 ### 2026-12-16: Claude: wrote this handover file
 - What I did: created `agent.md` with the phase plan, progress bars, infrastructure, workflow and history. Copied the helper tools the earlier sessions used from a temporary workspace into the repo (`tools/make_paths.py`, `tools/courses_to_build.py`, `tools/fill_outputs/`). Added the master blueprint as `docs/BLUEPRINT.md`. Regenerated `docs/COURSES_TO_BUILD.md`, which still listed courses that were already built. Confirmed the live state on Neon (35 published courses) and on Render (service healthy, deploys on green CI).
