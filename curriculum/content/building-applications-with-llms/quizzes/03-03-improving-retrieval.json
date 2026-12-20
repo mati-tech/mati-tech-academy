@@ -1,0 +1,7 @@
+{"title":"Check yourself: improving retrieval","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why combine BM25 and vector search?","options":["To double costs","BM25 handles exact terms, vectors handle meaning","Vectors can't be stored","BM25 is newer"],"correct":1,"explanation":"Hybrid search."},
+{"type":"single","prompt":"What does Reciprocal Rank Fusion do?","options":["Encrypts results","Merges several rankings, favouring items ranked high in many","Deletes duplicates only","Counts tokens"],"correct":1,"explanation":"Sum of 1/(k + rank)."},
+{"type":"single","prompt":"What does a reranker do?","options":["Rewrites documents","Rescores retrieved candidates by reading query and chunk together","Embeds images","Translates queries"],"correct":1,"explanation":"Precise relevance on a shortlist."},
+{"type":"single","prompt":"Recall@5 of 0.8 means:","options":["80% of answers are correct","For 80% of test questions the correct chunk was in the top 5","5 documents are 80% similar","80 chunks were returned"],"correct":1,"explanation":"A retrieval metric."},
+{"type":"single","prompt":"A follow-up question 'and for Kazan?' retrieves poorly. A good fix:","options":["Higher temperature","Rewrite it into a standalone query using the conversation","Remove history","Use more chunks"],"correct":1,"explanation":"Query rewriting."},
+{"type":"truefalse","prompt":"Most RAG quality problems are retrieval problems.","correct":true,"explanation":"Measure retrieval first."}]}

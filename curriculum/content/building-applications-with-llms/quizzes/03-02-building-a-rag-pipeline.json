@@ -1,0 +1,7 @@
+{"title":"Check yourself: RAG pipelines","pass_mark":70,"questions":[
+{"type":"single","prompt":"What problem does RAG mainly solve?","options":["Slow GPUs","Models not knowing your current, private information","Token pricing","Image generation"],"correct":1,"explanation":"Grounding in your documents."},
+{"type":"single","prompt":"Why add the title or section to each chunk?","options":["For colour","So the chunk makes sense on its own when retrieved","To increase cost","It's required by SQL"],"correct":1,"explanation":"Context for retrieval and the model."},
+{"type":"single","prompt":"What should the model do if the sources don't contain the answer?","options":["Guess","Say it doesn't know","Use training data silently","Ask for an API key"],"correct":1,"explanation":"Avoid invented answers."},
+{"type":"single","prompt":"Where must document permissions be enforced?","options":["Only in the prompt","In the retrieval query filters in code","Nowhere","In the browser"],"correct":1,"explanation":"Never rely on the model for access control."},
+{"type":"single","prompt":"Why use chunk overlap?","options":["To waste space","So sentences at boundaries aren't lost","To speed up search","For citations"],"correct":1,"explanation":"10–20% is typical."},
+{"type":"truefalse","prompt":"Showing sources to users lets them verify answers.","correct":true,"explanation":"Citations build trust."}]}

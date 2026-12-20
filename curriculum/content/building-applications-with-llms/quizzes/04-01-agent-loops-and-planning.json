@@ -1,0 +1,7 @@
+{"title":"Check yourself: agents","pass_mark":70,"questions":[
+{"type":"single","prompt":"What distinguishes an agent from a workflow?","options":["Agents are faster","The model decides the next steps at run time","Workflows can't use LLMs","Agents never use tools"],"correct":1,"explanation":"Control flow is model-driven."},
+{"type":"single","prompt":"Which task suits a simple workflow best?","options":["Open-ended research","Classifying emails into five categories","Debugging an unknown production issue","Exploring a large codebase"],"correct":1,"explanation":"Fixed, repeatable steps."},
+{"type":"single","prompt":"What are the steps of the agent loop?","options":["Train, test, deploy","Think, act, observe","Read, write, delete","Plan, pay, publish"],"correct":1,"explanation":"ReAct-style loop."},
+{"type":"single","prompt":"Which safeguard prevents runaway costs?","options":["Higher temperature","Limits on steps, tool calls, tokens and time","More tools","Longer prompts"],"correct":1,"explanation":"Always bound agents."},
+{"type":"single","prompt":"An agent wants to refund a customer. What should happen?","options":["Refund immediately","A human confirms the action first","Ignore it","Ask another agent"],"correct":1,"explanation":"Human in the loop for consequential actions."},
+{"type":"truefalse","prompt":"Logging every tool call and result helps debug and audit agents.","correct":true,"explanation":"Observability is essential."}]}

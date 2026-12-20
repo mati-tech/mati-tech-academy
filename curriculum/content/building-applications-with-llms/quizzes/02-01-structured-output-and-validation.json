@@ -1,0 +1,7 @@
+{"title":"Check yourself: structured output","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why isn't 'usually valid JSON' good enough?","options":["JSON is slow","Code that consumes it can crash or store nonsense on the bad cases","Models can't write JSON","It costs more"],"correct":1,"explanation":"Pipelines need guarantees."},
+{"type":"single","prompt":"Schema-constrained output guarantees:","options":["Correct facts","The output matches the schema's shape","No cost","No latency"],"correct":1,"explanation":"Content still needs checking."},
+{"type":"single","prompt":"What should you do when validation fails?","options":["Crash","Retry with the error message, a limited number of times, then escalate","Retry forever","Ignore the field"],"correct":1,"explanation":"Bounded retries plus a fallback."},
+{"type":"single","prompt":"Why allow null for optional facts like salary?","options":["To save tokens","So the model doesn't invent missing information","Pydantic requires it","For speed"],"correct":1,"explanation":"Forcing fields invites hallucination."},
+{"type":"single","prompt":"Which Pydantic method gives the JSON schema to send to an API?","options":["model_dump","model_json_schema","model_copy","validate_call"],"correct":1,"explanation":"Generated from the type hints."},
+{"type":"truefalse","prompt":"Enums are a good way to restrict categories in a schema.","correct":true,"explanation":"Only allowed values pass."}]}

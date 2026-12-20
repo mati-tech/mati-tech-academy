@@ -1,0 +1,7 @@
+{"title":"Check yourself: prompt engineering","pass_mark":70,"questions":[
+{"type":"single","prompt":"What should a good system prompt include?","options":["Only 'be helpful'","Role, context, task, constraints with reasons and output format","Random examples","The API key"],"correct":1,"explanation":"Brief it like a new colleague."},
+{"type":"single","prompt":"Why put user data inside tags such as <email>…</email>?","options":["Tags are faster","To separate data from instructions","Models require XML","To save tokens"],"correct":1,"explanation":"Also helps against injection."},
+{"type":"single","prompt":"What is few-shot prompting?","options":["Calling the model a few times","Including example inputs and outputs in the prompt","Using a small model","Limiting output tokens"],"correct":1,"explanation":"Examples shape format and judgement."},
+{"type":"single","prompt":"Why log a prompt version with each request?","options":["For billing","To link quality changes to prompt changes","It's required by law","To speed up responses"],"correct":1,"explanation":"Traceability."},
+{"type":"single","prompt":"How should you test a new prompt?","options":["On one example","On a set of realistic and hard inputs","Not at all","Only in production"],"correct":1,"explanation":"Evaluation sets."},
+{"type":"truefalse","prompt":"Explaining why a rule exists usually helps models follow it.","correct":true,"explanation":"Reasons generalise better than bare commands."}]}

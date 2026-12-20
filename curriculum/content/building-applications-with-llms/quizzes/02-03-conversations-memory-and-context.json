@@ -1,0 +1,7 @@
+{"title":"Check yourself: conversations and memory","pass_mark":70,"questions":[
+{"type":"single","prompt":"Who stores the conversation history in a typical LLM app?","options":["The model","Your application","The user's browser only","Nobody"],"correct":1,"explanation":"The API is stateless."},
+{"type":"single","prompt":"What must never be dropped when trimming history?","options":["Old greetings","The system prompt and current task","Tool results","Timestamps"],"correct":1,"explanation":"They define behaviour."},
+{"type":"single","prompt":"Which is a good long-term memory item?","options":["The user's passport number","'Prefers replies in Russian'","A guess about the user's health","Every message ever"],"correct":1,"explanation":"Stable, useful, consented."},
+{"type":"single","prompt":"Why summarise older turns?","options":["To keep context within budget while preserving key information","To hide data","Models require it","To change the language"],"correct":0,"explanation":"Cost and limits."},
+{"type":"single","prompt":"What must users be able to do with remembered data?","options":["Nothing","See, edit and delete it","Only export it","Sell it"],"correct":1,"explanation":"Privacy rights."},
+{"type":"truefalse","prompt":"Adding lots of irrelevant material to the context can make answers worse.","correct":true,"explanation":"It distracts and costs more."}]}

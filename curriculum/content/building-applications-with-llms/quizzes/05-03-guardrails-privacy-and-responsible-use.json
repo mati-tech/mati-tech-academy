@@ -1,0 +1,7 @@
+{"title":"Check yourself: guardrails and privacy","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is an output guardrail?","options":["A rate limit on sign-ups","Checking answers for forbidden medical or financial claims","Choosing a model","Writing documentation"],"correct":1,"explanation":"Checks after generation."},
+{"type":"single","prompt":"What is data minimisation?","options":["Compressing files","Sending and storing only the personal data needed","Deleting all data","Using small models"],"correct":1,"explanation":"Less data, less risk."},
+{"type":"single","prompt":"Why protect LLM logs carefully?","options":["They're large","They contain prompts, which may include personal data","They slow the app","Providers require it"],"correct":1,"explanation":"Redact and limit retention."},
+{"type":"single","prompt":"What must users be told in chat with an AI system in the EU?","options":["Nothing","That they're interacting with an AI","The model's weights","The price per token"],"correct":1,"explanation":"AI Act Article 50."},
+{"type":"single","prompt":"Who should make high-stakes decisions such as hiring or credit?","options":["The model alone","Humans, with oversight and fairness checks","Nobody","The provider"],"correct":1,"explanation":"Often regulated as high-risk."},
+{"type":"truefalse","prompt":"Guardrails that are too strict can make a feature useless, so measure false blocks too.","correct":true,"explanation":"Balance safety and usefulness."}]}

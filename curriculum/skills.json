@@ -1027,5 +1027,26 @@
   "school": "artificial-intelligence",
   "description": "Edits, sound-designs, grades, subtitles and exports videos for each platform, and publishes them responsibly with disclosure and correct licensing.",
   "evidence": "Delivers a finished, disclosed video in 16:9 and 9:16 with clean audio, subtitles and licensed music."
+ },
+ {
+  "slug": "llm-application-building",
+  "name": "LLM application building",
+  "school": "artificial-intelligence",
+  "description": "Calls LLM APIs with prompts, structured output, tool use, conversation state, streaming and cost control.",
+  "evidence": "Builds an assistant that returns validated structured data and calls tools safely."
+ },
+ {
+  "slug": "retrieval-augmented-generation",
+  "name": "Retrieval-augmented generation",
+  "school": "artificial-intelligence",
+  "description": "Builds search and RAG over documents with embeddings, chunking, hybrid search, reranking and citations.",
+  "evidence": "Answers questions over a document collection with cited sources and measured retrieval quality."
+ },
+ {
+  "slug": "llm-evaluation-safety",
+  "name": "LLM evaluation and safety",
+  "school": "artificial-intelligence",
+  "description": "Evaluates LLM features, defends against prompt injection and applies guardrails, privacy and monitoring in production.",
+  "evidence": "Ships an LLM feature with an evaluation suite, injection defences and production monitoring."
  }
 ]

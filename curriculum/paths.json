@@ -1866,9 +1866,7 @@
      "course": "deep-learning"
     },
     {
-     "title": "Building applications with large language models",
-     "division": "artificial-intelligence",
-     "note": "Coming soon."
+     "course": "building-applications-with-llms"
     },
     {
      "title": "MLOps: deploying machine learning",
@@ -1916,9 +1914,7 @@
      "course": "web-apis-with-python-and-fastapi"
     },
     {
-     "title": "Building applications with large language models",
-     "division": "artificial-intelligence",
-     "note": "Coming soon."
+     "course": "building-applications-with-llms"
     },
     {
      "course": "software-testing-fundamentals",
@@ -1958,9 +1954,7 @@
      "optional": true
     },
     {
-     "title": "Building applications with large language models",
-     "division": "artificial-intelligence",
-     "note": "Coming soon.",
+     "course": "building-applications-with-llms",
      "optional": true
     },
     {
@@ -2063,9 +2057,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Building applications with large language models",
-     "division": "artificial-intelligence",
-     "note": "Coming soon."
+     "course": "building-applications-with-llms"
     }
    ]
   },

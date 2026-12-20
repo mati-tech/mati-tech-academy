@@ -1,0 +1,7 @@
+{"title":"Check yourself: calling a model API","pass_mark":70,"questions":[
+{"type":"single","prompt":"Where should an API key for an LLM provider live?","options":["In front-end JavaScript","In environment variables or a secrets manager on the server","In the Git repository","In the system prompt"],"correct":1,"explanation":"Never expose keys to browsers or Git."},
+{"type":"single","prompt":"Which error should be retried with backoff?","options":["400 Bad Request","401 Unauthorized","429 Too Many Requests","404 Not Found"],"correct":2,"explanation":"Rate limits are temporary."},
+{"type":"single","prompt":"Why stream responses?","options":["It's cheaper","Users see text immediately instead of waiting for the whole answer","It removes rate limits","It improves accuracy"],"correct":1,"explanation":"Better perceived speed."},
+{"type":"single","prompt":"What does the 'assistant' role contain in the messages list?","options":["The system prompt","The model's earlier replies","Tool definitions","API keys"],"correct":1,"explanation":"Past turns are resent each time."},
+{"type":"single","prompt":"Why wrap the provider behind your own interface?","options":["It's required","To test with fakes and switch providers easily","To avoid paying","To increase the context window"],"correct":1,"explanation":"Dependency inversion."},
+{"type":"truefalse","prompt":"Batch APIs are suited to large offline jobs and are often cheaper.","correct":true,"explanation":"Results arrive later, at lower cost."}]}

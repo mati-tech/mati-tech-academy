@@ -223,6 +223,9 @@ def test_real_content_is_valid():
     av = contents["ai-video-creation"]
     assert len(av.lessons) == 18 and all(l.quiz for l in av.lessons) and av.capstone
     assert sum(1 for l in av.lessons if l.practice) == 6
+    llmapps = contents["building-applications-with-llms"]
+    assert len(llmapps.lessons) == 18 and all(l.quiz for l in llmapps.lessons) and llmapps.capstone
+    assert sum(1 for l in llmapps.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

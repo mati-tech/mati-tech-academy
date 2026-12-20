@@ -1,0 +1,7 @@
+{"title":"Check yourself: embeddings","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is an embedding?","options":["A compressed image","A vector representing the meaning of text","A database index type","An API key"],"correct":1,"explanation":"Similar meanings are close."},
+{"type":"single","prompt":"Why must queries and documents use the same embedding model?","options":["Licensing","Vectors from different models aren't comparable","Speed","Cost"],"correct":1,"explanation":"Different spaces."},
+{"type":"single","prompt":"Cosine similarity measures:","options":["Text length","How similar the directions of two vectors are","Token count","Price"],"correct":1,"explanation":"1 = same direction."},
+{"type":"single","prompt":"Which PostgreSQL extension stores and searches vectors?","options":["PostGIS","pgvector","pg_cron","hstore"],"correct":1,"explanation":"Supported on Neon."},
+{"type":"single","prompt":"Where does keyword search often beat semantic search?","options":["Synonyms","Product codes, names and error numbers","Paraphrases","Different languages"],"correct":1,"explanation":"Exact tokens matter."},
+{"type":"truefalse","prompt":"A multilingual embedding model can match a Russian query to an English document.","correct":true,"explanation":"Shared meaning space."}]}

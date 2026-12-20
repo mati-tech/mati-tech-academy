@@ -1,0 +1,7 @@
+{"title":"Check yourself: MCP","pass_mark":70,"questions":[
+{"type":"single","prompt":"What problem does MCP solve?","options":["GPU shortages","Writing a separate integration for every AI app and tool","Token pricing","Image generation"],"correct":1,"explanation":"One server, many clients."},
+{"type":"single","prompt":"Which are the three main capabilities an MCP server exposes?","options":["Tools, resources and prompts","Models, GPUs and keys","Users, roles and passwords","Images, audio and video"],"correct":0,"explanation":"Plus transports to reach them."},
+{"type":"single","prompt":"Which transport suits a remote MCP server?","options":["stdio","Streamable HTTP with authentication","Email","FTP"],"correct":1,"explanation":"stdio is for local processes."},
+{"type":"single","prompt":"What is a risk of installing an unknown local MCP server?","options":["None","It runs code on your machine with your permissions","It slows the model","It changes your model"],"correct":1,"explanation":"Install only trusted servers."},
+{"type":"single","prompt":"What becomes a tool's description in the Python SDK?","options":["The file name","The function's docstring","A random string","The return value"],"correct":1,"explanation":"Type hints become the schema."},
+{"type":"truefalse","prompt":"Tool descriptions and results can contain injected instructions, so sensitive actions need human approval.","correct":true,"explanation":"Tool poisoning."}]}

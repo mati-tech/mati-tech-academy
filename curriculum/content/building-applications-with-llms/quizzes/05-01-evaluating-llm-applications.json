@@ -1,0 +1,7 @@
+{"title":"Check yourself: evaluation","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is an eval?","options":["A model's price","An automated test of LLM behaviour","A user survey only","A GPU benchmark"],"correct":1,"explanation":"Tests for prompts and models."},
+{"type":"single","prompt":"Which scoring method should you prefer when possible?","options":["Model grader for everything","Code checks such as exact match or JSON validation","Guessing","Counting words"],"correct":1,"explanation":"Cheap, precise, deterministic."},
+{"type":"single","prompt":"What is a weakness of LLM-as-a-judge?","options":["It's impossible","It can be biased, e.g. preferring longer answers","It's always free","It can't read text"],"correct":1,"explanation":"Calibrate with humans."},
+{"type":"single","prompt":"What should you do with a bug found in production?","options":["Ignore it","Add it as a case to the eval set","Delete the eval set","Change the model at random"],"correct":1,"explanation":"Prevent regressions."},
+{"type":"single","prompt":"Where should evals run?","options":["Only once a year","In CI on every prompt, model or retrieval change","Only on the developer's laptop","Never"],"correct":1,"explanation":"Block bad releases."},
+{"type":"truefalse","prompt":"Evals let you check whether a cheaper model is good enough.","correct":true,"explanation":"Compare variants on the same set."}]}

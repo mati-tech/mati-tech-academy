@@ -1,0 +1,7 @@
+{"title":"Check yourself: tool use","pass_mark":70,"questions":[
+{"type":"single","prompt":"Who actually executes a tool call?","options":["The model","Your application code","The browser","The provider's database"],"correct":1,"explanation":"The model only requests calls."},
+{"type":"single","prompt":"What does the model rely on to choose a tool?","options":["The tool's name, description and schema","The function's source code","Random choice","The file name"],"correct":0,"explanation":"Write them carefully."},
+{"type":"single","prompt":"A tool throws an exception. Best practice:","options":["Crash the request","Return the error as the tool result so the model can recover","Retry forever","Hide it"],"correct":1,"explanation":"Helpful errors."},
+{"type":"single","prompt":"Which action needs explicit user confirmation?","options":["Looking up opening hours","Sending a payment","Searching products","Reading the FAQ"],"correct":1,"explanation":"Consequential actions."},
+{"type":"single","prompt":"Why limit the number of loop steps?","options":["Models require it","To avoid runaway loops, cost and risk","To speed up the model","For JSON validity"],"correct":1,"explanation":"Always bound the loop."},
+{"type":"truefalse","prompt":"Tool results from web pages should be treated as untrusted data.","correct":true,"explanation":"They can contain injected instructions."}]}

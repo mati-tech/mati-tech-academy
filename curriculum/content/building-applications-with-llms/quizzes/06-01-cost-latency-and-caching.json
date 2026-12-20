@@ -1,0 +1,7 @@
+{"title":"Check yourself: cost, latency and caching","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which tokens are usually more expensive per token?","options":["Input","Output","They're always equal","Cached input"],"correct":1,"explanation":"Keep outputs concise."},
+{"type":"single","prompt":"For prompt caching to work, where should stable content go?","options":["At the end","At the start of the prompt","In the user's message only","Nowhere"],"correct":1,"explanation":"The prefix must be identical."},
+{"type":"single","prompt":"Which jobs suit a batch API?","options":["Live chat replies","Non-urgent bulk processing such as classifying yesterday's emails","Voice calls","Login checks"],"correct":1,"explanation":"Cheaper, delivered later."},
+{"type":"single","prompt":"What must you avoid with response caching?","options":["Caching anything","Serving one user's personalised answer to another user","Using hashes","Expiring entries"],"correct":1,"explanation":"Cache only non-personal answers."},
+{"type":"single","prompt":"What is model routing?","options":["A network setting","Sending easy requests to small models and hard ones to larger models","Using two API keys","Load balancing servers"],"correct":1,"explanation":"Pay for power only when needed."},
+{"type":"truefalse","prompt":"Per-user rate limits and token budgets protect against abuse and runaway costs.","correct":true,"explanation":"OWASP LLM10 unbounded consumption."}]}

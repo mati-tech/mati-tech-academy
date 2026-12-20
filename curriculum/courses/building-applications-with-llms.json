@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "slug": "building-applications-with-llms",
+ "title": "Building Applications with Large Language Models",
+ "division": "artificial-intelligence",
+ "level": "intermediate",
+ "summary": "Build real products on LLMs: how models work, calling APIs, prompts, structured output, tool use, RAG with embeddings, agents and MCP, multimodal input, evaluation, prompt-injection defence, guardrails, cost, latency and deployment.",
+ "audience": "Developers who can write Python and want to add AI features, assistants, search over documents or agents to real applications.",
+ "outcomes": [
+  "Explain tokens, context windows and sampling, and choose a model for a task",
+  "Call LLM APIs with streaming, retries and cost control",
+  "Get reliable structured output and let models call your tools",
+  "Build retrieval-augmented generation over your own documents",
+  "Build agents and connect tools through MCP",
+  "Evaluate, secure and deploy LLM features responsibly"
+ ],
+ "tools": [
+  "Python",
+  "An LLM API (Anthropic, OpenAI, Google or an open model)",
+  "Pydantic",
+  "A vector store (pgvector, Chroma or similar)",
+  "Ollama (optional, for local models)"
+ ],
+ "tags": [
+  "llm",
+  "generative ai",
+  "rag",
+  "agents",
+  "prompt engineering"
+ ],
+ "duration_hours": [
+  30,
+  45
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python",
+  "web-apis-with-python-and-fastapi"
+ ],
+ "sources": [
+  {
+   "title": "Anthropic: Claude API documentation",
+   "url": "https://docs.claude.com/"
+  },
+  {
+   "title": "OpenAI API documentation",
+   "url": "https://platform.openai.com/docs"
+  },
+  {
+   "title": "OWASP Top 10 for LLM Applications",
+   "url": "https://genai.owasp.org/llm-top-10/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "How LLMs work for builders",
+     "objectives": [
+      "Explain tokens, context windows and next-token prediction",
+      "Describe temperature and other sampling settings",
+      "Choose a model by capability, cost and latency"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Calling a model API",
+     "objectives": [
+      "Send messages with system, user and assistant roles",
+      "Stream responses and handle errors and rate limits",
+      "Estimate and control cost"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Prompt engineering for applications",
+     "objectives": [
+      "Write clear system prompts with context and constraints",
+      "Use examples and delimiters to shape output",
+      "Manage prompts as versioned templates"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Reliable outputs and tools",
+   "lessons": [
+    {
+     "title": "Structured output and validation",
+     "objectives": [
+      "Request JSON that matches a schema",
+      "Validate output with Pydantic and retry on failure",
+      "Choose between structured outputs and free text"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Tool use and function calling",
+     "objectives": [
+      "Describe tools with names, descriptions and JSON schemas",
+      "Run the tool-call loop safely",
+      "Design tools that models use well"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Conversations, memory and context",
+     "objectives": [
+      "Keep conversation state within the context window",
+      "Summarise and trim long histories",
+      "Add long-term memory responsibly"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Retrieval-augmented generation",
+   "lessons": [
+    {
+     "title": "Embeddings and semantic search",
+     "objectives": [
+      "Explain what embeddings represent",
+      "Compare texts with cosine similarity",
+      "Store and query vectors with a vector database"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Building a RAG pipeline",
+     "objectives": [
+      "Load, chunk and index documents",
+      "Retrieve relevant chunks and ground answers in them",
+      "Return answers with citations"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Improving retrieval",
+     "objectives": [
+      "Combine keyword and vector search",
+      "Rerank and filter results with metadata",
+      "Measure retrieval quality"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Agents and integrations",
+   "lessons": [
+    {
+     "title": "Agent loops and planning",
+     "objectives": [
+      "Explain the agent loop of think, act and observe",
+      "Limit steps, cost and risk",
+      "Decide when a workflow is better than an agent"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "MCP and connecting tools",
+     "objectives": [
+      "Explain the Model Context Protocol",
+      "Build a small MCP server",
+      "Connect clients to tools and data safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Multimodal inputs",
+     "objectives": [
+      "Send images and documents to models",
+      "Extract structured data from documents",
+      "Work with speech input and output"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Quality and safety",
+   "lessons": [
+    {
+     "title": "Evaluating LLM applications",
+     "objectives": [
+      "Build an evaluation set from real cases",
+      "Score outputs with code, rubrics and model graders",
+      "Run evaluations in CI to catch regressions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Security and prompt injection",
+     "objectives": [
+      "Explain direct and indirect prompt injection",
+      "Apply the OWASP Top 10 for LLM applications",
+      "Limit damage with least privilege and confirmation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Guardrails, privacy and responsible use",
+     "objectives": [
+      "Filter inputs and outputs for harmful or private content",
+      "Protect personal data and follow regulations",
+      "Design honest, transparent AI features"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Production",
+   "lessons": [
+    {
+     "title": "Cost, latency and caching",
+     "objectives": [
+      "Reduce tokens and choose smaller models",
+      "Use prompt caching, batching and streaming",
+      "Set budgets and limits"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Deploying and observing LLM apps",
+     "objectives": [
+      "Wrap LLM features in an API service",
+      "Log, trace and monitor quality, cost and errors",
+      "Roll out changes safely with versions and fallbacks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Design an LLM feature end to end",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}
