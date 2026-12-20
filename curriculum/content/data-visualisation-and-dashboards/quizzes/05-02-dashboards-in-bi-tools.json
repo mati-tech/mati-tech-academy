@@ -1,0 +1,7 @@
+{"title":"Check yourself: BI tools","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is a star schema?","options":["A chart type","A fact table linked to dimension tables","A security role","A colour palette"],"correct":1,"explanation":"Clean data model."},
+{"type":"single","prompt":"Why define measures such as revenue once in the model?","options":["To use less memory","So every report uses the same definition","It's required by DAX","To hide data"],"correct":1,"explanation":"Consistent metrics."},
+{"type":"single","prompt":"What does row-level security do?","options":["Encrypts disks","Restricts which rows each user can see","Speeds up refresh","Sorts rows"],"correct":1,"explanation":"Regional managers see their region."},
+{"type":"single","prompt":"What should a dashboard state about its data?","options":["Nothing","Source, refresh time and metric definitions","The analyst's age","Only the colours"],"correct":1,"explanation":"Trust and maintainability."},
+{"type":"single","prompt":"Which helps dashboard performance?","options":["Huge tables of raw rows","Querying aggregated tables and limiting visuals","More 3-D","Live queries on every raw table"],"correct":1,"explanation":"Each visual runs queries."},
+{"type":"truefalse","prompt":"A dedicated date table makes time calculations such as year over year more reliable.","correct":true,"explanation":"Time intelligence."}]}

@@ -19,6 +19,7 @@ EXISTING = {
     "embedded": "embedded-systems-programming", "comp-arch": "computer-architecture-and-assembly",
     "api": "web-apis-with-python-and-fastapi", "scripting": "shell-scripting-and-automation", "dl": "deep-learning", "iac": "infrastructure-as-code", "winadmin": "windows-and-active-directory-administration", "k8s": "kubernetes-fundamentals", "observability": "monitoring-and-observability", "sysdesign": "system-design", "cicd": "ci-cd-pipelines", "cloud-arch": "cloud-architecture-and-design", "cloudsec": "cloud-security", "hardware": "pc-hardware-and-troubleshooting", "routing": "routing-and-switching", "js": "javascript-in-depth", "csharp": "csharp-programming", "aivideo": "ai-video-creation",
     "llm": "building-applications-with-llms",
+    "viz": "data-visualisation-and-dashboards",
 }
 
 PLANNED = {

@@ -1,0 +1,16 @@
+{"title":"Final quiz: Data Visualisation and Dashboards","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does Anscombe's quartet demonstrate?","options":["Charts are unnecessary","Identical statistics can hide very different data","Pies are best","Means are enough"],"correct":1,"explanation":"Always plot."},
+{"type":"single","prompt":"Which encoding is read most accurately?","options":["Area","Colour","Position on a common scale","Angle"],"correct":2,"explanation":"Cleveland and McGill."},
+{"type":"single","prompt":"Which chart suits change over time?","options":["Pie","Line","Treemap","Word cloud"],"correct":1,"explanation":"Time left to right."},
+{"type":"single","prompt":"Which chart shows a distribution?","options":["Histogram","Pie","KPI tile","Sankey"],"correct":0,"explanation":"Spread and shape."},
+{"type":"single","prompt":"Which palette suits change versus last year?","options":["Sequential","Diverging","Rainbow","Random"],"correct":1,"explanation":"Midpoint at zero change."},
+{"type":"single","prompt":"Minimum WCAG contrast for normal text:","options":["2:1","3:1","4.5:1","7:1"],"correct":2,"explanation":"3:1 for graphics."},
+{"type":"single","prompt":"Which is a message title?","options":["Sales 2026","Sales doubled after the price cut","Chart A","Data"],"correct":1,"explanation":"States the takeaway."},
+{"type":"single","prompt":"Where must a bar chart's axis start?","options":["At the smallest value","At zero","At the mean","Anywhere"],"correct":1,"explanation":"Length encodes value."},
+{"type":"single","prompt":"In Matplotlib, what does sharey=True do in small multiples?","options":["Shares colours","Uses the same y-scale in every panel","Hides axes","Saves files"],"correct":1,"explanation":"Honest comparison."},
+{"type":"single","prompt":"Which pandas function converts wide data to long?","options":["pivot","melt","merge","drop"],"correct":1,"explanation":"Wide to long."},
+{"type":"single","prompt":"Why compare months by average per day?","options":["Months differ in length","It looks better","Totals are wrong","Required by Plotly"],"correct":0,"explanation":"Fair comparisons."},
+{"type":"single","prompt":"What should a choropleth show?","options":["Raw totals","Rates such as per 1,000 residents","Random values","Only names"],"correct":1,"explanation":"Normalise."},
+{"type":"single","prompt":"What should you define first when designing a dashboard?","options":["Colours","Users, decisions and questions","Fonts","Chart count"],"correct":1,"explanation":"Purpose first."},
+{"type":"single","prompt":"What does row-level security do in BI tools?","options":["Encrypts charts","Limits which rows each user sees","Sorts data","Speeds up refresh"],"correct":1,"explanation":"Data access control."},
+{"type":"single","prompt":"Why keep one definition per metric?","options":["To save space","So reports agree and people trust them","Tools require it","For colour consistency"],"correct":1,"explanation":"Governance."}]}

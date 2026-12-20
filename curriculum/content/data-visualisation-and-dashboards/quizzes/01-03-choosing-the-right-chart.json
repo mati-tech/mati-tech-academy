@@ -1,0 +1,7 @@
+{"title":"Check yourself: choosing charts","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which chart best shows monthly users over two years?","options":["Pie chart","Line chart","Word cloud","Radar chart"],"correct":1,"explanation":"Change over time."},
+{"type":"single","prompt":"Which chart shows how ticket closing times are spread?","options":["Histogram or box plot","Pie chart","Map","Sankey"],"correct":0,"explanation":"Distributions."},
+{"type":"single","prompt":"When is a table better than a chart?","options":["When the pattern matters","When readers need exact values to look up","Never","Always"],"correct":1,"explanation":"Lookup tasks."},
+{"type":"single","prompt":"Why are dual-axis charts risky?","options":["They're slow","Arbitrary scales can suggest false correlations","They can't show time","They need colour"],"correct":1,"explanation":"Prefer aligned charts or indexes."},
+{"type":"single","prompt":"How should bars for unordered categories be arranged?","options":["Alphabetically always","Sorted by value","Randomly","By colour"],"correct":1,"explanation":"Easier comparison."},
+{"type":"truefalse","prompt":"Small multiples are often clearer than one chart with ten lines.","correct":true,"explanation":"Shared axes, less clutter."}]}

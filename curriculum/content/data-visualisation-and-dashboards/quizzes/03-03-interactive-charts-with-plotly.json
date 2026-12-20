@@ -1,0 +1,7 @@
+{"title":"Check yourself: Plotly","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does Plotly Express take as input?","options":["Only images","A DataFrame and column names","SQL strings","Excel macros"],"correct":1,"explanation":"Like seaborn."},
+{"type":"single","prompt":"Which is a bad use of interactivity?","options":["Hover with exact values","Essential information shown only on hover","Zoom on long series","Legend toggling"],"correct":1,"explanation":"Hover is invisible on print and touch."},
+{"type":"single","prompt":"How do you share an interactive Plotly chart as a web page?","options":["fig.write_html()","fig.print()","fig.to_excel()","fig.email()"],"correct":0,"explanation":"Standalone HTML."},
+{"type":"single","prompt":"What helps with hundreds of thousands of points?","options":["More colours","Aggregating or WebGL rendering","3-D","Animation"],"correct":1,"explanation":"Browser performance."},
+{"type":"single","prompt":"Why give animated charts a static summary?","options":["Animations are illegal","Viewers struggle to compare frames","To save colour","Plotly requires it"],"correct":1,"explanation":"Memory limits comparisons."},
+{"type":"truefalse","prompt":"If one static chart communicates the message, interactivity isn't necessary.","correct":true,"explanation":"Purpose first."}]}

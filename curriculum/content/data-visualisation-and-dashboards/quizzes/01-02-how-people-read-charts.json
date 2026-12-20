@@ -1,0 +1,7 @@
+{"title":"Check yourself: how people read charts","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which encoding do people compare most accurately?","options":["Colour saturation","Position on a common scale","Area","Volume"],"correct":1,"explanation":"Cleveland and McGill."},
+{"type":"single","prompt":"Why are pie charts poor for comparing similar values?","options":["They use too much ink","People judge angles and areas inaccurately","They can't show percentages","They're too modern"],"correct":1,"explanation":"Use bars."},
+{"type":"single","prompt":"How do you make one bar stand out?","options":["Make every bar a different colour","Colour it strongly and make the others grey","Add 3-D","Rotate it"],"correct":1,"explanation":"One pre-attentive highlight."},
+{"type":"single","prompt":"Which reduces cognitive load?","options":["A legend far from the data","Direct labels next to the data","Rotated labels","Ten colours"],"correct":1,"explanation":"Less back-and-forth."},
+{"type":"single","prompt":"Lines between points imply:","options":["Categories are unrelated","Continuity, such as change over time","Nothing","A legend"],"correct":1,"explanation":"Gestalt connection."},
+{"type":"truefalse","prompt":"3-D effects distort lengths and areas.","correct":true,"explanation":"Avoid them."}]}

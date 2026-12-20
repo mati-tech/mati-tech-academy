@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance and governance","pass_mark":70,"questions":[
+{"type":"single","prompt":"What best speeds up a slow dashboard on raw data?","options":["More visuals","Pre-aggregated summary tables or materialised views","Brighter colours","Removing filters"],"correct":1,"explanation":"Aggregate upstream."},
+{"type":"single","prompt":"Why show 'data as of' on dashboards?","options":["Decoration","So users know how fresh the data is","It's required by SQL","To fill space"],"correct":1,"explanation":"Avoid acting on stale data."},
+{"type":"single","prompt":"Two reports show different revenue for the same month. The fix:","options":["Average them","One documented definition implemented once and reused","Delete one report","Ignore it"],"correct":1,"explanation":"Metric catalogue and semantic layer."},
+{"type":"single","prompt":"What should happen to dashboards nobody uses?","options":["Keep them forever","Review, then improve or archive them","Duplicate them","Email them"],"correct":1,"explanation":"Avoid sprawl."},
+{"type":"single","prompt":"Which catches broken pipelines early?","options":["Monitoring refreshes, row counts and data-quality tests","Bigger fonts","More pages","Pie charts"],"correct":0,"explanation":"Alerts and tests."},
+{"type":"truefalse","prompt":"Every dashboard should have a named owner.","correct":true,"explanation":"Accountability."}]}

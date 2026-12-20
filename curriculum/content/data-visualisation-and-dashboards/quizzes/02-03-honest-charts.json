@@ -1,0 +1,7 @@
+{"title":"Check yourself: honest charts","pass_mark":70,"questions":[
+{"type":"single","prompt":"Where must a bar chart's value axis start?","options":["At the smallest value","At zero","Anywhere","At the average"],"correct":1,"explanation":"Bars encode value by length."},
+{"type":"single","prompt":"Bars of 96 and 98 on an axis starting at 95 make the second look:","options":["1.02x taller","3x taller","The same","Shorter"],"correct":1,"explanation":"(98−95)/(96−95) = 3."},
+{"type":"single","prompt":"Why can raw counts on a map mislead?","options":["Maps are inaccurate","Big populations dominate; rates are needed","Colours fade","Counts are too small"],"correct":1,"explanation":"Normalise by population."},
+{"type":"single","prompt":"How should a forecast be shown?","options":["Exactly like actual data","Distinguished, e.g. dashed with an uncertainty band","Hidden","As a pie chart"],"correct":1,"explanation":"Readers must tell them apart."},
+{"type":"single","prompt":"A chart shows the current, incomplete month as a big drop. The fix:","options":["Delete the month","Mark it as incomplete or show it as a projection","Make the bar red","Use 3-D"],"correct":1,"explanation":"Avoid fake drops."},
+{"type":"truefalse","prompt":"A line chart may use a non-zero y-axis if it's clearly labelled and doesn't exaggerate.","correct":true,"explanation":"Lines encode position and slope."}]}

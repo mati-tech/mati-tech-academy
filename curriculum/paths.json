@@ -1660,9 +1660,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Data visualisation and dashboards",
-     "division": "data-science-analytics",
-     "note": "Coming soon."
+     "course": "data-visualisation-and-dashboards"
     }
    ]
   },
@@ -1704,9 +1702,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Data visualisation and dashboards",
-     "division": "data-science-analytics",
-     "note": "Coming soon."
+     "course": "data-visualisation-and-dashboards"
     },
     {
      "course": "programming-fundamentals-python",
@@ -1762,9 +1758,7 @@
      "course": "machine-learning-foundations"
     },
     {
-     "title": "Data visualisation and dashboards",
-     "division": "data-science-analytics",
-     "note": "Coming soon."
+     "course": "data-visualisation-and-dashboards"
     }
    ]
   },
@@ -3082,9 +3076,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Data visualisation and dashboards",
-     "division": "data-science-analytics",
-     "note": "Coming soon.",
+     "course": "data-visualisation-and-dashboards",
      "optional": true
     }
    ]

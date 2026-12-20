@@ -1,0 +1,7 @@
+{"title":"Check yourself: decluttering and annotation","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is chart junk?","options":["Wrong data","Decoration that doesn't convey data","A chart type","A colour palette"],"correct":1,"explanation":"Tufte's term."},
+{"type":"single","prompt":"Which is a message title?","options":["Revenue by month","Revenue grew every month after the new website launched","Chart 1","Sales data"],"correct":1,"explanation":"States the takeaway."},
+{"type":"single","prompt":"What can often replace a legend?","options":["A bigger title","Direct labels next to the data","More gridlines","A border"],"correct":1,"explanation":"Less eye movement."},
+{"type":"single","prompt":"Where do units and the data source belong?","options":["Nowhere","Subtitle and a source note","Only in a separate document","In the legend"],"correct":1,"explanation":"Context for readers."},
+{"type":"single","prompt":"Why mark events like a website launch on a time chart?","options":["Decoration","To explain changes in the data","To fill space","It's required"],"correct":1,"explanation":"Annotation guides interpretation."},
+{"type":"truefalse","prompt":"Every claim in a message title should be checked against the data.","correct":true,"explanation":"Don't overstate."}]}

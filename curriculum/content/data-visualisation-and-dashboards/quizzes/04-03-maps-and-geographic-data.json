@@ -1,0 +1,7 @@
+{"title":"Check yourself: maps","pass_mark":70,"questions":[
+{"type":"single","prompt":"What should a choropleth usually show?","options":["Raw totals","A rate or ratio such as orders per 1,000 residents","Random colours","Names only"],"correct":1,"explanation":"Totals mostly reflect population."},
+{"type":"single","prompt":"Which map suits revenue totals per city?","options":["Choropleth","Proportional symbol map","Pie map","3-D map"],"correct":1,"explanation":"Symbol area encodes totals."},
+{"type":"single","prompt":"When is a bar chart better than a map?","options":["When geography explains the pattern","When the question is simply which region is biggest","Never","Always"],"correct":1,"explanation":"Bars are easier to compare."},
+{"type":"single","prompt":"Why can large, sparsely populated regions mislead on maps?","options":["They're always red","Their large area dominates attention regardless of value","They have no data","Maps can't show them"],"correct":1,"explanation":"Consider tile grid maps."},
+{"type":"single","prompt":"How should exact customer home locations be handled?","options":["Plot them precisely","Aggregate to areas to protect privacy","Publish them","Ignore privacy"],"correct":1,"explanation":"Personal data."},
+{"type":"truefalse","prompt":"Web Mercator maps exaggerate the size of northern regions.","correct":true,"explanation":"Use equal-area projections for comparisons."}]}

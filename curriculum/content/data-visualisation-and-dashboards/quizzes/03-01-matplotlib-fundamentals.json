@@ -1,0 +1,7 @@
+{"title":"Check yourself: Matplotlib","pass_mark":70,"questions":[
+{"type":"single","prompt":"In Matplotlib, what is an Axes?","options":["The x and y lines only","One plot area inside a Figure","A colour map","A file format"],"correct":1,"explanation":"A Figure can hold many Axes."},
+{"type":"single","prompt":"Which call creates a figure with axes in the object-oriented style?","options":["plt.show()","fig, ax = plt.subplots()","plt.axis('off')","ax.savefig()"],"correct":1,"explanation":"Then call methods on ax."},
+{"type":"single","prompt":"Why use sharey=True for small multiples?","options":["To save memory","So panels use the same scale and compare honestly","To add colour","To remove labels"],"correct":1,"explanation":"Shared axes."},
+{"type":"single","prompt":"Which format stays sharp at any size on the web?","options":["JPEG","SVG","GIF","BMP"],"correct":1,"explanation":"Vector graphics."},
+{"type":"single","prompt":"Where should you set consistent fonts and colours for all charts?","options":["On every chart by hand","In rcParams or a style sheet","In the file name","Nowhere"],"correct":1,"explanation":"Style once."},
+{"type":"truefalse","prompt":"Charts made in code can be regenerated automatically when data changes.","correct":true,"explanation":"Reproducibility."}]}

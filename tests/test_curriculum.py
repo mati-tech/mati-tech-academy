@@ -226,6 +226,9 @@ def test_real_content_is_valid():
     llmapps = contents["building-applications-with-llms"]
     assert len(llmapps.lessons) == 18 and all(l.quiz for l in llmapps.lessons) and llmapps.capstone
     assert sum(1 for l in llmapps.lessons if l.practice) == 6
+    dataviz = contents["data-visualisation-and-dashboards"]
+    assert len(dataviz.lessons) == 18 and all(l.quiz for l in dataviz.lessons) and dataviz.capstone
+    assert sum(1 for l in dataviz.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

@@ -1,0 +1,7 @@
+{"title":"Check yourself: dashboards in code","pass_mark":70,"questions":[
+{"type":"single","prompt":"What happens in Streamlit when a user changes a widget?","options":["Nothing","The script reruns from top to bottom","The server restarts","The page reloads from cache only"],"correct":1,"explanation":"Rerun model."},
+{"type":"single","prompt":"Why use st.cache_data?","options":["To store passwords","To reuse expensive results so reruns stay fast","To style charts","To deploy"],"correct":1,"explanation":"Caching."},
+{"type":"single","prompt":"Where should database credentials for a dashboard app be kept?","options":["In app.py","In environment variables or a secrets store","In the chart title","In Git"],"correct":1,"explanation":"Never in code."},
+{"type":"single","prompt":"Which framework uses callbacks connecting inputs to outputs?","options":["Streamlit","Dash","Excel","Matplotlib"],"correct":1,"explanation":"Dash callbacks."},
+{"type":"single","prompt":"When is a BI tool usually better than code?","options":["Custom ML logic","Standard business reports edited by analysts","Embedding in your product","Git-only workflows"],"correct":1,"explanation":"Self-service reporting."},
+{"type":"truefalse","prompt":"An internal dashboard with company data needs authentication.","correct":true,"explanation":"Protect data."}]}

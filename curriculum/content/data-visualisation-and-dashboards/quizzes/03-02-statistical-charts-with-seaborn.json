@@ -1,0 +1,7 @@
+{"title":"Check yourself: seaborn","pass_mark":70,"questions":[
+{"type":"single","prompt":"What data shape does seaborn expect?","options":["Wide spreadsheets","Tidy data: one row per observation","JSON only","Images"],"correct":1,"explanation":"Map columns to roles."},
+{"type":"single","prompt":"Which chart compares the spread of many groups compactly?","options":["Pie chart","Box plot","Line chart","Map"],"correct":1,"explanation":"Median, quartiles, outliers."},
+{"type":"single","prompt":"NordExpress has a similar mean but a high 90th percentile. This suggests:","options":["All deliveries are similar","A group of very slow deliveries","Data errors only","Faster service"],"correct":1,"explanation":"Look beyond means."},
+{"type":"single","prompt":"What do seaborn's default error bars for means show?","options":["Minimum and maximum","95% confidence intervals","Standard deviation always","Nothing"],"correct":1,"explanation":"Label them in captions."},
+{"type":"single","prompt":"How do you avoid overplotting with thousands of points?","options":["Bigger markers","Transparency, hexbin or density plots","3-D","More colours"],"correct":1,"explanation":"Show density."},
+{"type":"truefalse","prompt":"A regression line in a chart proves that one variable causes the other.","correct":false,"explanation":"Correlation isn't causation."}]}

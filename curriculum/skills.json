@@ -1048,5 +1048,26 @@
   "school": "artificial-intelligence",
   "description": "Evaluates LLM features, defends against prompt injection and applies guardrails, privacy and monitoring in production.",
   "evidence": "Ships an LLM feature with an evaluation suite, injection defences and production monitoring."
+ },
+ {
+  "slug": "data-visualisation-design",
+  "name": "Data visualisation design",
+  "school": "data-science-analytics",
+  "description": "Chooses chart types, colour, layout and annotation to show data clearly, accessibly and honestly.",
+  "evidence": "Redesigns a misleading, cluttered chart into a clear, honest one with a message title."
+ },
+ {
+  "slug": "charting-with-python",
+  "name": "Charting with Python",
+  "school": "data-science-analytics",
+  "description": "Builds static and interactive charts with pandas, Matplotlib, seaborn and Plotly, including time series and maps.",
+  "evidence": "Produces a reproducible notebook of publication-quality charts from raw data."
+ },
+ {
+  "slug": "dashboard-development",
+  "name": "Dashboard development",
+  "school": "data-science-analytics",
+  "description": "Designs and builds dashboards in BI tools and code around audiences, KPIs, filters, performance and governance.",
+  "evidence": "Delivers a documented dashboard that answers its audience's key questions and refreshes reliably."
  }
 ]

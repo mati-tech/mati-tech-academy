@@ -1,0 +1,7 @@
+{"title":"Check yourself: time series charts","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does a 7-day rolling average remove from daily data?","options":["The trend","The weekly cycle and noise","All values","Seasonality across years"],"correct":1,"explanation":"Smoothing."},
+{"type":"single","prompt":"Why compare months by average per day?","options":["It's bigger","Months have different numbers of days","Totals are illegal","To use more decimals"],"correct":1,"explanation":"Fair comparison."},
+{"type":"single","prompt":"How do you separate seasonality from a real trend?","options":["Look at one month","Compare year over year or decompose the series","Use a pie chart","Remove weekends"],"correct":1,"explanation":"Same period last year."},
+{"type":"single","prompt":"How should the current, incomplete month appear?","options":["As a normal bar","Excluded, labelled 'so far', or projected","In red","As zero"],"correct":1,"explanation":"Avoid fake drops."},
+{"type":"single","prompt":"Where should timestamps be stored?","options":["In local time only","In UTC, converted for display","As text","In the chart"],"correct":1,"explanation":"Avoid time-zone bugs."},
+{"type":"truefalse","prompt":"Indexing series to 100 at the start helps compare series of different sizes.","correct":true,"explanation":"Relative change."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: data storytelling","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does the pyramid principle recommend?","options":["Start with methods","Lead with the main message and recommendation","End with the answer","Show all charts"],"correct":1,"explanation":"Answer first."},
+{"type":"single","prompt":"How many messages should one slide have?","options":["One","Five","As many as fit","None"],"correct":0,"explanation":"Written as the title."},
+{"type":"single","prompt":"Which phrase best translates a number into meaning?","options":["Conversion changed by 0.0234","A 2.3-point drop in conversion, about 400 fewer orders a month","Conversion was 4.0873%","Numbers went down"],"correct":1,"explanation":"Impact in context."},
+{"type":"single","prompt":"What should you do with charts that don't support the argument?","options":["Keep them all","Move them to an appendix","Make them bigger","Colour them red"],"correct":1,"explanation":"Every chart earns its place."},
+{"type":"single","prompt":"What do executives usually want from a data presentation?","options":["Cleaning steps","Decisions, impact and recommendations","Raw tables","SQL queries"],"correct":1,"explanation":"Know your audience."},
+{"type":"truefalse","prompt":"Being honest about uncertainty and limits strengthens trust in your analysis.","correct":true,"explanation":"Avoid overclaiming."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: shaping data","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which pandas function turns wide data (a column per month) into long data?","options":["pivot","melt","merge","sort_values"],"correct":1,"explanation":"Wide to long."},
+{"type":"single","prompt":"What should you check before charting revenue?","options":["Only the colour","Duplicates, missing values, units and date coverage","The font","Nothing"],"correct":1,"explanation":"Dirty data misleads."},
+{"type":"single","prompt":"A dashboard aggregates 50 million rows slowly. Better:","options":["Aggregate in SQL first","Add more charts","Use pie charts","Disable filters"],"correct":0,"explanation":"Bring summaries, not raw rows."},
+{"type":"single","prompt":"What does groupby(['month','region'])['amount'].sum() produce?","options":["Total amount per month and region","The number of rows","Average per order","A chart"],"correct":0,"explanation":"Split-apply-combine."},
+{"type":"single","prompt":"Missing region values in orders should be:","options":["Silently dropped","Handled deliberately, e.g. labelled 'Unknown', and documented","Filled with 'North'","Ignored"],"correct":1,"explanation":"Make decisions visible."},
+{"type":"truefalse","prompt":"seaborn and Plotly generally prefer long (tidy) data.","correct":true,"explanation":"Map columns to roles."}]}

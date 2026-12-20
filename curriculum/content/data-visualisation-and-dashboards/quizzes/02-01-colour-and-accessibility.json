@@ -1,0 +1,7 @@
+{"title":"Check yourself: colour and accessibility","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which palette suits profit and loss around zero?","options":["Sequential","Diverging","Categorical","Rainbow"],"correct":1,"explanation":"Meaningful midpoint."},
+{"type":"single","prompt":"Why avoid rainbow palettes for ordered values?","options":["They're ugly","They have no natural order and create false boundaries","They're expensive","Screens can't show them"],"correct":1,"explanation":"Use viridis-like maps."},
+{"type":"single","prompt":"What contrast ratio does WCAG 2.2 require for normal text?","options":["1.5:1","3:1","4.5:1","10:1"],"correct":2,"explanation":"3:1 for large text and graphics."},
+{"type":"single","prompt":"How do you support readers with colour-vision deficiency?","options":["Use red and green only","Never rely on colour alone; add labels, patterns or lightness differences","Use more colours","Remove all colour"],"correct":1,"explanation":"Redundant cues."},
+{"type":"single","prompt":"What should alt text for a chart describe?","options":["The file name","What the chart shows and its main message","The colours only","The software used"],"correct":1,"explanation":"Help screen-reader users."},
+{"type":"truefalse","prompt":"The same category should keep the same colour across all charts in a report.","correct":true,"explanation":"Consistency reduces effort."}]}

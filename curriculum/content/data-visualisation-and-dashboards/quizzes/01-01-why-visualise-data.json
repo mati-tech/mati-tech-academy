@@ -1,0 +1,7 @@
+{"title":"Check yourself: why visualise data","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does Anscombe's quartet show?","options":["Pie charts are best","Datasets with the same statistics can look completely different","Averages are always enough","Charts are misleading"],"correct":1,"explanation":"Always look at the data."},
+{"type":"single","prompt":"Who is the audience of exploratory visualisation?","options":["The public","Mainly you, the analyst","Shareholders","Journalists"],"correct":1,"explanation":"Finding patterns."},
+{"type":"single","prompt":"What should you decide before choosing a chart type?","options":["The colour","The question, audience and decision","The font","The file format"],"correct":1,"explanation":"The question drives the chart."},
+{"type":"single","prompt":"Which is a sign of explanatory visualisation?","options":["Dozens of default charts","One designed chart with a clear message","No title","Raw tables"],"correct":1,"explanation":"Communicate one message."},
+{"type":"single","prompt":"Why can relying on averages mislead?","options":["Averages are hard to calculate","They hide distributions and outliers","They're always wrong","They need charts"],"correct":1,"explanation":"Look at the shape."},
+{"type":"truefalse","prompt":"A good visualisation should be truthful, functional, clear and accessible.","correct":true,"explanation":"And tied to a purpose."}]}

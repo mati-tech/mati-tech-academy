@@ -1,0 +1,7 @@
+{"title":"Check yourself: designing dashboards","pass_mark":70,"questions":[
+{"type":"single","prompt":"What should you define before building a dashboard?","options":["The colour scheme","Users, decisions and questions","The number of charts","The font"],"correct":1,"explanation":"People first."},
+{"type":"single","prompt":"Which dashboard type refreshes in real time for staff running a process?","options":["Strategic","Operational","Analytical","Archival"],"correct":1,"explanation":"Current status and alerts."},
+{"type":"single","prompt":"How should KPIs be shown?","options":["Alone","With context such as target and previous period","As 3-D gauges","In a footnote"],"correct":1,"explanation":"Numbers need comparison."},
+{"type":"single","prompt":"Where do the most important KPIs belong?","options":["Bottom right","Top left/top of the page","Hidden in a tab","In the footer"],"correct":1,"explanation":"Scanning patterns."},
+{"type":"single","prompt":"Why sketch a dashboard before building it?","options":["Tools require it","Users can react early, saving rework","It's prettier","To pick fonts"],"correct":1,"explanation":"Low-fidelity mock-ups."},
+{"type":"truefalse","prompt":"A good dashboard usually shows a few KPIs rather than dozens.","correct":true,"explanation":"About 3–7."}]}

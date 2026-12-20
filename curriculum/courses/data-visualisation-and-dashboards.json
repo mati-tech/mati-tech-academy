@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "slug": "data-visualisation-and-dashboards",
+ "title": "Data Visualisation and Dashboards",
+ "division": "data-science-analytics",
+ "level": "beginner",
+ "summary": "Turn data into clear, honest visuals: how people read charts, choosing chart types, colour and accessibility, decluttering, misleading charts, Matplotlib, seaborn and Plotly, time series and maps, dashboard design in BI tools and code, and data storytelling.",
+ "audience": "Analysts, developers and students who work with data and need to explain it with charts and dashboards that people understand and trust.",
+ "outcomes": [
+  "Choose chart types that fit the question and the data",
+  "Design accessible, uncluttered charts that tell a clear message",
+  "Spot and avoid misleading visualisations",
+  "Build charts in Python with Matplotlib, seaborn and Plotly",
+  "Design and build dashboards in a BI tool and in code",
+  "Present data stories that lead to decisions"
+ ],
+ "tools": [
+  "Python with pandas, Matplotlib, seaborn and Plotly",
+  "A BI tool (Power BI Desktop, Looker Studio, Metabase or Apache Superset)",
+  "Streamlit (optional)"
+ ],
+ "tags": [
+  "data visualisation",
+  "dashboards",
+  "matplotlib",
+  "bi",
+  "storytelling"
+ ],
+ "duration_hours": [
+  25,
+  40
+ ],
+ "prerequisites": [
+  "computer-fundamentals",
+  "sql-database-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "Matplotlib documentation",
+   "url": "https://matplotlib.org/stable/"
+  },
+  {
+   "title": "Datawrapper Academy",
+   "url": "https://academy.datawrapper.de/"
+  },
+  {
+   "title": "W3C: Understanding WCAG 2.2 contrast requirements",
+   "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "Why visualise data",
+     "objectives": [
+      "Explain what charts reveal that tables and summaries hide",
+      "Distinguish exploratory and explanatory visualisation",
+      "Start every chart from a question"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "How people read charts",
+     "objectives": [
+      "Rank visual encodings by how accurately people read them",
+      "Use pre-attentive attributes to draw attention",
+      "Reduce cognitive load"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Choosing the right chart",
+     "objectives": [
+      "Match chart types to comparisons, trends, distributions, relationships and parts of a whole",
+      "Avoid chart types that are hard to read",
+      "Pick between a chart, a table and a single number"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Design",
+   "lessons": [
+    {
+     "title": "Colour and accessibility",
+     "objectives": [
+      "Use sequential, diverging and categorical palettes correctly",
+      "Design for colour-vision deficiencies and contrast",
+      "Make charts accessible to screen-reader users"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Decluttering and annotation",
+     "objectives": [
+      "Remove chart junk and unnecessary ink",
+      "Write titles that state the message",
+      "Add annotations and direct labels"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Honest charts",
+     "objectives": [
+      "Recognise misleading axes, scales and areas",
+      "Show uncertainty and context",
+      "Choose honest baselines and comparisons"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Charts in code",
+   "lessons": [
+    {
+     "title": "Matplotlib fundamentals",
+     "objectives": [
+      "Create figures and axes with the object-oriented API",
+      "Style, label and save charts",
+      "Build small multiples"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Statistical charts with seaborn",
+     "objectives": [
+      "Plot distributions with histograms, box and violin plots",
+      "Show relationships and categories",
+      "Use tidy data with seaborn"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Interactive charts with Plotly",
+     "objectives": [
+      "Build interactive charts with Plotly Express",
+      "Add hover information, filters and animation",
+      "Export charts for the web"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Data for charts",
+   "lessons": [
+    {
+     "title": "Shaping data for charts",
+     "objectives": [
+      "Aggregate, pivot and reshape data with pandas",
+      "Prepare tidy (long) data",
+      "Check data quality before charting"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Time series charts",
+     "objectives": [
+      "Plot trends, seasonality and rolling averages",
+      "Handle dates, gaps and time zones",
+      "Compare periods fairly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Maps and geographic data",
+     "objectives": [
+      "Choose between choropleths, symbol maps and other maps",
+      "Normalise geographic data",
+      "Avoid common map mistakes"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Dashboards",
+   "lessons": [
+    {
+     "title": "Designing dashboards",
+     "objectives": [
+      "Define the audience, decisions and KPIs",
+      "Lay out a dashboard with a clear hierarchy",
+      "Choose between operational, analytical and strategic dashboards"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Dashboards in BI tools",
+     "objectives": [
+      "Connect a BI tool to data and model it",
+      "Build visuals, filters and drill-downs",
+      "Share dashboards with the right permissions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Dashboards in code",
+     "objectives": [
+      "Build a dashboard app with Streamlit or Dash",
+      "Add filters and caching",
+      "Deploy a dashboard"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Delivering insight",
+   "lessons": [
+    {
+     "title": "Data storytelling and presenting",
+     "objectives": [
+      "Structure a data story around a decision",
+      "Sequence charts in a narrative",
+      "Present findings to non-specialists"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Performance, governance and maintenance",
+     "objectives": [
+      "Keep dashboards fast and data fresh",
+      "Define metrics consistently and document them",
+      "Monitor usage and retire unused dashboards"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Critique and redesign a chart and a dashboard",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}
