@@ -1,0 +1,7 @@
+{"title":"Check yourself: why digital electronics","pass_mark":70,"questions":[
+{"type":"single","prompt":"What makes digital signals robust to noise?","options":["They use more power","A range of voltages counts as the same value","They are faster","They don't use electricity"],"correct":1,"explanation":"Small disturbances stay within the range."},
+{"type":"single","prompt":"Which device turns a sensor voltage into numbers?","options":["DAC","ADC","Multiplexer","Flip-flop"],"correct":1,"explanation":"Analogue-to-digital converter."},
+{"type":"single","prompt":"Which layer sits directly above transistors?","options":["Software","Logic gates","Instruction set","Caches"],"correct":1,"explanation":"Gates are built from transistors."},
+{"type":"single","prompt":"In a 3.3 V system with thresholds 0.8 V and 2.0 V, what is 1.4 V?","options":["0","1","Undefined (forbidden zone)","Always 1"],"correct":2,"explanation":"Between the thresholds."},
+{"type":"single","prompt":"Which is an analogue signal?","options":["A byte in memory","A microphone's output voltage","A GPIO pin set high","A bit in a register"],"correct":1,"explanation":"It varies continuously."},
+{"type":"truefalse","prompt":"You need to buy hardware to learn digital electronics.","correct":false,"explanation":"Simulators like Logisim Evolution and Falstad are free."}]}

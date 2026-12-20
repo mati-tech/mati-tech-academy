@@ -1,0 +1,7 @@
+{"title":"Check yourself: semiconductor memory","pass_mark":70,"questions":[
+{"type":"single","prompt":"How many words does a memory with 12 address lines hold?","options":["12","4096","1024","144"],"correct":1,"explanation":"2¹²."},
+{"type":"single","prompt":"Which memory needs periodic refresh?","options":["SRAM","DRAM","Flash","Mask ROM"],"correct":1,"explanation":"Capacitors leak charge."},
+{"type":"single","prompt":"Which memory keeps firmware when power is off?","options":["SRAM","DRAM","Flash","Registers"],"correct":2,"explanation":"Non-volatile."},
+{"type":"single","prompt":"What must happen before rewriting a flash block?","options":["Refresh","Erase","Power cycle","Nothing"],"correct":1,"explanation":"Erase sets bits to 1."},
+{"type":"single","prompt":"A '64 Mbit' chip holds how many megabytes?","options":["64","8","512","16"],"correct":1,"explanation":"8 bits per byte."},
+{"type":"single","prompt":"Why use wear levelling?","options":["Faster reads","Flash cells survive a limited number of erase cycles","To reduce voltage","To encrypt data"],"correct":1,"explanation":"Spread the writes."}]}

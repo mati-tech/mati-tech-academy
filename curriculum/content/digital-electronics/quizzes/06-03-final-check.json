@@ -1,0 +1,16 @@
+{"title":"Final quiz: Digital Electronics","pass_mark":70,"questions":[
+{"type":"single","prompt":"A 3.3 V supply, a 2.1 V LED and 6 mA. What resistor value is closest?","options":["50 Ω","200 Ω","550 Ω","2 kΩ"],"correct":1,"explanation":"1.2 / 0.006 = 200 Ω."},
+{"type":"single","prompt":"What is 0xA5 in binary?","options":["10100101","10101010","01011010","11000101"],"correct":0,"explanation":"A = 1010, 5 = 0101."},
+{"type":"single","prompt":"What is −3 in 4-bit two's complement?","options":["1011","1101","0011","1100"],"correct":1,"explanation":"0011 → 1100 + 1 = 1101."},
+{"type":"single","prompt":"Which gate outputs 1 when exactly one of two inputs is 1?","options":["OR","XOR","NAND","XNOR"],"correct":1,"explanation":"Exclusive OR."},
+{"type":"single","prompt":"Simplify A·B + A·B'.","options":["B","A","A + B","1"],"correct":1,"explanation":"A·(B + B')."},
+{"type":"single","prompt":"In a K-map, which group size is NOT allowed?","options":["2","4","6","8"],"correct":2,"explanation":"Only powers of two."},
+{"type":"single","prompt":"What does a full adder add?","options":["Two bits","Two bits and a carry in","Four bits","Two bytes"],"correct":1,"explanation":"Outputs sum and carry out."},
+{"type":"single","prompt":"How many select lines does a 16-to-1 MUX need?","options":["2","4","8","16"],"correct":1,"explanation":"2⁴ = 16."},
+{"type":"single","prompt":"When does CMOS logic use most of its power?","options":["Idle","When switching","At reset only","Never"],"correct":1,"explanation":"P ≈ C·V²·f."},
+{"type":"single","prompt":"When does a D flip-flop update its output?","options":["Whenever D changes","At the active clock edge","While enable is high","At power-up only"],"correct":1,"explanation":"Edge-triggered."},
+{"type":"single","prompt":"How many flip-flops does a binary-encoded 5-state FSM need?","options":["2","3","5","4"],"correct":1,"explanation":"⌈log₂ 5⌉ = 3."},
+{"type":"single","prompt":"t_cq = 1 ns, logic = 3 ns, t_su = 1 ns. What is f_max?","options":["100 MHz","200 MHz","250 MHz","500 MHz"],"correct":1,"explanation":"5 ns period."},
+{"type":"single","prompt":"How do you bring an asynchronous button into a clocked design safely?","options":["Directly","A two-flip-flop synchroniser and debouncing","An XOR gate","A pull-up only"],"correct":1,"explanation":"Avoids metastability and bounce."},
+{"type":"single","prompt":"Which memory keeps data without power and must be erased in blocks?","options":["SRAM","DRAM","Flash","Registers"],"correct":2,"explanation":"Non-volatile, wears out."},
+{"type":"single","prompt":"In Verilog, which assignment belongs in an always @(posedge clk) block?","options":["=","<=","assign","=="],"correct":1,"explanation":"Non-blocking updates registers together."}]}

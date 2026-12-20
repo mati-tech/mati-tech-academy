@@ -1,0 +1,7 @@
+{"title":"Check yourself: latches and flip-flops","pass_mark":70,"questions":[
+{"type":"single","prompt":"What lets an SR latch remember a value?","options":["A capacitor","Feedback between cross-coupled gates","A clock","A resistor"],"correct":1,"explanation":"Each gate holds the other."},
+{"type":"single","prompt":"Which SR input combination is forbidden?","options":["S=0, R=0","S=1, R=0","S=0, R=1","S=1, R=1"],"correct":3,"explanation":"Unpredictable when released."},
+{"type":"single","prompt":"When does a D flip-flop update Q?","options":["Whenever D changes","At the active clock edge","While the clock is high","Never"],"correct":1,"explanation":"Edge-triggered."},
+{"type":"single","prompt":"What does a JK flip-flop do with J=1, K=1?","options":["Hold","Set","Reset","Toggle"],"correct":3,"explanation":"JK 11 toggles."},
+{"type":"single","prompt":"What frequency is the output of a toggling T flip-flop?","options":["Double the clock","Half the clock","Same as the clock","Zero"],"correct":1,"explanation":"Divide by 2."},
+{"type":"truefalse","prompt":"Gating the clock with an AND gate is the recommended way to pause a flip-flop.","correct":false,"explanation":"Use an enable input; clock gating causes glitches."}]}

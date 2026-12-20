@@ -1,0 +1,7 @@
+{"title":"Check yourself: interfacing","pass_mark":70,"questions":[
+{"type":"single","prompt":"A button between a pin and ground with a pull-up reads what when pressed?","options":["1","0","Random","Depends on the LED"],"correct":1,"explanation":"Active low."},
+{"type":"single","prompt":"What problem does a pull-up or pull-down solve?","options":["Bounce","Floating inputs","Overcurrent","Slow clocks"],"correct":1,"explanation":"Defines the idle level."},
+{"type":"single","prompt":"Why do button presses register several times without debouncing?","options":["Noise in the clock","Mechanical contacts bounce","The pull-up is too large","Software bugs only"],"correct":1,"explanation":"Contacts open and close for milliseconds."},
+{"type":"single","prompt":"How should a microcontroller drive a 12 V relay?","options":["Directly from a pin","Through a transistor or MOSFET with a flyback diode","Through an LED","Through a pull-up"],"correct":1,"explanation":"Pins can't supply the current or voltage."},
+{"type":"single","prompt":"What does a flyback diode protect against?","options":["Reverse polarity of the supply","The voltage spike when an inductive load switches off","Bounce","ESD only"],"correct":1,"explanation":"Coils resist current changes."},
+{"type":"single","prompt":"What current flows through a 10 kΩ pull-up at 3.3 V when the button is pressed?","options":["3.3 mA","0.33 mA","33 mA","0 mA"],"correct":1,"explanation":"I = V / R."}]}

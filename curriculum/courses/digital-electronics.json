@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "slug": "digital-electronics",
+ "title": "Digital Electronics",
+ "division": "computer-hardware-architecture",
+ "level": "beginner",
+ "summary": "Understand the hardware under all computing: voltage and current, binary codes, logic gates, Boolean algebra and Karnaugh maps, adders and multiplexers, transistors, flip-flops, counters and state machines, timing, memory, interfacing, and an introduction to FPGAs and Verilog.",
+ "audience": "Beginners heading into embedded, firmware or hardware engineering, and programmers who want to know how computers work at the circuit level. School-level maths is enough.",
+ "outcomes": [
+  "Apply Ohm's law and number systems to digital circuits",
+  "Design and simplify combinational logic with Boolean algebra and Karnaugh maps",
+  "Build arithmetic, multiplexing and decoding circuits",
+  "Design sequential circuits: flip-flops, counters and finite state machines",
+  "Reason about timing, memory and interfacing real components",
+  "Describe simple hardware in Verilog for an FPGA"
+ ],
+ "tools": [
+  "A logic simulator (Logisim Evolution or Digital)",
+  "Falstad circuit simulator",
+  "Python 3",
+  "Icarus Verilog or an online Verilog simulator",
+  "Optional: breadboard, LEDs, 74HC chips or an FPGA board"
+ ],
+ "tags": [
+  "digital electronics",
+  "logic gates",
+  "boolean algebra",
+  "flip-flops",
+  "fpga",
+  "verilog"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [],
+ "sources": [
+  {
+   "title": "All About Circuits: Digital textbook",
+   "url": "https://www.allaboutcircuits.com/textbook/digital/"
+  },
+  {
+   "title": "Logisim Evolution",
+   "url": "https://github.com/logisim-evolution/logisim-evolution"
+  },
+  {
+   "title": "Falstad circuit simulator",
+   "url": "https://www.falstad.com/circuit/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "Why digital electronics",
+     "objectives": [
+      "Explain the difference between analogue and digital signals",
+      "Describe where digital circuits are used",
+      "Map the layers from transistors to software"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Voltage, current and resistance",
+     "objectives": [
+      "Apply Ohm's law and power calculations",
+      "Choose a resistor for an LED",
+      "Read a simple schematic"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Number systems and binary codes",
+     "objectives": [
+      "Convert between binary, decimal and hexadecimal",
+      "Represent negative numbers with two's complement",
+      "Use BCD, Gray code and ASCII"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Combinational logic",
+   "lessons": [
+    {
+     "title": "Logic gates and truth tables",
+     "objectives": [
+      "Describe AND, OR, NOT, NAND, NOR, XOR and XNOR",
+      "Write truth tables for circuits",
+      "Build any function from NAND gates"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Boolean algebra",
+     "objectives": [
+      "Apply Boolean laws and De Morgan's theorems",
+      "Simplify expressions algebraically",
+      "Write sum-of-products and product-of-sums forms"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Karnaugh maps and minimisation",
+     "objectives": [
+      "Simplify functions of up to four variables with K-maps",
+      "Use don't-care conditions",
+      "Recognise hazards"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Building blocks",
+   "lessons": [
+    {
+     "title": "Adders and arithmetic circuits",
+     "objectives": [
+      "Design half and full adders",
+      "Build ripple-carry adders and subtractors",
+      "Detect overflow"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Multiplexers, decoders and encoders",
+     "objectives": [
+      "Use multiplexers to select signals",
+      "Use decoders for addressing and seven-segment displays",
+      "Explain priority encoders"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Transistors and logic families",
+     "objectives": [
+      "Explain how MOSFETs act as switches",
+      "Describe CMOS gates",
+      "Compare logic levels, fan-out and families like 74HC"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Sequential logic",
+   "lessons": [
+    {
+     "title": "Latches and flip-flops",
+     "objectives": [
+      "Explain how feedback stores a bit",
+      "Describe SR latches and D, JK and T flip-flops",
+      "Read timing diagrams"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Registers and counters",
+     "objectives": [
+      "Build shift registers and parallel registers",
+      "Design binary and modulo counters",
+      "Divide clock frequencies"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Finite state machines",
+     "objectives": [
+      "Model behaviour as states and transitions",
+      "Compare Moore and Mealy machines",
+      "Design an FSM from a specification"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Real circuits",
+   "lessons": [
+    {
+     "title": "Timing, clocks and propagation delay",
+     "objectives": [
+      "Calculate maximum clock frequency from delays",
+      "Explain setup and hold times",
+      "Describe metastability and synchronisers"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Semiconductor memory",
+     "objectives": [
+      "Compare SRAM, DRAM, ROM and flash",
+      "Explain addressing and memory organisation",
+      "Calculate memory sizes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Interfacing LEDs, switches and buttons",
+     "objectives": [
+      "Use pull-up and pull-down resistors",
+      "Debounce buttons",
+      "Drive LEDs and loads safely"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Programmable logic",
+   "lessons": [
+    {
+     "title": "Programmable logic and FPGAs",
+     "objectives": [
+      "Explain PLDs, CPLDs and FPGAs",
+      "Describe LUTs, flip-flops and routing",
+      "Outline the FPGA design flow"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Introduction to Verilog",
+     "objectives": [
+      "Describe combinational logic in Verilog",
+      "Describe registers and FSMs with always blocks",
+      "Write a simple testbench"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Design a small digital system end to end",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

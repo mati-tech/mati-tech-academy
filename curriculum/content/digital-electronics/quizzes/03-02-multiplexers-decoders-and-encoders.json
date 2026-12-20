@@ -1,0 +1,7 @@
+{"title":"Check yourself: MUX, decoders and encoders","pass_mark":70,"questions":[
+{"type":"single","prompt":"How many select lines does an 8-to-1 multiplexer need?","options":["2","3","8","4"],"correct":1,"explanation":"2³ = 8."},
+{"type":"single","prompt":"What does a 3-to-8 decoder output?","options":["A binary number","Exactly one active output of eight","The sum of inputs","A select signal"],"correct":1,"explanation":"One-hot."},
+{"type":"single","prompt":"Why are decoders used with memory chips?","options":["To add addresses","To enable the chip that matches an address range","To store data","To debounce"],"correct":1,"explanation":"Address decoding."},
+{"type":"single","prompt":"What does a priority encoder do when several inputs are active?","options":["Outputs garbage","Outputs the highest-priority input's code","Outputs zero","Adds them"],"correct":1,"explanation":"Used in interrupt controllers."},
+{"type":"single","prompt":"How does an FPGA lookup table relate to a MUX?","options":["Unrelated","A LUT is a MUX selecting stored truth-table bits","A LUT is an adder","A LUT is a flip-flop"],"correct":1,"explanation":"Inputs drive the select lines."},
+{"type":"truefalse","prompt":"On an active-low decoder, the selected output goes to 0.","correct":true,"explanation":"Like the 74HC138."}]}

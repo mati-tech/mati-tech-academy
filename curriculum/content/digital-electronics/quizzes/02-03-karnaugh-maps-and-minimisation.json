@@ -1,0 +1,7 @@
+{"title":"Check yourself: Karnaugh maps","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why are K-map rows and columns in Gray code order?","options":["It looks nicer","So adjacent cells differ by one variable","To save space","It's binary order"],"correct":1,"explanation":"Adjacency enables grouping."},
+{"type":"single","prompt":"Which group size is allowed?","options":["3","6","4","5"],"correct":2,"explanation":"Powers of two only."},
+{"type":"single","prompt":"In a 4-variable K-map, are the four corner cells adjacent?","options":["No","Yes, the map wraps around","Only in 3-variable maps","Only with don't cares"],"correct":1,"explanation":"Edges wrap."},
+{"type":"single","prompt":"F(A,B,C) = Σm(1,3,5,7) simplifies to:","options":["A","C","A·C","B + C"],"correct":1,"explanation":"All rows with C = 1."},
+{"type":"single","prompt":"How should you treat a don't-care cell?","options":["Always 0","Always 1","As 0 or 1, whichever gives bigger groups","Ignore the whole row"],"correct":2,"explanation":"Choose freely."},
+{"type":"single","prompt":"What removes a static hazard?","options":["Removing gates","Adding a redundant group covering the transition","Using XOR","Faster clocks"],"correct":1,"explanation":"Overlap the groups."}]}

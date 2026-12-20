@@ -1,0 +1,7 @@
+{"title":"Check yourself: Verilog","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which describes combinational logic?","options":["always @(posedge clk)","assign y = a & b;","initial begin","$display"],"correct":1,"explanation":"Continuous assignment."},
+{"type":"single","prompt":"Which assignment should you use in clocked always blocks?","options":["=","<=","==","assign"],"correct":1,"explanation":"Non-blocking."},
+{"type":"single","prompt":"What happens if a combinational case statement doesn't assign an output in every branch?","options":["Compile error","Synthesis infers a latch","The output is 0","Nothing"],"correct":1,"explanation":"Add a default."},
+{"type":"single","prompt":"What is a testbench?","options":["The FPGA board","Simulation code that drives and checks a design","A synthesis tool","A pin constraint file"],"correct":1,"explanation":"Not synthesised."},
+{"type":"single","prompt":"What does {carry, s} = x + y do for 8-bit x and y?","options":["Discards the carry","Stores the 9-bit result with the carry on top","Multiplies","Compares"],"correct":1,"explanation":"Concatenation."},
+{"type":"truefalse","prompt":"#10 delays are synthesised into real hardware timers.","correct":false,"explanation":"Delays are for simulation only."}]}

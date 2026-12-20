@@ -1,0 +1,7 @@
+{"title":"Check yourself: transistors and logic families","pass_mark":70,"questions":[
+{"type":"single","prompt":"When does an nMOS transistor conduct?","options":["When its gate is low","When its gate is high","Always","Never"],"correct":1,"explanation":"pMOS conducts when the gate is low."},
+{"type":"single","prompt":"How many transistors are in a CMOS inverter?","options":["1","2","4","6"],"correct":1,"explanation":"One pMOS and one nMOS."},
+{"type":"single","prompt":"When does a CMOS gate use most of its power?","options":["When idle","When its output switches","Only at power-on","When the input floats"],"correct":1,"explanation":"P ≈ C·V²·f."},
+{"type":"single","prompt":"A 5 V signal drives a 3.3 V input that isn't 5 V tolerant. What should you do?","options":["Nothing","Use a level shifter","Add a capacitor","Use a faster clock"],"correct":1,"explanation":"Or a suitable buffer or divider."},
+{"type":"single","prompt":"Which bus relies on open-drain outputs with pull-up resistors?","options":["SPI","I2C","HDMI","USB"],"correct":1,"explanation":"Devices only pull low."},
+{"type":"single","prompt":"Why is AND made from NAND plus an inverter in CMOS?","options":["Tradition","CMOS naturally produces inverting gates","AND is impossible","To save power"],"correct":1,"explanation":"NAND and NOR are natural."}]}

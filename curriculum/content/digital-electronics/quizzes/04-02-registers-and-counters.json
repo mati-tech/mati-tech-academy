@@ -1,0 +1,7 @@
+{"title":"Check yourself: registers and counters","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is an 8-bit register made of?","options":["8 latches with no clock","8 D flip-flops sharing a clock","8 adders","An 8-to-1 MUX"],"correct":1,"explanation":"Often with a load enable."},
+{"type":"single","prompt":"Why use a 74HC595 with a microcontroller?","options":["To add numbers","To drive many outputs from a few pins","To read analogue values","To store programs"],"correct":1,"explanation":"Serial in, parallel out."},
+{"type":"single","prompt":"What does a mod-10 counter do after 9?","options":["Goes to 10","Wraps to 0","Stops","Counts down"],"correct":1,"explanation":"Ten states 0–9."},
+{"type":"single","prompt":"Why prefer synchronous counters over ripple counters?","options":["Fewer gates","All bits change together, avoiding glitches","They count faster backwards","They need no clock"],"correct":1,"explanation":"Ripple outputs pass through wrong values."},
+{"type":"single","prompt":"Bit 0 of a binary counter toggles at what frequency?","options":["The clock","Half the clock","A quarter of the clock","Twice the clock"],"correct":1,"explanation":"Each bit halves again."},
+{"type":"single","prompt":"How many bits are needed to count to 25 000 000?","options":["24","25","26","32 minimum"],"correct":1,"explanation":"2²⁵ ≈ 33.5 million."}]}

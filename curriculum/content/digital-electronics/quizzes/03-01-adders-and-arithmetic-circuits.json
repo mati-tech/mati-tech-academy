@@ -1,0 +1,7 @@
+{"title":"Check yourself: adders","pass_mark":70,"questions":[
+{"type":"single","prompt":"What are a half adder's outputs for A=1, B=1?","options":["S=1, C=0","S=0, C=1","S=1, C=1","S=0, C=0"],"correct":1,"explanation":"1 + 1 = 10 in binary."},
+{"type":"single","prompt":"What does a full adder add that a half adder can't?","options":["Four bits","A carry in","Negative numbers","Decimals"],"correct":1,"explanation":"Three inputs."},
+{"type":"single","prompt":"How is A − B computed with an adder?","options":["A + B","A + B' + 1","A' + B","A + B − 1"],"correct":1,"explanation":"Two's complement."},
+{"type":"single","prompt":"8-bit unsigned 200 + 100 sets which flag?","options":["Signed overflow only","Carry out","Zero","None"],"correct":1,"explanation":"300 doesn't fit in 8 bits."},
+{"type":"single","prompt":"Why are ripple-carry adders slow for wide numbers?","options":["They use XOR","Each stage waits for the previous carry","They need memory","They can't subtract"],"correct":1,"explanation":"Delay grows with width."},
+{"type":"single","prompt":"When does signed overflow occur in addition?","options":["Any carry out","Two same-sign inputs give an opposite-sign result","The result is zero","Inputs have different signs"],"correct":1,"explanation":"Different-sign inputs can't overflow."}]}

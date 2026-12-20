@@ -1,0 +1,7 @@
+{"title":"Check yourself: timing","pass_mark":70,"questions":[
+{"type":"single","prompt":"t_cq = 1 ns, logic = 7 ns, t_su = 2 ns. What is f_max?","options":["50 MHz","100 MHz","125 MHz","1 GHz"],"correct":1,"explanation":"10 ns period."},
+{"type":"single","prompt":"What is the critical path?","options":["The shortest path","The slowest register-to-register path","The clock line","The reset path"],"correct":1,"explanation":"It limits the clock."},
+{"type":"single","prompt":"What does negative slack mean?","options":["Timing is met with margin","The path fails timing","The clock is too slow","Nothing"],"correct":1,"explanation":"Fix by pipelining or optimising."},
+{"type":"single","prompt":"What causes metastability?","options":["Too many gates","Input changing within the setup–hold window","Low voltage only","Using counters"],"correct":1,"explanation":"Common with asynchronous inputs."},
+{"type":"single","prompt":"How do you safely bring a single button signal into a clocked design?","options":["Connect directly","A two-flip-flop synchroniser","A resistor","An XOR gate"],"correct":1,"explanation":"Plus debouncing."},
+{"type":"single","prompt":"What does pipelining trade?","options":["Area for nothing","More latency for a higher clock rate","Power for accuracy","Nothing"],"correct":1,"explanation":"Shorter stages."}]}

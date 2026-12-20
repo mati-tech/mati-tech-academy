@@ -1111,5 +1111,26 @@
   "school": "programming-languages",
   "description": "Writes generic code with templates, concepts, STL algorithms and ranges, and safe concurrent code with threads, mutexes and atomics.",
   "evidence": "Implements a tested, generic, multithreaded component with measured performance."
+ },
+ {
+  "slug": "digital-logic-design",
+  "name": "Digital logic design",
+  "school": "computer-hardware-architecture",
+  "description": "Uses number systems, logic gates, Boolean algebra and Karnaugh maps to design and simplify combinational circuits such as adders and multiplexers.",
+  "evidence": "Designs, minimises and simulates a correct combinational circuit from a specification."
+ },
+ {
+  "slug": "sequential-circuit-design",
+  "name": "Sequential circuit design",
+  "school": "computer-hardware-architecture",
+  "description": "Designs flip-flop based circuits, counters and finite state machines and reasons about clocks and timing.",
+  "evidence": "Builds a working state machine or counter that meets its timing in simulation."
+ },
+ {
+  "slug": "hardware-interfacing-hdl",
+  "name": "Hardware interfacing and HDL",
+  "school": "computer-hardware-architecture",
+  "description": "Connects switches, LEDs and memory safely and describes simple digital systems in Verilog for FPGAs.",
+  "evidence": "Implements a small digital system in Verilog with a testbench, or on real hardware."
  }
 ]

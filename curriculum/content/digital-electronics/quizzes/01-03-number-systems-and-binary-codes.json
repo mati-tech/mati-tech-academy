@@ -1,0 +1,7 @@
+{"title":"Check yourself: number systems","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is 0b1101 in decimal?","options":["11","13","14","15"],"correct":1,"explanation":"8 + 4 + 1."},
+{"type":"single","prompt":"What is 0x2F in decimal?","options":["32","47","45","215"],"correct":1,"explanation":"2×16 + 15."},
+{"type":"single","prompt":"What is −1 in 8-bit two's complement?","options":["10000001","11111111","01111111","10000000"],"correct":1,"explanation":"All ones."},
+{"type":"single","prompt":"What is the range of an 8-bit signed number?","options":["0 to 255","−128 to 127","−127 to 127","−256 to 255"],"correct":1,"explanation":"−2⁷ to 2⁷ − 1."},
+{"type":"single","prompt":"Why do rotary encoders use Gray code?","options":["It's shorter","Successive values differ by one bit, avoiding false readings","It encodes letters","It detects errors"],"correct":1,"explanation":"Only one bit changes at a time."},
+{"type":"single","prompt":"How many values can 10 bits represent?","options":["100","1024","512","10"],"correct":1,"explanation":"2¹⁰."}]}

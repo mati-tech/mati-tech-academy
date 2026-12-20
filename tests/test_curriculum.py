@@ -235,6 +235,9 @@ def test_real_content_is_valid():
     cppc = contents["cpp-programming"]
     assert len(cppc.lessons) == 18 and all(l.quiz for l in cppc.lessons) and cppc.capstone
     assert sum(1 for l in cppc.lessons if l.practice) == 6
+    digel = contents["digital-electronics"]
+    assert len(digel.lessons) == 18 and all(l.quiz for l in digel.lessons) and digel.capstone
+    assert sum(1 for l in digel.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

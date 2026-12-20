@@ -1,0 +1,7 @@
+{"title":"Check yourself: logic gates","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which gate outputs 1 only when its inputs differ?","options":["OR","XOR","AND","XNOR"],"correct":1,"explanation":"Exclusive OR."},
+{"type":"single","prompt":"What is NAND(1, 1)?","options":["1","0","Undefined","Depends on voltage"],"correct":1,"explanation":"NOT of AND = NOT 1."},
+{"type":"single","prompt":"How many rows does a truth table with 4 inputs have?","options":["4","8","16","32"],"correct":2,"explanation":"2⁴."},
+{"type":"single","prompt":"Why is NAND called universal?","options":["It's the fastest gate","Any function can be built from NAND alone","It has many inputs","It never fails"],"correct":1,"explanation":"NOR is too."},
+{"type":"single","prompt":"What is the alarm output for A=1, D=0, W=1 in Y = A·(D + W)?","options":["0","1"],"correct":1,"explanation":"1·(0 + 1) = 1."},
+{"type":"truefalse","prompt":"Unused inputs on a 74HC chip can be left unconnected.","correct":false,"explanation":"Floating CMOS inputs behave randomly; tie them high or low."}]}

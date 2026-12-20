@@ -1,0 +1,7 @@
+{"title":"Check yourself: Boolean algebra","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is (A·B)' by De Morgan?","options":["A'·B'","A' + B'","A + B","A·B"],"correct":1,"explanation":"Break the bar, change the operator."},
+{"type":"single","prompt":"Simplify A + A·B.","options":["A·B","A","B","A + B"],"correct":1,"explanation":"Absorption."},
+{"type":"single","prompt":"What is A + A'?","options":["0","1","A","A'"],"correct":1,"explanation":"Complement law."},
+{"type":"single","prompt":"Simplify A·B + A·B'.","options":["A","B","1","A·B"],"correct":0,"explanation":"A·(B + B') = A."},
+{"type":"single","prompt":"In sum-of-products form from a truth table, which rows give terms?","options":["Rows where output is 0","Rows where output is 1","All rows","The first row"],"correct":1,"explanation":"One minterm per 1."},
+{"type":"truefalse","prompt":"A + B·C = (A + B)·(A + C) is a valid Boolean identity.","correct":true,"explanation":"The OR form of the distributive law."}]}

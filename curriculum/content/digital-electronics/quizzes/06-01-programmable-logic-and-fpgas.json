@@ -1,0 +1,7 @@
+{"title":"Check yourself: FPGAs","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does an FPGA's LUT store?","options":["A program","The truth table of a function","Clock settings","The bitstream"],"correct":1,"explanation":"It acts as a MUX over stored bits."},
+{"type":"single","prompt":"How many bits does a 4-input LUT hold?","options":["4","8","16","32"],"correct":2,"explanation":"2⁴."},
+{"type":"single","prompt":"Which step converts HDL into LUTs and flip-flops?","options":["Simulation","Synthesis","Programming","Timing analysis"],"correct":1,"explanation":"Then place and route."},
+{"type":"single","prompt":"Why do most FPGAs need external flash?","options":["For speed","Their configuration is stored in SRAM and lost at power-off","For DSP","For routing"],"correct":1,"explanation":"They load a bitstream at power-up."},
+{"type":"single","prompt":"Which is the best choice for a million-unit, stable, low-power design?","options":["FPGA","ASIC","CPLD","Breadboard"],"correct":1,"explanation":"Lowest per-unit cost at volume."},
+{"type":"truefalse","prompt":"HDL code runs line by line like a C program.","correct":false,"explanation":"It describes parallel hardware."}]}

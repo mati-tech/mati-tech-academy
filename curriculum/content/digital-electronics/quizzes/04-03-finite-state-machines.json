@@ -1,0 +1,7 @@
+{"title":"Check yourself: finite state machines","pass_mark":70,"questions":[
+{"type":"single","prompt":"In a Moore machine, outputs depend on:","options":["Inputs only","The current state only","The clock only","State and inputs"],"correct":1,"explanation":"Mealy outputs also use inputs."},
+{"type":"single","prompt":"What holds the current state of an FSM?","options":["A multiplexer","A state register of flip-flops","An adder","The output logic"],"correct":1,"explanation":"Updated on each clock edge."},
+{"type":"single","prompt":"How many flip-flops does binary encoding of 6 states need?","options":["2","3","6","4"],"correct":1,"explanation":"⌈log₂ 6⌉ = 3."},
+{"type":"single","prompt":"How many flip-flops does one-hot encoding of 6 states need?","options":["3","6","2","64"],"correct":1,"explanation":"One per state."},
+{"type":"single","prompt":"In the 101 detector, where does S3 go on input 0?","options":["S0","S2","S1","S3"],"correct":1,"explanation":"The last two bits are 10."},
+{"type":"truefalse","prompt":"Unused state codes can be ignored because the machine never reaches them.","correct":false,"explanation":"Noise or power-up can put it there; define recovery."}]}

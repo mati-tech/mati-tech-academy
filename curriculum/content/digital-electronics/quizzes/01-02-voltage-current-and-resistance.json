@@ -1,0 +1,7 @@
+{"title":"Check yourself: voltage, current and resistance","pass_mark":70,"questions":[
+{"type":"single","prompt":"A 12 V supply across 600 Ω. What current flows?","options":["2 mA","20 mA","200 mA","7.2 A"],"correct":1,"explanation":"I = V / R = 12 / 600 = 0.02 A."},
+{"type":"single","prompt":"5 V supply, LED forward voltage 3.0 V, 10 mA. What resistance?","options":["50 Ω","200 Ω","500 Ω","300 Ω"],"correct":1,"explanation":"(5 − 3) / 0.01 = 200 Ω."},
+{"type":"single","prompt":"What is the power in a resistor carrying 10 mA with 3 V across it?","options":["3 mW","30 mW","300 mW","0.3 mW"],"correct":1,"explanation":"P = V × I = 3 × 0.01 W."},
+{"type":"single","prompt":"Two 1 kΩ resistors in parallel give:","options":["2 kΩ","500 Ω","1 kΩ","0 Ω"],"correct":1,"explanation":"1/R = 1/1000 + 1/1000."},
+{"type":"single","prompt":"How is an ammeter connected?","options":["In parallel","In series","Across the supply","To ground only"],"correct":1,"explanation":"Current must flow through it."},
+{"type":"truefalse","prompt":"On a schematic, crossing lines without a dot are connected.","correct":false,"explanation":"A dot marks a junction."}]}
