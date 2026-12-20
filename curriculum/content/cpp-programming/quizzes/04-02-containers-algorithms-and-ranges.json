@@ -1,0 +1,7 @@
+{"title":"Check yourself: containers, algorithms and ranges","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which container should you start with by default?","options":["std::list","std::vector","std::map","std::deque"],"correct":1,"explanation":"Contiguous and cache-friendly."},
+{"type":"single","prompt":"What does by_city[\"Omsk\"] do if Omsk isn't in the map?","options":["Throws","Inserts a default value and returns it","Returns null","Nothing"],"correct":1,"explanation":"Use contains or find to check."},
+{"type":"single","prompt":"What is special about std::views::filter?","options":["It copies the vector","It is lazy: elements are computed as you iterate","It sorts","It runs in parallel"],"correct":1,"explanation":"No intermediate container."},
+{"type":"single","prompt":"In std::ranges::sort(orders, std::ranges::greater{}, &Order::total), what is &Order::total?","options":["A comparator","A projection","An iterator","A view"],"correct":1,"explanation":"Applied before comparing."},
+{"type":"single","prompt":"Why is erasing from a vector inside a range-for loop a bug?","options":["It's slow","It invalidates the iterators the loop uses","It doesn't compile","It sorts the vector"],"correct":1,"explanation":"Use std::erase_if."},
+{"type":"single","prompt":"When is std::map better than std::unordered_map?","options":["Always","When you need keys in sorted order or range queries","When you need O(1) lookup","Never"],"correct":1,"explanation":"It's an ordered tree."}]}

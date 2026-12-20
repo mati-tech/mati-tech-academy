@@ -1,0 +1,7 @@
+{"title":"Check yourself: copy and move","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does std::move do by itself?","options":["Moves memory","Casts an object so it may be moved from","Deletes the object","Copies the object"],"correct":1,"explanation":"The move happens in the constructor or assignment."},
+{"type":"single","prompt":"What state is a moved-from std::string in?","options":["Destroyed","Valid but unspecified","Always the original value","Undefined behaviour to touch"],"correct":1,"explanation":"Reassign or destroy it."},
+{"type":"single","prompt":"Why mark move constructors noexcept?","options":["It's required to compile","So std::vector can move elements when it reallocates instead of copying","To make them faster to write","To disable moves"],"correct":1,"explanation":"Strong exception guarantee."},
+{"type":"single","prompt":"A class with a raw owning pointer and only a destructor is copied. What happens?","options":["Deep copy","Both copies free the same memory: double free","Compile error","Nothing"],"correct":1,"explanation":"Rule of five or wrap the resource."},
+{"type":"single","prompt":"What's the best fix for that class?","options":["Never copy it","Use std::vector or unique_ptr members and the rule of zero","Add more destructors","Use malloc"],"correct":1,"explanation":"Let members manage resources."},
+{"type":"truefalse","prompt":"You should write return std::move(local); when returning a local object.","correct":false,"explanation":"It can prevent copy elision."}]}

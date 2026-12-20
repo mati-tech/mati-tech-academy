@@ -21,6 +21,7 @@ EXISTING = {
     "llm": "building-applications-with-llms",
     "viz": "data-visualisation-and-dashboards",
     "agile": "agile-and-scrum-in-practice",
+    "cpp": "cpp-programming",
 }
 
 PLANNED = {

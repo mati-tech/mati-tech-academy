@@ -2832,9 +2832,7 @@
      "course": "linux-fundamentals"
     },
     {
-     "title": "C++ programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "cpp-programming"
     },
     {
      "course": "linear-algebra-for-computing"
@@ -2926,9 +2924,7 @@
      "course": "programming-fundamentals-python"
     },
     {
-     "title": "C++ programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "cpp-programming"
     },
     {
      "course": "linear-algebra-for-computing"
@@ -3351,9 +3347,7 @@
      "course": "c-programming"
     },
     {
-     "title": "C++ programming",
-     "division": "programming-languages",
-     "note": "Coming soon."
+     "course": "cpp-programming"
     },
     {
      "course": "embedded-systems-programming"

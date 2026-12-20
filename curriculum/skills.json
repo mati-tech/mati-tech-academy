@@ -1090,5 +1090,26 @@
   "school": "project-program-management",
   "description": "Visualises work, limits WIP and improves flow with cycle time, throughput and cumulative flow analysis.",
   "evidence": "Improves a team's flow measurably using WIP limits and flow metrics."
+ },
+ {
+  "slug": "cpp-fundamentals",
+  "name": "C++ fundamentals",
+  "school": "programming-languages",
+  "description": "Builds C++ programs with CMake using types, references, const, functions, strings, vectors, classes and the standard library.",
+  "evidence": "Builds a multi-file C++ program with CMake and no warnings."
+ },
+ {
+  "slug": "cpp-resource-management",
+  "name": "C++ resource management",
+  "school": "programming-languages",
+  "description": "Manages memory and resources safely with RAII, smart pointers and correct copy and move semantics, and finds bugs with sanitizers.",
+  "evidence": "Writes resource-owning types that pass sanitizer checks without leaks or dangling pointers."
+ },
+ {
+  "slug": "cpp-generic-concurrent",
+  "name": "Generic and concurrent C++",
+  "school": "programming-languages",
+  "description": "Writes generic code with templates, concepts, STL algorithms and ranges, and safe concurrent code with threads, mutexes and atomics.",
+  "evidence": "Implements a tested, generic, multithreaded component with measured performance."
  }
 ]

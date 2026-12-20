@@ -1,0 +1,7 @@
+{"title":"Check yourself: smart pointers","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which smart pointer is the default for single ownership?","options":["std::shared_ptr","std::unique_ptr","std::weak_ptr","Raw pointer"],"correct":1,"explanation":"Zero overhead, move-only."},
+{"type":"single","prompt":"Can a std::unique_ptr be copied?","options":["Yes","No, only moved","Only with clone()","Only in C++23"],"correct":1,"explanation":"Exclusive ownership."},
+{"type":"single","prompt":"When is a shared_ptr's object deleted?","options":["Immediately","When the last shared_ptr to it is destroyed","Never","When a weak_ptr expires"],"correct":1,"explanation":"Reference counting."},
+{"type":"single","prompt":"What breaks a reference cycle between shared objects?","options":["unique_ptr","weak_ptr","new","delete"],"correct":1,"explanation":"Non-owning observer."},
+{"type":"single","prompt":"How should a function that only reads an object receive it?","options":["const std::shared_ptr<T>&","const T&","std::unique_ptr<T> by value","T* that it deletes"],"correct":1,"explanation":"Pass smart pointers only for ownership."},
+{"type":"truefalse","prompt":"std::make_unique is preferred over calling new directly.","correct":true,"explanation":"Safer and clearer."}]}

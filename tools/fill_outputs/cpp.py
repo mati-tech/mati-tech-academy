@@ -7,7 +7,7 @@ for path in sys.argv[1:]:
         d = tempfile.mkdtemp()
         src = os.path.join(d, "a.cpp"); exe = os.path.join(d, "a")
         open(src, "w").write(m.group(1))
-        c = subprocess.run(["g++", "-std=c++20", "-Wall", "-Wextra", "-o", exe, src, "-lm"], capture_output=True, text=True)
+        c = subprocess.run(["g++", "-std=c++23", "-Wall", "-Wextra", "-o", exe, src, "-lm"], capture_output=True, text=True)
         if c.returncode or c.stderr.strip():
             print("COMPILE", path, c.stderr[-800:]); sys.exit(1)
         r = subprocess.run([exe], capture_output=True, text=True, timeout=20)

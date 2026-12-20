@@ -1,0 +1,7 @@
+{"title":"Check yourself: why C++","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which step combines object files into an executable?","options":["Preprocessing","Compilation","Linking","Interpretation"],"correct":2,"explanation":"The linker."},
+{"type":"single","prompt":"What does 'zero-overhead abstraction' mean?","options":["Abstractions are free to write","You don't pay at run time for what you don't use, and what you use is as fast as hand-written code","No memory is used","Programs have no bugs"],"correct":1,"explanation":"Stroustrup's principle."},
+{"type":"single","prompt":"Which C++ standard is usually called the start of 'modern C++'?","options":["C++98","C++11","C++03","C"],"correct":1,"explanation":"Move semantics, auto, smart pointers."},
+{"type":"single","prompt":"How does modern C++ reduce memory errors?","options":["Garbage collection","RAII, standard containers and smart pointers instead of raw new/delete","Ignoring warnings","Using printf"],"correct":1,"explanation":"Core Guidelines style."},
+{"type":"single","prompt":"Which domain commonly uses C++?","options":["Spreadsheet formulas","Game engines and robotics","CSS styling","SQL queries"],"correct":1,"explanation":"Performance and control."},
+{"type":"truefalse","prompt":"C++ code runs on a virtual machine with a garbage collector.","correct":false,"explanation":"It compiles to machine code without a GC."}]}

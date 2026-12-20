@@ -1,0 +1,7 @@
+{"title":"Check yourself: testing and sanitizers","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which flag finds out-of-bounds reads and use-after-free?","options":["-fsanitize=thread","-fsanitize=address","-O2","-Wall"],"correct":1,"explanation":"AddressSanitizer."},
+{"type":"single","prompt":"Which sanitizer finds data races?","options":["ASan","ThreadSanitizer","UBSan","clang-format"],"correct":1,"explanation":"-fsanitize=thread, run separately from ASan."},
+{"type":"single","prompt":"Why can an off-by-one read 'work' without sanitizers?","options":["C++ checks bounds","Undefined behaviour may silently read nearby memory","The compiler fixes it","It never works"],"correct":1,"explanation":"Silent bugs are why sanitizers matter."},
+{"type":"single","prompt":"What GDB command shows the chain of calls at a crash?","options":["print","backtrace","next","break"],"correct":1,"explanation":"Also bt."},
+{"type":"single","prompt":"Why return a non-zero exit code when tests fail?","options":["Tradition","So CI marks the job as failed","To free memory","It's required by C++"],"correct":1,"explanation":"CI checks the exit code."},
+{"type":"truefalse","prompt":"Sanitizers should be enabled in release builds shipped to users.","correct":false,"explanation":"They slow code; use them in testing and CI."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance","pass_mark":70,"questions":[
+{"type":"single","prompt":"What should you do before optimising?","options":["Rewrite in assembly","Measure with a profiler or benchmark on a release build","Add threads","Remove all classes"],"correct":1,"explanation":"Measure first."},
+{"type":"single","prompt":"What does reserve(1000) on a vector avoid?","options":["Bounds checks","Repeated reallocations while growing","Copies of ints","Exceptions"],"correct":1,"explanation":"1 allocation instead of 11 in the lesson."},
+{"type":"single","prompt":"Why does std::vector usually beat std::list for iteration?","options":["Fewer features","Contiguous memory is cache-friendly","Lists are buggy","Vectors are smaller code"],"correct":1,"explanation":"Cache lines."},
+{"type":"single","prompt":"Which parameter type avoids copying a long string you only read?","options":["std::string","std::string_view","std::vector<char>","char"],"correct":1,"explanation":"Or const std::string&."},
+{"type":"single","prompt":"Which usually gives the biggest win?","options":["Replacing an O(n²) algorithm with O(n log n)","Using ++i instead of i++","Shorter variable names","Removing comments"],"correct":0,"explanation":"Algorithm first."},
+{"type":"truefalse","prompt":"Benchmarking a debug build tells you how fast release code will be.","correct":false,"explanation":"Debug builds can be 10x slower."}]}

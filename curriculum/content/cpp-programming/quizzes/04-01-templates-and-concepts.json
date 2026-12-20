@@ -1,0 +1,7 @@
+{"title":"Check yourself: templates and concepts","pass_mark":70,"questions":[
+{"type":"single","prompt":"When is template code turned into type-specific code?","options":["At run time","At compile time, on instantiation","At link time only","Never"],"correct":1,"explanation":"No run-time cost."},
+{"type":"single","prompt":"Why do template definitions usually go in headers?","options":["Style rule","The compiler needs the full definition to instantiate it","Headers compile faster","They can't be in .cpp files at all"],"correct":1,"explanation":"Otherwise you get linker errors."},
+{"type":"single","prompt":"What does a concept do?","options":["Defines a class","Names requirements a type must meet","Allocates memory","Speeds up code"],"correct":1,"explanation":"Constrains templates."},
+{"type":"single","prompt":"What does average(std::vector<int>{7, 8}) return with the lesson's template?","options":["7.5","7","8","Compile error"],"correct":1,"explanation":"Integer division for int."},
+{"type":"single","prompt":"In template <typename T, std::size_t N>, what is N?","options":["A type parameter","A non-type parameter","A concept","A default argument"],"correct":1,"explanation":"A compile-time value."},
+{"type":"truefalse","prompt":"Concepts give clearer error messages when a template is used with the wrong type.","correct":true,"explanation":"They report which requirement failed."}]}

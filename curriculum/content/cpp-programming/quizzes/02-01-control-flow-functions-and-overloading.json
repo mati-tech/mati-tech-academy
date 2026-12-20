@@ -1,0 +1,7 @@
+{"title":"Check yourself: control flow and functions","pass_mark":70,"questions":[
+{"type":"single","prompt":"What happens in a switch case without break or return?","options":["Compile error","Execution falls through to the next case","The switch ends","It loops"],"correct":1,"explanation":"Mark intended fall-through with [[fallthrough]]."},
+{"type":"single","prompt":"What does for (const auto& [item, qty] : stock) use?","options":["A lambda","A structured binding","A template","A macro"],"correct":1,"explanation":"Unpacks each pair."},
+{"type":"single","prompt":"What is function overloading?","options":["Calling a function too often","Several functions with the same name but different parameters","A recursive function","A virtual function"],"correct":1,"explanation":"Chosen by argument types."},
+{"type":"single","prompt":"Where must default arguments go?","options":["At the start","At the end of the parameter list","Anywhere","Only in source files"],"correct":1,"explanation":"Trailing parameters."},
+{"type":"single","prompt":"Why avoid 'using namespace std;' in headers?","options":["It's slow","It pollutes every file that includes the header with names","It's illegal","It breaks templates"],"correct":1,"explanation":"Name clashes."},
+{"type":"truefalse","prompt":"enum class values convert implicitly to int.","correct":false,"explanation":"They're strongly typed."}]}

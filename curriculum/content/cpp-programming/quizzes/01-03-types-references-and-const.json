@@ -1,0 +1,7 @@
+{"title":"Check yourself: types, references and const","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does int x{3.7}; do?","options":["Stores 3","Stores 4","Compile error: narrowing","Stores 3.7"],"correct":2,"explanation":"Brace initialisation forbids narrowing."},
+{"type":"single","prompt":"What is 7 / 2 with ints?","options":["3.5","3","4","Error"],"correct":1,"explanation":"Integer division truncates."},
+{"type":"single","prompt":"How should a function receive a large vector it only reads?","options":["By value","By const reference","By non-const reference","As a global"],"correct":1,"explanation":"No copy, no modification."},
+{"type":"single","prompt":"What is a reference?","options":["A copy","Another name for an existing object","A pointer that can be null","A type of loop"],"correct":1,"explanation":"Must be initialised, can't be reseated."},
+{"type":"single","prompt":"What does constexpr allow?","options":["Runtime-only code","Evaluation at compile time","Dynamic typing","Garbage collection"],"correct":1,"explanation":"Compile-time constants and functions."},
+{"type":"truefalse","prompt":"Reading an uninitialised local int is undefined behaviour.","correct":true,"explanation":"Always initialise."}]}

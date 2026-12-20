@@ -1,0 +1,7 @@
+{"title":"Check yourself: concurrency basics","pass_mark":70,"questions":[
+{"type":"single","prompt":"What happens if four threads do ++count on a plain int?","options":["Always correct","A data race: undefined behaviour, often a lower total","Compile error","Deadlock"],"correct":1,"explanation":"Use std::atomic or a mutex."},
+{"type":"single","prompt":"Why prefer std::jthread to std::thread?","options":["It's faster","It joins automatically on destruction","It has no overhead","It can't race"],"correct":1,"explanation":"A forgotten join on std::thread terminates."},
+{"type":"single","prompt":"What does std::scoped_lock do?","options":["Locks a mutex and unlocks it at end of scope","Creates a thread","Makes a variable atomic","Detects races"],"correct":0,"explanation":"RAII for locks; also locks several without deadlock."},
+{"type":"single","prompt":"What causes a classic deadlock?","options":["Too many threads","Two threads taking two locks in opposite orders","Atomics","Using futures"],"correct":1,"explanation":"Lock in a fixed order."},
+{"type":"single","prompt":"What does future.get() do?","options":["Starts the task","Waits for and returns the task's result","Cancels the task","Nothing"],"correct":1,"explanation":"It also rethrows exceptions."},
+{"type":"truefalse","prompt":"More threads always make a program faster.","correct":false,"explanation":"Overhead and contention can slow it down."}]}

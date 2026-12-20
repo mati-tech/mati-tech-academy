@@ -1,0 +1,7 @@
+{"title":"Check yourself: inheritance and polymorphism","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why does a polymorphic base class need a virtual destructor?","options":["Style","Deleting a derived object through a base pointer is otherwise undefined behaviour","Speed","To make it abstract"],"correct":1,"explanation":"The derived destructor must run."},
+{"type":"single","prompt":"What does override give you?","options":["Faster calls","A compile error if the function doesn't actually override","Makes the class final","Nothing"],"correct":1,"explanation":"Catches signature typos."},
+{"type":"single","prompt":"What is slicing?","options":["Splitting a vector","Losing the derived part when copying into a base value","A ranges view","Cutting strings"],"correct":1,"explanation":"Store polymorphic objects by pointer."},
+{"type":"single","prompt":"When is std::variant a better fit than virtual functions?","options":["When plugins add new types","When the set of types is closed and known","Never","When you need heap allocation"],"correct":1,"explanation":"Closed set, checked by std::visit."},
+{"type":"single","prompt":"What does the card checkout print for 2000 with a 1.5% fee?","options":["card: pay 2000","card: pay 2030","card: pay 2015","card: pay 2300"],"correct":1,"explanation":"2000 + 30."},
+{"type":"truefalse","prompt":"Composition is often better than inheritance for reusing behaviour.","correct":true,"explanation":"Has-a rather than is-a."}]}

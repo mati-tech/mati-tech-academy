@@ -1,0 +1,7 @@
+{"title":"Check yourself: strings, vectors and format","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which type is the default choice for a growable sequence?","options":["C array","std::vector","std::array","std::list"],"correct":1,"explanation":"Contiguous and dynamic."},
+{"type":"single","prompt":"What's the risk with std::string_view?","options":["It's slow","It must not outlive the string it views","It copies data","It can't be passed to functions"],"correct":1,"explanation":"Non-owning."},
+{"type":"single","prompt":"What does vec.at(10) do on a 5-element vector?","options":["Returns garbage","Throws std::out_of_range","Grows the vector","Returns 0"],"correct":1,"explanation":"Bounds-checked; [] isn't."},
+{"type":"single","prompt":"What does std::format(\"{:.2f}\", 3.14159) produce?","options":["3.14159","3.14","3","3.1"],"correct":1,"explanation":"Two decimals."},
+{"type":"single","prompt":"What does size() return for a UTF-8 std::string?","options":["Number of letters","Number of bytes","Number of words","Always 0"],"correct":1,"explanation":"Cyrillic letters are 2 bytes each."},
+{"type":"truefalse","prompt":"std::span is a good parameter type for functions that read any contiguous sequence.","correct":true,"explanation":"Works with vectors, arrays and C arrays."}]}

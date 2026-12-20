@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "cpp-programming",
+ "title": "C++ Programming",
+ "division": "programming-languages",
+ "level": "intermediate",
+ "summary": "Write modern, safe and fast C++: the compile model and CMake, types, references and const, the standard library, classes and RAII, smart pointers, move semantics, templates and concepts, STL algorithms and ranges, errors, polymorphism, testing, sanitizers, concurrency and performance.",
+ "audience": "Learners who can already program (for example in Python or C) and want to build high-performance software such as robotics, games, graphics, embedded and automotive systems.",
+ "outcomes": [
+  "Build C++ programs with a compiler and CMake",
+  "Use types, references, const and the standard library confidently",
+  "Design classes that manage resources safely with RAII and smart pointers",
+  "Write generic code with templates, concepts, STL algorithms and ranges",
+  "Handle errors and build polymorphic designs",
+  "Test, debug, parallelise and optimise C++ programs"
+ ],
+ "tools": [
+  "GCC or Clang (or MSVC)",
+  "CMake",
+  "Visual Studio Code, CLion or Visual Studio",
+  "GoogleTest or Catch2",
+  "AddressSanitizer and a debugger (gdb/lldb)"
+ ],
+ "tags": [
+  "c++",
+  "modern c++",
+  "stl",
+  "systems programming",
+  "performance"
+ ],
+ "duration_hours": [
+  40,
+  55
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python"
+ ],
+ "sources": [
+  {
+   "title": "cppreference.com",
+   "url": "https://en.cppreference.com/"
+  },
+  {
+   "title": "C++ Core Guidelines",
+   "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+  },
+  {
+   "title": "learncpp.com",
+   "url": "https://www.learncpp.com/"
+  }
+ ],
+ "modules": [
+  {
+   "title": "Getting started",
+   "lessons": [
+    {
+     "title": "Why C++",
+     "objectives": [
+      "Explain where C++ is used and why",
+      "Describe how C++ code is compiled and linked",
+      "Compare C++ with C and Python"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Compilers, CMake and your first program",
+     "objectives": [
+      "Compile and run programs with g++ or clang++",
+      "Build a project with CMake",
+      "Use warnings and debug and release builds"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Types, references and const",
+     "objectives": [
+      "Use fundamental types, auto and initialisation",
+      "Pass values by value, reference and const reference",
+      "Apply const and constexpr"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Core language and library",
+   "lessons": [
+    {
+     "title": "Control flow, functions and overloading",
+     "objectives": [
+      "Write functions with default arguments and overloading",
+      "Use structured bindings and range-based for loops",
+      "Organise code in headers and source files"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Strings, vectors and std::format",
+     "objectives": [
+      "Use std::string, std::string_view and std::format",
+      "Store data in std::vector, std::array and std::span",
+      "Read input and write output safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Classes and RAII",
+     "objectives": [
+      "Write classes with constructors, members and invariants",
+      "Use destructors and RAII to manage resources",
+      "Apply access control and the rule of zero"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Memory and ownership",
+   "lessons": [
+    {
+     "title": "Pointers and the memory model",
+     "objectives": [
+      "Explain stack, heap and object lifetime",
+      "Use raw pointers and references correctly",
+      "Recognise dangling pointers and leaks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Smart pointers and ownership",
+     "objectives": [
+      "Express ownership with std::unique_ptr",
+      "Share ownership with std::shared_ptr and std::weak_ptr",
+      "Choose between values, references and smart pointers"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Copy and move semantics",
+     "objectives": [
+      "Explain copying, moving and std::move",
+      "Write copy and move operations when needed",
+      "Apply the rule of zero and the rule of five"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Generic programming and the STL",
+   "lessons": [
+    {
+     "title": "Templates and concepts",
+     "objectives": [
+      "Write function and class templates",
+      "Constrain templates with concepts",
+      "Read template error messages"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Containers, algorithms and ranges",
+     "objectives": [
+      "Choose between vector, map, unordered_map and set",
+      "Use standard algorithms instead of hand-written loops",
+      "Compose operations with ranges and views"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Lambdas and functional style",
+     "objectives": [
+      "Write lambdas with captures",
+      "Pass behaviour with std::function and templates",
+      "Combine lambdas with algorithms"
+     ],
+     "minutes": 25
+    }
+   ]
+  },
+  {
+   "title": "Robust programs",
+   "lessons": [
+    {
+     "title": "Error handling",
+     "objectives": [
+      "Use exceptions and exception safety",
+      "Return optional and expected values",
+      "Choose an error strategy"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Inheritance and polymorphism",
+     "objectives": [
+      "Use virtual functions and override",
+      "Design interfaces with abstract classes",
+      "Prefer composition and value semantics"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Testing, debugging and sanitizers",
+     "objectives": [
+      "Write unit tests with GoogleTest or Catch2",
+      "Debug with gdb or an IDE",
+      "Find memory bugs with sanitizers"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Concurrency and performance",
+   "lessons": [
+    {
+     "title": "Concurrency basics",
+     "objectives": [
+      "Start threads with std::jthread",
+      "Protect shared data with mutexes and atomics",
+      "Run tasks with std::async and futures"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Performance in modern C++",
+     "objectives": [
+      "Measure before optimising",
+      "Write cache-friendly code and avoid needless copies",
+      "Use constexpr and compiler optimisations"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Read and improve real C++ code",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "status": "outline",
+ "language": "en"
+}

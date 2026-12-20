@@ -1,0 +1,7 @@
+{"title":"Check yourself: compilers and CMake","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which flags turn on useful warnings in GCC and Clang?","options":["-O2","-Wall -Wextra -Wpedantic","-g","-o"],"correct":1,"explanation":"Add -Werror in CI."},
+{"type":"single","prompt":"What does -O2 do?","options":["Adds debug info","Optimises the program","Selects the C++ standard","Links libraries"],"correct":1,"explanation":"Release builds."},
+{"type":"single","prompt":"Modern CMake attaches settings to:","options":["Global variables","Targets","Environment variables","Comments"],"correct":1,"explanation":"target_* commands."},
+{"type":"single","prompt":"Where should you build a CMake project?","options":["Inside the source folder","In a separate build directory","In the home folder","In Git"],"correct":1,"explanation":"cmake -S . -B build."},
+{"type":"single","prompt":"Which compiler error should you fix first?","options":["The last one","The first one","The longest one","Any"],"correct":1,"explanation":"Later errors are often consequences."},
+{"type":"truefalse","prompt":"vcpkg and Conan are package managers for C++ libraries.","correct":true,"explanation":"They install third-party libraries."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: classes and RAII","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does RAII stand for?","options":["Random Access Is Immediate","Resource Acquisition Is Initialisation","Run All Instances Independently","Return Allocated Integer Immediately"],"correct":1,"explanation":"Resources tied to object lifetime."},
+{"type":"single","prompt":"When does a local object's destructor run?","options":["Never","When it goes out of scope, including when an exception leaves the scope","Only at program exit","When you call delete on it"],"correct":1,"explanation":"Automatic cleanup."},
+{"type":"single","prompt":"What does a const member function promise?","options":["It's fast","It doesn't modify the object","It's static","It throws no exceptions"],"correct":1,"explanation":"Callable on const objects."},
+{"type":"single","prompt":"What is the rule of zero?","options":["Never use zero","If members manage themselves, don't write destructor/copy/move operations","Initialise everything to zero","Classes must have zero public members"],"correct":1,"explanation":"Let the compiler generate them."},
+{"type":"single","prompt":"How should a constructor handle invalid arguments?","options":["Create a half-valid object","Throw an exception","Print a warning and continue","Return false"],"correct":1,"explanation":"Constructors can't return values."},
+{"type":"truefalse","prompt":"std::vector and std::string release their memory automatically using RAII.","correct":true,"explanation":"Destructors free memory."}]}

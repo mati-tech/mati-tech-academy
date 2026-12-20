@@ -1,0 +1,7 @@
+{"title":"Check yourself: pointers and memory","pass_mark":70,"questions":[
+{"type":"single","prompt":"When is a local variable destroyed?","options":["At program exit","At the end of its scope","When delete is called","Never"],"correct":1,"explanation":"Stack lifetime."},
+{"type":"single","prompt":"What does returning &local from a function create?","options":["A safe pointer","A dangling pointer","A copy","A smart pointer"],"correct":1,"explanation":"The local dies at return."},
+{"type":"single","prompt":"According to the Core Guidelines, a raw pointer should be:","options":["Owning","Non-owning (observing only)","Always null","Avoided entirely, even for observing"],"correct":1,"explanation":"R.3."},
+{"type":"single","prompt":"Why can a reference to v[0] become invalid after v.push_back?","options":["push_back clears the vector","The vector may reallocate and move its elements","References expire after a second","It can't"],"correct":1,"explanation":"Iterator/reference invalidation."},
+{"type":"single","prompt":"When is a pointer preferable to a reference?","options":["Never","When 'no object' (nullptr) is a valid result","Always","For integers only"],"correct":1,"explanation":"Optional, reseatable."},
+{"type":"truefalse","prompt":"Undefined behaviour bugs may appear to work and then fail later.","correct":true,"explanation":"Use sanitizers to find them."}]}

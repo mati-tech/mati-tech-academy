@@ -1,0 +1,7 @@
+{"title":"Check yourself: lambdas","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does [x] capture?","options":["A reference to x","A copy of x","Nothing","Everything"],"correct":1,"explanation":"[&x] is by reference."},
+{"type":"single","prompt":"Why is returning a lambda that captures a local by reference a bug?","options":["It's slow","The local is destroyed, leaving a dangling reference","It doesn't compile","Lambdas can't be returned"],"correct":1,"explanation":"Capture by value instead."},
+{"type":"single","prompt":"When do you need mutable on a lambda?","options":["Always","When it changes its own by-value captures","When it captures by reference","Never"],"correct":1,"explanation":"Calls are const by default."},
+{"type":"single","prompt":"When is std::function the right choice?","options":["For every lambda","To store different callables with one signature together","For speed","For templates only"],"correct":1,"explanation":"Otherwise use auto or templates."},
+{"type":"single","prompt":"What prints for next() three times with make_counter?","options":["000","123","111","Compile error"],"correct":1,"explanation":"The copy of count persists in the closure."},
+{"type":"truefalse","prompt":"Using [&] by default is best practice because it's shortest.","correct":false,"explanation":"Be explicit about captures."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: error handling","pass_mark":70,"questions":[
+{"type":"single","prompt":"A user lookup may find no one. Best return type?","options":["Throw an exception","std::optional","int with -1","void"],"correct":1,"explanation":"Absence is normal."},
+{"type":"single","prompt":"Parsing user input that often fails, with a reason the caller shows. Best tool?","options":["std::expected","Exceptions","assert","Global error flag"],"correct":0,"explanation":"Expected failure with a reason."},
+{"type":"single","prompt":"What happens to local objects when an exception propagates?","options":["They leak","Their destructors run","They're copied","Undefined"],"correct":1,"explanation":"Stack unwinding."},
+{"type":"single","prompt":"What does the strong guarantee mean?","options":["Never throws","On failure the state is unchanged","No leaks but state may change","Faster code"],"correct":1,"explanation":"Commit or rollback."},
+{"type":"single","prompt":"How should you catch exceptions?","options":["By value","By const reference","By pointer","With catch(...) only"],"correct":1,"explanation":"Avoids slicing and copies."},
+{"type":"truefalse","prompt":"It's fine to throw exceptions from destructors.","correct":false,"explanation":"It can terminate the program during unwinding."}]}
