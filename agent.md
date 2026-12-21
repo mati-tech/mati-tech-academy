@@ -272,6 +272,10 @@ Newest first. Every agent adds an entry for every task.
 - Next:
 ```
 
+### 2026-12-22: Claude: second admin account
+- What I did: at Mati's request, promoted an existing user account to the `admin` role and set its password directly in Neon (hashed with `app.security.hash_password`). The email and password are deliberately not recorded in this public file; ask Mati.
+- Not verified or left open: I didn't log in to the live site to test it. Mati should log in, check the admin pages, and change the password to a stronger one.
+
 ### 2026-12-22: Claude: Identity and Access Management, Research Methods and Scientific Writing
 - What I did: built `identity-and-access-management` (key `iam`, prerequisite introduction-to-cybersecurity) and `research-methods-and-scientific-writing` (key `research`, no prerequisites). Each has 18 lessons, 18 quizzes, 6 practice tasks and a capstone; 6 new skills. All Python examples ran here with real output (TOTP checked against the RFC 6238 test vector; scrypt, JWT, SAML checks, AWS policy evaluation, SCIM sync, sign-in detections; power analysis, p-hacking and leakage simulations with SciPy and scikit-learn). Password guidance checked against NIST SP 800-63B-4.
 - Commits: 59fa834 (IAM), fd9d4eb (research methods), then this log update.
