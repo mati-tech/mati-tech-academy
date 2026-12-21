@@ -17,15 +17,15 @@ Last updated: 2026-12-16, by Claude (Anthropic), working for the owner, Mati.
 ## 1. Progress
 
 ```text
-Overall               [███████▏░░░░░░░░░░░░]  36 %  done · 64 % left
+Overall               [███████▎░░░░░░░░░░░░]  37 %  done · 63 % left
 Platform (phases 0–10) [███████▎░░░░░░░░░░░░]  36 %  done · 64 % left
-Course catalogue      [███████▏░░░░░░░░░░░░]  35 %  done · 65 % left   (40 of 113 courses built)
+Course catalogue      [███████▍░░░░░░░░░░░░]  37 %  done · 63 % left   (42 of 113 courses built)
 ```
 
 How the numbers are calculated (recalculate them whenever you change something):
 
 - **Platform** has 12 phases, each worth an equal share (section 3). Finished phases count 1. A partly finished phase counts its estimated fraction: Phase 3 counts 0.3. That gives (4 + 0.3) / 12 = 36 %.
-- **Course catalogue**: courses with full content in `curriculum/content/` divided by all courses the 77 learning paths need. That's 40 built plus 73 planned, so 40 / 113 = 35 %. `python tools/courses_to_build.py` prints both numbers.
+- **Course catalogue**: courses with full content in `curriculum/content/` divided by all courses the 77 learning paths need. That's 42 built plus 71 planned, so 42 / 113 = 37 %. `python tools/courses_to_build.py` prints both numbers.
 - **Overall** is the average of the two, at 50 % each.
 - **Bars**: 20 characters, each worth 5 %. Use █ for every full 5 %, one partial block (▏▎▍▌▋▊▉) for the remainder, and ░ for the rest.
 
@@ -125,9 +125,9 @@ Status key: ✅ done · 🟡 partly done · ⬜ not started. The plan comes from
 - [ ] Legal decision on where Russian students' personal data is stored (152-ФЗ; the data is currently in Frankfurt)
 - [ ] Backups and monitoring routine
 
-### Content track (runs alongside all phases): build every course 🟡 40 / 113
-- [x] 40 courses written in full (35 published; the 5 added on 2026-12-20 wait for Mati to publish them). List in section 6
-- [ ] 73 planned courses still to write. `docs/COURSES_TO_BUILD.md` is the ordered list (regenerate it with the tools in section 4).
+### Content track (runs alongside all phases): build every course 🟡 42 / 113
+- [x] 42 courses written in full (35 published; the 7 added on 2026-12-20 and 2026-12-22 wait for Mati to publish them). List in section 6
+- [ ] 71 planned courses still to write. `docs/COURSES_TO_BUILD.md` is the ordered list (regenerate it with the tools in section 4).
 
 ## 4. How the repository is organised
 
@@ -174,7 +174,7 @@ agent.md                       this file
   Render deploys automatically only when CI is green. If CI fails, fix it straight away.
 - Database changes: add a new file in `app/migrations/` and append it to `MIGRATIONS` in `app/db.py`. Only add tables and columns.
 
-### Building a course (the routine used for all 40 so far)
+### Building a course (the routine used for all 42 so far)
 1. Pick the next course from the top of `docs/COURSES_TO_BUILD.md`. Mati usually asks for two at a time.
 2. Write the outline in `curriculum/courses/<slug>.json`. Fields: `schema` 1, slug, title, division, level, **summary of at most 300 characters**, audience, outcomes, tools, tags, `duration_hours` as `[min, max]`, prerequisites (existing course slugs), sources, and 6 modules of 3 lessons each `{title, objectives, minutes}`. Then `status: "outline"` and `language: "en"`. Copy an existing outline as a template.
 3. Add new skills to `curriculum/skills.json`: append, never reorder, `indent=1`, `ensure_ascii=False`, and a trailing newline. Then write `content/<slug>/skills.json`.
@@ -210,7 +210,7 @@ agent.md                       this file
 
 ## 6. What exists today
 
-### Courses built (40; 35 published)
+### Courses built (42; 35 published)
 
 | Area | Courses |
 | --- | --- |
@@ -218,13 +218,13 @@ agent.md                       this file
 | Professional skills, testing | Communication and Teamwork for Engineers; Software Testing Fundamentals |
 | Programming | C Programming; C++ Programming*; JavaScript in Depth; C# Programming; Shell Scripting and Automation; Web APIs with Python and FastAPI |
 | Maths and AI | Linear Algebra for Computing; Mathematics for Machine Learning; Machine Learning Foundations; Deep Learning; AI Video Creation; Building Applications with LLMs* |
-| Data, management | Data Visualisation and Dashboards*; Agile and Scrum in Practice* |
+| Data, management, research | Data Visualisation and Dashboards*; Agile and Scrum in Practice*; Research Methods and Scientific Writing* |
 | Hardware, embedded | Computer Architecture and Assembly; Embedded Systems Programming; PC Hardware and Troubleshooting; Digital Electronics* |
-| Networking, security | Network Security and Monitoring; Routing and Switching; Cloud Security |
+| Networking, security | Network Security and Monitoring; Routing and Switching; Cloud Security; Identity and Access Management* |
 | Cloud, DevOps | Cloud Fundamentals; Cloud Architecture and Design; Containers with Docker; Kubernetes Fundamentals; Infrastructure as Code; CI/CD Pipelines; Monitoring and Observability; System Design |
 | IT administration | Windows and Active Directory Administration |
 
-\* Built on 2026-12-20, not yet published in the app.
+\* Built on 2026-12-20 or 2026-12-22, not yet published in the app.
 
 Most have 18 lessons, 18 quizzes, 6 practice tasks and a capstone. A few early courses differ: Computer Fundamentals has 15 lessons, Git 13, Communication 16 and Linux 16.
 
@@ -233,13 +233,12 @@ Authoring with 11 block types; quizzes; homework with grading; gradebook; announ
 
 ## 7. Next tasks (in order)
 
-0. **Ask Mati to publish** the 5 courses built on 2026-12-20 (Teach → Publish course), then confirm on Neon that 40 are published.
+0. **Ask Mati to publish** the 7 courses built on 2026-12-20 and 2026-12-22 (Teach → Publish course), then confirm on Neon that 42 are published.
 1. **Courses** (top of `docs/COURSES_TO_BUILD.md`), two at a time:
-   - Identity and access management
-   - Research methods and scientific writing
    - Security operations and incident response
    - Statistics for data analysis
    - IT project management
+   - Advanced database design and performance
    - then the other courses needed by 2 paths
 2. **Phase 3**: in-app review workflow and content versioning, then new block types (math, table, code exercise and poll first).
 3. **Verify the C# course examples** with a real .NET SDK (`dotnet run`). They were written without a compiler and checked by hand only.
@@ -272,6 +271,13 @@ Newest first. Every agent adds an entry for every task.
 - Not verified or left open:
 - Next:
 ```
+
+### 2026-12-22: Claude: Identity and Access Management, Research Methods and Scientific Writing
+- What I did: built `identity-and-access-management` (key `iam`, prerequisite introduction-to-cybersecurity) and `research-methods-and-scientific-writing` (key `research`, no prerequisites). Each has 18 lessons, 18 quizzes, 6 practice tasks and a capstone; 6 new skills. All Python examples ran here with real output (TOTP checked against the RFC 6238 test vector; scrypt, JWT, SAML checks, AWS policy evaluation, SCIM sync, sign-in detections; power analysis, p-hacking and leakage simulations with SciPy and scikit-learn). Password guidance checked against NIST SP 800-63B-4.
+- Commits: 59fa834 (IAM), fd9d4eb (research methods), then this log update.
+- Checked: validator and 22 tests pass after each course.
+- Not verified or left open: nothing runs against real IdPs, AWS or LDAP here; those parts follow official docs. Mati needs to publish both courses.
+- Next: Security operations and incident response, Statistics for data analysis, IT project management, Advanced database design and performance.
 
 ### 2026-12-20: Claude: 5 courses (LLM apps, data viz, Agile, C++, digital electronics)
 - What I did: built Building Applications with LLMs (`building-applications-with-llms`, key `llm`), Data Visualisation and Dashboards (`data-visualisation-and-dashboards`, `viz`), Agile and Scrum in Practice (`agile-and-scrum-in-practice`, `agile`), C++ Programming (`cpp-programming`, `cpp`) and Digital Electronics (`digital-electronics`, `electronics`). Each has 18 lessons, 18 quizzes, 6 practice tasks and a capstone, 15 new skills in total. Added `tools/link_course.sh` (links a course into paths and tests) and `tools/fill_outputs/cpp.py` (compiles and runs C++ examples).
