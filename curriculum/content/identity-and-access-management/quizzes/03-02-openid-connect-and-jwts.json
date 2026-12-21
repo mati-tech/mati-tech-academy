@@ -1,0 +1,7 @@
+{"title":"Check yourself: OIDC and JWTs","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does OpenID Connect add to OAuth 2.0?","options":["Encryption","An ID token proving who the user is","Password storage","Faster APIs"],"correct":1,"explanation":"Plus UserInfo and discovery."},
+{"type":"single","prompt":"Is a JWT payload secret?","options":["Yes, it's encrypted","No, it's base64url-encoded and readable","Only the header is readable","Only with HTTPS"],"correct":1,"explanation":"Don't put secrets in claims."},
+{"type":"single","prompt":"Which claim names the app a token is meant for?","options":["iss","sub","aud","exp"],"correct":2,"explanation":"Audience."},
+{"type":"single","prompt":"How should an app get the public key to verify an RS256 ID token?","options":["From the token payload","From the issuer's JWKS URL using the kid","Hard-code any key","It doesn't need one"],"correct":1,"explanation":"Published by the provider."},
+{"type":"single","prompt":"Which field is the best stable user key?","options":["email","name","iss + sub","The token itself"],"correct":2,"explanation":"Email can change."},
+{"type":"truefalse","prompt":"Accepting tokens with alg: none is safe if the claims look right.","correct":false,"explanation":"Anyone could forge them."}]}

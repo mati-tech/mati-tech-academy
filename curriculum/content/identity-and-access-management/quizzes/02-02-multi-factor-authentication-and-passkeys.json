@@ -1,0 +1,7 @@
+{"title":"Check yourself: MFA and passkeys","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which MFA method is phishing-resistant?","options":["SMS code","TOTP app","Passkey (FIDO2)","Email link"],"correct":2,"explanation":"The signature is bound to the real origin."},
+{"type":"single","prompt":"What does a TOTP code depend on?","options":["A shared secret and the current time step","The user's IP address","The password hash","The server's certificate"],"correct":0,"explanation":"HMAC of the time counter."},
+{"type":"single","prompt":"What does a website store for a passkey?","options":["The private key","The public key","A password","A TOTP secret"],"correct":1,"explanation":"Nothing secret to steal from the server."},
+{"type":"single","prompt":"What reduces MFA fatigue attacks?","options":["Longer passwords","Number matching and context in push requests","SMS codes","Disabling MFA"],"correct":1,"explanation":"The user must type the number shown."},
+{"type":"single","prompt":"What is often the weakest link in an MFA deployment?","options":["The authenticator app","Account recovery and help-desk resets","The QR code","Time sync"],"correct":1,"explanation":"Attackers target recovery."},
+{"type":"truefalse","prompt":"A TOTP code typed into a fake site can be relayed to the real site.","correct":true,"explanation":"Within its validity window."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: cloud IAM","pass_mark":70,"questions":[
+{"type":"single","prompt":"In AWS, an Allow and an explicit Deny both match a request. The result is:","options":["Allow","Deny","Whichever is newer","An error"],"correct":1,"explanation":"Explicit deny always wins."},
+{"type":"single","prompt":"No policy matches a request. The result is:","options":["Allow","Implicit deny","Ask an admin","Allow for read actions"],"correct":1,"explanation":"Deny by default."},
+{"type":"single","prompt":"What should people use instead of long-lived IAM user access keys?","options":["The root account","SSO with temporary role credentials","Shared keys","Passwords in code"],"correct":1,"explanation":"Short-lived credentials."},
+{"type":"single","prompt":"In Azure, an Owner role assigned at subscription scope applies to:","options":["Only the subscription object","Every resource group and resource in it","Nothing","Other subscriptions too"],"correct":1,"explanation":"Inherited down the hierarchy."},
+{"type":"single","prompt":"Which AWS tool helps find unused or external access?","options":["CloudFront","IAM Access Analyzer","Route 53","EC2"],"correct":1,"explanation":"Also the Policy Simulator for testing."},
+{"type":"truefalse","prompt":"\"Action\": \"*\", \"Resource\": \"*\" is a sensible default for application roles.","correct":false,"explanation":"Grant only what's needed."}]}

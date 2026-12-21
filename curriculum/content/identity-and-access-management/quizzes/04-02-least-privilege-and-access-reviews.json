@@ -1,0 +1,7 @@
+{"title":"Check yourself: least privilege and reviews","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does least privilege limit?","options":["Login speed","The damage a compromised account can do","Number of users","Password length"],"correct":1,"explanation":"Blast radius."},
+{"type":"single","prompt":"Which is a toxic combination?","options":["Read email and read calendar","Create a supplier and approve payments to it","View and print reports","Two read permissions"],"correct":1,"explanation":"Enables fraud."},
+{"type":"single","prompt":"What makes access reviews effective?","options":["Approving everything","Context like last-used dates and automatic revocation","Doing them every 5 years","Hiding results"],"correct":1,"explanation":"Avoid rubber-stamping."},
+{"type":"single","prompt":"What is just-in-time access?","options":["Permanent admin rights","Temporary elevation on request that expires","Faster logins","A backup schedule"],"correct":1,"explanation":"Near-zero standing admins."},
+{"type":"single","prompt":"Why use a separate admin account like anna-adm?","options":["For fun","So everyday activities like email aren't done with admin rights","To share it","For licensing"],"correct":1,"explanation":"Phishing hits the everyday account."},
+{"type":"truefalse","prompt":"Giving a new hire the same access as a colleague is a good least-privilege practice.","correct":false,"explanation":"It copies accumulated, possibly excessive access."}]}

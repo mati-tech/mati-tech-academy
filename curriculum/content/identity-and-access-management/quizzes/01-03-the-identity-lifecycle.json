@@ -1,0 +1,7 @@
+{"title":"Check yourself: the identity lifecycle","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which lifecycle step is most often forgotten?","options":["Joiner","Mover: removing the old role's access","Leaver","Birthright"],"correct":1,"explanation":"Leads to privilege creep."},
+{"type":"single","prompt":"What is usually the authoritative source for employee identities?","options":["The VPN","The HR system","Email","The firewall"],"correct":1,"explanation":"Status changes flow from HR."},
+{"type":"single","prompt":"An account belongs to someone no longer in HR. It's:","options":["Stale","Orphaned","Privileged","Birthright"],"correct":1,"explanation":"No current owner."},
+{"type":"single","prompt":"What must happen besides disabling a leaver's account?","options":["Nothing","Revoke active sessions and tokens","Reset everyone's passwords","Delete all their files immediately"],"correct":1,"explanation":"Existing tokens can still work."},
+{"type":"single","prompt":"What does every service account need?","options":["A shared password","A named human owner and purpose","Admin rights","No expiry"],"correct":1,"explanation":"Accountability."},
+{"type":"truefalse","prompt":"Checking for stale accounts once a year before the audit is enough.","correct":false,"explanation":"Automate daily checks."}]}

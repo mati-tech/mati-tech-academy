@@ -1,0 +1,7 @@
+{"title":"Check yourself: OAuth 2.0","pass_mark":70,"questions":[
+{"type":"single","prompt":"What problem does OAuth 2.0 solve?","options":["Encrypting disks","Letting an app access an API on a user's behalf without their password","Storing passwords","Replacing TLS"],"correct":1,"explanation":"Delegated authorisation."},
+{"type":"single","prompt":"Which flow should a single-page app use?","options":["Implicit","Password","Authorisation code with PKCE","Client credentials"],"correct":2,"explanation":"Implicit is deprecated."},
+{"type":"single","prompt":"What does PKCE protect against?","options":["Phishing of passwords","An intercepted authorisation code being exchanged by an attacker","Expired tokens","SQL injection"],"correct":1,"explanation":"The attacker lacks the verifier."},
+{"type":"single","prompt":"What is the state parameter for?","options":["Storing the token","Preventing CSRF on the redirect callback","Choosing scopes","Logging out"],"correct":1,"explanation":"Check it on return."},
+{"type":"single","prompt":"A back-end job calls an API with no user. Which grant?","options":["Device","Client credentials","Authorisation code","Implicit"],"correct":1,"explanation":"Service-to-service."},
+{"type":"truefalse","prompt":"An OAuth access token alone is a reliable way to know who logged in to your app.","correct":false,"explanation":"Use OpenID Connect ID tokens."}]}

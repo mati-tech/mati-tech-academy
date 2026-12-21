@@ -1,0 +1,7 @@
+{"title":"Check yourself: zero trust","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does zero trust remove?","options":["Passwords","Implicit trust based on network location","Firewalls","Logging"],"correct":1,"explanation":"Every request is verified."},
+{"type":"single","prompt":"Which is a zero-trust principle?","options":["Trust the office network","Assume breach","Permanent admin rights","One password for all apps"],"correct":1,"explanation":"Plus verify explicitly and least privilege."},
+{"type":"single","prompt":"How should a new conditional access policy be introduced?","options":["Enforce for everyone immediately","Report-only mode first","Only on weekends","Without telling anyone"],"correct":1,"explanation":"See impact before enforcing."},
+{"type":"single","prompt":"Two policies match: one requires MFA, one blocks. What happens?","options":["MFA","Block","Allow","Random"],"correct":1,"explanation":"The strictest outcome wins."},
+{"type":"single","prompt":"How does ZTNA differ from a traditional VPN?","options":["It's slower","It connects a verified user and device to one app at a time","It needs no identity","It puts users on the whole network"],"correct":1,"explanation":"Per-application access."},
+{"type":"truefalse","prompt":"Zero trust is a single product you can buy and switch on.","correct":false,"explanation":"It's a strategy across identity, devices, networks, apps and data."}]}

@@ -23,6 +23,7 @@ EXISTING = {
     "agile": "agile-and-scrum-in-practice",
     "cpp": "cpp-programming",
     "electronics": "digital-electronics",
+    "iam": "identity-and-access-management",
 }
 
 PLANNED = {

@@ -1,0 +1,7 @@
+{"title":"Check yourself: why identity matters","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why is identity called the new security perimeter?","options":["Firewalls are illegal","Users, apps and data are outside the office network, so access decisions rest on identity","Passwords are unbreakable","Networks no longer exist"],"correct":1,"explanation":"Remote work, SaaS and cloud."},
+{"type":"single","prompt":"Which is a machine identity?","options":["A contractor","A service account used by a backup script","A customer","An auditor"],"correct":1,"explanation":"Non-human identities need management too."},
+{"type":"single","prompt":"Which IAM part answers 'Is access still correct?'","options":["Authentication","Lifecycle and governance","Federation","Identity store"],"correct":1,"explanation":"Reviews and joiner–mover–leaver."},
+{"type":"single","prompt":"What does an identity provider do?","options":["Stores backups","Authenticates users and vouches for them to applications","Encrypts disks","Runs the firewall"],"correct":1,"explanation":"For example Entra ID, Okta, Keycloak."},
+{"type":"single","prompt":"What is a priority specific to customer IAM?","options":["Admin tiering","Smooth sign-up and scaling to millions of users","Kerberos","Group Policy"],"correct":1,"explanation":"Customer experience matters."},
+{"type":"truefalse","prompt":"Writing your own authentication system from scratch is usually the safest choice.","correct":false,"explanation":"Use proven identity providers and libraries."}]}

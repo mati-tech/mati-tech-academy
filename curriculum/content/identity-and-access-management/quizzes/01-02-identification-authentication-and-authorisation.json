@@ -1,0 +1,7 @@
+{"title":"Check yourself: the four As","pass_mark":70,"questions":[
+{"type":"single","prompt":"A logged-in user reads another user's invoice by changing an ID in the URL. Which step failed?","options":["Identification","Authentication","Authorisation","Accounting"],"correct":2,"explanation":"Broken access control."},
+{"type":"single","prompt":"Which is MFA?","options":["Password plus security question","Password plus a code from an authenticator app","Two passwords","A long password"],"correct":1,"explanation":"Different factor categories."},
+{"type":"single","prompt":"Which NIST level requires hardware-based, phishing-resistant authentication?","options":["AAL1","AAL2","AAL3","AAL0"],"correct":2,"explanation":"For example FIDO2 keys."},
+{"type":"single","prompt":"What is step-up authentication?","options":["Logging in twice a day","Requiring a stronger factor for a sensitive action","Upgrading the server","Adding users to groups"],"correct":1,"explanation":"Matches assurance to risk."},
+{"type":"single","prompt":"Why rotate the session ID after login?","options":["To save memory","To prevent session fixation","For logging","It's required by HTTP"],"correct":1,"explanation":"A pre-set ID becomes useless."},
+{"type":"truefalse","prompt":"Authorisation only needs to be checked once, at login.","correct":false,"explanation":"Check it on every request."}]}

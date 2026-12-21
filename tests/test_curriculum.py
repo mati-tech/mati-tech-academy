@@ -238,6 +238,9 @@ def test_real_content_is_valid():
     digel = contents["digital-electronics"]
     assert len(digel.lessons) == 18 and all(l.quiz for l in digel.lessons) and digel.capstone
     assert sum(1 for l in digel.lessons if l.practice) == 6
+    iamc = contents["identity-and-access-management"]
+    assert len(iamc.lessons) == 18 and all(l.quiz for l in iamc.lessons) and iamc.capstone
+    assert sum(1 for l in iamc.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

@@ -1,0 +1,7 @@
+{"title":"Check yourself: provisioning and governance","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why isn't SSO alone enough for offboarding?","options":["SSO is slow","Apps keep their own local accounts that may stay active","SSO can't use MFA","It is enough"],"correct":1,"explanation":"Provisioning removes them."},
+{"type":"single","prompt":"Which HTTP method does SCIM use to deactivate a user?","options":["GET","PATCH with active: false","OPTIONS","HEAD"],"correct":1,"explanation":"Deactivate before deleting."},
+{"type":"single","prompt":"In SCIM provisioning, which side is usually the client?","options":["The SaaS app","The identity provider","The browser","The HR system"],"correct":1,"explanation":"Apps expose SCIM servers."},
+{"type":"single","prompt":"What typically drives birthright group assignments?","options":["Users' requests","HR attributes like department and job title","Random","Passwords"],"correct":1,"explanation":"Attribute-driven groups."},
+{"type":"single","prompt":"What evidence proves timely deprovisioning?","options":["Password policies","Termination dates compared with deactivation timestamps","Firewall logs","Login page screenshots"],"correct":1,"explanation":"Join HR and provisioning data."},
+{"type":"truefalse","prompt":"Admin accounts created by hand inside apps are automatically managed by the IdP.","correct":false,"explanation":"They're invisible shadow accounts."}]}

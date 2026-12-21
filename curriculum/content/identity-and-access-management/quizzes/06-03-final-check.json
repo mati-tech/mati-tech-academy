@@ -1,0 +1,16 @@
+{"title":"Final quiz: Identity and Access Management","pass_mark":70,"questions":[
+{"type":"single","prompt":"A logged-in user reads another customer's order by changing the ID. What failed?","options":["Authentication","Authorisation","Identification","Accounting"],"correct":1,"explanation":"Broken access control."},
+{"type":"single","prompt":"Which lifecycle event most often leads to privilege creep?","options":["Joiner","Mover","Leaver","Birthright"],"correct":1,"explanation":"Old access isn't removed."},
+{"type":"single","prompt":"Which is suitable for storing passwords?","options":["SHA-1","MD5","Argon2id with a salt","Base64"],"correct":2,"explanation":"Slow and salted."},
+{"type":"single","prompt":"Which MFA method resists phishing?","options":["SMS","TOTP","Push without number matching","FIDO2 passkey"],"correct":3,"explanation":"Origin-bound signatures."},
+{"type":"single","prompt":"In SAML, what must the SP check besides the signature?","options":["Only the username","Issuer, audience, validity times and replay","The browser version","Nothing"],"correct":1,"explanation":"All conditions."},
+{"type":"single","prompt":"Which OAuth flow should a mobile app use?","options":["Implicit","Password","Authorisation code with PKCE","None"],"correct":2,"explanation":"Recommended for public clients."},
+{"type":"single","prompt":"Which JWT claim must match your client ID?","options":["iss","aud","sub","iat"],"correct":1,"explanation":"Audience."},
+{"type":"single","prompt":"Which LDAP filter finds users in Sales?","options":["(&(objectClass=user)(department=Sales))","department=Sales AND user","(|(objectClass=user))","SELECT * FROM users"],"correct":0,"explanation":"Prefix AND."},
+{"type":"single","prompt":"'Managers see salaries of their own department' fits which model?","options":["DAC","ABAC","MAC","None"],"correct":1,"explanation":"Attribute comparison."},
+{"type":"single","prompt":"Create supplier plus approve payment held by one person is a:","options":["Birthright","Separation-of-duties conflict","Break-glass","SCIM operation"],"correct":1,"explanation":"Toxic combination."},
+{"type":"single","prompt":"Why must Domain Admins not log into workstations?","options":["Licensing","Their credentials could be stolen from a lower tier","Speed","Group Policy breaks"],"correct":1,"explanation":"Tiering."},
+{"type":"single","prompt":"In AWS, an explicit Deny and an Allow both match. Result?","options":["Allow","Deny","Error","Depends on order"],"correct":1,"explanation":"Explicit deny wins."},
+{"type":"single","prompt":"How should CI get cloud credentials without stored keys?","options":["Hard-code them","Workload identity federation with OIDC","Email them","Use the root account"],"correct":1,"explanation":"Short-lived credentials."},
+{"type":"single","prompt":"Three denied MFA prompts followed by an approval suggest:","options":["Normal use","MFA fatigue attack","Password spraying","Kerberoasting"],"correct":1,"explanation":"Revoke sessions and investigate."},
+{"type":"single","prompt":"What should you do before enforcing a new conditional access policy?","options":["Nothing","Run it in report-only mode","Disable MFA","Delete break-glass accounts"],"correct":1,"explanation":"Avoid lockouts."}]}

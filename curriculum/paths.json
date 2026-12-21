@@ -2243,9 +2243,7 @@
      "course": "network-security-and-monitoring"
     },
     {
-     "title": "Identity and access management",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "identity-and-access-management"
     },
     {
      "course": "cloud-security"
@@ -2397,9 +2395,7 @@
      "course": "network-security-and-monitoring"
     },
     {
-     "title": "Identity and access management",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "identity-and-access-management"
     },
     {
      "course": "cloud-security"
@@ -2601,9 +2597,7 @@
      "course": "windows-and-active-directory-administration"
     },
     {
-     "title": "Identity and access management",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "identity-and-access-management"
     },
     {
      "course": "cloud-security",

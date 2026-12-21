@@ -1,0 +1,7 @@
+{"title":"Check yourself: access control models","pass_mark":70,"questions":[
+{"type":"single","prompt":"Sharing a document with a colleague yourself is an example of:","options":["MAC","DAC","RBAC","ABAC"],"correct":1,"explanation":"The owner decides."},
+{"type":"single","prompt":"'Managers may view salaries in their own department during work hours' is best modelled with:","options":["DAC","ABAC","MAC only","No model"],"correct":1,"explanation":"Attributes of user, resource and context."},
+{"type":"single","prompt":"What is role explosion?","options":["Too few roles","Too many narrowly defined roles","A security breach","Roles deleted by mistake"],"correct":1,"explanation":"Design roles from job functions."},
+{"type":"single","prompt":"What should happen when no policy matches a request?","options":["Allow","Deny","Ask the user","Log only"],"correct":1,"explanation":"Deny by default."},
+{"type":"single","prompt":"Where must authorisation be enforced?","options":["Only in the UI","On the server for every request","Only at login","In the browser"],"correct":1,"explanation":"UI checks are bypassable."},
+{"type":"single","prompt":"Google Zanzibar and OpenFGA are examples of:","options":["MAC","ReBAC","DAC","Password managers"],"correct":1,"explanation":"Relationship-based."}]}

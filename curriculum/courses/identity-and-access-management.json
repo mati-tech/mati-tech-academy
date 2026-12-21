@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "slug": "identity-and-access-management",
+ "title": "Identity and Access Management",
+ "division": "cybersecurity",
+ "level": "intermediate",
+ "summary": "Secure who can access what: authentication, password storage, MFA and passkeys, SAML, OAuth 2.0 and OpenID Connect, directories, RBAC and ABAC, least privilege, privileged access, cloud IAM, workload identities, provisioning, identity attacks and zero trust.",
+ "audience": "IT administrators, developers and security beginners who know basic networking and security and want to design, run or defend identity systems.",
+ "outcomes": [
+  "Explain identification, authentication, authorisation and the identity lifecycle",
+  "Store passwords safely and deploy MFA and passkeys",
+  "Integrate applications with SAML, OAuth 2.0 and OpenID Connect",
+  "Design access control with RBAC, ABAC and least privilege",
+  "Secure privileged, cloud and workload identities",
+  "Detect identity attacks and apply zero-trust principles"
+ ],
+ "tools": [
+  "Python 3",
+  "Keycloak (open-source identity provider)",
+  "Microsoft Entra ID or Active Directory (free tiers or labs)",
+  "AWS IAM policy simulator",
+  "jwt.io or a JWT library"
+ ],
+ "tags": [
+  "iam",
+  "authentication",
+  "oauth",
+  "openid connect",
+  "saml",
+  "zero trust",
+  "mfa"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [
+  "introduction-to-cybersecurity"
+ ],
+ "sources": [
+  {
+   "title": "NIST SP 800-63B: Digital Identity Guidelines",
+   "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+  },
+  {
+   "title": "OWASP Authentication Cheat Sheet",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html"
+  },
+  {
+   "title": "OAuth 2.0 (oauth.net)",
+   "url": "https://oauth.net/2/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "Why identity matters",
+     "objectives": [
+      "Explain why identity is the main security boundary today",
+      "Describe the parts of an IAM system",
+      "Recognise IAM roles and responsibilities"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Identification, authentication and authorisation",
+     "objectives": [
+      "Distinguish identification, authentication, authorisation and accounting",
+      "Describe authentication factors and assurance levels",
+      "Explain sessions and tokens"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "The identity lifecycle",
+     "objectives": [
+      "Manage joiners, movers and leavers",
+      "Use a source of truth for identities",
+      "Prevent orphaned and stale accounts"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Authentication",
+   "lessons": [
+    {
+     "title": "Passwords and password storage",
+     "objectives": [
+      "Apply modern password policy guidance",
+      "Store passwords with salted, slow hashes",
+      "Defend against brute force and credential stuffing"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Multi-factor authentication and passkeys",
+     "objectives": [
+      "Compare MFA methods by strength",
+      "Explain how TOTP works",
+      "Explain phishing-resistant passkeys and FIDO2"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Single sign-on with SAML",
+     "objectives": [
+      "Explain identity providers and service providers",
+      "Trace a SAML login flow",
+      "Recognise SAML security pitfalls"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Modern protocols",
+   "lessons": [
+    {
+     "title": "OAuth 2.0",
+     "objectives": [
+      "Explain delegated authorisation with OAuth 2.0",
+      "Trace the authorisation code flow with PKCE",
+      "Choose grant types and scopes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "OpenID Connect and JWTs",
+     "objectives": [
+      "Explain how OpenID Connect adds identity to OAuth",
+      "Read and validate a JWT",
+      "Avoid common token mistakes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Directories and LDAP",
+     "objectives": [
+      "Describe directory services such as Active Directory and Entra ID",
+      "Query a directory with LDAP",
+      "Explain Kerberos at a high level"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Authorisation",
+   "lessons": [
+    {
+     "title": "Access control models",
+     "objectives": [
+      "Compare DAC, MAC, RBAC, ABAC and ReBAC",
+      "Design roles for an organisation",
+      "Evaluate attribute-based policies"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Least privilege and access reviews",
+     "objectives": [
+      "Apply least privilege and separation of duties",
+      "Run access reviews and certifications",
+      "Use just-in-time access"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Privileged access management",
+     "objectives": [
+      "Identify privileged accounts",
+      "Use vaulting, session recording and tiering",
+      "Plan break-glass accounts"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Cloud and machine identities",
+   "lessons": [
+    {
+     "title": "Cloud IAM",
+     "objectives": [
+      "Read and write AWS IAM policies",
+      "Explain how cloud policy evaluation works",
+      "Compare cloud IAM across providers"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Workload identities and secrets",
+     "objectives": [
+      "Manage service accounts and API keys",
+      "Use workload identity federation instead of static keys",
+      "Store and rotate secrets"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Provisioning and identity governance",
+     "objectives": [
+      "Automate provisioning with SCIM",
+      "Connect HR systems to identity",
+      "Report on access for audits"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Defending identity",
+   "lessons": [
+    {
+     "title": "Identity attacks",
+     "objectives": [
+      "Recognise phishing, credential stuffing, MFA fatigue and token theft",
+      "Describe directory attacks such as Kerberoasting",
+      "Detect attacks in sign-in logs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Zero trust and conditional access",
+     "objectives": [
+      "Explain zero-trust principles",
+      "Design conditional access policies",
+      "Plan an IAM improvement roadmap"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Assess an organisation's identity security",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

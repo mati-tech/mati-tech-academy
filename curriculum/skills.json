@@ -1132,5 +1132,19 @@
   "school": "computer-hardware-architecture",
   "description": "Connects switches, LEDs and memory safely and describes simple digital systems in Verilog for FPGAs.",
   "evidence": "Implements a small digital system in Verilog with a testbench, or on real hardware."
+ },
+ {
+  "slug": "access-control-design",
+  "name": "Access control design",
+  "school": "cybersecurity",
+  "description": "Designs role- and attribute-based access control, applies least privilege, and writes cloud IAM policies.",
+  "evidence": "Designs and tests a least-privilege access model and cloud policies for a realistic organisation."
+ },
+ {
+  "slug": "identity-security-operations",
+  "name": "Identity security operations",
+  "school": "cybersecurity",
+  "description": "Runs the identity lifecycle, privileged access and access reviews, detects identity attacks and applies zero-trust controls.",
+  "evidence": "Produces an identity security assessment with detections and a prioritised improvement plan."
  }
 ]

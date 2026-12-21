@@ -1,0 +1,7 @@
+{"title":"Check yourself: privileged access","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why do attackers hunt for admin credentials?","options":["To read email","They allow disabling defences and encrypting everything at once","For fun","To reset their own passwords"],"correct":1,"explanation":"Ransomware relies on them."},
+{"type":"single","prompt":"What does a credential vault typically do after a checkout?","options":["Deletes the account","Rotates the password","Emails the password","Nothing"],"correct":1,"explanation":"So a seen password stops working."},
+{"type":"single","prompt":"Why shouldn't a Domain Admin log into an ordinary laptop?","options":["It's slow","Their credentials can be stolen from a lower-tier machine","Licensing","It breaks Group Policy"],"correct":1,"explanation":"Tiering."},
+{"type":"single","prompt":"Which belongs in Tier 0?","options":["User laptops","Domain controllers and identity providers","Printers","The web shop's images"],"correct":1,"explanation":"The control plane."},
+{"type":"single","prompt":"What must be true of break-glass accounts?","options":["Used daily","Monitored on every sign-in and tested regularly","Synced from on-premises","Shared in chat"],"correct":1,"explanation":"Emergency use only."},
+{"type":"truefalse","prompt":"Putting service accounts in Domain Admins is acceptable if their passwords are long.","correct":false,"explanation":"Give them least privilege."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: directories and LDAP","pass_mark":70,"questions":[
+{"type":"single","prompt":"In a DN, what does OU stand for?","options":["Object user","Organisational unit","Open URL","Owner unit"],"correct":1,"explanation":"Folders for delegation and policy."},
+{"type":"single","prompt":"Which LDAP filter means 'users in Finance'?","options":["(objectClass=user AND department=Finance)","(&(objectClass=user)(department=Finance))","(|(objectClass=user)(department=Finance))","department==Finance"],"correct":1,"explanation":"Prefix AND."},
+{"type":"single","prompt":"Why resolve groups recursively?","options":["For speed","Nested groups give access that direct membership doesn't show","LDAP requires it","To delete groups"],"correct":1,"explanation":"Hidden effective access."},
+{"type":"single","prompt":"What does a Kerberos TGT let a client do?","options":["Change passwords","Request service tickets without re-entering the password","Bypass MFA","Read LDAP"],"correct":1,"explanation":"Issued by the KDC."},
+{"type":"single","prompt":"What account should an application use to read the directory?","options":["Domain Admin","A read-only service account","Any user's account","Anonymous bind"],"correct":1,"explanation":"Least privilege."},
+{"type":"truefalse","prompt":"Simple binds over plain LDAP on port 389 send credentials unencrypted.","correct":true,"explanation":"Use LDAPS or StartTLS."}]}

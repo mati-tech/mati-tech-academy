@@ -1,0 +1,7 @@
+{"title":"Check yourself: SAML","pass_mark":70,"questions":[
+{"type":"single","prompt":"In SAML, which party authenticates the user?","options":["Service provider","Identity provider","The browser","The ACS"],"correct":1,"explanation":"The IdP issues assertions."},
+{"type":"single","prompt":"How does the SAML response reach the SP?","options":["Directly server to server","Through the user's browser as a POST","By email","Via DNS"],"correct":1,"explanation":"To the ACS URL."},
+{"type":"single","prompt":"What does the AudienceRestriction prevent?","options":["Expired logins","Using an assertion at an application it wasn't issued for","Phishing","Password reuse"],"correct":1,"explanation":"Check it matches your entity ID."},
+{"type":"single","prompt":"What is XML signature wrapping?","options":["Compressing XML","Moving signed content so the app reads unsigned data","Encrypting assertions","Rotating certificates"],"correct":1,"explanation":"Use proven libraries."},
+{"type":"single","prompt":"What commonly causes company-wide SSO outages?","options":["Too many users","An expired IdP signing certificate","Strong passwords","MFA"],"correct":1,"explanation":"Rotate before expiry."},
+{"type":"truefalse","prompt":"Parsing SAML with your own code is fine if you check the Issuer.","correct":false,"explanation":"Signature handling is tricky; use a library."}]}
