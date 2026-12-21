@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "slug": "research-methods-and-scientific-writing",
+ "title": "Research Methods and Scientific Writing",
+ "division": "scientific-research-innovation",
+ "level": "intermediate",
+ "summary": "Plan, carry out and publish research: research questions, literature reviews, study designs, measurement and validity, sampling, ethics, quantitative and qualitative analysis, reproducibility, pitfalls like p-hacking, computing experiments, writing papers, citation, peer review and presenting.",
+ "audience": "Students starting a thesis or research project, junior researchers and engineers in R&D or data science who need to design sound studies and write them up.",
+ "outcomes": [
+  "Turn a topic into answerable research questions and hypotheses",
+  "Find, read and synthesise scientific literature",
+  "Choose study designs, measures and samples that give valid answers",
+  "Analyse quantitative and qualitative data and report results honestly",
+  "Make research reproducible and avoid common pitfalls",
+  "Write, cite, review and present scientific work"
+ ],
+ "tools": [
+  "Google Scholar, Semantic Scholar and arXiv",
+  "Zotero (reference manager)",
+  "Python with pandas and SciPy, or R",
+  "LaTeX (Overleaf) or a word processor",
+  "Git and OSF for sharing materials"
+ ],
+ "tags": [
+  "research methods",
+  "scientific writing",
+  "statistics",
+  "reproducibility",
+  "thesis",
+  "academic writing"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [],
+ "sources": [
+  {
+   "title": "The Craft of Research (Booth et al.)",
+   "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo23521678.html"
+  },
+  {
+   "title": "EQUATOR Network: reporting guidelines",
+   "url": "https://www.equator-network.org/"
+  },
+  {
+   "title": "The Turing Way: guide to reproducible research",
+   "url": "https://book.the-turing-way.org/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What research is",
+     "objectives": [
+      "Explain what makes research scientific",
+      "Distinguish basic, applied and design research",
+      "Describe the research cycle"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Research questions and hypotheses",
+     "objectives": [
+      "Narrow a topic into a research question",
+      "Write testable hypotheses",
+      "Judge whether a question is feasible and worthwhile"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Finding and reading literature",
+     "objectives": [
+      "Search databases effectively",
+      "Read papers efficiently and critically",
+      "Synthesise sources in a literature review"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Designing studies",
+   "lessons": [
+    {
+     "title": "Research designs",
+     "objectives": [
+      "Compare experimental, quasi-experimental, observational and qualitative designs",
+      "Explain why randomisation matters",
+      "Choose a design for a question"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Variables, measurement and validity",
+     "objectives": [
+      "Define variables and operationalise concepts",
+      "Assess reliability and validity",
+      "Identify threats to internal and external validity"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Sampling and sample size",
+     "objectives": [
+      "Choose a sampling strategy",
+      "Explain statistical power",
+      "Estimate the sample size needed"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Data and analysis",
+   "lessons": [
+    {
+     "title": "Data collection and research ethics",
+     "objectives": [
+      "Design surveys, interviews and experiments",
+      "Apply informed consent and data protection",
+      "Manage research data safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Analysing quantitative data",
+     "objectives": [
+      "Summarise data with descriptive statistics",
+      "Run and interpret significance tests and confidence intervals",
+      "Report effect sizes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Qualitative analysis and mixed methods",
+     "objectives": [
+      "Code and analyse qualitative data thematically",
+      "Ensure rigour in qualitative research",
+      "Combine qualitative and quantitative methods"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Rigour",
+   "lessons": [
+    {
+     "title": "Reproducibility and open science",
+     "objectives": [
+      "Explain the replication crisis",
+      "Make analyses reproducible with code, data and versions",
+      "Use preregistration and open materials"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Bias, confounding and p-hacking",
+     "objectives": [
+      "Recognise confounding and common biases",
+      "Explain how p-hacking and HARKing distort results",
+      "Apply safeguards against them"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Experiments in computing",
+     "objectives": [
+      "Design fair benchmarks and ML evaluations",
+      "Report variability and baselines",
+      "Avoid data leakage and overclaiming"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Scientific writing",
+   "lessons": [
+    {
+     "title": "The structure of a scientific paper",
+     "objectives": [
+      "Describe the IMRaD structure",
+      "Write each section for its purpose",
+      "Plan a paper with an outline"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Writing clearly",
+     "objectives": [
+      "Write precise, concise scientific prose",
+      "Write an abstract and title",
+      "Design effective figures and tables"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Citing sources and avoiding plagiarism",
+     "objectives": [
+      "Cite and reference correctly",
+      "Paraphrase and quote properly",
+      "Use reference managers and AI tools responsibly"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Sharing research",
+   "lessons": [
+    {
+     "title": "Peer review and publishing",
+     "objectives": [
+      "Explain how peer review works",
+      "Choose a venue and avoid predatory journals",
+      "Respond to reviewers"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Proposals, theses and presentations",
+     "objectives": [
+      "Write a research proposal",
+      "Structure a thesis",
+      "Present research in talks and posters"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Critique a study end to end",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

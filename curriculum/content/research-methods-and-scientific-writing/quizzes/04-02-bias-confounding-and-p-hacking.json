@@ -1,0 +1,7 @@
+{"title":"Check yourself: bias and p-hacking","pass_mark":70,"questions":[
+{"type":"single","prompt":"Studying only successful start-ups to learn what makes start-ups succeed shows:","options":["Measurement bias","Survivorship bias","Non-response bias","Blinding"],"correct":1,"explanation":"The failures are invisible."},
+{"type":"single","prompt":"What is p-hacking?","options":["Hacking a server","Trying analyses until one gives p < 0.05","Using a p-value calculator","Publishing preprints"],"correct":1,"explanation":"Inflates false positives."},
+{"type":"single","prompt":"Presenting a hypothesis invented after seeing data as if predicted is:","options":["Preregistration","HARKing","Replication","Triangulation"],"correct":1,"explanation":"Hypothesising after results are known."},
+{"type":"single","prompt":"In the simulation, why did flexible analysis give far more than 5% false positives?","options":["A real effect existed","Many tries each had a 5% chance of a false positive","The test was wrong","Small seed"],"correct":1,"explanation":"Forking paths."},
+{"type":"single","prompt":"Which safeguard best prevents p-hacking?","options":["Bigger fonts","Preregistering the analysis plan","Using more decimals","Removing outliers freely"],"correct":1,"explanation":"Commit before seeing data."},
+{"type":"truefalse","prompt":"Checking the p-value after each new participant and stopping when it's significant is fine.","correct":false,"explanation":"Optional stopping inflates false positives."}]}

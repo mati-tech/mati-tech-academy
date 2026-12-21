@@ -1,0 +1,7 @@
+{"title":"Check yourself: questions and hypotheses","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is a research question rather than a topic?","options":["Machine learning in medicine","Does automated triage reduce emergency waiting times compared with nurse-only triage?","Healthcare AI","Hospitals"],"correct":1,"explanation":"Specific and answerable."},
+{"type":"single","prompt":"What does the F in FINER stand for?","options":["Fast","Feasible","Funded","Final"],"correct":1,"explanation":"Can you actually do it?"},
+{"type":"single","prompt":"Which hypothesis is testable?","options":["AI will improve safety","Model B's F1 score will exceed model A's by at least 0.05 on the test set","Our method is better","Users will like it"],"correct":1,"explanation":"Variables, direction and measure."},
+{"type":"single","prompt":"What does a null hypothesis usually state?","options":["The study failed","No effect or no difference","The research hypothesis is true","Nothing"],"correct":1,"explanation":"H0."},
+{"type":"single","prompt":"'Does X cause Y?' is which type of question?","options":["Descriptive","Causal","Design","Relational"],"correct":1,"explanation":"Needs strong designs."},
+{"type":"truefalse","prompt":"Every study, including exploratory qualitative ones, must have a formal hypothesis.","correct":false,"explanation":"Open research questions are fine."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: reproducibility","pass_mark":70,"questions":[
+{"type":"single","prompt":"Same data and code giving the same results is called:","options":["Replicability","Reproducibility","Robustness","Validity"],"correct":1,"explanation":"Replicability needs new data."},
+{"type":"single","prompt":"What is preregistration?","options":["Registering for a conference","Publishing hypotheses and analysis plans before collecting data","Copyrighting data","Peer review"],"correct":1,"explanation":"For example on OSF."},
+{"type":"single","prompt":"Which practice best keeps an analysis reproducible?","options":["Hand-editing data in Excel","Scripts from raw data to figures, under version control","Emailing files","Running cells in any order"],"correct":1,"explanation":"Every step in code."},
+{"type":"single","prompt":"What is publication bias?","options":["Bias in sampling","Journals favouring positive, surprising results","Bias in coding","Typo rates"],"correct":1,"explanation":"Null results go unpublished."},
+{"type":"single","prompt":"Why record package versions and seeds?","options":["For style","So results can be regenerated exactly later","To speed up code","Journals ban it"],"correct":1,"explanation":"Environments change."},
+{"type":"truefalse","prompt":"Exploratory analyses are forbidden after preregistering.","correct":false,"explanation":"Allowed, but labelled exploratory."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: paper structure","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which section should allow others to repeat the study?","options":["Introduction","Methods","Discussion","Abstract"],"correct":1,"explanation":"Enough detail to replicate."},
+{"type":"single","prompt":"Where do limitations usually go?","options":["Title","Results","Discussion","References"],"correct":2,"explanation":"With implications and future work."},
+{"type":"single","prompt":"What does the introduction need to establish before your contribution?","options":["The results","The gap in existing work","The references","The acknowledgements"],"correct":1,"explanation":"Territory, niche, occupation."},
+{"type":"single","prompt":"What should be written last?","options":["Methods","Results","Abstract and title","Figures"],"correct":2,"explanation":"They summarise the finished paper."},
+{"type":"single","prompt":"What belongs in Results?","options":["Interpretation and speculation","Findings with figures and statistics","The literature review","Future work"],"correct":1,"explanation":"Interpretation goes in Discussion."},
+{"type":"truefalse","prompt":"Admitting limitations weakens a paper and should be avoided.","correct":false,"explanation":"Honest limitations build trust."}]}

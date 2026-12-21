@@ -1,0 +1,7 @@
+{"title":"Check yourself: quantitative analysis","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does a p-value measure?","options":["The probability the hypothesis is true","How surprising the data would be if the null hypothesis were true","The effect size","The sample size"],"correct":1,"explanation":"Not truth or importance."},
+{"type":"single","prompt":"Why report a confidence interval?","options":["It's shorter","It shows the effect's size and uncertainty","It replaces data","Journals forbid p-values"],"correct":1,"explanation":"More informative than p alone."},
+{"type":"single","prompt":"Response times are heavily skewed. Which summary is better?","options":["Mean and SD","Median and IQR","Mode only","Maximum"],"correct":1,"explanation":"Robust to outliers."},
+{"type":"single","prompt":"Comparing the same participants before and after training uses:","options":["Independent t-test","Paired t-test","Chi-squared","ANOVA only"],"correct":1,"explanation":"Repeated measures."},
+{"type":"single","prompt":"A huge study finds p < 0.001 for a tiny difference. What should you conclude?","options":["It's important","It's statistically significant but may be practically negligible","The study is fake","Nothing"],"correct":1,"explanation":"Check the effect size."},
+{"type":"truefalse","prompt":"p = 0.2 in a small study proves there is no effect.","correct":false,"explanation":"Absence of evidence isn't evidence of absence."}]}

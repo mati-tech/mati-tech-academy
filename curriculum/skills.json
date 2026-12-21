@@ -1146,5 +1146,26 @@
   "school": "cybersecurity",
   "description": "Runs the identity lifecycle, privileged access and access reviews, detects identity attacks and applies zero-trust controls.",
   "evidence": "Produces an identity security assessment with detections and a prioritised improvement plan."
+ },
+ {
+  "slug": "research-design-methods",
+  "name": "Research design",
+  "school": "scientific-research-innovation",
+  "description": "Formulates research questions and hypotheses, reviews literature, and chooses designs, measures and samples that give valid, ethical answers.",
+  "evidence": "Writes a research proposal with a justified design, sampling plan and ethics section."
+ },
+ {
+  "slug": "research-data-analysis",
+  "name": "Research data analysis",
+  "school": "scientific-research-innovation",
+  "description": "Analyses quantitative and qualitative research data, reports effect sizes and uncertainty, and keeps analyses reproducible and free of p-hacking.",
+  "evidence": "Produces a reproducible analysis with honest reporting of effects, uncertainty and limitations."
+ },
+ {
+  "slug": "scientific-writing-publishing",
+  "name": "Scientific writing and publishing",
+  "school": "scientific-research-innovation",
+  "description": "Writes clear IMRaD papers with correct citation, designs figures, reviews others' work and presents research.",
+  "evidence": "Writes a complete short paper and responds to peer review."
  }
 ]

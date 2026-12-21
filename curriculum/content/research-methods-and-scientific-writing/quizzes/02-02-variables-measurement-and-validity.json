@@ -1,0 +1,7 @@
+{"title":"Check yourself: measurement and validity","pass_mark":70,"questions":[
+{"type":"single","prompt":"In a study of feedback timing on exercise completion, the dependent variable is:","options":["Feedback timing","Exercises completed","Prior experience","The course"],"correct":1,"explanation":"The outcome."},
+{"type":"single","prompt":"A scale that always reads 2 kg heavy is:","options":["Valid but not reliable","Reliable but not valid","Neither","Both"],"correct":1,"explanation":"Consistent but wrong."},
+{"type":"single","prompt":"Which validity concerns whether results generalise?","options":["Internal","External","Construct","Statistical"],"correct":1,"explanation":"Other people, settings, times."},
+{"type":"single","prompt":"Halfway through, a logging bug is fixed and recorded errors rise. Which threat?","options":["Maturation","Instrumentation","Attrition","History"],"correct":1,"explanation":"The measure changed."},
+{"type":"single","prompt":"Satisfaction rated 1–5 is which level of measurement?","options":["Nominal","Ordinal","Ratio","Interval"],"correct":1,"explanation":"Ranked categories."},
+{"type":"single","prompt":"What does operationalisation mean?","options":["Running the study","Defining a concept by how you measure it","Publishing","Choosing a journal"],"correct":1,"explanation":"For example usability as SUS score."}]}

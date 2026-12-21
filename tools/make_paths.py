@@ -24,6 +24,7 @@ EXISTING = {
     "cpp": "cpp-programming",
     "electronics": "digital-electronics",
     "iam": "identity-and-access-management",
+    "research": "research-methods-and-scientific-writing",
 }
 
 PLANNED = {

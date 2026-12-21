@@ -1,0 +1,7 @@
+{"title":"Check yourself: proposals, theses and talks","pass_mark":70,"questions":[
+{"type":"single","prompt":"What should a research proposal include that a paper doesn't?","options":["Results","A timeline, resources and risks","Acknowledgements","An index"],"correct":1,"explanation":"It's a plan."},
+{"type":"single","prompt":"How many main messages should a 15-minute talk have?","options":["One","Ten","As many as the paper","None"],"correct":0,"explanation":"One idea well explained."},
+{"type":"single","prompt":"What makes a good slide headline?","options":["'Results'","A statement of the slide's point, like 'Night recall drops by 16 points'","The paper title","Blank"],"correct":1,"explanation":"Tell the audience the point."},
+{"type":"single","prompt":"When should you write the thesis?","options":["All in the last month","Continuously throughout the project","Only after the defence","Never"],"correct":1,"explanation":"Send chapters as you go."},
+{"type":"single","prompt":"What do defence committees often ask about?","options":["Your hobbies","Limitations and method choices","Slide colours","Font size"],"correct":1,"explanation":"Answer honestly."},
+{"type":"truefalse","prompt":"Reading the text on your slides aloud makes a talk engaging.","correct":false,"explanation":"Slides support you; they're not a script."}]}

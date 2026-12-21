@@ -1,0 +1,7 @@
+{"title":"Check yourself: computing experiments","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why did the leaky evaluation score well on pure noise?","options":["The model is good","Features were selected using the test folds too","The data had signal","Logistic regression always scores well"],"correct":1,"explanation":"Selection must happen inside each training fold."},
+{"type":"single","prompt":"How should ML results be reported?","options":["Best single run","Mean and spread over several seeds","Only the training accuracy","Without baselines"],"correct":1,"explanation":"Show variability."},
+{"type":"single","prompt":"What is an ablation study?","options":["Deleting the dataset","Removing components to see what each contributes","A speed test","A survey"],"correct":1,"explanation":"Shows which parts matter."},
+{"type":"single","prompt":"For forecasting, how should data be split?","options":["Randomly","By time: train on the past, test on the future","Alphabetically","It doesn't matter"],"correct":1,"explanation":"Avoid temporal leakage."},
+{"type":"single","prompt":"Which benchmark practice is right?","options":["One run on a busy laptop","Warm-up, many repetitions, median with spread","Only the fastest run","No version info"],"correct":1,"explanation":"Control and report noise."},
+{"type":"truefalse","prompt":"It's fine to tune hyperparameters on the test set if you report it.","correct":false,"explanation":"Tune on validation; test once."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: qualitative and mixed methods","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is a code in qualitative analysis?","options":["A program","A label for a meaningful segment of data","A participant ID","A statistical test"],"correct":1,"explanation":"Codes are grouped into themes."},
+{"type":"single","prompt":"Which is a theme rather than a topic?","options":["Code review","Review is experienced as a social risk","Interviews","Developers"],"correct":1,"explanation":"A pattern of meaning."},
+{"type":"single","prompt":"Asking participants whether your interpretations ring true supports:","options":["Transferability","Credibility","Power","Randomisation"],"correct":1,"explanation":"Member checking."},
+{"type":"single","prompt":"An A/B test shows a drop, then interviews explain why. This design is:","options":["Exploratory sequential","Explanatory sequential","Convergent","Case study"],"correct":1,"explanation":"Quantitative first, then qualitative."},
+{"type":"single","prompt":"What makes mixed-methods research more than two separate studies?","options":["More participants","Explicit integration of the strands","Using software","Longer papers"],"correct":1,"explanation":"Connect them in analysis and discussion."},
+{"type":"truefalse","prompt":"Ten interviews let you generalise statistically to all developers.","correct":false,"explanation":"Qualitative findings transfer, not generalise statistically."}]}

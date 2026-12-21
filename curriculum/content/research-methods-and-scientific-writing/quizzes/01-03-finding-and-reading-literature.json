@@ -1,0 +1,7 @@
+{"title":"Check yourself: literature","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is snowballing?","options":["Searching only titles","Following a paper's references and the papers that cite it","Deleting old papers","A statistical test"],"correct":1,"explanation":"Backward and forward."},
+{"type":"single","prompt":"What should the first pass of reading a paper decide?","options":["Every proof","Whether it's relevant and what its main claim is","The exact statistics","The authors' funding only"],"correct":1,"explanation":"5–10 minutes."},
+{"type":"single","prompt":"How should a good literature review be organised?","options":["One summary per paper","By themes, comparing sources and identifying the gap","Alphabetically","By publication date only"],"correct":1,"explanation":"Synthesis, not lists."},
+{"type":"single","prompt":"What is an arXiv preprint?","options":["A peer-reviewed journal article","A paper shared before peer review","A book","A patent"],"correct":1,"explanation":"Read critically."},
+{"type":"single","prompt":"Which query finds papers on potholes OR road damage that mention detection?","options":["pothole road damage detection","(\"pothole\" OR \"road damage\") AND detection","pothole NOT detection","\"pothole road damage detection\""],"correct":1,"explanation":"Boolean grouping."},
+{"type":"truefalse","prompt":"It's acceptable to cite a paper after reading only its abstract.","correct":false,"explanation":"Read what you cite."}]}

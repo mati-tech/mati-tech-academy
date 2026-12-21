@@ -1,0 +1,7 @@
+{"title":"Check yourself: writing clearly","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which sentence is clearer?","options":["A significant improvement in performance was observed","Our method reduced error by 18% compared with the strongest baseline","Performance improvements were notable","It can be seen that results improved"],"correct":1,"explanation":"Concrete and precise."},
+{"type":"single","prompt":"Where do readers expect the new, important information in a sentence?","options":["At the start","At the end","In brackets","In a footnote"],"correct":1,"explanation":"The stress position."},
+{"type":"single","prompt":"What must an abstract's results contain?","options":["Citations","Numbers for the main findings","Undefined abbreviations","Only adjectives"],"correct":1,"explanation":"Quantify."},
+{"type":"single","prompt":"What should a figure caption state?","options":["Nothing; the text explains","What's shown, units, sample size, what error bars mean, and the main point","Only the figure number","The author's name"],"correct":1,"explanation":"Self-contained."},
+{"type":"single","prompt":"When should you use the word 'significant'?","options":["For any large change","Only for statistical significance","Never","For emphasis"],"correct":1,"explanation":"Avoid ambiguity."},
+{"type":"truefalse","prompt":"Switching between 'accuracy', 'performance' and 'quality' for the same measure adds variety and is good style.","correct":false,"explanation":"Use consistent terms."}]}

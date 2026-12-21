@@ -1,0 +1,7 @@
+{"title":"Check yourself: sampling and power","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is statistical power?","options":["The sample size","The probability of detecting a real effect","The p-value","The effect size"],"correct":1,"explanation":"1 − β."},
+{"type":"single","prompt":"About how many per group are needed to detect d = 0.5 with 80% power at α = 0.05?","options":["10","30","64","1000"],"correct":2,"explanation":"Roughly 64."},
+{"type":"single","prompt":"What happens to required sample size when the expected effect is smaller?","options":["It falls","It rises sharply","No change","It halves"],"correct":1,"explanation":"Inversely with d²."},
+{"type":"single","prompt":"Sampling randomly within each year of study, in set proportions, is:","options":["Cluster","Stratified","Convenience","Snowball"],"correct":1,"explanation":"Strata ensure representation."},
+{"type":"single","prompt":"A Type I error is:","options":["Missing a real effect","Finding an effect that isn't there","A data entry error","A small sample"],"correct":1,"explanation":"False positive, probability α."},
+{"type":"truefalse","prompt":"Qualitative studies usually decide the number of interviews by power analysis.","correct":false,"explanation":"They aim for saturation."}]}

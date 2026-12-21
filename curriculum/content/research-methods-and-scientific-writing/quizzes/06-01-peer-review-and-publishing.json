@@ -1,0 +1,7 @@
+{"title":"Check yourself: peer review","pass_mark":70,"questions":[
+{"type":"single","prompt":"In double-blind review:","options":["Reviewers know the authors","Neither authors nor reviewers know each other","Reviews are public","There are no reviewers"],"correct":1,"explanation":"Both anonymous."},
+{"type":"single","prompt":"Which is a sign of a predatory journal?","options":["Clear scope and real editors","Guaranteed publication in 7 days after an unsolicited invite","Indexing in Scopus","Months-long review"],"correct":1,"explanation":"Check with Think. Check. Submit."},
+{"type":"single","prompt":"How should you answer reviewers?","options":["Ignore minor comments","Answer every comment, saying what changed and where","Argue with each one","Only change the letter"],"correct":1,"explanation":"Point by point."},
+{"type":"single","prompt":"What do reviewers mainly judge?","options":["Fonts","Novelty, soundness, significance and clarity","Author fame","Length"],"correct":1,"explanation":"Plus fit to venue."},
+{"type":"single","prompt":"Submitting the same paper to two journals at once is:","options":["Smart","Not allowed","Required","Common good practice"],"correct":1,"explanation":"Duplicate submission."},
+{"type":"truefalse","prompt":"Uploading a manuscript you're reviewing to a public AI tool is acceptable.","correct":false,"explanation":"Manuscripts are confidential."}]}

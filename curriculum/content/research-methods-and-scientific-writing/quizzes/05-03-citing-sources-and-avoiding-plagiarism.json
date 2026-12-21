@@ -1,0 +1,7 @@
+{"title":"Check yourself: citation and plagiarism","pass_mark":70,"questions":[
+{"type":"single","prompt":"Do you need to cite an idea you've expressed in your own words?","options":["No","Yes","Only if quoted","Only in theses"],"correct":1,"explanation":"Ideas need credit too."},
+{"type":"single","prompt":"Replacing a few words in a source sentence with synonyms is:","options":["Paraphrasing","Patchwriting, a form of plagiarism","Summarising","Fine with no citation"],"correct":1,"explanation":"Change words and structure, and cite."},
+{"type":"single","prompt":"Can an AI tool be listed as an author?","options":["Yes","No, it can't take responsibility","Only for code","Only in preprints"],"correct":1,"explanation":"COPE and publisher policies."},
+{"type":"single","prompt":"What must you do with references suggested by an AI tool?","options":["Copy them in","Verify each exists and says what's claimed","Delete DOIs","Nothing"],"correct":1,"explanation":"They can be invented."},
+{"type":"single","prompt":"Which style uses numbered citations like [3]?","options":["APA","IEEE","Harvard","MLA"],"correct":1,"explanation":"Common in engineering."},
+{"type":"truefalse","prompt":"Reusing large parts of your own published paper in a new one without disclosure is acceptable.","correct":false,"explanation":"That's self-plagiarism."}]}

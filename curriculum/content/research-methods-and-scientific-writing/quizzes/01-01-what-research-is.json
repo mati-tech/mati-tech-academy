@@ -1,0 +1,7 @@
+{"title":"Check yourself: what research is","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which statement is evidence rather than anecdote?","options":["It felt faster when I tried it","Across 30 runs, median latency fell 18% (95% CI 12–24%)","Everyone says it's better","My colleague likes it"],"correct":1,"explanation":"Systematic, measured, with uncertainty."},
+{"type":"single","prompt":"What does falsifiability mean?","options":["The claim is false","Evidence could in principle show the claim is false","The data is fake","The study failed"],"correct":1,"explanation":"Popper's criterion."},
+{"type":"single","prompt":"Building and benchmarking a new algorithm is which kind of research?","options":["Qualitative","Design science","Purely basic","Not research"],"correct":1,"explanation":"Build and evaluate an artefact."},
+{"type":"single","prompt":"Which step should come before data collection?","options":["Writing the discussion","Defining the question and planning the analysis","Peer review","Publishing"],"correct":1,"explanation":"Plan first."},
+{"type":"single","prompt":"Interviews with developers about how they prioritise bugs are:","options":["Quantitative","Qualitative","A benchmark","An A/B test"],"correct":1,"explanation":"Meanings and experiences."},
+{"type":"truefalse","prompt":"Qualitative research is less scientific than quantitative research.","correct":false,"explanation":"The question decides the method."}]}

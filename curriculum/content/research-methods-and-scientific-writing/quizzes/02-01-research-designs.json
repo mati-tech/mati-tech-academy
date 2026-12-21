@@ -1,0 +1,7 @@
+{"title":"Check yourself: research designs","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which design best supports causal claims?","options":["Cross-sectional survey","Randomised experiment","Case study","Interviews"],"correct":1,"explanation":"Randomisation balances confounders."},
+{"type":"single","prompt":"Motivated students choose a tutor and also study more. Motivation is a:","options":["Control","Confounder","Sample","Hypothesis"],"correct":1,"explanation":"Affects both the treatment and outcome."},
+{"type":"single","prompt":"Why did the observational estimate in the lesson exceed the true effect?","options":["Bad luck only","It mixed the tutor's effect with motivation","The code was wrong","Randomisation failed"],"correct":1,"explanation":"Confounding."},
+{"type":"single","prompt":"Comparing a treated city's change over time with similar untreated cities' change is:","options":["An RCT","Difference-in-differences","A case study","A survey"],"correct":1,"explanation":"A quasi-experimental method."},
+{"type":"single","prompt":"To understand why engineers resist code review, you'd use:","options":["An RCT","Qualitative interviews","A benchmark","A simulation"],"correct":1,"explanation":"Why and how questions."},
+{"type":"truefalse","prompt":"'Errors dropped after the change' proves the change caused it.","correct":false,"explanation":"No control group; other factors may explain it."}]}

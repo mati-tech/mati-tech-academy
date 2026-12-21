@@ -1,0 +1,7 @@
+{"title":"Check yourself: data collection and ethics","pass_mark":70,"questions":[
+{"type":"single","prompt":"'Is the app fast and easy to use?' is a problem because it's:","options":["Leading","Double-barrelled","Too short","Open"],"correct":1,"explanation":"Two questions in one."},
+{"type":"single","prompt":"Which Belmont principle covers informed consent?","options":["Justice","Respect for persons","Beneficence","Efficiency"],"correct":1,"explanation":"Voluntary, informed participation."},
+{"type":"single","prompt":"Replacing names with codes while keeping a separate key is:","options":["Anonymisation","Pseudonymisation","Encryption","Deletion"],"correct":1,"explanation":"Reversible with the key."},
+{"type":"single","prompt":"When should ethics approval be obtained?","options":["After data collection","Before starting the study","Only before publishing","Never for online studies"],"correct":1,"explanation":"Review comes first."},
+{"type":"single","prompt":"Which interview type is most common in research?","options":["Unstructured","Semi-structured","Fully scripted","Group chat"],"correct":1,"explanation":"A guide with follow-ups."},
+{"type":"truefalse","prompt":"Publicly visible social media posts can be used without any ethical considerations.","correct":false,"explanation":"They may still identify people."}]}
