@@ -1,0 +1,7 @@
+{"title":"Check yourself: why data protection matters","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why isn't RAID a backup?","options":["It's too slow","It copies deletions, corruption and encryption instantly","It uses too many disks","It's not reliable"],"correct":1,"explanation":"No previous versions."},
+{"type":"single","prompt":"RPO measures:","options":["How fast service returns","How much data, in time, you can afford to lose","Disk speed","Number of backups"],"correct":1,"explanation":"Recovery point objective."},
+{"type":"single","prompt":"RTO measures:","options":["Data loss","How quickly service must be restored","Retention","Storage cost"],"correct":1,"explanation":"Recovery time objective."},
+{"type":"single","prompt":"Which protects against ransomware best?","options":["RAID 1","Synchronous replication","Immutable, isolated, versioned backups","A faster disk"],"correct":2,"explanation":"Separate and protected."},
+{"type":"single","prompt":"Durability is about:","options":["Using data right now","Data surviving intact over time","Speed","Price"],"correct":1,"explanation":"Distinct from availability."},
+{"type":"truefalse","prompt":"SaaS providers always back up your data in a way you can restore from.","correct":false,"explanation":"Check the shared-responsibility model."}]}

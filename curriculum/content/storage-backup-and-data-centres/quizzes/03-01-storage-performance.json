@@ -1,0 +1,7 @@
+{"title":"Check yourself: storage performance","pass_mark":70,"questions":[
+{"type":"single","prompt":"Throughput equals:","options":["IOPS + latency","IOPS × I/O size","Latency / IOPS","Queue depth × size"],"correct":1,"explanation":"Basic relationship."},
+{"type":"single","prompt":"Which metric matters most for an OLTP database?","options":["Sequential MB/s","Latency and random IOPS","Capacity only","Tape speed"],"correct":1,"explanation":"Small random I/O."},
+{"type":"single","prompt":"At queue depth 1 with 0.12 ms latency, maximum IOPS is about:","options":["120","8,300","100,000","1,000,000"],"correct":1,"explanation":"1 / 0.00012 s."},
+{"type":"single","prompt":"Why use --direct=1 in fio?","options":["To bypass the page cache and measure the device","To run faster","To compress data","It's required for HDDs"],"correct":0,"explanation":"Avoid benchmarking RAM."},
+{"type":"single","prompt":"RAID 5 turns one small random write into about:","options":["1 I/O","2 I/Os","4 I/Os","10 I/Os"],"correct":2,"explanation":"Read data and parity, write both."},
+{"type":"truefalse","prompt":"Running fio against a disk containing data is always safe.","correct":false,"explanation":"It can overwrite data."}]}

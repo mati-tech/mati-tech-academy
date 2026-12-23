@@ -1,0 +1,7 @@
+{"title":"Check yourself: DAS, NAS and SAN","pass_mark":70,"questions":[
+{"type":"single","prompt":"A NAS provides:","options":["Block devices","A shared filesystem over NFS/SMB","Only object storage","Local disks"],"correct":1,"explanation":"File-level sharing."},
+{"type":"single","prompt":"A SAN presents to servers:","options":["Files","Block devices (LUNs)","Objects","Web pages"],"correct":1,"explanation":"Server builds the filesystem."},
+{"type":"single","prompt":"iSCSI carries storage traffic over:","options":["Fibre Channel only","TCP/IP on Ethernet","USB","HTTP"],"correct":1,"explanation":"SCSI over IP."},
+{"type":"single","prompt":"Why use multipathing?","options":["Faster backups","Storage stays reachable if a path component fails","Encryption","Deduplication"],"correct":1,"explanation":"Redundant paths."},
+{"type":"single","prompt":"Sharing one block LUN between servers requires:","options":["Nothing","A cluster filesystem","SMB","RAID 0"],"correct":1,"explanation":"Otherwise corruption."},
+{"type":"truefalse","prompt":"Hyperconverged infrastructure pools the local disks of cluster nodes.","correct":true,"explanation":"Replaces a separate SAN."}]}

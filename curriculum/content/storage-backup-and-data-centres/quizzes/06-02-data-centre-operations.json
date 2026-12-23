@@ -1,0 +1,7 @@
+{"title":"Check yourself: data centre operations","pass_mark":70,"questions":[
+{"type":"single","prompt":"A large share of serious outages involve:","options":["Meteorites","Human error and procedures","Only hardware age","Cosmic rays"],"correct":1,"explanation":"Operational discipline matters."},
+{"type":"single","prompt":"Why can't SSDs be reliably sanitised by overwriting?","options":["They're too fast","Wear levelling keeps old data in spare blocks","They're encrypted","They have no blocks"],"correct":1,"explanation":"Use sanitize or crypto-erase."},
+{"type":"single","prompt":"Destroying the key of a self-encrypting drive is:","options":["Clear","Cryptographic erase (purge)","Degaussing","Formatting"],"correct":1,"explanation":"Data becomes unreadable."},
+{"type":"single","prompt":"In colocation, who provides power and cooling?","options":["You","The provider","The cloud","Nobody"],"correct":1,"explanation":"You own the hardware."},
+{"type":"single","prompt":"Management interfaces like iDRAC/iLO should be:","options":["Exposed to the internet","On a secured, separate management network","Disabled forever","Shared with visitors"],"correct":1,"explanation":"Out-of-band, protected."},
+{"type":"truefalse","prompt":"A certificate of destruction linked to serial numbers helps prove secure disposal.","correct":true,"explanation":"Audit trail."}]}

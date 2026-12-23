@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "slug": "storage-backup-and-data-centres",
+ "title": "Storage, Backup and Data Centres",
+ "division": "it-support-it-administration",
+ "level": "intermediate",
+ "summary": "Keep data safe: disks and SSDs, RAID and erasure coding, SAN, NAS and object storage, filesystems and snapshots, performance, backup strategy and the 3-2-1 rule, ransomware-resilient backups, disaster recovery with RPO and RTO, and data centre power, cooling and operations.",
+ "audience": "System administrators, IT support staff and junior infrastructure engineers who manage servers and data and want to protect it properly.",
+ "outcomes": [
+  "Choose storage media, RAID levels and storage architectures for workloads",
+  "Size storage for capacity and performance",
+  "Design backup strategies with retention, encryption and immutability",
+  "Plan and test disaster recovery against RPO and RTO targets",
+  "Explain data centre power, cooling, tiers and efficiency",
+  "Operate storage and data centres with monitoring and procedures"
+ ],
+ "tools": [
+  "Linux shell with tar, gzip and sha256sum",
+  "Python 3 (calculations)",
+  "restic or BorgBackup",
+  "Your hypervisor or cloud provider's snapshot tools",
+  "smartmontools"
+ ],
+ "tags": [
+  "storage",
+  "raid",
+  "backup",
+  "disaster recovery",
+  "data centre",
+  "object storage"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "SNIA dictionary and education",
+   "url": "https://www.snia.org/education"
+  },
+  {
+   "title": "NIST SP 800-34: Contingency Planning Guide",
+   "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+  },
+  {
+   "title": "Uptime Institute: Tier classification",
+   "url": "https://uptimeinstitute.com/tiers"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Storage foundations",
+   "lessons": [
+    {
+     "title": "Why data protection matters",
+     "objectives": [
+      "Explain the cost of data loss and downtime",
+      "Distinguish availability, durability and backup",
+      "Describe the course roadmap"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Disks, SSDs and interfaces",
+     "objectives": [
+      "Compare HDDs, SATA and NVMe SSDs",
+      "Read SMART data and failure statistics",
+      "Understand endurance and write amplification"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "RAID and erasure coding",
+     "objectives": [
+      "Compare RAID levels",
+      "Calculate usable capacity and failure tolerance",
+      "Explain rebuild risk and erasure coding"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Storage architectures",
+   "lessons": [
+    {
+     "title": "DAS, NAS and SAN",
+     "objectives": [
+      "Compare direct-attached, network-attached and SAN storage",
+      "Explain iSCSI, Fibre Channel and NFS/SMB",
+      "Choose architectures for workloads"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Object storage",
+     "objectives": [
+      "Describe buckets, objects and metadata",
+      "Use S3-compatible APIs and lifecycle rules",
+      "Plan durability, versioning and immutability"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Filesystems, volumes and snapshots",
+     "objectives": [
+      "Use LVM, ZFS and modern filesystems",
+      "Explain copy-on-write snapshots",
+      "Know what snapshots do not protect against"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Capacity and performance",
+   "lessons": [
+    {
+     "title": "Storage performance",
+     "objectives": [
+      "Measure IOPS, throughput and latency",
+      "Match storage to workload patterns",
+      "Benchmark responsibly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Capacity planning and efficiency",
+     "objectives": [
+      "Forecast growth",
+      "Use thin provisioning, compression and deduplication",
+      "Tier hot and cold data"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Monitoring storage",
+     "objectives": [
+      "Monitor health, capacity and performance",
+      "Set alerts before problems hit users",
+      "Handle failing disks"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Backup",
+   "lessons": [
+    {
+     "title": "Backup strategy",
+     "objectives": [
+      "Apply the 3-2-1 rule",
+      "Choose full, incremental and differential backups",
+      "Design retention schedules"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Backup tools and methods",
+     "objectives": [
+      "Back up files, databases and virtual machines consistently",
+      "Use deduplicating backup tools",
+      "Encrypt and verify backups"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Ransomware-resilient backups",
+     "objectives": [
+      "Protect backups with immutability and isolation",
+      "Separate credentials and access",
+      "Prepare clean restores"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Disaster recovery",
+   "lessons": [
+    {
+     "title": "RPO, RTO and business impact",
+     "objectives": [
+      "Run a business impact analysis",
+      "Set RPO and RTO targets",
+      "Match recovery strategies to targets"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Replication and DR sites",
+     "objectives": [
+      "Compare synchronous and asynchronous replication",
+      "Choose hot, warm and cold sites or cloud DR",
+      "Plan failover and failback"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Testing recovery",
+     "objectives": [
+      "Run restore tests and DR exercises",
+      "Write recovery runbooks",
+      "Learn from tests and incidents"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Data centres",
+   "lessons": [
+    {
+     "title": "Data centre design",
+     "objectives": [
+      "Describe power, cooling and physical layout",
+      "Explain Uptime tiers and redundancy",
+      "Calculate PUE"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Data centre operations",
+     "objectives": [
+      "Run change, access and maintenance procedures",
+      "Manage hardware lifecycle and secure disposal",
+      "Choose colocation, cloud or on-premises"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Design a data protection plan",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

@@ -220,9 +220,7 @@
      "course": "shell-scripting-and-automation"
     },
     {
-     "title": "Storage, backup and data centres",
-     "division": "storage-data-centers",
-     "note": "Coming soon."
+     "course": "storage-backup-and-data-centres"
     },
     {
      "title": "Virtualization fundamentals",
@@ -326,9 +324,7 @@
      "course": "shell-scripting-and-automation"
     },
     {
-     "title": "Storage, backup and data centres",
-     "division": "storage-data-centers",
-     "note": "Coming soon.",
+     "course": "storage-backup-and-data-centres",
      "optional": true
     }
    ]
@@ -786,9 +782,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Storage, backup and data centres",
-     "division": "storage-data-centers",
-     "note": "Coming soon."
+     "course": "storage-backup-and-data-centres"
     },
     {
      "course": "cloud-fundamentals"

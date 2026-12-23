@@ -1,0 +1,7 @@
+{"title":"Check yourself: filesystems and snapshots","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why does a fresh copy-on-write snapshot use almost no space?","options":["It's compressed","It shares unchanged blocks with the live data","It's stored in the cloud","It's empty"],"correct":1,"explanation":"Only changes consume space."},
+{"type":"single","prompt":"Which filesystem checksums all data and has integrated RAID?","options":["ext4","FAT32","ZFS","XFS"],"correct":2,"explanation":"Detects silent corruption."},
+{"type":"single","prompt":"In the demo, two snapshots cost roughly:","options":["Two full copies","Only the space of the deleted and changed files' old versions","Nothing","Ten times the data"],"correct":1,"explanation":"Hard links share data."},
+{"type":"single","prompt":"Snapshots don't protect against:","options":["Accidental deletion","Loss of the underlying storage","Overwritten files","Quick rollbacks"],"correct":1,"explanation":"Same fate as the array."},
+{"type":"single","prompt":"What is a scrub?","options":["Deleting old snapshots","Reading all data to verify checksums and repair errors","Defragmentation","Formatting"],"correct":1,"explanation":"Integrity check."},
+{"type":"truefalse","prompt":"Ransomware with admin rights can delete local snapshots.","correct":true,"explanation":"e.g. vssadmin delete shadows."}]}

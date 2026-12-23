@@ -1,0 +1,7 @@
+{"title":"Check yourself: object storage","pass_mark":70,"questions":[
+{"type":"single","prompt":"Object storage 'folders' are really:","options":["Directories on disk","Key prefixes","LUNs","Volumes"],"correct":1,"explanation":"Flat namespace."},
+{"type":"single","prompt":"High durability protects against:","options":["Accidental deletion","Hardware loss","Ransomware","Wrong permissions"],"correct":1,"explanation":"Not against deletion."},
+{"type":"single","prompt":"In the simulation, which bucket kept the good backup?","options":["The plain bucket","The versioned bucket with Object Lock","Neither","Both"],"correct":1,"explanation":"Old version kept and locked."},
+{"type":"single","prompt":"Object Lock in compliance mode means:","options":["Admins can delete anytime","Versions can't be deleted until retention ends, even by admins","Objects are public","Encryption is off"],"correct":1,"explanation":"WORM."},
+{"type":"single","prompt":"Lifecycle rules can:","options":["Encrypt traffic","Move objects to colder classes or expire them","Create users","Replace backups"],"correct":1,"explanation":"Automatic management."},
+{"type":"truefalse","prompt":"Backup jobs should use credentials that can delete the whole bucket.","correct":false,"explanation":"Write-only, least privilege."}]}

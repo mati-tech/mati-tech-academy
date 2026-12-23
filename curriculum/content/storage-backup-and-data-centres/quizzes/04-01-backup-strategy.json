@@ -1,0 +1,7 @@
+{"title":"Check yourself: backup strategy","pass_mark":70,"questions":[
+{"type":"single","prompt":"The '1' copies in 3-2-1-1-0 refer to:","options":["One admin and one server","One off-site copy and one offline/immutable copy","One full and one incremental","One disk"],"correct":1,"explanation":"Plus 0 restore errors."},
+{"type":"single","prompt":"A differential backup contains changes since:","options":["The last backup of any type","The last full backup","Yesterday only","Never"],"correct":1,"explanation":"Grows until next full."},
+{"type":"single","prompt":"Restoring from incrementals needs:","options":["Only the last incremental","The full plus every incremental since","Only the full","A differential"],"correct":1,"explanation":"Whole chain."},
+{"type":"single","prompt":"Point-in-time recovery of a database uses:","options":["Snapshots only","A base backup plus archived transaction logs","RAID","Compression"],"correct":1,"explanation":"Replay logs to a moment."},
+{"type":"single","prompt":"Why might you need backups older than three weeks?","options":["Never","Corruption or ransomware may be discovered late","To save space","Legal requirement always"],"correct":1,"explanation":"Detection delay."},
+{"type":"truefalse","prompt":"SaaS data like Microsoft 365 mailboxes may need your own backups.","correct":true,"explanation":"Shared responsibility."}]}

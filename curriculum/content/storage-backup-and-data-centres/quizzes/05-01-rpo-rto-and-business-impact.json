@@ -1,0 +1,7 @@
+{"title":"Check yourself: RPO, RTO and BIA","pass_mark":70,"questions":[
+{"type":"single","prompt":"Who should decide impact and tolerance for outages?","options":["IT alone","Business owners, advised by IT","The vendor","Nobody"],"correct":1,"explanation":"Business decision."},
+{"type":"single","prompt":"Nightly backups give an RPO of up to:","options":["15 minutes","24 hours","1 week","Zero"],"correct":1,"explanation":"Data since last backup lost."},
+{"type":"single","prompt":"Which of these systems in the example met both targets with nightly backups?","options":["Online shop + payments","Warehouse management","Internal wiki","None of them"],"correct":2,"explanation":"The shop and warehouse need more frequent backups or replication and faster recovery."},
+{"type":"single","prompt":"RPO near zero requires:","options":["Weekly backups","Synchronous replication","Tape","Snapshots only"],"correct":1,"explanation":"Writes confirmed at both sites."},
+{"type":"single","prompt":"Why are backups still needed with replication?","options":["They aren't","Replication copies corruption and ransomware too","Replication is slower","For compliance only"],"correct":1,"explanation":"Need history."},
+{"type":"truefalse","prompt":"RTO must be shorter than the maximum tolerable downtime.","correct":true,"explanation":"Otherwise damage is unacceptable."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: backup tools and methods","pass_mark":70,"questions":[
+{"type":"single","prompt":"What did the tar incremental contain?","options":["All files again","Only changed and new files (plus directory listings)","Nothing","Only deleted files"],"correct":1,"explanation":"Changes since level 0."},
+{"type":"single","prompt":"After restoring full then incremental, logo.svg was:","options":["Restored","Removed, matching the state at backup time","Corrupted","Duplicated"],"correct":1,"explanation":"tar records directory contents."},
+{"type":"single","prompt":"How should a running PostgreSQL database be backed up?","options":["Copy the data directory with cp","With pg_dump or pg_basebackup/pgBackRest and WAL archiving","Take a screenshot","Only RAID"],"correct":1,"explanation":"Database-native methods."},
+{"type":"single","prompt":"What happens if you lose a restic repository's password?","options":["Reset it by email","The encrypted backups can't be restored","Nothing","Data is decrypted automatically"],"correct":1,"explanation":"Guard the key."},
+{"type":"single","prompt":"Application-aware VM backups ensure:","options":["Faster networks","Applications inside are in a consistent state","No encryption","Smaller VMs"],"correct":1,"explanation":"VSS or scripts."},
+{"type":"truefalse","prompt":"Checksums of backup files help detect corruption of the backups themselves.","correct":true,"explanation":"Verify integrity."}]}

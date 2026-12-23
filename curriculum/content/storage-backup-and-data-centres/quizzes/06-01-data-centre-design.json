@@ -1,0 +1,7 @@
+{"title":"Check yourself: data centre design","pass_mark":70,"questions":[
+{"type":"single","prompt":"PUE is calculated as:","options":["IT power ÷ total power","Total facility power ÷ IT power","Cooling ÷ IT","Racks ÷ power"],"correct":1,"explanation":"1.0 is ideal."},
+{"type":"single","prompt":"With 400 kW of IT at PUE 1.5, total power is:","options":["400 kW","600 kW","800 kW","267 kW"],"correct":1,"explanation":"400 × 1.5."},
+{"type":"single","prompt":"Tier III means the facility is:","options":["Basic","Concurrently maintainable","Fault tolerant","Unrated"],"correct":1,"explanation":"Maintain without IT downtime."},
+{"type":"single","prompt":"What bridges the gap until generators start?","options":["PDU","UPS","CRAC","ATS only"],"correct":1,"explanation":"Batteries or flywheels."},
+{"type":"single","prompt":"Why use blanking panels in racks?","options":["Decoration","To stop hot and cold air mixing","Security","Cable management"],"correct":1,"explanation":"Efficient cooling."},
+{"type":"truefalse","prompt":"Both power supplies of a server should be connected to the same PDU.","correct":false,"explanation":"Use independent A and B feeds."}]}

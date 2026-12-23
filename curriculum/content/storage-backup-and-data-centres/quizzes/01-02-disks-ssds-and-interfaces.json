@@ -1,0 +1,7 @@
+{"title":"Check yourself: disks and SSDs","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which has the lowest random-access latency?","options":["HDD","Tape","NVMe SSD","SMR HDD"],"correct":2,"explanation":"Microseconds."},
+{"type":"single","prompt":"SSD endurance is expressed as:","options":["RPM","TBW or DWPD","IOPS","MTBF only"],"correct":1,"explanation":"Write limits."},
+{"type":"single","prompt":"Write amplification means:","options":["Faster writes","The SSD writes more internally than the host sent","Compression","Encryption"],"correct":1,"explanation":"Garbage collection overhead."},
+{"type":"single","prompt":"Why avoid SMR drives in RAID arrays?","options":["They're too small","Poor random-write performance makes rebuilds slow or fail","They're SSDs","They're expensive"],"correct":1,"explanation":"Shingled recording."},
+{"type":"single","prompt":"Which tool reads drive health data on Linux?","options":["smartctl","lsblk","tar","rsync"],"correct":0,"explanation":"smartmontools."},
+{"type":"truefalse","prompt":"SSDs can't fail because they have no moving parts.","correct":false,"explanation":"They wear out and have firmware and controller failures."}]}

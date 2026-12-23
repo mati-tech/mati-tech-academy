@@ -271,6 +271,9 @@ def test_real_content_is_valid():
     swarch = contents["software-architecture"]
     assert len(swarch.lessons) == 18 and all(l.quiz for l in swarch.lessons) and swarch.capstone
     assert sum(1 for l in swarch.lessons if l.practice) == 6
+    storbak = contents["storage-backup-and-data-centres"]
+    assert len(storbak.lessons) == 18 and all(l.quiz for l in storbak.lessons) and storbak.capstone
+    assert sum(1 for l in storbak.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

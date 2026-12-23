@@ -1349,5 +1349,26 @@
   "school": "software-engineering",
   "description": "Documents architecture with C4 diagrams as code and decision records, and plans incremental evolution and migration.",
   "evidence": "Produces C4 diagrams, ADRs and a migration plan for a real system."
+ },
+ {
+  "slug": "storage-systems",
+  "name": "Storage systems",
+  "school": "it-support-it-administration",
+  "description": "Chooses, sizes and operates disks, RAID, NAS, SAN, object storage, filesystems and snapshots for capacity, performance and durability.",
+  "evidence": "Designs and sizes a storage solution for a described workload."
+ },
+ {
+  "slug": "backup-recovery",
+  "name": "Backup and disaster recovery",
+  "school": "it-support-it-administration",
+  "description": "Designs backups with retention, encryption and immutability, sets RPO and RTO, plans replication and DR, and tests restores.",
+  "evidence": "Implements and tests a backup and recovery plan meeting stated targets."
+ },
+ {
+  "slug": "data-centre-operations",
+  "name": "Data centre operations",
+  "school": "it-support-it-administration",
+  "description": "Explains data centre power, cooling, tiers and efficiency, and runs physical operations, lifecycle and secure disposal.",
+  "evidence": "Evaluates a data centre or colocation option against requirements."
  }
 ]

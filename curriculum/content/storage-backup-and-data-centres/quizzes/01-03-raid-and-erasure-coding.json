@@ -1,0 +1,7 @@
+{"title":"Check yourself: RAID","pass_mark":70,"questions":[
+{"type":"single","prompt":"Usable capacity of RAID 6 with six 16 TB disks:","options":["96 TB","80 TB","64 TB","48 TB"],"correct":2,"explanation":"(6 − 2) × 16."},
+{"type":"single","prompt":"How many disk failures does RAID 5 survive?","options":["0","1","2","3"],"correct":1,"explanation":"Single parity."},
+{"type":"single","prompt":"How was the failed disk's block rebuilt?","options":["From a backup","By XOR of the surviving data blocks and parity","By guessing","From the hot spare's data"],"correct":1,"explanation":"Parity property."},
+{"type":"single","prompt":"Why is RAID 5 risky with large HDDs?","options":["It's slow to set up","Long rebuilds expose the array to a second failure or URE","It wastes capacity","It can't use hot spares"],"correct":1,"explanation":"Use RAID 6 or better."},
+{"type":"single","prompt":"Erasure coding 8+3 survives the loss of:","options":["1 fragment","Any 3 fragments","8 fragments","No fragments"],"correct":1,"explanation":"Any k of k+m reconstruct."},
+{"type":"truefalse","prompt":"RAID 10 typically rebuilds faster than RAID 6.","correct":true,"explanation":"Copy one mirror."}]}

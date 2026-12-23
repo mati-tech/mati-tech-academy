@@ -34,6 +34,7 @@ EXISTING = {
     "reverse": "reverse-engineering-fundamentals",
     "appsec": "secure-coding-and-application-security",
     "arch": "software-architecture",
+    "storage": "storage-backup-and-data-centres",
 }
 
 PLANNED = {

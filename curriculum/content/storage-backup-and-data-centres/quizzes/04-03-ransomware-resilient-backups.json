@@ -1,0 +1,7 @@
+{"title":"Check yourself: ransomware resilience","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why do attackers target backups first?","options":["They're unencrypted","Without backups, victims are more likely to pay","They're faster","By accident"],"correct":1,"explanation":"Inhibit system recovery."},
+{"type":"single","prompt":"Which makes a backup immutable?","options":["RAID 6","Object Lock in compliance mode","Compression","A strong password only"],"correct":1,"explanation":"Can't delete before retention."},
+{"type":"single","prompt":"The backup server should be:","options":["Joined to the production domain","Isolated with separate identity and MFA","Shared with production admins","Internet-facing"],"correct":1,"explanation":"Separate trust."},
+{"type":"single","prompt":"Backup job credentials should:","options":["Be able to delete everything","Only write backups, not delete them","Be the domain admin","Be shared"],"correct":1,"explanation":"Least privilege."},
+{"type":"single","prompt":"Why keep restore points older than a few days?","options":["Compliance only","Attackers may dwell for weeks before encrypting","Disk space is free","No reason"],"correct":1,"explanation":"Restore before the intrusion."},
+{"type":"truefalse","prompt":"Restoring the most recent backup is always safe after ransomware.","correct":false,"explanation":"It may contain the attacker's foothold."}]}

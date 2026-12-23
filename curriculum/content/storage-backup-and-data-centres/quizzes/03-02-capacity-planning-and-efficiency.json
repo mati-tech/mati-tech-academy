@@ -1,0 +1,7 @@
+{"title":"Check yourself: capacity and efficiency","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why order storage before reaching the threshold?","options":["Prices drop","Procurement lead time means waiting causes an outage","It's required by RAID","No reason"],"correct":1,"explanation":"Lead time."},
+{"type":"single","prompt":"The main risk of thin provisioning is:","options":["Slower reads","Overcommitted pools running out of space","Data corruption by design","More RAID overhead"],"correct":1,"explanation":"Monitor actual usage."},
+{"type":"single","prompt":"Deduplication is most effective for:","options":["Encrypted unique files","Backups and VM images with many identical chunks","Compressed video","Random data"],"correct":1,"explanation":"Repeated content."},
+{"type":"single","prompt":"Compression typically saves little on:","options":["Text logs","Databases","Already-compressed media like JPEG or MP4","Source code"],"correct":2,"explanation":"Already compressed."},
+{"type":"single","prompt":"Tiering places cold data on:","options":["NVMe","RAM","Cheaper media like HDD, archive object storage or tape","The CPU cache"],"correct":2,"explanation":"By temperature."},
+{"type":"truefalse","prompt":"Deleting data you no longer need is a valid efficiency technique.","correct":true,"explanation":"Retention policies."}]}

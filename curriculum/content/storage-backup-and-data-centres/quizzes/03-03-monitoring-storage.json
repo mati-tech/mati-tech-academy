@@ -1,0 +1,7 @@
+{"title":"Check yourself: monitoring storage","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why alert on time-to-full instead of only a static threshold?","options":["It's prettier","Fast-growing volumes fill before static alerts fire","It uses less CPU","Required by RAID"],"correct":1,"explanation":"Earlier warning."},
+{"type":"single","prompt":"In the example, the volume would be full in about:","options":["1 day","8 days","30 days","1 year"],"correct":1,"explanation":"About 13.5 GB/day with 110 GB left."},
+{"type":"single","prompt":"Before replacing a failed disk you should:","options":["Pull the first disk you see","Identify it by serial/slot and check remaining redundancy","Reboot","Format all disks"],"correct":1,"explanation":"Avoid pulling the wrong one."},
+{"type":"single","prompt":"Which is a protection signal to monitor?","options":["CPU temperature","Time since last successful backup","Network latency","Number of users"],"correct":1,"explanation":"Backups must be monitored too."},
+{"type":"single","prompt":"Which tool monitors SMART and emails alerts?","options":["smartd","tar","fio","lvm"],"correct":0,"explanation":"smartmontools daemon."},
+{"type":"truefalse","prompt":"Small SMART changes like new pending sectors can be ignored.","correct":false,"explanation":"They often precede failure."}]}

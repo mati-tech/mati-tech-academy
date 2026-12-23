@@ -1,0 +1,16 @@
+{"title":"Final quiz: Storage, Backup and Data Centres","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why is RAID not a backup?","options":["Too slow","It replicates deletions, corruption and encryption instantly","Too expensive","It needs SSDs"],"correct":1,"explanation":"No history."},
+{"type":"single","prompt":"Usable capacity of RAID 6 with eight 10 TB disks:","options":["80 TB","70 TB","60 TB","40 TB"],"correct":2,"explanation":"(8 − 2) × 10."},
+{"type":"single","prompt":"SSD endurance is rated in:","options":["RPM","TBW or DWPD","PUE","IOPS"],"correct":1,"explanation":"Write limits."},
+{"type":"single","prompt":"A NAS provides:","options":["Block LUNs","Shared files over NFS/SMB","Objects over S3","Tape"],"correct":1,"explanation":"File-level."},
+{"type":"single","prompt":"Object Lock in compliance mode:","options":["Speeds up uploads","Prevents deletion before retention, even by admins","Encrypts objects","Makes buckets public"],"correct":1,"explanation":"Immutability."},
+{"type":"single","prompt":"Snapshots alone are not backups because:","options":["They're slow","They share the fate of the underlying storage and admin credentials","They can't be restored","They're compressed"],"correct":1,"explanation":"Replicate them elsewhere."},
+{"type":"single","prompt":"Throughput equals:","options":["IOPS × I/O size","IOPS ÷ latency","Latency × size","Queue depth"],"correct":0,"explanation":"Basic relation."},
+{"type":"single","prompt":"Better than a static capacity threshold is alerting on:","options":["Disk colour","Predicted time to full","Number of files","CPU"],"correct":1,"explanation":"Predictive."},
+{"type":"single","prompt":"The 3-2-1 rule requires one copy:","options":["On the same server","Off-site","On RAID 0","In RAM"],"correct":1,"explanation":"Survive site loss."},
+{"type":"single","prompt":"Restoring incrementals needs:","options":["Only the last one","The full plus all incrementals since","Only the full","Nothing"],"correct":1,"explanation":"Whole chain."},
+{"type":"single","prompt":"Backup servers should be:","options":["Joined to the production domain","Isolated with separate identity and MFA","Public","Shared"],"correct":1,"explanation":"Ransomware resilience."},
+{"type":"single","prompt":"RPO is:","options":["Time to restore","Acceptable data loss measured in time","Cost per hour","Retention"],"correct":1,"explanation":"Recovery point objective."},
+{"type":"single","prompt":"Synchronous replication is best suited to:","options":["Intercontinental distances","Short (metro) distances","Tape","No network"],"correct":1,"explanation":"Round-trip latency."},
+{"type":"single","prompt":"PUE of 1.5 with 200 kW IT load means total power of:","options":["200 kW","300 kW","400 kW","133 kW"],"correct":1,"explanation":"200 × 1.5."},
+{"type":"single","prompt":"Old SSDs with customer data should be:","options":["Overwritten with zeros and resold","Sanitised with crypto-erase/sanitize or destroyed, with records","Thrown away","Formatted quickly"],"correct":1,"explanation":"NIST SP 800-88."}]}

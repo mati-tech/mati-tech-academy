@@ -1,0 +1,7 @@
+{"title":"Check yourself: replication and DR","pass_mark":70,"questions":[
+{"type":"single","prompt":"Synchronous replication gives:","options":["High RPO","RPO near zero but added write latency","No latency impact","Unlimited distance"],"correct":1,"explanation":"Both sites confirm."},
+{"type":"single","prompt":"At 700 km, a synchronous commit takes about:","options":["0.5 ms","7.5 ms","70 ms","700 ms"],"correct":1,"explanation":"7 ms round trip + local commit."},
+{"type":"single","prompt":"Asynchronous replication may lose:","options":["Nothing","Changes not yet shipped (replication lag)","All data","Only metadata"],"correct":1,"explanation":"Lag at failure time."},
+{"type":"single","prompt":"A site with hardware ready and data restored regularly is:","options":["Cold","Warm","Hot","Active-active"],"correct":1,"explanation":"Hours to recover."},
+{"type":"single","prompt":"Split brain is prevented by:","options":["More bandwidth","Fencing and quorum","Compression","Tape"],"correct":1,"explanation":"One primary only."},
+{"type":"truefalse","prompt":"Failback after a disaster usually needs its own planned runbook.","correct":true,"explanation":"Resynchronise and switch back."}]}

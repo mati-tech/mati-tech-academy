@@ -1,0 +1,7 @@
+{"title":"Check yourself: testing recovery","pass_mark":70,"questions":[
+{"type":"single","prompt":"A good restore test verifies:","options":["Only the exit code","Content (checksums, application checks) and time taken","Only file names","Nothing"],"correct":1,"explanation":"Real recoverability."},
+{"type":"single","prompt":"A discussion-based walk-through of a disaster is a:","options":["Failover test","Tabletop exercise","Chaos experiment","Backup job"],"correct":1,"explanation":"No systems touched."},
+{"type":"single","prompt":"Where should recovery runbooks be kept?","options":["Only on the production wiki","Available offline or in a separate system","In someone's memory","Nowhere"],"correct":1,"explanation":"Reachable when systems are down."},
+{"type":"single","prompt":"Restore throughput measurements help to:","options":["Choose colours","Estimate realistic RTO","Encrypt data","Reduce RAID overhead"],"correct":1,"explanation":"Time feeds RTO."},
+{"type":"single","prompt":"After a test reveals problems you should:","options":["Hide them","Run a blameless review and track actions to completion","Delete the backups","Stop testing"],"correct":1,"explanation":"Continuous improvement."},
+{"type":"truefalse","prompt":"The same single expert should always run recovery tests.","correct":false,"explanation":"Others must be able to recover too."}]}
