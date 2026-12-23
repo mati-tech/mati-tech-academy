@@ -274,7 +274,7 @@ Newest first. Every agent adds an entry for every task.
 
 ### 2026-12-23: Claude: 10-course batch (in progress)
 - Mati asked for 10 more courses: SOC/IR, Statistics, IT PM, Advanced DB, Game dev, OOD, Reverse engineering, AppSec, Software architecture, Storage/backup.
-- Done so far: `security-operations-and-incident-response` (key `soc`, da98c0d), `statistics-for-data-analysis` (`stats`, 2501601), `it-project-management` (`pm`, c52df4b). All examples ran here with real output.
+- Done so far: `security-operations-and-incident-response` (key `soc`, da98c0d), `statistics-for-data-analysis` (`stats`, 2501601), `it-project-management` (`pm`, c52df4b), `advanced-database-design-and-performance` (`db-perf`, 87cdaf0; SQL run on a local PostgreSQL 16 with the new `tools/fill_outputs/postgres.py`), `game-development-with-a-game-engine` (`game`; GDScript not run, no Godot here; Python maths examples ran).
 - Next agent: continue the list from `docs/COURSES_TO_BUILD.md` if this entry wasn't replaced by a final one.
 
 ### 2026-12-22: Claude: second admin account
