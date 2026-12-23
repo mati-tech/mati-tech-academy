@@ -1,0 +1,7 @@
+{"title":"Check yourself: IT project management","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is a project?","options":["Monthly payroll","Migrating email to a new provider","Daily backups","Help desk support"],"correct":1,"explanation":"Temporary and unique."},
+{"type":"single","prompt":"A group of related projects for a shared benefit is a:","options":["Portfolio","Programme","Task","Sprint"],"correct":1,"explanation":"Programme."},
+{"type":"single","prompt":"Adding scope without more time usually requires:","options":["Nothing","More cost or lower quality","Fewer meetings","A new sponsor"],"correct":1,"explanation":"Triple constraint."},
+{"type":"single","prompt":"Who is accountable for the project's business success and funding?","options":["The tester","The sponsor","The vendor","The user"],"correct":1,"explanation":"Executive sponsor."},
+{"type":"single","prompt":"Which is a common cause of IT project failure?","options":["Clear goals","Users involved early","Optimistic estimates","Incremental delivery"],"correct":2,"explanation":"Plans assume nothing goes wrong."},
+{"type":"truefalse","prompt":"The project manager must personally do the technical work.","correct":false,"explanation":"The PM enables and coordinates."}]}

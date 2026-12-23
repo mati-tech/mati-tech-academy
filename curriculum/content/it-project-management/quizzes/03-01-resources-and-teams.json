@@ -1,0 +1,7 @@
+{"title":"Check yourself: resources and teams","pass_mark":70,"questions":[
+{"type":"single","prompt":"How many 'Accountable' people should each RACI item have?","options":["None","Exactly one","At least three","Everyone"],"correct":1,"explanation":"One owner."},
+{"type":"single","prompt":"'Consulted' means:","options":["Told after","Gives input before (two-way)","Does the work","Signs off"],"correct":1,"explanation":"Two-way."},
+{"type":"single","prompt":"Olga is booked at 140% in two weeks. This is:","options":["Levelling","Overallocation","Fast tracking","Float"],"correct":1,"explanation":"More work than time."},
+{"type":"single","prompt":"Delaying non-critical tasks within float to fix overallocation is:","options":["Crashing","Smoothing","Scope creep","Baselining"],"correct":1,"explanation":"End date kept."},
+{"type":"single","prompt":"In a matrix organisation, team members usually report to:","options":["The PM only","A functional manager while working on projects","The client","No one"],"correct":1,"explanation":"Negotiate their time."},
+{"type":"truefalse","prompt":"Plan people at 100% availability for project work.","correct":false,"explanation":"Meetings, support and holidays reduce it."}]}

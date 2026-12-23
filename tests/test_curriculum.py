@@ -250,6 +250,9 @@ def test_real_content_is_valid():
     statsda = contents["statistics-for-data-analysis"]
     assert len(statsda.lessons) == 18 and all(l.quiz for l in statsda.lessons) and statsda.capstone
     assert sum(1 for l in statsda.lessons if l.practice) == 6
+    itpm = contents["it-project-management"]
+    assert len(itpm.lessons) == 18 and all(l.quiz for l in itpm.lessons) and itpm.capstone
+    assert sum(1 for l in itpm.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

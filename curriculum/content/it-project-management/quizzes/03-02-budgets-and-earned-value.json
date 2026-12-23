@@ -1,0 +1,7 @@
+{"title":"Check yourself: earned value","pass_mark":70,"questions":[
+{"type":"single","prompt":"Earned value (EV) is:","options":["Money spent","Budgeted cost of work actually completed","Planned spend","Profit"],"correct":1,"explanation":"Value of work done."},
+{"type":"single","prompt":"CPI = 0.8 means:","options":["Under budget","Over budget: 0.8 of value per rouble spent","Ahead of schedule","On track"],"correct":1,"explanation":"EV ÷ AC."},
+{"type":"single","prompt":"SPI = EV ÷ PV below 1 means:","options":["Ahead of schedule","Behind schedule","Over budget","Under budget"],"correct":1,"explanation":"Less work done than planned."},
+{"type":"single","prompt":"BAC = 1 000 000 and CPI = 0.5. EAC?","options":["500 000","2 000 000","1 000 000","1 500 000"],"correct":1,"explanation":"BAC ÷ CPI."},
+{"type":"single","prompt":"Which % complete rule avoids optimistic '90% done'?","options":["Gut feeling","0/100 (credit only when finished)","Always 90%","Hours spent ÷ budget"],"correct":1,"explanation":"Objective rule."},
+{"type":"truefalse","prompt":"Having spent 40% of the budget at the halfway date always means the project is under budget.","correct":false,"explanation":"Compare with work done (EV)."}]}

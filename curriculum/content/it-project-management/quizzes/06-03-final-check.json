@@ -1,0 +1,16 @@
+{"title":"Final quiz: IT Project Management","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is a project rather than operations?","options":["Monthly patching","Migrating to a new ERP","Daily backups","Help desk"],"correct":1,"explanation":"Temporary and unique."},
+{"type":"single","prompt":"Which life cycle suits a new app with uncertain features?","options":["Predictive","Agile","No method","Big bang"],"correct":1,"explanation":"Feedback-driven."},
+{"type":"single","prompt":"What document formally authorises the project?","options":["WBS","Project charter","Risk register","Status report"],"correct":1,"explanation":"Signed by the sponsor."},
+{"type":"single","prompt":"A WBS should be organised around:","options":["People","Deliverables","Meetings","Vendors"],"correct":1,"explanation":"100% rule."},
+{"type":"single","prompt":"PERT estimate for O = 4, M = 6, P = 14?","options":["6","7","8","14"],"correct":1,"explanation":"(4 + 24 + 14) ÷ 6 = 7."},
+{"type":"single","prompt":"Delaying a task with 5 days of float by 3 days changes the end date by:","options":["3 days","0 days","5 days","8 days"],"correct":1,"explanation":"Within float."},
+{"type":"single","prompt":"Each RACI row should have exactly one:","options":["Responsible","Accountable","Consulted","Informed"],"correct":1,"explanation":"One owner."},
+{"type":"single","prompt":"EV = 400 000, AC = 500 000. CPI?","options":["1.25","0.8","0.5","100 000"],"correct":1,"explanation":"EV ÷ AC."},
+{"type":"single","prompt":"Which contract suits evolving scope?","options":["Fixed price","Time and materials, possibly capped","None","Penalty only"],"correct":1,"explanation":"Flexibility."},
+{"type":"single","prompt":"A 20% chance of a 500 000-rouble loss has EMV:","options":["100 000","500 000","20 000","400 000"],"correct":0,"explanation":"Probability × impact."},
+{"type":"single","prompt":"Code reviews are part of:","options":["Quality control only","Quality assurance","Procurement","Closure"],"correct":1,"explanation":"Preventing defects."},
+{"type":"single","prompt":"A user asks a developer directly for a new feature. The right path is:","options":["Build it quietly","A change request with impact assessment","Ignore it","Fire the user"],"correct":1,"explanation":"Change control."},
+{"type":"single","prompt":"A report that looks green while the project is in trouble is:","options":["Accurate","Watermelon reporting","Earned value","A burn-up"],"correct":1,"explanation":"Hiding problems."},
+{"type":"single","prompt":"What comes after go-live but before closure?","options":["Initiation","Hypercare and handover to operations","The business case","Estimating"],"correct":1,"explanation":"Support and transition."},
+{"type":"single","prompt":"WSJF favours work that is:","options":["Large and low value","Valuable, urgent and small","Requested loudest","Cheapest only"],"correct":1,"explanation":"Cost of delay ÷ size."}]}

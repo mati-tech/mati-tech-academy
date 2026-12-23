@@ -1,0 +1,7 @@
+{"title":"Check yourself: leading teams","pass_mark":70,"questions":[
+{"type":"single","prompt":"Google's Project Aristotle found the most important factor was:","options":["Salary","Psychological safety","Team size","Office location"],"correct":1,"explanation":"Safe to take risks and admit mistakes."},
+{"type":"single","prompt":"In Tuckman's model, conflict over roles typically appears during:","options":["Forming","Storming","Performing","Adjourning"],"correct":1,"explanation":"Expect it."},
+{"type":"single","prompt":"Which conflict style aims for a win–win solution?","options":["Avoiding","Competing","Collaborating","Accommodating"],"correct":2,"explanation":"The usual default."},
+{"type":"single","prompt":"What destroys motivation?","options":["Autonomy","Micromanagement and chronic overtime","Purpose","Recognition"],"correct":1,"explanation":"Undermines commitment."},
+{"type":"single","prompt":"A good norm for remote teams is:","options":["Decisions only in calls","Written, asynchronous-by-default communication","No time zones","No meetings ever"],"correct":1,"explanation":"Keeps everyone in the loop."},
+{"type":"truefalse","prompt":"Thanking people for reporting problems early encourages more early reporting.","correct":true,"explanation":"Builds psychological safety."}]}

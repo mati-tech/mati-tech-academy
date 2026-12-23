@@ -1,0 +1,7 @@
+{"title":"Check yourself: closing","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is hypercare?","options":["A health benefit","Extra support by the project team after go-live","A test type","A contract"],"correct":1,"explanation":"Often 2–4 weeks."},
+{"type":"single","prompt":"Which is essential for handover to operations?","options":["Team photos","Runbooks, access, support model and open items","Only the code","A party"],"correct":1,"explanation":"So they can run it."},
+{"type":"single","prompt":"Who usually measures benefits after the project?","options":["The vendor","The business sponsor or benefit owner","Nobody","The testers"],"correct":1,"explanation":"Benefits come later."},
+{"type":"single","prompt":"What should a go/no-go meeting use?","options":["Gut feeling","Pre-agreed criteria","A coin toss","The vendor's opinion only"],"correct":1,"explanation":"Clear criteria."},
+{"type":"single","prompt":"How do lessons learned actually help?","options":["Filed and forgotten","Turned into updated checklists and templates for future projects","Only read by auditors","They don't"],"correct":1,"explanation":"Make them findable and actionable."},
+{"type":"truefalse","prompt":"A project is finished as soon as the system goes live.","correct":false,"explanation":"Handover, acceptance and closure follow."}]}

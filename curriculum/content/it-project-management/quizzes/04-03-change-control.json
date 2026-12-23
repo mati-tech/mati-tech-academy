@@ -1,0 +1,7 @@
+{"title":"Check yourself: change control","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is a baseline?","options":["The first draft","The approved plan that progress is measured against","A server","A contract"],"correct":1,"explanation":"Changes only through approval."},
+{"type":"single","prompt":"What comes before deciding on a change request?","options":["Implementing it","Assessing its impact","Releasing it","Ignoring it"],"correct":1,"explanation":"Schedule, cost, risk, quality."},
+{"type":"single","prompt":"A change beyond the PM's tolerance goes to:","options":["The developer","The change control board or sponsor","The user","Nobody"],"correct":1,"explanation":"Right level of authority."},
+{"type":"single","prompt":"In agile projects, adding a backlog item within fixed capacity means:","options":["Nothing changes","Another item moves down","The sprint doubles","The budget rises automatically"],"correct":1,"explanation":"Trade-offs."},
+{"type":"single","prompt":"Which tool supports configuration management of code?","options":["Git","Email","Paper","Chat"],"correct":0,"explanation":"Version control."},
+{"type":"truefalse","prompt":"Change control's purpose is to block all changes.","correct":false,"explanation":"It makes cost visible for good decisions."}]}

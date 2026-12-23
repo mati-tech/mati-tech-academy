@@ -1,0 +1,7 @@
+{"title":"Check yourself: quality","pass_mark":70,"questions":[
+{"type":"single","prompt":"Code reviews and definitions of done are examples of:","options":["Quality control","Quality assurance","Risk transfer","Scope creep"],"correct":1,"explanation":"Preventing defects."},
+{"type":"single","prompt":"Which is a measurable acceptance criterion?","options":["The system is fast","95% of requests under 800 ms at 200 users","Users like it","High quality"],"correct":1,"explanation":"Specific and testable."},
+{"type":"single","prompt":"Why is a defect found late more expensive?","options":["Testers are paid more","More work must be redone and impact is greater","It isn't","Tools cost more"],"correct":1,"explanation":"Rework and incidents."},
+{"type":"single","prompt":"UAT is performed by:","options":["Developers only","Real users","The vendor only","Nobody"],"correct":1,"explanation":"Confirms fitness for their work."},
+{"type":"single","prompt":"A rising defect find rate just before go-live suggests:","options":["Ready to launch","Quality isn't stabilising","Too many testers","Good luck"],"correct":1,"explanation":"Warning sign."},
+{"type":"truefalse","prompt":"Testing can safely be shortened whenever the schedule slips.","correct":false,"explanation":"Tell the sponsor; it's a quality trade-off."}]}

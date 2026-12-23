@@ -2627,9 +2627,7 @@
      "course": "communication-and-teamwork-for-engineers"
     },
     {
-     "title": "IT project management",
-     "division": "project-program-management",
-     "note": "Coming soon.",
+     "course": "it-project-management",
      "optional": true
     }
    ]
@@ -3402,9 +3400,7 @@
      "course": "computer-fundamentals"
     },
     {
-     "title": "IT project management",
-     "division": "project-program-management",
-     "note": "Coming soon."
+     "course": "it-project-management"
     },
     {
      "course": "agile-and-scrum-in-practice"
@@ -3464,9 +3460,7 @@
      "course": "communication-and-teamwork-for-engineers"
     },
     {
-     "title": "IT project management",
-     "division": "project-program-management",
-     "note": "Coming soon.",
+     "course": "it-project-management",
      "optional": true
     }
    ]
@@ -3634,9 +3628,7 @@
      "course": "agile-and-scrum-in-practice"
     },
     {
-     "title": "IT project management",
-     "division": "project-program-management",
-     "note": "Coming soon."
+     "course": "it-project-management"
     },
     {
      "title": "Technical leadership",

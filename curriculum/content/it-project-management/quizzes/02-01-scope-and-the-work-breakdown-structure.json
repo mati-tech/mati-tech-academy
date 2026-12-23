@@ -1,0 +1,7 @@
+{"title":"Check yourself: scope and WBS","pass_mark":70,"questions":[
+{"type":"single","prompt":"A WBS is organised around:","options":["People","Deliverables","Meetings","Dates"],"correct":1,"explanation":"Nouns, not activities."},
+{"type":"single","prompt":"The 100% rule says:","options":["Every task is 100% done","Children contain all and only the parent's work","Budget must be 100% used","Testing covers 100%"],"correct":1,"explanation":"No missing or extra work."},
+{"type":"single","prompt":"Why list exclusions in the scope statement?","options":["To look complete","To prevent later disputes about what was promised","Required by law","For the budget"],"correct":1,"explanation":"Clarity."},
+{"type":"single","prompt":"The team adds unrequested features. This is:","options":["Scope creep","Gold plating","Change control","Baselining"],"correct":1,"explanation":"Unrequested extras."},
+{"type":"single","prompt":"Which work is often forgotten in IT WBSs?","options":["Coding","Data migration and training","Design","Testing only"],"correct":1,"explanation":"Non-development work."},
+{"type":"truefalse","prompt":"Changes agreed informally in a corridor are fine if they're small.","correct":false,"explanation":"Use change control."}]}

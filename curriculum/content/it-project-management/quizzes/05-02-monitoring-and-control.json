@@ -1,0 +1,7 @@
+{"title":"Check yourself: monitoring and control","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does a burn-up chart show that a burn-down often hides?","options":["Velocity","Scope growth","Costs","Team size"],"correct":1,"explanation":"Total scope line."},
+{"type":"single","prompt":"Velocity 10 points/week, 80 points remaining. Weeks to finish?","options":["4","8","10","80"],"correct":1,"explanation":"80 ÷ 10."},
+{"type":"single","prompt":"What's the first step when a deviation appears?","options":["Overtime","Understand the cause","Change the baseline quietly","Blame the team"],"correct":1,"explanation":"Then options."},
+{"type":"single","prompt":"An action to stop a problem recurring on future work is:","options":["Corrective","Preventive","Crashing","Scope creep"],"correct":1,"explanation":"Prevention."},
+{"type":"single","prompt":"Beyond the PM's tolerances, the PM should:","options":["Hide it","Escalate with options","Cancel the project","Wait"],"correct":1,"explanation":"Management by exception."},
+{"type":"truefalse","prompt":"Quietly changing the baseline to look on track is acceptable.","correct":false,"explanation":"Baselines change only via change control."}]}

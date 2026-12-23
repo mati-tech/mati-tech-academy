@@ -1209,5 +1209,26 @@
   "school": "mathematics-logic-physics",
   "description": "Fits and interprets correlation, linear and logistic regression models and checks their assumptions.",
   "evidence": "Builds and critiques a regression model answering a real question."
+ },
+ {
+  "slug": "project-planning-scheduling",
+  "name": "Project planning and scheduling",
+  "school": "project-program-management",
+  "description": "Writes business cases and charters, defines scope with a WBS, estimates effort and builds critical-path schedules.",
+  "evidence": "Produces a project plan with WBS, estimates, schedule and critical path."
+ },
+ {
+  "slug": "project-control-risk",
+  "name": "Project control and risk",
+  "school": "project-program-management",
+  "description": "Manages budgets with earned value, risks, quality, vendors and change control against a baseline.",
+  "evidence": "Maintains a risk register and earned value analysis with corrective actions."
+ },
+ {
+  "slug": "project-stakeholder-leadership",
+  "name": "Project stakeholder management and leadership",
+  "school": "project-program-management",
+  "description": "Engages stakeholders, reports progress honestly, leads project teams and closes projects with handover and lessons learned.",
+  "evidence": "Delivers status reports, a communication plan and a closure report for a real project."
  }
 ]

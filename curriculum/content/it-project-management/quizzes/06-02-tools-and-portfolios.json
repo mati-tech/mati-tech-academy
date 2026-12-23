@@ -1,0 +1,7 @@
+{"title":"Check yourself: tools and portfolios","pass_mark":70,"questions":[
+{"type":"single","prompt":"WSJF is calculated as:","options":["Size ÷ value","Cost of delay ÷ job size","Budget × time","Value − cost"],"correct":1,"explanation":"Favours valuable, urgent, small work."},
+{"type":"single","prompt":"Why limit the number of parallel projects?","options":["To save tools","Too many in parallel slow everything down","It's required by law","No reason"],"correct":1,"explanation":"Start less, finish more."},
+{"type":"single","prompt":"What's an outcome measure for an ordering project?","options":["Delivered on time","Order error rate fell from 12% to 1.6%","Number of tasks closed","Hours logged"],"correct":1,"explanation":"Business benefit."},
+{"type":"single","prompt":"A good tool practice is:","options":["Status in five places","One source of truth for tasks and status","No tracking","Manual reports only"],"correct":1,"explanation":"Avoid confusion."},
+{"type":"single","prompt":"Which project wins by WSJF: cost of delay 20 and size 4, or cost of delay 30 and size 10?","options":["The first (5.0)","The second (3.0)","Equal","Neither"],"correct":0,"explanation":"20/4 > 30/10."},
+{"type":"truefalse","prompt":"A project on time and on budget is always a success.","correct":false,"explanation":"Outcomes and adoption matter."}]}

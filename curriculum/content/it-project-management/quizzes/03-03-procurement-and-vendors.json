@@ -1,0 +1,7 @@
+{"title":"Check yourself: procurement","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which contract suits evolving, uncertain scope?","options":["Fixed price","Time and materials (possibly capped)","None","Penalty-only"],"correct":1,"explanation":"Flexibility."},
+{"type":"single","prompt":"In a fixed-price contract, cost overrun risk mainly sits with:","options":["The buyer","The vendor","The users","Nobody"],"correct":1,"explanation":"But changes cost extra."},
+{"type":"single","prompt":"When should evaluation criteria and weights be set?","options":["After reading proposals","Before seeing proposals","After signing","Never"],"correct":1,"explanation":"Avoid bias."},
+{"type":"single","prompt":"What does an SLA define?","options":["The project scope","Service levels such as availability and response times","Salaries","The WBS"],"correct":1,"explanation":"With credits or penalties."},
+{"type":"single","prompt":"Why include exit terms in a contract?","options":["Tradition","To avoid lock-in and ensure data return and transition","Required for SaaS only","No reason"],"correct":1,"explanation":"Plan the exit."},
+{"type":"truefalse","prompt":"The cheapest proposal is always the best choice.","correct":false,"explanation":"Weigh all criteria."}]}

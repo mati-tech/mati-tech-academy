@@ -1,0 +1,7 @@
+{"title":"Check yourself: scheduling","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is the critical path?","options":["The cheapest path","The longest chain of dependent activities, with zero float","The first task","The path with most people"],"correct":1,"explanation":"It sets the project length."},
+{"type":"single","prompt":"An activity with 7 days of float slips by 4 days. The project end date:","options":["Moves by 4 days","Doesn't move","Moves by 7 days","Moves by 11 days"],"correct":1,"explanation":"Within float."},
+{"type":"single","prompt":"Starting the frontend before the API is finished, against a mock, is:","options":["Crashing","Fast tracking","Baselining","Levelling"],"correct":1,"explanation":"Overlapping tasks."},
+{"type":"single","prompt":"Testing can't start until building finishes. This dependency is:","options":["Start-to-start","Finish-to-start","Finish-to-finish","Lag"],"correct":1,"explanation":"Most common type."},
+{"type":"single","prompt":"Adding people to a late software task can make it later because of:","options":["Brooks's law (onboarding and communication)","Parkinson's law","Moore's law","Murphy's law"],"correct":0,"explanation":"Ramp-up costs."},
+{"type":"truefalse","prompt":"Speeding up a non-critical activity shortens the project.","correct":false,"explanation":"Only critical activities matter."}]}

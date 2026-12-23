@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "slug": "it-project-management",
+ "title": "IT Project Management",
+ "division": "project-program-management",
+ "level": "beginner",
+ "summary": "Deliver IT projects on time and budget: life cycles and methods, business cases and charters, scope and WBS, estimating, critical-path scheduling, budgets and earned value, vendors, risk, quality, change control, stakeholder reporting, leading teams and closing projects.",
+ "audience": "Developers, analysts and IT staff moving into project roles, and new project managers in IT. No prior project management knowledge is needed.",
+ "outcomes": [
+  "Initiate projects with a business case, charter and stakeholder analysis",
+  "Plan scope, estimates and schedules with a WBS and critical path",
+  "Manage budgets with earned value and work with vendors",
+  "Identify, analyse and respond to risks and control changes",
+  "Report progress and communicate with stakeholders",
+  "Lead project teams and close projects properly"
+ ],
+ "tools": [
+  "A spreadsheet (Excel, Google Sheets or LibreOffice)",
+  "Python 3 (optional, for calculations)",
+  "Jira, YouTrack or a similar tracker",
+  "MS Project, ProjectLibre or GanttProject"
+ ],
+ "tags": [
+  "project management",
+  "it projects",
+  "scheduling",
+  "risk management",
+  "earned value",
+  "pmbok",
+  "prince2"
+ ],
+ "duration_hours": [
+  25,
+  35
+ ],
+ "prerequisites": [],
+ "sources": [
+  {
+   "title": "PMI: PMBOK Guide",
+   "url": "https://www.pmi.org/standards/pmbok"
+  },
+  {
+   "title": "AXELOS: PRINCE2",
+   "url": "https://www.axelos.com/certifications/propath/prince2-project-management"
+  },
+  {
+   "title": "ProjectLibre (open-source project scheduling)",
+   "url": "https://www.projectlibre.com/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What IT project management is",
+     "objectives": [
+      "Define projects, programmes and operations",
+      "Describe the project manager's role",
+      "Explain why IT projects fail"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Life cycles and methodologies",
+     "objectives": [
+      "Compare predictive, agile and hybrid life cycles",
+      "Describe PMBOK and PRINCE2",
+      "Choose an approach for a project"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Initiating a project",
+     "objectives": [
+      "Write a business case",
+      "Create a project charter",
+      "Identify and analyse stakeholders"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Planning",
+   "lessons": [
+    {
+     "title": "Scope and the work breakdown structure",
+     "objectives": [
+      "Define scope and requirements",
+      "Build a work breakdown structure",
+      "Prevent scope creep"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Estimating effort and cost",
+     "objectives": [
+      "Use analogous, parametric and three-point estimates",
+      "Calculate PERT estimates",
+      "Avoid common estimating errors"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Scheduling and the critical path",
+     "objectives": [
+      "Build a network diagram with dependencies",
+      "Calculate the critical path and float",
+      "Create a Gantt chart and milestones"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Resources and money",
+   "lessons": [
+    {
+     "title": "Resources and teams",
+     "objectives": [
+      "Plan roles with a RACI matrix",
+      "Level resources and avoid overallocation",
+      "Work with matrix organisations"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Budgets and earned value",
+     "objectives": [
+      "Build a project budget with contingency",
+      "Calculate earned value metrics",
+      "Forecast cost and schedule at completion"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Procurement and vendors",
+     "objectives": [
+      "Choose contract types",
+      "Run a vendor selection",
+      "Manage vendors and service levels"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Risk, quality and change",
+   "lessons": [
+    {
+     "title": "Risk management",
+     "objectives": [
+      "Identify and assess risks",
+      "Plan risk responses",
+      "Use expected value and Monte Carlo for risk"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Quality management",
+     "objectives": [
+      "Define quality criteria and acceptance",
+      "Plan testing and reviews",
+      "Use quality metrics"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Change control",
+     "objectives": [
+      "Run a change control process",
+      "Assess change impact",
+      "Manage configuration and baselines"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Running the project",
+   "lessons": [
+    {
+     "title": "Communication and reporting",
+     "objectives": [
+      "Plan stakeholder communication",
+      "Write status reports",
+      "Run effective meetings"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Monitoring and control",
+     "objectives": [
+      "Track progress against the baseline",
+      "Use RAG status and dashboards honestly",
+      "Take corrective action"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Leading project teams",
+     "objectives": [
+      "Motivate and support a team",
+      "Resolve conflict",
+      "Manage remote and cross-functional teams"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Closing and beyond",
+   "lessons": [
+    {
+     "title": "Closing and handover",
+     "objectives": [
+      "Close a project formally",
+      "Hand over to operations",
+      "Capture lessons learned"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Tools and portfolios",
+     "objectives": [
+      "Use project management tools",
+      "Prioritise projects in a portfolio",
+      "Choose metrics for project success"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a project end to end",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

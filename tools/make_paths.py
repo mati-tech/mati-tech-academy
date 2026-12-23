@@ -27,6 +27,7 @@ EXISTING = {
     "research": "research-methods-and-scientific-writing",
     "soc": "security-operations-and-incident-response",
     "stats": "statistics-for-data-analysis",
+    "pm": "it-project-management",
 }
 
 PLANNED = {

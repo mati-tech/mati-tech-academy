@@ -1,0 +1,7 @@
+{"title":"Check yourself: risk management","pass_mark":70,"questions":[
+{"type":"single","prompt":"What's the difference between a risk and an issue?","options":["None","A risk may happen; an issue is happening now","Issues are positive","Risks are only financial"],"correct":1,"explanation":"Issues need action now."},
+{"type":"single","prompt":"A 30% chance of a 1 000 000-rouble loss has an EMV of:","options":["1 000 000","300 000","30 000","700 000"],"correct":1,"explanation":"Probability × impact."},
+{"type":"single","prompt":"Adding a penalty clause to a vendor contract is which response?","options":["Avoid","Transfer","Accept","Exploit"],"correct":1,"explanation":"Shifts impact to the vendor."},
+{"type":"single","prompt":"Why use Monte Carlo simulation for project risk?","options":["To look clever","To see the range and likelihood of overall outcomes","To remove risks","It's required"],"correct":1,"explanation":"Sets realistic commitments."},
+{"type":"single","prompt":"Every risk should have:","options":["A colour only","An owner and a response","No action","A vendor"],"correct":1,"explanation":"Accountability."},
+{"type":"truefalse","prompt":"A risk register only needs to be written at the start of the project.","correct":false,"explanation":"Review it regularly."}]}

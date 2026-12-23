@@ -1,0 +1,7 @@
+{"title":"Check yourself: initiation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which option should every business case include?","options":["Only the preferred option","Doing nothing","The cheapest vendor only","None"],"correct":1,"explanation":"A baseline for comparison."},
+{"type":"single","prompt":"What does NPV account for that a simple sum doesn't?","options":["Taxes","That future money is worth less than money today","Inflation of salaries only","Nothing"],"correct":1,"explanation":"Discounting."},
+{"type":"single","prompt":"What does the project charter do?","options":["Lists all tasks","Formally authorises the project and the PM's authority","Records bugs","Signs vendor contracts"],"correct":1,"explanation":"Signed by the sponsor."},
+{"type":"single","prompt":"A powerful stakeholder with high interest should be:","options":["Monitored","Managed closely","Ignored","Kept informed only"],"correct":1,"explanation":"Power–interest grid."},
+{"type":"single","prompt":"Which success criterion is measurable?","options":["Improve ordering","Reduce order errors from 12% to under 2% by September","Make users happy","Modernise IT"],"correct":1,"explanation":"Specific and dated."},
+{"type":"truefalse","prompt":"Security and legal teams can be involved after launch.","correct":false,"explanation":"They can block launch if forgotten."}]}

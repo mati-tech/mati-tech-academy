@@ -1,0 +1,7 @@
+{"title":"Check yourself: life cycles","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which life cycle suits clear, stable requirements with expensive late changes?","options":["Agile","Predictive","Kanban only","None"],"correct":1,"explanation":"Plan up front."},
+{"type":"single","prompt":"A new app with unknown features suits:","options":["Predictive","Agile","No method","Waterfall only"],"correct":1,"explanation":"Feedback-driven."},
+{"type":"single","prompt":"What does 'manage by exception' mean in PRINCE2?","options":["Ignore problems","The board steps in only when tolerances are exceeded","Never escalate","Daily board meetings"],"correct":1,"explanation":"Tolerances."},
+{"type":"single","prompt":"PMBOK 7 is organised around:","options":["Sprints","Principles and performance domains","Only Gantt charts","Code reviews"],"correct":1,"explanation":"12 principles, 8 domains."},
+{"type":"single","prompt":"Most real IT projects use:","options":["Pure waterfall","Pure Scrum","A hybrid approach","No approach"],"correct":2,"explanation":"Mix as needed."},
+{"type":"truefalse","prompt":"Agile means no planning is needed.","correct":false,"explanation":"Planning is continuous."}]}

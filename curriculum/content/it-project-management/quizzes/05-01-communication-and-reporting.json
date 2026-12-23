@@ -1,0 +1,7 @@
+{"title":"Check yourself: communication","pass_mark":70,"questions":[
+{"type":"single","prompt":"What should a status report lead with?","options":["Long activity lists","Where we are, risks and decisions needed","Team photos","Code samples"],"correct":1,"explanation":"Busy readers."},
+{"type":"single","prompt":"Watermelon reporting means:","options":["Fruit-themed slides","Green on the outside, red inside","Accurate reporting","Daily reports"],"correct":1,"explanation":"Hiding problems."},
+{"type":"single","prompt":"When should bad news be reported?","options":["At the end","Early, with a recovery plan","Never","Only if asked"],"correct":1,"explanation":"Manageable amber beats surprise red."},
+{"type":"single","prompt":"Every meeting should end with:","options":["Coffee","Actions with owners and dates","A new meeting","Nothing"],"correct":1,"explanation":"Send minutes."},
+{"type":"single","prompt":"A communication plan specifies:","options":["Only email addresses","What each audience gets, how often, how and from whom","The budget","The WBS"],"correct":1,"explanation":"Per stakeholder group."},
+{"type":"truefalse","prompt":"One identical message works for all audiences.","correct":false,"explanation":"Tailor to each group."}]}
