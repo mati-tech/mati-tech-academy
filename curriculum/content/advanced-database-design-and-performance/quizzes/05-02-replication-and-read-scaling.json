@@ -1,0 +1,7 @@
+{"title":"Check yourself: replication","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does streaming replication ship to standbys?","options":["SQL statements","WAL","CSV files","Backups"],"correct":1,"explanation":"They replay it."},
+{"type":"single","prompt":"Asynchronous replication risks:","options":["Slower writes","Losing the last committed transactions on failover","No reads","Split brain always"],"correct":1,"explanation":"The primary doesn't wait."},
+{"type":"single","prompt":"A user's change disappears on the next page load from a replica. Cause?","options":["A bug in SQL","Replication lag","Vacuum","Indexes"],"correct":1,"explanation":"Read-your-writes problem."},
+{"type":"single","prompt":"Which suits a near-zero-downtime major version upgrade?","options":["Logical replication","Synchronous streaming","pg_dump only","VACUUM FULL"],"correct":0,"explanation":"Works across versions."},
+{"type":"single","prompt":"An abandoned replication slot can:","options":["Speed up writes","Fill the primary's disk with WAL","Delete tables","Nothing"],"correct":1,"explanation":"Monitor slots."},
+{"type":"truefalse","prompt":"A replica is a sufficient backup.","correct":false,"explanation":"Mistakes replicate instantly; keep backups with PITR."}]}

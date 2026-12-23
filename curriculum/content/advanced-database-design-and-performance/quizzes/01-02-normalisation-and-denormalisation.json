@@ -1,0 +1,7 @@
+{"title":"Check yourself: normalisation","pass_mark":70,"questions":[
+{"type":"single","prompt":"A customer's city is repeated on every order row. Changing it in one row only causes:","options":["An update anomaly","A deadlock","Faster queries","Nothing"],"correct":0,"explanation":"Contradictory data."},
+{"type":"single","prompt":"Storing 'products: A, B, C' in one column violates:","options":["1NF","3NF only","BCNF only","Nothing"],"correct":0,"explanation":"Values must be atomic."},
+{"type":"single","prompt":"Why keep unit_price in order_items even though products has a price?","options":["Duplication by mistake","It's the historical price paid, a different fact","For indexing","It's required by SQL"],"correct":1,"explanation":"Current vs historical."},
+{"type":"single","prompt":"department_manager in an employees table violates:","options":["1NF","3NF (depends on department, not employee)","No rule","Primary key rules"],"correct":1,"explanation":"Transitive dependency."},
+{"type":"single","prompt":"What must every deliberate denormalisation have?","options":["Nothing","A single source of truth and a way to keep copies consistent","Triggers on every table","A NoSQL database"],"correct":1,"explanation":"Plan the sync."},
+{"type":"truefalse","prompt":"You should denormalise before measuring any performance problem.","correct":false,"explanation":"Measure first."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: query plans","pass_mark":70,"questions":[
+{"type":"single","prompt":"How should you read a plan tree?","options":["Top line only","From the innermost nodes outwards","Randomly","Only the costs"],"correct":1,"explanation":"Children feed parents."},
+{"type":"single","prompt":"A node shows actual time=0.05 ms with loops=100 000. Its total time is about:","options":["0.05 ms","5 seconds","50 ms","0.5 ms"],"correct":1,"explanation":"Multiply by loops."},
+{"type":"single","prompt":"Estimated rows 12, actual 85 000. This is:","options":["Fine","A serious misestimate","An index-only scan","A cache hit"],"correct":1,"explanation":"May cause bad join choices."},
+{"type":"single","prompt":"What fixes misestimates from correlated columns?","options":["DROP INDEX","CREATE STATISTICS (dependencies)","VACUUM FULL","More RAM"],"correct":1,"explanation":"Extended statistics."},
+{"type":"single","prompt":"'Sort Method: external merge Disk' indicates:","options":["An index-only scan","A sort spilling to disk","A join","A lock"],"correct":1,"explanation":"Consider work_mem or an index."},
+{"type":"truefalse","prompt":"EXPLAIN ANALYZE on a DELETE only shows the plan without deleting anything.","correct":false,"explanation":"It executes; wrap in a transaction and roll back."}]}

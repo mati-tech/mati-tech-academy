@@ -253,6 +253,9 @@ def test_real_content_is_valid():
     itpm = contents["it-project-management"]
     assert len(itpm.lessons) == 18 and all(l.quiz for l in itpm.lessons) and itpm.capstone
     assert sum(1 for l in itpm.lessons if l.practice) == 6
+    advdb = contents["advanced-database-design-and-performance"]
+    assert len(advdb.lessons) == 18 and all(l.quiz for l in advdb.lessons) and advdb.capstone
+    assert sum(1 for l in advdb.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

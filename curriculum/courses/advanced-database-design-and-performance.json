@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "slug": "advanced-database-design-and-performance",
+ "title": "Advanced Database Design and Performance",
+ "division": "database-systems",
+ "level": "advanced",
+ "summary": "Design and tune relational databases with PostgreSQL: normalisation trade-offs, constraints, B-tree and specialised indexes, query plans, joins, window functions, slow-query patterns, transactions, locking, MVCC, partitioning, replication, pooling, monitoring and data store choice.",
+ "audience": "Developers, data engineers and DBAs who already write SQL and want to design schemas and queries that stay correct and fast as data and traffic grow.",
+ "outcomes": [
+  "Design schemas with the right level of normalisation and strong constraints",
+  "Choose and design indexes and read query plans",
+  "Write efficient queries with joins, CTEs and window functions",
+  "Reason about transactions, isolation, locking and MVCC",
+  "Scale databases with partitioning, replication, pooling and caching",
+  "Monitor, tune and choose the right data store"
+ ],
+ "tools": [
+  "PostgreSQL 16 or later",
+  "psql or DBeaver",
+  "pg_stat_statements",
+  "Python 3 (optional)",
+  "Docker (optional)"
+ ],
+ "tags": [
+  "postgresql",
+  "database design",
+  "indexing",
+  "query optimisation",
+  "transactions",
+  "performance"
+ ],
+ "duration_hours": [
+  32,
+  42
+ ],
+ "prerequisites": [
+  "sql-database-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "PostgreSQL documentation",
+   "url": "https://www.postgresql.org/docs/current/"
+  },
+  {
+   "title": "Use The Index, Luke (Markus Winand)",
+   "url": "https://use-the-index-luke.com/"
+  },
+  {
+   "title": "Designing Data-Intensive Applications (Kleppmann)",
+   "url": "https://dataintensive.net/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Design",
+   "lessons": [
+    {
+     "title": "Why design and performance matter",
+     "objectives": [
+      "Explain how schema and query design affect performance",
+      "Describe how PostgreSQL stores and reads data",
+      "Set up a lab database"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Normalisation and denormalisation",
+     "objectives": [
+      "Apply normal forms up to BCNF",
+      "Recognise update anomalies",
+      "Denormalise deliberately for performance"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Constraints and data integrity",
+     "objectives": [
+      "Use keys, foreign keys, unique and check constraints",
+      "Choose data types carefully",
+      "Enforce rules in the database"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Indexing",
+   "lessons": [
+    {
+     "title": "How indexes work",
+     "objectives": [
+      "Explain B-tree structure and lookups",
+      "Describe index costs on writes",
+      "Know when indexes are and aren't used"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Designing indexes",
+     "objectives": [
+      "Design composite indexes with the right column order",
+      "Use covering, partial and expression indexes",
+      "Choose GIN, GiST and BRIN indexes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Reading query plans",
+     "objectives": [
+      "Read EXPLAIN and EXPLAIN ANALYZE output",
+      "Recognise scan and join types",
+      "Spot bad row estimates"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Queries",
+   "lessons": [
+    {
+     "title": "Joins and the query optimiser",
+     "objectives": [
+      "Explain nested loop, hash and merge joins",
+      "Understand statistics and the planner",
+      "Rewrite queries for better plans"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Window functions and CTEs",
+     "objectives": [
+      "Use window functions for rankings and running totals",
+      "Write CTEs and recursive queries",
+      "Know CTE performance behaviour"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Slow query patterns",
+     "objectives": [
+      "Avoid N+1 queries",
+      "Paginate efficiently with keyset pagination",
+      "Avoid non-sargable conditions"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Concurrency",
+   "lessons": [
+    {
+     "title": "Transactions and isolation levels",
+     "objectives": [
+      "Explain ACID",
+      "Compare isolation levels and their anomalies",
+      "Choose an isolation level"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Locking and deadlocks",
+     "objectives": [
+      "Explain row and table locks",
+      "Use SELECT FOR UPDATE and SKIP LOCKED",
+      "Prevent and diagnose deadlocks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "MVCC, vacuum and bloat",
+     "objectives": [
+      "Explain multiversion concurrency control",
+      "Understand vacuum and autovacuum",
+      "Detect and fix bloat"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Scaling",
+   "lessons": [
+    {
+     "title": "Partitioning",
+     "objectives": [
+      "Partition tables by range, list or hash",
+      "Use partition pruning",
+      "Manage partitions over time"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Replication and read scaling",
+     "objectives": [
+      "Explain streaming and logical replication",
+      "Handle replication lag",
+      "Plan failover and backups"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Connection pooling and caching",
+     "objectives": [
+      "Explain why connections are expensive",
+      "Use PgBouncer and application pools",
+      "Cache safely"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Operations and choices",
+   "lessons": [
+    {
+     "title": "Monitoring and tuning",
+     "objectives": [
+      "Use pg_stat_statements to find costly queries",
+      "Tune key configuration settings",
+      "Build a performance tuning routine"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Choosing data stores",
+     "objectives": [
+      "Use JSONB appropriately",
+      "Compare relational, document, key-value, columnar and search stores",
+      "Choose a store for a workload"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Diagnose and fix a slow system end to end",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

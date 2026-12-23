@@ -1,0 +1,7 @@
+{"title":"Check yourself: MVCC and vacuum","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does an UPDATE do in PostgreSQL?","options":["Overwrites the row in place","Writes a new row version and expires the old one","Deletes the table","Locks the database"],"correct":1,"explanation":"MVCC."},
+{"type":"single","prompt":"What does plain VACUUM do with dead tuples?","options":["Returns space to the OS","Marks the space reusable","Nothing","Copies the table"],"correct":1,"explanation":"VACUUM FULL rewrites the table."},
+{"type":"single","prompt":"Which most often prevents vacuum from cleaning up?","options":["Indexes","Long-running or idle-in-transaction sessions","Too much RAM","SSDs"],"correct":1,"explanation":"Old snapshots."},
+{"type":"single","prompt":"Why does autovacuum freeze old transaction IDs?","options":["To save disk","To avoid transaction ID wraparound","To speed up indexes","It doesn't"],"correct":1,"explanation":"32-bit counter."},
+{"type":"single","prompt":"For a huge, heavily updated table you should:","options":["Disable autovacuum","Lower its autovacuum scale factor","Run VACUUM FULL hourly","Drop indexes"],"correct":1,"explanation":"Vacuum earlier."},
+{"type":"truefalse","prompt":"VACUUM FULL is safe to run anytime on a busy production table.","correct":false,"explanation":"It takes an exclusive lock."}]}

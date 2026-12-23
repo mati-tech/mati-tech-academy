@@ -1,0 +1,7 @@
+{"title":"Check yourself: constraints","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why enforce rules with constraints rather than only in application code?","options":["It's faster to write","Every writer, including scripts and other services, is checked","Apps can't validate","No reason"],"correct":1,"explanation":"The database is the last line of defence."},
+{"type":"single","prompt":"Which type should store money?","options":["float","numeric","text","integer cents only in strings"],"correct":1,"explanation":"Exact decimal arithmetic."},
+{"type":"single","prompt":"Which constraint prevents double-booking a room?","options":["UNIQUE","EXCLUDE with range overlap","CHECK","NOT NULL"],"correct":1,"explanation":"Overlapping ranges."},
+{"type":"single","prompt":"What does PostgreSQL NOT index automatically?","options":["Primary keys","Unique constraints","Foreign key referencing columns","None of these"],"correct":2,"explanation":"Index them yourself."},
+{"type":"single","prompt":"How do you make emails unique regardless of case?","options":["UNIQUE (email)","A unique index on lower(email)","CHECK (email)","It's impossible"],"correct":1,"explanation":"Expression index."},
+{"type":"truefalse","prompt":"ON DELETE CASCADE is always the safest choice.","correct":false,"explanation":"It can delete far more than intended."}]}

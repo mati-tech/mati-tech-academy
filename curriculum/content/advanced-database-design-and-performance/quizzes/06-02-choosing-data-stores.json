@@ -1,0 +1,7 @@
+{"title":"Check yourself: data stores","pass_mark":70,"questions":[
+{"type":"single","prompt":"What index supports jsonb @> containment queries?","options":["B-tree","GIN","BRIN","Hash"],"correct":1,"explanation":"jsonb_path_ops or jsonb_ops."},
+{"type":"single","prompt":"Which fields should stay as typed columns rather than JSONB?","options":["Rarely used extras","Core, frequently filtered fields like price and foreign keys","Everything","Nothing"],"correct":1,"explanation":"Types and constraints."},
+{"type":"single","prompt":"Aggregating billions of rows for dashboards suits:","options":["Redis","A columnar store like ClickHouse","A graph database","A document store"],"correct":1,"explanation":"OLAP."},
+{"type":"single","prompt":"Money and inventory need:","options":["Eventual consistency","Transactions and constraints","No indexes","A cache only"],"correct":1,"explanation":"Relational strengths."},
+{"type":"single","prompt":"What's a hidden cost of adding another database?","options":["None","Security, backups, monitoring and keeping data in sync","Faster development always","Fewer queries"],"correct":1,"explanation":"Operational overhead."},
+{"type":"truefalse","prompt":"A NoSQL document store is always more scalable and simpler than PostgreSQL.","correct":false,"explanation":"It depends on the workload."}]}

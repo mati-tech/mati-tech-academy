@@ -1,0 +1,7 @@
+{"title":"Check yourself: locking","pass_mark":70,"questions":[
+{"type":"single","prompt":"In PostgreSQL, does a plain SELECT block an UPDATE of the same row?","options":["Yes","No","Only in serializable","Only with indexes"],"correct":1,"explanation":"MVCC: readers don't block writers."},
+{"type":"single","prompt":"Which clause lets queue workers avoid waiting for each other?","options":["FOR UPDATE NOWAIT","FOR UPDATE SKIP LOCKED","LIMIT","ORDER BY"],"correct":1,"explanation":"Skip locked rows."},
+{"type":"single","prompt":"The best way to prevent deadlocks is:","options":["Longer timeouts","Lock rows in a consistent order","More indexes","Read committed"],"correct":1,"explanation":"No cycles."},
+{"type":"single","prompt":"Why set lock_timeout in migrations?","options":["Faster DDL","So a waiting DDL doesn't block everyone queued behind it for long","It's required","To skip constraints"],"correct":1,"explanation":"Fail and retry instead."},
+{"type":"single","prompt":"A session shown as 'idle in transaction' for minutes is:","options":["Healthy","Suspicious: it may hold locks and snapshots","A deadlock","A replica"],"correct":1,"explanation":"Investigate."},
+{"type":"truefalse","prompt":"PostgreSQL resolves deadlocks by aborting one of the transactions.","correct":true,"explanation":"After deadlock_timeout."}]}

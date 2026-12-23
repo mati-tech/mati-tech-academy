@@ -1,0 +1,7 @@
+{"title":"Check yourself: transactions","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is PostgreSQL's default isolation level?","options":["Read uncommitted","Read committed","Repeatable read","Serializable"],"correct":1,"explanation":"Default."},
+{"type":"single","prompt":"Under repeatable read, a second SELECT in the same transaction sees:","options":["Others' new commits","The same snapshot as the first","Uncommitted data","Nothing"],"correct":1,"explanation":"One snapshot."},
+{"type":"single","prompt":"Which update avoids lost updates?","options":["Read in app, compute, write back","UPDATE ... SET balance = balance - 100","Two separate transactions","SELECT then INSERT"],"correct":1,"explanation":"Atomic in the database."},
+{"type":"single","prompt":"Write skew is prevented in PostgreSQL by:","options":["Read committed","Repeatable read","Serializable","Autocommit"],"correct":2,"explanation":"May abort transactions."},
+{"type":"single","prompt":"Applications using serializable must:","options":["Retry transactions that fail with serialization errors","Disable constraints","Avoid indexes","Use OFFSET"],"correct":0,"explanation":"SQLSTATE 40001."},
+{"type":"truefalse","prompt":"It's fine to keep a transaction open while waiting for a user to click a button.","correct":false,"explanation":"Keep transactions short."}]}

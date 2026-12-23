@@ -1,0 +1,7 @@
+{"title":"Check yourself: slow patterns","pass_mark":70,"questions":[
+{"type":"single","prompt":"Loading 100 orders then querying items once per order is:","options":["Keyset pagination","The N+1 problem","A semi-join","Normalisation"],"correct":1,"explanation":"101 queries."},
+{"type":"single","prompt":"Why does OFFSET 1000000 LIMIT 20 get slow?","options":["Network","The database reads and discards a million rows","Indexes break","Locks"],"correct":1,"explanation":"Use keyset pagination."},
+{"type":"single","prompt":"Which condition is sargable on an index on created_at?","options":["date(created_at) = '2026-12-01'","created_at >= '2026-12-01' AND created_at < '2026-12-02'","created_at::text LIKE '2026%'","extract(day from created_at) = 1"],"correct":1,"explanation":"Column left alone."},
+{"type":"single","prompt":"Keyset pagination needs:","options":["A unique tie-breaker in the sort key","No index","OFFSET","COUNT(*)"],"correct":0,"explanation":"Such as id."},
+{"type":"single","prompt":"How do you pass thousands of IDs efficiently?","options":["A huge IN list of literals","= ANY($1::bigint[]) or a temporary table","One query per ID","LIKE"],"correct":1,"explanation":"Array parameter."},
+{"type":"truefalse","prompt":"If each query takes 1 ms, an N+1 pattern with 500 items is harmless.","correct":false,"explanation":"500 round trips add up, especially under load."}]}

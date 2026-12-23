@@ -1,0 +1,16 @@
+{"title":"Final quiz: Advanced Database Design and Performance","pass_mark":70,"questions":[
+{"type":"single","prompt":"PostgreSQL stores tables and indexes in pages of:","options":["1 KB","8 KB","64 KB","1 MB"],"correct":1,"explanation":"8 KB."},
+{"type":"single","prompt":"Repeating a customer's city on every order row risks:","options":["Deadlocks","Update anomalies","Faster joins","Nothing"],"correct":1,"explanation":"Normalise."},
+{"type":"single","prompt":"Which type should hold money?","options":["float","numeric","text","bigint as string"],"correct":1,"explanation":"Exact decimals."},
+{"type":"single","prompt":"Index for WHERE customer_id = ? ORDER BY created_at DESC LIMIT 5:","options":["(created_at)","(customer_id, created_at DESC)","(total)","None"],"correct":1,"explanation":"Equality then sort."},
+{"type":"single","prompt":"Which condition can use an index on created_at?","options":["date(created_at) = '2026-12-01'","created_at >= '2026-12-01' AND created_at < '2026-12-02'","created_at::text LIKE '2026%'","extract(month from created_at) = 12"],"correct":1,"explanation":"Sargable."},
+{"type":"single","prompt":"Estimated rows 10, actual 100 000 suggests:","options":["A good plan","A misestimate: check statistics","Too many indexes","A deadlock"],"correct":1,"explanation":"ANALYZE or extended statistics."},
+{"type":"single","prompt":"Two large unsorted inputs joined on equality usually use:","options":["Nested loop","Hash join","Index only scan","Merge sort"],"correct":1,"explanation":"Build and probe."},
+{"type":"single","prompt":"Which gives a running total per city?","options":["GROUP BY city","sum(x) OVER (PARTITION BY city ORDER BY day)","DISTINCT","HAVING"],"correct":1,"explanation":"Window function."},
+{"type":"single","prompt":"Deep pages are slow with OFFSET. Use:","options":["Bigger OFFSET","Keyset pagination","COUNT(*)","No LIMIT"],"correct":1,"explanation":"Seek past the last key."},
+{"type":"single","prompt":"Which level prevents write skew in PostgreSQL?","options":["Read committed","Repeatable read","Serializable","None"],"correct":2,"explanation":"With retries."},
+{"type":"single","prompt":"Queue workers should claim jobs with:","options":["FOR UPDATE SKIP LOCKED","LOCK TABLE","SERIALIZABLE only","No transaction"],"correct":0,"explanation":"No waiting on each other."},
+{"type":"single","prompt":"What most often stops vacuum from removing dead tuples?","options":["Indexes","Long-running or idle-in-transaction sessions","SSDs","Constraints"],"correct":1,"explanation":"Old snapshots."},
+{"type":"single","prompt":"Old monthly log data should be removed by:","options":["DELETE","Detaching and dropping the partition","VACUUM FULL","UPDATE"],"correct":1,"explanation":"Instant, no bloat."},
+{"type":"single","prompt":"2 000 queries/s × 5 ms average need about how many busy connections?","options":["1","10","100","2 000"],"correct":1,"explanation":"Little's law."},
+{"type":"single","prompt":"In pg_stat_statements, optimise first the query with the largest:","options":["Mean time","Total time","Query length","Rows"],"correct":1,"explanation":"Calls × mean."}]}

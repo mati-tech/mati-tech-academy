@@ -1,0 +1,7 @@
+{"title":"Check yourself: joins","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which join suits one outer row and an indexed inner table?","options":["Hash join","Nested loop","Merge join","Cross join"],"correct":1,"explanation":"Index lookup per row."},
+{"type":"single","prompt":"Joining two large unsorted inputs on equality usually uses:","options":["Nested loop","Hash join","Index only scan","Sort"],"correct":1,"explanation":"Build and probe."},
+{"type":"single","prompt":"Why prefer EXISTS over JOIN + DISTINCT for 'has any order'?","options":["Shorter","It's a semi-join that stops at the first match","It's required","No difference"],"correct":1,"explanation":"Avoids building duplicates."},
+{"type":"single","prompt":"On SSDs, random_page_cost is often lowered because:","options":["SSDs are slow","Random reads are cheap, so index scans are underestimated otherwise","It saves disk","It's deprecated"],"correct":1,"explanation":"Default 4 assumes spinning disks."},
+{"type":"single","prompt":"Joining an int column to a text column:","options":["Is fine","Can prevent index use","Is faster","Creates an index"],"correct":1,"explanation":"Match data types."},
+{"type":"truefalse","prompt":"The best fix for a bad plan is usually to disable hash joins globally.","correct":false,"explanation":"Fix indexes and statistics instead."}]}

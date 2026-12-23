@@ -28,6 +28,7 @@ EXISTING = {
     "soc": "security-operations-and-incident-response",
     "stats": "statistics-for-data-analysis",
     "pm": "it-project-management",
+    "db-perf": "advanced-database-design-and-performance",
 }
 
 PLANNED = {

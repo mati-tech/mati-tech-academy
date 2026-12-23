@@ -1,0 +1,7 @@
+{"title":"Check yourself: pooling and caching","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why are many PostgreSQL connections costly?","options":["They're threads with no memory","Each is a process using memory and CPU, and contention grows","They're free","Only due to TLS"],"correct":1,"explanation":"Throughput can fall."},
+{"type":"single","prompt":"1 000 queries/s × 10 ms average needs about how many busy connections?","options":["1","10","100","1 000"],"correct":1,"explanation":"Little's law."},
+{"type":"single","prompt":"Which PgBouncer mode is usually used?","options":["Session","Transaction","Statement","None"],"correct":1,"explanation":"Best multiplexing with compatibility caveats."},
+{"type":"single","prompt":"What breaks under transaction pooling?","options":["Simple SELECTs","Session-level SET and advisory locks","Transactions","Indexes"],"correct":1,"explanation":"Session state doesn't carry over."},
+{"type":"single","prompt":"What's essential for any cache?","options":["Infinite TTL","An invalidation strategy","No monitoring","Caching balances"],"correct":1,"explanation":"Avoid stale data."},
+{"type":"truefalse","prompt":"Raising max_connections to 5 000 is the best fix for connection errors.","correct":false,"explanation":"Pool connections instead."}]}

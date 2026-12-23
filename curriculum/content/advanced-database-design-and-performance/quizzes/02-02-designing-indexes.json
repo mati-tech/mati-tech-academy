@@ -1,0 +1,7 @@
+{"title":"Check yourself: designing indexes","pass_mark":70,"questions":[
+{"type":"single","prompt":"For WHERE customer_id = ? ORDER BY created_at DESC, the best index is:","options":["(created_at, customer_id)","(customer_id, created_at DESC)","(total)","Two separate indexes only"],"correct":1,"explanation":"Equality first, then sort."},
+{"type":"single","prompt":"What does INCLUDE add to an index?","options":["Uniqueness","Extra columns for index-only scans","A filter","Compression"],"correct":1,"explanation":"Covering index."},
+{"type":"single","prompt":"Most orders are delivered; queries target pending ones. Use:","options":["A partial index WHERE status = 'pending'","A hash index on status","No index","A BRIN index"],"correct":0,"explanation":"Small and targeted."},
+{"type":"single","prompt":"Which index type supports LIKE '%abc%' with pg_trgm?","options":["B-tree","GIN (trigram)","BRIN","Hash"],"correct":1,"explanation":"Trigram GIN."},
+{"type":"single","prompt":"Which index suits a huge append-only log queried by time ranges?","options":["BRIN","Hash","GIN","None"],"correct":0,"explanation":"Tiny and range-friendly."},
+{"type":"truefalse","prompt":"An index on (a) is useful even when an index on (a, b) exists.","correct":false,"explanation":"Usually redundant."}]}

@@ -1230,5 +1230,26 @@
   "school": "project-program-management",
   "description": "Engages stakeholders, reports progress honestly, leads project teams and closes projects with handover and lessons learned.",
   "evidence": "Delivers status reports, a communication plan and a closure report for a real project."
+ },
+ {
+  "slug": "database-schema-design",
+  "name": "Database schema design",
+  "school": "database-systems",
+  "description": "Designs normalised, well-constrained relational schemas and denormalises deliberately for performance.",
+  "evidence": "Designs a schema with constraints and justified trade-offs for a realistic application."
+ },
+ {
+  "slug": "query-performance-tuning",
+  "name": "Query performance tuning",
+  "school": "database-systems",
+  "description": "Designs indexes, reads query plans and rewrites queries to make them fast, using monitoring data.",
+  "evidence": "Measurably speeds up slow queries with indexes and rewrites, explained with plans."
+ },
+ {
+  "slug": "database-concurrency-scaling",
+  "name": "Database concurrency and scaling",
+  "school": "database-systems",
+  "description": "Applies transactions, isolation, locking and MVCC correctly and scales databases with partitioning, replication and pooling.",
+  "evidence": "Builds a concurrent workload that stays correct, and a scaling plan with replication and partitioning."
  }
 ]

@@ -1,0 +1,7 @@
+{"title":"Check yourself: design and performance","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is PostgreSQL's unit of storage for tables and indexes?","options":["1 KB row","8 KB page","1 MB block","A file per row"],"correct":1,"explanation":"Pages are read and cached."},
+{"type":"single","prompt":"Without an index, finding rows by customer_id requires:","options":["An index scan","A sequential scan of every page","Nothing","A join"],"correct":1,"explanation":"The heap is unordered."},
+{"type":"single","prompt":"What does EXPLAIN ANALYZE do?","options":["Only shows the plan","Runs the query and reports actual plan, rows and time","Deletes data","Creates indexes"],"correct":1,"explanation":"With BUFFERS it shows pages."},
+{"type":"single","prompt":"Why test with realistic data volumes?","options":["Small tables are illegal","Plans and timings change dramatically with size","It's faster","No reason"],"correct":1,"explanation":"100 rows tell you nothing about 10 million."},
+{"type":"single","prompt":"Every write also goes to:","options":["The WAL","The browser","DNS","Nothing else"],"correct":0,"explanation":"Write-ahead log."},
+{"type":"truefalse","prompt":"An index always makes every query on that column faster.","correct":false,"explanation":"For conditions matching most rows, a sequential scan is cheaper."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: monitoring and tuning","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which matters most when choosing what to optimise?","options":["Slowest single run","Total time (calls × mean)","Query length","Number of joins"],"correct":1,"explanation":"Overall cost."},
+{"type":"single","prompt":"What does pg_stat_statements provide?","options":["Backups","Aggregated statistics per normalised query","Replication","Locks"],"correct":1,"explanation":"Calls, times, rows, buffers."},
+{"type":"single","prompt":"A typical starting value for shared_buffers is:","options":["1% of RAM","About 25% of RAM","100% of RAM","1 MB"],"correct":1,"explanation":"The OS cache does the rest."},
+{"type":"single","prompt":"Why is a huge global work_mem dangerous?","options":["It slows reads","It applies per operation and per connection, risking out-of-memory","It disables indexes","It's ignored"],"correct":1,"explanation":"Multiplies under load."},
+{"type":"single","prompt":"Which view helps find unused indexes?","options":["pg_stat_user_indexes","pg_settings","pg_roles","pg_tablespace"],"correct":0,"explanation":"idx_scan."},
+{"type":"truefalse","prompt":"Configuration tuning should come before fixing slow queries.","correct":false,"explanation":"Queries and app patterns first."}]}

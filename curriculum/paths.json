@@ -1453,9 +1453,7 @@
      "course": "monitoring-and-observability"
     },
     {
-     "title": "Advanced database design and performance",
-     "division": "database-systems",
-     "note": "Coming soon.",
+     "course": "advanced-database-design-and-performance",
      "optional": true
     }
    ]
@@ -1497,9 +1495,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Advanced database design and performance",
-     "division": "database-systems",
-     "note": "Coming soon."
+     "course": "advanced-database-design-and-performance"
     },
     {
      "course": "introduction-to-cybersecurity",
@@ -1542,9 +1538,7 @@
      "course": "git-development-workflow"
     },
     {
-     "title": "Advanced database design and performance",
-     "division": "database-systems",
-     "note": "Coming soon."
+     "course": "advanced-database-design-and-performance"
     },
     {
      "title": "NoSQL databases",

@@ -1,0 +1,7 @@
+{"title":"Check yourself: windows and CTEs","pass_mark":70,"questions":[
+{"type":"single","prompt":"How do window functions differ from GROUP BY?","options":["They delete rows","They compute across related rows without collapsing them","They're slower always","No difference"],"correct":1,"explanation":"Each row keeps its identity."},
+{"type":"single","prompt":"Which function gives the previous row's value?","options":["lead()","lag()","rank()","ntile()"],"correct":1,"explanation":"lag looks back."},
+{"type":"single","prompt":"sum(revenue) OVER (PARTITION BY city ORDER BY day) gives:","options":["A grand total","A running total per city","A rank","The previous day"],"correct":1,"explanation":"Cumulative within the partition."},
+{"type":"single","prompt":"Since PostgreSQL 12, a CTE referenced once is usually:","options":["Always materialised","Inlined into the main query","Ignored","Cached forever"],"correct":1,"explanation":"Use MATERIALIZED to force."},
+{"type":"single","prompt":"Which query walks an org chart of unknown depth?","options":["GROUP BY","WITH RECURSIVE","DISTINCT","UNION only"],"correct":1,"explanation":"Anchor plus recursive step."},
+{"type":"truefalse","prompt":"rank() and row_number() always return the same values.","correct":false,"explanation":"They differ on ties."}]}

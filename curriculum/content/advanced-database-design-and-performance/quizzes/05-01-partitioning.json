@@ -1,0 +1,7 @@
+{"title":"Check yourself: partitioning","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is partition pruning?","options":["Deleting rows","Skipping partitions that can't match the query","Rebuilding indexes","Vacuuming"],"correct":1,"explanation":"Only relevant partitions are scanned."},
+{"type":"single","prompt":"A log table partitioned by month needs old data removed. Best approach:","options":["DELETE old rows","Detach and drop the old partition","VACUUM FULL","TRUNCATE everything"],"correct":1,"explanation":"Instant and no bloat."},
+{"type":"single","prompt":"Queries filter by user_id but the table is partitioned by created_at. Effect?","options":["Faster","Every partition must be checked","Partitions merge","Errors"],"correct":1,"explanation":"Key not in the condition."},
+{"type":"single","prompt":"Which partitioning spreads rows evenly without a natural range?","options":["Range","List","Hash","None"],"correct":2,"explanation":"By hash of the key."},
+{"type":"single","prompt":"A primary key on a partitioned table must:","options":["Be a UUID","Include the partition key","Exclude dates","Be absent"],"correct":1,"explanation":"Uniqueness is enforced per partition."},
+{"type":"truefalse","prompt":"Every table over a million rows should be partitioned.","correct":false,"explanation":"Partition only with a clear need."}]}

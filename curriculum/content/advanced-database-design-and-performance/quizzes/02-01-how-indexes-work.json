@@ -1,0 +1,7 @@
+{"title":"Check yourself: how indexes work","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why is a B-tree lookup fast even for a billion rows?","options":["It caches everything","The tree is shallow, so only a few pages are read","It uses hashing","It reads in parallel"],"correct":1,"explanation":"Logarithmic depth."},
+{"type":"single","prompt":"Which query can't use an index on email?","options":["WHERE email = 'a@b.c'","WHERE lower(email) = 'a@b.c'","ORDER BY email LIMIT 10","WHERE email > 'm'"],"correct":1,"explanation":"Function on the column."},
+{"type":"single","prompt":"For a condition matching 50% of rows, the planner usually chooses:","options":["Index scan","Sequential scan","No plan","A hash index"],"correct":1,"explanation":"It reads most pages anyway."},
+{"type":"single","prompt":"What do indexes cost?","options":["Nothing","Slower writes, storage and memory","Only CPU on reads","Network bandwidth"],"correct":1,"explanation":"Every write updates every index."},
+{"type":"single","prompt":"Which view shows how often an index is used?","options":["pg_stat_user_indexes","pg_class","pg_settings","information_schema.tables"],"correct":0,"explanation":"idx_scan."},
+{"type":"truefalse","prompt":"A B-tree index can speed up LIKE '%abc%'.","correct":false,"explanation":"Use a trigram GIN index."}]}
