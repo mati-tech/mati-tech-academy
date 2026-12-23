@@ -17,15 +17,15 @@ Last updated: 2026-12-16, by Claude (Anthropic), working for the owner, Mati.
 ## 1. Progress
 
 ```text
-Overall               [████████▎░░░░░░░░░░░]  41 %  done · 59 % left
+Overall               [█████████▏░░░░░░░░░░]  46 %  done · 54 % left
 Platform (phases 0–10) [███████▎░░░░░░░░░░░░]  36 %  done · 64 % left
-Course catalogue      [█████████▎░░░░░░░░░░]  46 %  done · 54 % left   (52 of 113 courses built)
+Course catalogue      [███████████░░░░░░░░░]  55 %  done · 45 % left   (62 of 113 courses built)
 ```
 
 How the numbers are calculated (recalculate them whenever you change something):
 
 - **Platform** has 12 phases, each worth an equal share (section 3). Finished phases count 1. A partly finished phase counts its estimated fraction: Phase 3 counts 0.3. That gives (4 + 0.3) / 12 = 36 %.
-- **Course catalogue**: courses with full content in `curriculum/content/` divided by all courses the 77 learning paths need. That's 52 built plus 61 planned, so 52 / 113 = 46 %. `python tools/courses_to_build.py` prints both numbers.
+- **Course catalogue**: courses with full content in `curriculum/content/` divided by all courses the 77 learning paths need. That's 62 built plus 51 planned, so 62 / 113 = 55 %. `python tools/courses_to_build.py` prints both numbers.
 - **Overall** is the average of the two, at 50 % each.
 - **Bars**: 20 characters, each worth 5 %. Use █ for every full 5 %, one partial block (▏▎▍▌▋▊▉) for the remainder, and ░ for the rest.
 
@@ -125,9 +125,9 @@ Status key: ✅ done · 🟡 partly done · ⬜ not started. The plan comes from
 - [ ] Legal decision on where Russian students' personal data is stored (152-ФЗ; the data is currently in Frankfurt)
 - [ ] Backups and monitoring routine
 
-### Content track (runs alongside all phases): build every course 🟡 52 / 113
-- [x] 52 courses written in full (35 published; the 17 added on 2026-12-20, 2026-12-22 and 2026-12-23 wait for Mati to publish them). List in section 6
-- [ ] 61 planned courses still to write. `docs/COURSES_TO_BUILD.md` is the ordered list (regenerate it with the tools in section 4).
+### Content track (runs alongside all phases): build every course 🟡 62 / 113
+- [x] 62 courses written in full (35 published; the 27 added on 2026-12-20, 2026-12-22 and 2026-12-23 wait for Mati to publish them). List in section 6
+- [ ] 51 planned courses still to write. `docs/COURSES_TO_BUILD.md` is the ordered list (regenerate it with the tools in section 4).
 
 ## 4. How the repository is organised
 
@@ -174,7 +174,7 @@ agent.md                       this file
   Render deploys automatically only when CI is green. If CI fails, fix it straight away.
 - Database changes: add a new file in `app/migrations/` and append it to `MIGRATIONS` in `app/db.py`. Only add tables and columns.
 
-### Building a course (the routine used for all 52 so far)
+### Building a course (the routine used for all 62 so far)
 1. Pick the next course from the top of `docs/COURSES_TO_BUILD.md`. Mati usually asks for two at a time.
 2. Write the outline in `curriculum/courses/<slug>.json`. Fields: `schema` 1, slug, title, division, level, **summary of at most 300 characters**, audience, outcomes, tools, tags, `duration_hours` as `[min, max]`, prerequisites (existing course slugs), sources, and 6 modules of 3 lessons each `{title, objectives, minutes}`. Then `status: "outline"` and `language: "en"`. Copy an existing outline as a template.
 3. Add new skills to `curriculum/skills.json`: append, never reorder, `indent=1`, `ensure_ascii=False`, and a trailing newline. Then write `content/<slug>/skills.json`.
@@ -186,6 +186,7 @@ agent.md                       this file
 7. **Run every code example and paste the real output.** Put a ```` ```text ```` block containing only `@@RUN@@` after the code, then run the matching filler:
    - `python tools/fill_outputs/python.py <lesson.md>`
    - `python tools/fill_outputs/javascript.py <lesson.md>` (runs through Node)
+   - `python tools/fill_outputs/react.py <lesson.md>` (```jsx/```tsx blocks rendered with React 19 and react-dom/server through `tsx`; there is no DOM, so interactive behaviour is shown but not run). This filler and `javascript.py` print a note instead of failing when other @@RUN@@ blocks remain for another filler, so run several fillers on one file in turn.
    - `python tools/fill_outputs/c.py <lesson.md>`
    - `python tools/fill_outputs/files_and_shell.py <lesson.md>`
    - `python tools/fill_outputs/cpp.py <lesson.md>` (```cpp blocks, g++ -std=c++23 -Wall -Wextra; fails on any warning)
@@ -212,20 +213,20 @@ agent.md                       this file
 
 ## 6. What exists today
 
-### Courses built (52; 35 published)
+### Courses built (62; 35 published)
 
 | Area | Courses |
 | --- | --- |
 | Foundations | Computer Fundamentals; Programming Fundamentals with Python; Web Foundations; Networking Fundamentals; Linux Fundamentals; SQL and Database Fundamentals; Introduction to Cybersecurity; Git and Software Development Workflow |
 | Professional skills, testing | Communication and Teamwork for Engineers; Software Testing Fundamentals |
-| Programming | C Programming; C++ Programming*; JavaScript in Depth; C# Programming; Shell Scripting and Automation; Web APIs with Python and FastAPI |
+| Programming | C Programming; C++ Programming*; JavaScript in Depth; C# Programming; Shell Scripting and Automation; Web APIs with Python and FastAPI; Building Apps with React* |
 | Maths and AI | Linear Algebra for Computing; Mathematics for Machine Learning; Machine Learning Foundations; Deep Learning; AI Video Creation; Building Applications with LLMs* |
-| Data, management, research | Data Visualisation and Dashboards*; Statistics for Data Analysis*; Agile and Scrum in Practice*; IT Project Management*; Research Methods and Scientific Writing* |
-| Software engineering | Object-Oriented Design*; Software Architecture*; Game Development with a Game Engine*; Advanced Database Design and Performance* |
-| Hardware, embedded | Computer Architecture and Assembly; Embedded Systems Programming; PC Hardware and Troubleshooting; Digital Electronics* |
-| Networking, security | Network Security and Monitoring; Routing and Switching; Cloud Security; Identity and Access Management*; Security Operations and Incident Response*; Reverse Engineering Fundamentals*; Secure Coding and Application Security* |
+| Data, management, research | Data Visualisation and Dashboards*; Statistics for Data Analysis*; Data Analysis with pandas*; Scientific Computing with Python*; Agile and Scrum in Practice*; IT Project Management*; Research Methods and Scientific Writing* |
+| Software engineering, architecture, leadership | Object-Oriented Design*; Software Architecture*; Solutions Architecture*; Technical Leadership*; Game Development with a Game Engine*; Advanced Database Design and Performance* |
+| Hardware, embedded, IoT | Computer Architecture and Assembly; Embedded Systems Programming; PC Hardware and Troubleshooting; Digital Electronics*; IoT Systems and Edge Computing* |
+| Networking, security | Network Security and Monitoring; Routing and Switching; Network Services and Troubleshooting*; Cloud Security; Identity and Access Management*; Security Operations and Incident Response*; Reverse Engineering Fundamentals*; Secure Coding and Application Security*; Security Governance, Risk and Compliance* |
 | Cloud, DevOps | Cloud Fundamentals; Cloud Architecture and Design; Containers with Docker; Kubernetes Fundamentals; Infrastructure as Code; CI/CD Pipelines; Monitoring and Observability; System Design |
-| IT administration | Windows and Active Directory Administration; Storage, Backup and Data Centres* |
+| IT administration | Windows and Active Directory Administration; Storage, Backup and Data Centres*; Help Desk Practice and ITSM*; Managing Devices and Endpoints* |
 
 \* Built on 2026-12-20, 2026-12-22 or 2026-12-23, not yet published in the app.
 
@@ -237,14 +238,14 @@ Authoring with 11 block types; quizzes; homework with grading; gradebook; announ
 ## 7. Next tasks (in order)
 
 0. **Render is suspended** ("Free Tier Usage Exceeded" since 2026-12-17; 9 free services share the account's free hours). Nothing deploys until Mati frees hours, moves the service or upgrades. Then the import creates the new courses as outlines.
-1. **Ask Mati to publish** the 17 courses built on 2026-12-20, 2026-12-22 and 2026-12-23 (Teach → Publish course), then confirm on Neon that 52 are published.
+1. **Ask Mati to publish** the 27 courses built on 2026-12-20, 2026-12-22 and 2026-12-23 (Teach → Publish course), then confirm on Neon that 62 are published.
 2. **Speed**: fix the N+1 query patterns (`/api/catalog` about 148 queries, `/api/skills` about 168, a course page about 35, and the startup import about 1,650 queries even when nothing changed). Batch the queries and skip unchanged courses using a content hash. Also keep Render and Neon in the same region (Frankfurt).
 3. **Courses** (top of `docs/COURSES_TO_BUILD.md`), two at a time:
-   - Building apps with React
-   - Data analysis with pandas
-   - Help desk practice and ITSM
-   - Managing devices and endpoints
-   - then the other courses needed by 2 paths
+   - Technology product management
+   - Security architecture
+   - Computer vision
+   - Malware analysis in a safe lab
+   - then Parallel and high-performance computing, Performance testing and tuning, and the rest of the list
 4. **Phase 3**: in-app review workflow and content versioning, then new block types (math, table, code exercise and poll first).
 5. **Verify the C# course examples** with a real .NET SDK (`dotnet run`). They were written without a compiler and checked by hand only.
 6. Decide with Mati: a separate "Digital Media & Content Creation" school? (AI Video Creation is filed under Artificial Intelligence for now.)
@@ -266,6 +267,12 @@ Authoring with 11 block types; quizzes; homework with grading; gradebook; announ
   - Reverse Engineering Fundamentals: Ghidra, ltrace, YARA and Frida aren't installed; gcc, objdump, readelf, GDB, strace and AddressSanitizer outputs are real. The YARA rule was checked with a small Python stand-in, not YARA itself.
   - Secure Coding and Application Security: Semgrep, ZAP and Gitleaks weren't run; the Python examples (sqlite3 injection, JWT checks, AES-GCM with `cryptography`, scrypt, SSRF and path checks) ran.
   - Storage, Backup and Data Centres: no root, so mdadm, LVM, ZFS, fio, smartctl and restic weren't run; tar incremental backups, restore tests, hard-link snapshots and the Python calculations ran.
+  - Building Apps with React: no jsdom or React Testing Library here, so interactive behaviour (clicks, effects in a browser) and RTL tests weren't run; server-rendered output from react-dom/server and the TypeScript checks are real.
+  - Data Analysis with pandas: pyarrow isn't installed, so Parquet examples weren't run (CSV, Excel via openpyxl and all pandas outputs are real, pandas 3).
+  - IoT Systems and Edge Computing: no MQTT broker, paho, LoRa or real devices; MQTT topic matching, payload packing, LoRa airtime, edge processing, certificates and Ed25519 firmware signing are real Python runs.
+  - Managing Devices and Endpoints: no Windows, Intune or pwsh here, so PowerShell, Intune and Graph examples follow Microsoft docs; the Python reports and the YAML/XML snippets were checked.
+  - Network Services and Troubleshooting: no dig, tcpdump, nginx, ss or root here; curl/nc failures, the DNS wire-format server, TLS certificate checks, the pcap analysis and all calculations are real runs. The NIST SP 800-88 Rev. 2 link in the endpoint course couldn't be re-checked (web fetch limit hit).
+  - Scientific Computing with Python: Numba and SymPy aren't installed, so the Numba kernel is shown but not run; NumPy, SciPy, matplotlib and pytest outputs are real.
 - The Render service is suspended for exceeding free-tier hours (since 2026-12-17). See section 7.
 - `tests/test_curriculum.py` asserts the exact number of paths (77). Update it when you add or remove a path.
 
@@ -281,6 +288,22 @@ Newest first. Every agent adds an entry for every task.
 - Not verified or left open:
 - Next:
 ```
+
+### 2026-12-23 (later): Claude: 10 more courses (second batch)
+- What I did: Mati asked again for 10 more courses. Built the next 10 from `docs/COURSES_TO_BUILD.md`, each with 18 lessons, 18 quizzes (15 questions in the final one), 6 practice tasks, a capstone and 3 new skills:
+  - Building Apps with React (`building-apps-with-react`, key `react`, 4f2d945), with the new `tools/fill_outputs/react.py`
+  - Data Analysis with pandas (`data-analysis-with-pandas`, `pandas`, 41f982d)
+  - Help Desk Practice and ITSM (`help-desk-practice-and-itsm`, `helpdesk`, d2d103b)
+  - IoT Systems and Edge Computing (`iot-systems-and-edge-computing`, `iot`, 0416bef; outline objectives synced in 03bf1f5)
+  - Managing Devices and Endpoints (`managing-devices-and-endpoints`, `endpoint`, d4ad72a)
+  - Network Services and Troubleshooting (`network-services-and-troubleshooting`, `net-services`, cb3a4c7)
+  - Scientific Computing with Python (`scientific-computing-with-python`, `sci-py`, f9340fc)
+  - Security Governance, Risk and Compliance (`security-governance-risk-and-compliance`, `grc`, 39da97a)
+  - Solutions Architecture (`solutions-architecture`, `solutions`, d4f5759)
+  - Technical Leadership (`technical-leadership`, `lead`, 13311f9)
+- Checked: validator and 22 tests after every course; CI green for the commits checked so far (through d4ad72a). Every Python, shell, JSX/TSX and pytest example ran here with real output; text and quiz answers were corrected wherever the output differed (for example availability figures, SVD rank, decision-matrix winner, sampling sizes).
+- Not verified or left open: see section 8 (React interactivity, Parquet, MQTT/devices, PowerShell/Intune, dig/tcpdump/nginx, Numba). Many older outlines have lesson objectives that differ slightly from the lesson front matter; the new courses' outlines were synced to the lessons, older ones were left alone. The courses are imported as outlines once Render deploys again and then need publishing by Mati.
+- Next: Technology product management, Security architecture, Computer vision, Malware analysis in a safe lab; the N+1 query fix.
 
 ### 2026-12-23: Claude: 10 more courses
 - What I did: Mati asked for 10 more courses. Built, each with 18 lessons, 18 quizzes, 6 practice tasks, a capstone and 3 skills (one existing skill reused in AppSec):
