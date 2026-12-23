@@ -1,0 +1,7 @@
+{"title":"Check yourself: resilience","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does an open circuit breaker do?","options":["Retries faster","Fails fast without calling the dependency","Calls twice","Disables logging"],"correct":1,"explanation":"Gives the dependency room to recover."},
+{"type":"single","prompt":"Why add jitter to retries?","options":["Security","So clients don't retry in synchronised waves","To make them slower","Required by HTTP"],"correct":1,"explanation":"Avoid thundering herds."},
+{"type":"single","prompt":"Separate connection pools per dependency are an example of:","options":["Bulkheads","Sagas","CQRS","Outbox"],"correct":0,"explanation":"Isolation."},
+{"type":"single","prompt":"In the simulation, about how many of 20 calls reached the dependency?","options":["20","Fewer, because the breaker failed fast while open","0","40"],"correct":1,"explanation":"Fail fast while open."},
+{"type":"single","prompt":"Which operations are safe to retry automatically?","options":["Any","Idempotent ones","Card charges without keys","None"],"correct":1,"explanation":"Avoid duplicates."},
+{"type":"truefalse","prompt":"Unlimited retries at every layer help during outages.","correct":false,"explanation":"They amplify load."}]}

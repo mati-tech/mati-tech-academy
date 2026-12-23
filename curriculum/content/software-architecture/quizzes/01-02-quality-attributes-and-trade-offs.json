@@ -1,0 +1,7 @@
+{"title":"Check yourself: quality attributes","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is a well-formed quality requirement?","options":["The system must be fast","p99 latency under 500 ms at 2,000 submissions per minute","The system must be secure","Use microservices"],"correct":1,"explanation":"Measurable scenario."},
+{"type":"single","prompt":"About how much downtime per month does 99.9% allow?","options":["7 hours","44 minutes","4 minutes","26 seconds"],"correct":1,"explanation":"0.1% of 730 hours."},
+{"type":"single","prompt":"Five serial dependencies, each 99.9–99.99% available, give a path availability that is:","options":["Higher than each","Lower than each (they multiply)","Exactly 99.99%","Unrelated"],"correct":1,"explanation":"About 99.69% here."},
+{"type":"single","prompt":"In a utility tree, which scenarios drive the architecture most?","options":["Low importance, low difficulty","High importance, high difficulty","Any","Medium ones"],"correct":1,"explanation":"(H, H)."},
+{"type":"single","prompt":"Caching to improve performance often costs:","options":["Nothing","Complexity and consistency concerns","Security only","Availability always"],"correct":1,"explanation":"A trade-off."},
+{"type":"truefalse","prompt":"You should maximise every quality attribute.","correct":false,"explanation":"They conflict; prioritise."}]}

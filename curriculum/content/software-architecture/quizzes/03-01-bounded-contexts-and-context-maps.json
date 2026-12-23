@@ -1,0 +1,7 @@
+{"title":"Check yourself: bounded contexts","pass_mark":70,"questions":[
+{"type":"single","prompt":"Payments and email for most businesses are:","options":["Core subdomains","Generic subdomains","Bounded contexts","Aggregates"],"correct":1,"explanation":"Buy or reuse."},
+{"type":"single","prompt":"A sign of separate bounded contexts is:","options":["Same database","The same word meaning different things to different experts","Same programming language","Same team"],"correct":1,"explanation":"Language boundaries."},
+{"type":"single","prompt":"Translating a vendor's model into your own at the boundary is an:","options":["Shared kernel","Anticorruption layer","Conformist relationship","Partnership"],"correct":1,"explanation":"Protects your model."},
+{"type":"single","prompt":"Simply adopting an upstream's model is:","options":["Conformist","ACL","Separate ways","Open host"],"correct":0,"explanation":"Downstream conforms."},
+{"type":"single","prompt":"Contexts should usually integrate through:","options":["Shared tables","Events and published APIs","Copying code","Global variables"],"correct":1,"explanation":"Keep models independent."},
+{"type":"truefalse","prompt":"A single canonical model for the whole enterprise is a DDD best practice.","correct":false,"explanation":"Each context keeps its own model."}]}

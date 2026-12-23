@@ -1,0 +1,7 @@
+{"title":"Check yourself: what architecture is","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is most clearly an architectural decision?","options":["Naming a variable","Splitting the system into services that own their data","Choosing a loop type","Formatting code"],"correct":1,"explanation":"Broad impact, costly to change."},
+{"type":"single","prompt":"Architecture is shaped mostly by:","options":["The number of features","Quality attributes like scalability and availability","The programming language","Code style"],"correct":1,"explanation":"How well, not just what."},
+{"type":"single","prompt":"A 'big ball of mud' is:","options":["A microservice","A system without recognisable structure","A database","A pattern"],"correct":1,"explanation":"Accidental architecture."},
+{"type":"single","prompt":"Choosing Kafka and Kubernetes before understanding requirements is:","options":["Best practice","Technology-first thinking, a common mistake","Required for cloud","ADR practice"],"correct":1,"explanation":"Requirements first."},
+{"type":"single","prompt":"In agile teams, architecture should:","options":["Be fixed at the start","Evolve, with key decisions made deliberately at the right moment","Be avoided","Be outsourced"],"correct":1,"explanation":"Evolutionary architecture."},
+{"type":"truefalse","prompt":"Every system has an architecture, even if nobody designed it deliberately.","correct":true,"explanation":"Accidental architecture exists too."}]}

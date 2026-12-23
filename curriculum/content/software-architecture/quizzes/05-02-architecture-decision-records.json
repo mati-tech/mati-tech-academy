@@ -1,0 +1,7 @@
+{"title":"Check yourself: ADRs","pass_mark":70,"questions":[
+{"type":"single","prompt":"An ADR's consequences section should include:","options":["Only benefits","Both what becomes easier and what becomes harder","Code","Meeting notes"],"correct":1,"explanation":"Honest trade-offs."},
+{"type":"single","prompt":"To change an accepted decision you should:","options":["Edit the old ADR","Write a new ADR that supersedes it","Delete it","Ignore it"],"correct":1,"explanation":"Keep history."},
+{"type":"single","prompt":"Which decision deserves an ADR?","options":["Bumping a patch version","Adopting the transactional outbox for all services","Renaming a variable","Fixing a typo"],"correct":1,"explanation":"Significant, cross-team."},
+{"type":"single","prompt":"Where should ADRs live?","options":["In chat","In the repository with the code","In a personal notebook","Nowhere"],"correct":1,"explanation":"Versioned and reviewed."},
+{"type":"single","prompt":"Good decisions start from:","options":["Personal preference","Quality attribute scenarios and constraints","Hype","The newest tool"],"correct":1,"explanation":"Drivers."},
+{"type":"truefalse","prompt":"Recording when to revisit a decision is useful.","correct":true,"explanation":"Assumptions change."}]}

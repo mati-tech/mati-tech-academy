@@ -1,0 +1,7 @@
+{"title":"Check yourself: evolving architecture","pass_mark":70,"questions":[
+{"type":"single","prompt":"The strangler fig pattern:","options":["Rewrites everything at once","Routes capabilities one by one to new components","Deletes the database","Freezes features"],"correct":1,"explanation":"Incremental replacement."},
+{"type":"single","prompt":"Branch by abstraction avoids:","options":["Interfaces","Long-lived feature branches","Testing","Feature flags"],"correct":1,"explanation":"Work in main behind an abstraction."},
+{"type":"single","prompt":"What did shadow comparison reveal?","options":["Nothing","A pricing rule difference for large orders","A crash","Faster code"],"correct":1,"explanation":"Found before customers saw it."},
+{"type":"single","prompt":"What should usually be extracted first?","options":["The hardest, most coupled core","A capability with clear boundaries and business value","Everything","The database"],"correct":1,"explanation":"Early wins, low risk."},
+{"type":"single","prompt":"Hotspot analysis combines:","options":["Colour and size","Change frequency and complexity","Team size and budget","Latency and cost"],"correct":1,"explanation":"Where improvement pays most."},
+{"type":"truefalse","prompt":"Big-bang rewrites are usually the safest way to modernise.","correct":false,"explanation":"Incremental migration is safer."}]}

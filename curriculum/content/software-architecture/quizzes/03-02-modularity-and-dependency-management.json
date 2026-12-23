@@ -1,0 +1,7 @@
+{"title":"Check yourself: modularity","pass_mark":70,"questions":[
+{"type":"single","prompt":"Instability I = Ce / (Ca + Ce). A module with I = 0 is:","options":["Unstable","Stable: others depend on it, it depends on little","Unused","Cyclic"],"correct":1,"explanation":"Change is costly."},
+{"type":"single","prompt":"Which cycle did the analysis find?","options":["web → billing","billing → enrolment → billing","catalogue → identity","None"],"correct":1,"explanation":"Mutual dependency."},
+{"type":"single","prompt":"A good way to break a cycle is:","options":["Merge everything","Replace a call with an event or invert via an interface","Ignore it","Add more imports"],"correct":1,"explanation":"Extraction, inversion or events."},
+{"type":"single","prompt":"import-linter and ArchUnit are used to:","options":["Format code","Enforce architectural dependency rules","Deploy","Encrypt"],"correct":1,"explanation":"Fitness functions."},
+{"type":"single","prompt":"A 'shared' module everyone depends on that changes every sprint:","options":["Is ideal","Causes ripple effects; split it","Has I = 1","Should grow"],"correct":1,"explanation":"Stable position, volatile content."},
+{"type":"truefalse","prompt":"Modules should access each other's database tables directly for speed.","correct":false,"explanation":"Go through APIs or events."}]}

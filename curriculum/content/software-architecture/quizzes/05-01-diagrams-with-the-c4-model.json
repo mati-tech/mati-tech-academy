@@ -1,0 +1,7 @@
+{"title":"Check yourself: C4","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which C4 level is best for non-technical stakeholders?","options":["Code","Component","System context","Deployment"],"correct":2,"explanation":"Users and external systems."},
+{"type":"single","prompt":"In C4, a PostgreSQL database used by your system is a:","options":["Person","Container","Component","Class"],"correct":1,"explanation":"Separately runnable unit."},
+{"type":"single","prompt":"How infrastructure hosts containers is shown in:","options":["Context diagram","Deployment diagram","Component diagram","Code diagram"],"correct":1,"explanation":"Supplementary view."},
+{"type":"single","prompt":"Every arrow should be labelled with:","options":["Colours","Intent and protocol","The author","Nothing"],"correct":1,"explanation":"Clear meaning."},
+{"type":"single","prompt":"Why keep diagrams as code?","options":["Prettier","Reviewed and versioned with the code, so they stay current","Required by C4","Faster rendering"],"correct":1,"explanation":"Closer to the truth."},
+{"type":"truefalse","prompt":"A C4 'container' always means a Docker container.","correct":false,"explanation":"Any runnable/deployable unit."}]}

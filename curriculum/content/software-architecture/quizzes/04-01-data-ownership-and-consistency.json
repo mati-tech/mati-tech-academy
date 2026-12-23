@@ -1,0 +1,7 @@
+{"title":"Check yourself: data and consistency","pass_mark":70,"questions":[
+{"type":"single","prompt":"The dual-write problem happens when a service:","options":["Uses two CPUs","Writes to its database and a broker separately","Uses replicas","Uses an outbox"],"correct":1,"explanation":"A crash between them causes inconsistency."},
+{"type":"single","prompt":"The transactional outbox stores events:","options":["In memory","In the same database transaction as the state change","In logs only","In the client"],"correct":1,"explanation":"Atomic with the change."},
+{"type":"single","prompt":"After the simulated crash, what remained for Ivan's order?","options":["An order without an event","An event without an order","Neither","Both"],"correct":2,"explanation":"The transaction rolled back."},
+{"type":"single","prompt":"In a saga, if reserving a seat fails after payment, you:","options":["Ignore it","Run compensations: refund and cancel","Retry forever","Use two-phase commit"],"correct":1,"explanation":"Compensating actions."},
+{"type":"single","prompt":"Where should invariants like 'never oversell seats' live?","options":["Across several services eventually","Inside one owner's transaction boundary","In the UI","In analytics"],"correct":1,"explanation":"Strong consistency where required."},
+{"type":"truefalse","prompt":"The outbox relay may publish an event more than once.","correct":true,"explanation":"Consumers must be idempotent."}]}

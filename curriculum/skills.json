@@ -1328,5 +1328,26 @@
   "school": "cybersecurity",
   "description": "Integrates threat modelling, security requirements, SAST, DAST, dependency and secret scanning, and vulnerability management into delivery.",
   "evidence": "Adds a security pipeline and threat model to a real project."
+ },
+ {
+  "slug": "architecture-styles-patterns",
+  "name": "Architecture styles and patterns",
+  "school": "software-engineering",
+  "description": "Chooses and combines layered, hexagonal, modular monolith, microservice and event-driven styles, with boundaries, integration, data and resilience patterns.",
+  "evidence": "Designs a system architecture with justified styles, boundaries and patterns."
+ },
+ {
+  "slug": "architecture-quality-tradeoffs",
+  "name": "Quality attributes and trade-offs",
+  "school": "software-engineering",
+  "description": "Elicits quality attribute scenarios, reasons about trade-offs, aligns architecture with organisation, and evaluates designs with reviews and fitness functions.",
+  "evidence": "Runs a scenario-based architecture evaluation with prioritised risks."
+ },
+ {
+  "slug": "architecture-documentation-decisions",
+  "name": "Architecture documentation and decisions",
+  "school": "software-engineering",
+  "description": "Documents architecture with C4 diagrams as code and decision records, and plans incremental evolution and migration.",
+  "evidence": "Produces C4 diagrams, ADRs and a migration plan for a real system."
  }
 ]

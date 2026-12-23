@@ -1,0 +1,7 @@
+{"title":"Check yourself: observability","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which signal shows where time went across several services?","options":["Logs only","Distributed traces","CPU metrics","Backups"],"correct":1,"explanation":"Tracing."},
+{"type":"single","prompt":"With a 99.5% SLO over 4.2M requests, the error budget is:","options":["4,200","21,000","210,000","0"],"correct":1,"explanation":"0.5% of 4.2M."},
+{"type":"single","prompt":"In the example, a burn rate above 1 means:","options":["All fine","The budget will run out before the period ends at this pace","SLO met","No traffic"],"correct":1,"explanation":"Consuming too fast."},
+{"type":"single","prompt":"Alerts should mainly fire on:","options":["Every CPU spike","Symptoms affecting users, like SLO burn","Log volume","Deployments"],"correct":1,"explanation":"Actionable alerts."},
+{"type":"single","prompt":"Expand–contract migrations let you:","options":["Skip tests","Change code and schema independently without downtime","Delete data","Avoid backups"],"correct":1,"explanation":"Compatible steps."},
+{"type":"truefalse","prompt":"OpenTelemetry provides vendor-neutral instrumentation for logs, metrics and traces.","correct":true,"explanation":"Standard APIs and exporters."}]}

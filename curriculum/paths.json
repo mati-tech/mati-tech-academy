@@ -1021,9 +1021,7 @@
      "optional": true
     },
     {
-     "title": "Software architecture",
-     "division": "software-engineering",
-     "note": "Coming soon.",
+     "course": "software-architecture",
      "optional": true
     }
    ]
@@ -1060,9 +1058,7 @@
      "course": "object-oriented-design"
     },
     {
-     "title": "Software architecture",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "software-architecture"
     },
     {
      "course": "system-design"
@@ -3556,9 +3552,7 @@
      "optional": true
     },
     {
-     "title": "Software architecture",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "software-architecture"
     },
     {
      "course": "system-design"

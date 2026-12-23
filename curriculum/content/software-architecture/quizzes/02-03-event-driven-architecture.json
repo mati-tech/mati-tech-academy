@@ -1,0 +1,7 @@
+{"title":"Check yourself: event-driven architecture","pass_mark":70,"questions":[
+{"type":"single","prompt":"'OrderPaid' is a:","options":["Command","Event","Query","Schema"],"correct":1,"explanation":"Past tense fact."},
+{"type":"single","prompt":"Most brokers deliver at least once, so consumers must be:","options":["Fast","Idempotent","Synchronous","Stateless"],"correct":1,"explanation":"Handle duplicates."},
+{"type":"single","prompt":"A multi-step business process with compensation fits best:","options":["Choreography","Orchestration","No events","A shared database"],"correct":1,"explanation":"Explicit flow."},
+{"type":"single","prompt":"Which event schema change is backwards compatible?","options":["Renaming a field","Removing a field","Adding an optional field","Changing a type"],"correct":2,"explanation":"Old consumers keep working."},
+{"type":"single","prompt":"To keep events for one order in order, you:","options":["Use many partitions randomly","Partition by order ID","Disable retries","Use a DLQ"],"correct":1,"explanation":"Ordering per key."},
+{"type":"truefalse","prompt":"Event streams like Kafka let consumers replay past events.","correct":true,"explanation":"Durable logs."}]}

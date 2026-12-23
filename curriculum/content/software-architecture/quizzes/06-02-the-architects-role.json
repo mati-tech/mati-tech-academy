@@ -1,0 +1,7 @@
+{"title":"Check yourself: the architect's role","pass_mark":70,"questions":[
+{"type":"single","prompt":"The 'architect elevator' describes:","options":["Building lifts","Moving between strategy and implementation to connect them","A deployment tool","A pattern"],"correct":1,"explanation":"Penthouse and engine room."},
+{"type":"single","prompt":"Governance without bottlenecks favours:","options":["Approving every change centrally","Principles, guardrails, fitness functions and advice processes","No rules at all","Monthly review boards only"],"correct":1,"explanation":"Enable, don't block."},
+{"type":"single","prompt":"A technology radar helps teams by:","options":["Banning all new tools","Giving guidance on what to adopt, trial, assess or hold","Deploying code","Monitoring servers"],"correct":1,"explanation":"Shared guidance."},
+{"type":"single","prompt":"To executives, architecture proposals should be framed in:","options":["Class diagrams","Business outcomes, costs and risks","Code snippets","Framework names"],"correct":1,"explanation":"Their language."},
+{"type":"single","prompt":"Which are DORA metrics?","options":["Lines of code and commits","Lead time, deployment frequency, change failure rate, time to restore","Number of diagrams","Team size"],"correct":1,"explanation":"Delivery performance."},
+{"type":"truefalse","prompt":"Architects should stop writing or reviewing code entirely.","correct":false,"explanation":"Stay hands-on."}]}

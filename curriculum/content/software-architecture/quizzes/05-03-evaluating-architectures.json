@@ -1,0 +1,7 @@
+{"title":"Check yourself: evaluating architectures","pass_mark":70,"questions":[
+{"type":"single","prompt":"ATAM evaluates an architecture against:","options":["Code style","Prioritised quality attribute scenarios","Team size","Cost only"],"correct":1,"explanation":"Scenario-based."},
+{"type":"single","prompt":"A decision improving consistency but hurting latency is a:","options":["Non-risk","Trade-off point","Sensitivity point only","Fitness function"],"correct":1,"explanation":"Affects several attributes."},
+{"type":"single","prompt":"A fitness function is:","options":["A gym app","An objective, ideally automated, measure of an architecture characteristic","A database index","A design pattern"],"correct":1,"explanation":"Architecture made testable."},
+{"type":"single","prompt":"How many violations did the example check find?","options":["0","1","2","3"],"correct":2,"explanation":"Billing domain imports requests and enrolment's adapters."},
+{"type":"single","prompt":"Architectural debt is best communicated:","options":["Hidden","In business terms with impact and owners","Only to architects","In code comments only"],"correct":1,"explanation":"So it can be prioritised."},
+{"type":"truefalse","prompt":"Architecture reviews without follow-up actions are effective.","correct":false,"explanation":"Turn findings into actions."}]}

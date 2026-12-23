@@ -33,6 +33,7 @@ EXISTING = {
     "oop": "object-oriented-design",
     "reverse": "reverse-engineering-fundamentals",
     "appsec": "secure-coding-and-application-security",
+    "arch": "software-architecture",
 }
 
 PLANNED = {

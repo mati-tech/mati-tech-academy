@@ -1,0 +1,16 @@
+{"title":"Final quiz: Software Architecture","pass_mark":70,"questions":[
+{"type":"single","prompt":"Architecture is best described as:","options":["The UI design","The fundamental structure and significant, hard-to-change decisions","Code formatting","The database schema only"],"correct":1,"explanation":"Structure and decisions."},
+{"type":"single","prompt":"Quality requirements should be expressed as:","options":["Adjectives","Measurable scenarios","Technologies","Diagrams"],"correct":1,"explanation":"Source, stimulus, response, measure."},
+{"type":"single","prompt":"Serial dependencies' availabilities:","options":["Add","Multiply, lowering the total","Average","Don't matter"],"correct":1,"explanation":"Chain effect."},
+{"type":"single","prompt":"Conway's law relates system structure to:","options":["Hardware","Communication structure of the organisation","Budget","Language"],"correct":1,"explanation":"Mirror effect."},
+{"type":"single","prompt":"In hexagonal architecture, dependencies point:","options":["Outwards","Inwards to the core","Randomly","To the database"],"correct":1,"explanation":"Dependency rule."},
+{"type":"single","prompt":"Services sharing a database and releasing together are:","options":["A modular monolith","A distributed monolith","Event-driven","Hexagonal"],"correct":1,"explanation":"Worst of both."},
+{"type":"single","prompt":"At-least-once delivery requires consumers to be:","options":["Synchronous","Idempotent","Stateless","Fast"],"correct":1,"explanation":"Handle duplicates."},
+{"type":"single","prompt":"An anticorruption layer:","options":["Shares a model","Translates another context's model to protect yours","Encrypts data","Is a database"],"correct":1,"explanation":"Boundary translation."},
+{"type":"single","prompt":"A cycle between modules is fixed by:","options":["Ignoring it","Extracting, inverting a dependency or using events","Merging all modules","Adding imports"],"correct":1,"explanation":"Acyclic dependencies."},
+{"type":"single","prompt":"Clients that ignore unknown fields are:","options":["Strict readers","Tolerant readers","Gateways","BFFs"],"correct":1,"explanation":"Support evolution."},
+{"type":"single","prompt":"The transactional outbox prevents:","options":["Slow queries","The dual-write problem","XSS","Duplicates entirely"],"correct":1,"explanation":"State and event together."},
+{"type":"single","prompt":"An open circuit breaker:","options":["Retries faster","Fails fast with a fallback","Disables logs","Doubles traffic"],"correct":1,"explanation":"Protects the system."},
+{"type":"single","prompt":"Which C4 diagram shows deployable units and protocols?","options":["Context","Container","Code","Landscape"],"correct":1,"explanation":"Level 2."},
+{"type":"single","prompt":"To change an accepted ADR you:","options":["Edit it","Supersede it with a new ADR","Delete it","Ignore it"],"correct":1,"explanation":"Keep history."},
+{"type":"single","prompt":"The strangler fig pattern:","options":["Rewrites everything at once","Replaces a system capability by capability","Freezes development","Adds a database"],"correct":1,"explanation":"Incremental migration."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: layered and hexagonal","pass_mark":70,"questions":[
+{"type":"single","prompt":"In hexagonal architecture, who owns the ports?","options":["The adapters","The application core","The database","The UI framework"],"correct":1,"explanation":"Interfaces defined by the core."},
+{"type":"single","prompt":"The dependency rule of clean architecture says dependencies point:","options":["Outwards","Inwards toward the core","Anywhere","Downwards to the database"],"correct":1,"explanation":"Core independent of frameworks."},
+{"type":"single","prompt":"A PostgreSQL repository class is a:","options":["Driving adapter","Driven (secondary) adapter","Port","Entity"],"correct":1,"explanation":"Implements an outbound port."},
+{"type":"single","prompt":"Layers that only pass requests through are the:","options":["Sinkhole anti-pattern","Strangler pattern","Outbox pattern","Saga"],"correct":0,"explanation":"No added value."},
+{"type":"single","prompt":"For a simple CRUD app, the best choice is often:","options":["Four layers with mappers","Simple layering or framework conventions","Microservices","Event sourcing"],"correct":1,"explanation":"Avoid ceremony."},
+{"type":"truefalse","prompt":"Domain objects should import ORM classes in hexagonal architecture.","correct":false,"explanation":"Keep the core free of infrastructure."}]}

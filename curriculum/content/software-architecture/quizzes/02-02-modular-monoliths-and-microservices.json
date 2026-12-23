@@ -1,0 +1,7 @@
+{"title":"Check yourself: monoliths and microservices","pass_mark":70,"questions":[
+{"type":"single","prompt":"A modular monolith is deployed as:","options":["Many services","One unit with strong internal module boundaries","A serverless function","A database"],"correct":1,"explanation":"Boundaries without distribution."},
+{"type":"single","prompt":"When do microservices pay off most?","options":["Small team, unclear domain","Many teams needing independent delivery, with operational maturity","Always","For prototypes"],"correct":1,"explanation":"Organisational and technical need."},
+{"type":"single","prompt":"Services that share a database and must deploy together are:","options":["A modular monolith","A distributed monolith","Event-driven","Hexagonal"],"correct":1,"explanation":"Costs without independence."},
+{"type":"single","prompt":"In the example, 12 sequential 2 ms calls add about:","options":["0.001 ms","24 ms","2 ms","1 s"],"correct":1,"explanation":"Network overhead."},
+{"type":"single","prompt":"'Monolith First' advises:","options":["Never use services","Start with a well-structured monolith and extract when the need is clear","Start with 50 services","Avoid modules"],"correct":1,"explanation":"Learn the domain first."},
+{"type":"truefalse","prompt":"Splitting services by technical layer is a good microservice boundary.","correct":false,"explanation":"Split by business capability."}]}

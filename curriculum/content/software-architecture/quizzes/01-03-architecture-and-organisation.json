@@ -1,0 +1,7 @@
+{"title":"Check yourself: architecture and organisation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Conway's law says systems mirror:","options":["Hardware","The organisation's communication structure","The database","User interfaces"],"correct":1,"explanation":"Structure follows communication."},
+{"type":"single","prompt":"The inverse Conway manoeuvre means:","options":["Ignoring teams","Shaping teams to encourage the desired architecture","Reversing code","Removing managers"],"correct":1,"explanation":"Deliberate alignment."},
+{"type":"single","prompt":"A team owning CI/CD and Kubernetes for others is a:","options":["Stream-aligned team","Platform team","Enabling team","Complicated-subsystem team"],"correct":1,"explanation":"Reduces others' load."},
+{"type":"single","prompt":"How many communication paths are there among 50 people?","options":["50","100","1,225","2,500"],"correct":2,"explanation":"n(n−1)/2."},
+{"type":"single","prompt":"Every component should have:","options":["No owner","Exactly one owning team","Every team as owner","An external owner"],"correct":1,"explanation":"Clear ownership."},
+{"type":"truefalse","prompt":"Teams organised by technical layer suit features that cut across all layers.","correct":false,"explanation":"They need every team for each feature."}]}

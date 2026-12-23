@@ -1,0 +1,246 @@
+{
+ "schema": 1,
+ "slug": "software-architecture",
+ "title": "Software Architecture",
+ "division": "software-engineering",
+ "level": "advanced",
+ "summary": "Design and evolve the structure of software systems: quality attributes and trade-offs, Conway's law, layered, hexagonal, modular monolith, microservice and event-driven styles, bounded contexts, data consistency patterns, resilience, C4 diagrams, ADRs, fitness functions and incremental migration.",
+ "audience": "Experienced developers and tech leads who make or influence structural decisions about systems and want a disciplined way to make, document and evolve them.",
+ "outcomes": [
+  "Elicit quality attributes and reason about trade-offs",
+  "Choose and combine architecture styles for a context",
+  "Define service and module boundaries with domain-driven design",
+  "Apply data consistency and resilience patterns across services",
+  "Document architecture with C4 diagrams and decision records",
+  "Evaluate and evolve architectures with fitness functions and incremental migration"
+ ],
+ "tools": [
+  "Python 3 (examples)",
+  "Structurizr or PlantUML (C4 diagrams)",
+  "Markdown ADR templates",
+  "ArchUnit, import-linter or similar for fitness functions"
+ ],
+ "tags": [
+  "software architecture",
+  "microservices",
+  "event-driven",
+  "domain-driven design",
+  "adr",
+  "c4 model"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [],
+ "sources": [
+  {
+   "title": "Martin Fowler: Software Architecture Guide",
+   "url": "https://martinfowler.com/architecture/"
+  },
+  {
+   "title": "The C4 model",
+   "url": "https://c4model.com/"
+  },
+  {
+   "title": "ISO/IEC 25010 quality model",
+   "url": "https://iso25000.com/index.php/en/iso-25000-standards/iso-25010"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What software architecture is",
+     "objectives": [
+      "Define architecture and architectural decisions",
+      "Distinguish architecture from design",
+      "Describe the architect's responsibilities"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Quality attributes and trade-offs",
+     "objectives": [
+      "Elicit quality attributes with scenarios",
+      "Build a utility tree",
+      "Reason about trade-offs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Architecture and organisation",
+     "objectives": [
+      "Explain Conway's law",
+      "Align architecture with team topologies",
+      "Consider cognitive load in boundaries"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Architecture styles",
+   "lessons": [
+    {
+     "title": "Layered and hexagonal architectures",
+     "objectives": [
+      "Structure applications in layers",
+      "Apply ports and adapters",
+      "Recognise clean and onion variants"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Modular monoliths and microservices",
+     "objectives": [
+      "Compare monoliths, modular monoliths and microservices",
+      "Identify when microservices pay off",
+      "Avoid the distributed monolith"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Event-driven architecture",
+     "objectives": [
+      "Use events, commands and messages",
+      "Choose between choreography and orchestration",
+      "Handle event schemas and ordering"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Boundaries and modularity",
+   "lessons": [
+    {
+     "title": "Bounded contexts and context maps",
+     "objectives": [
+      "Find bounded contexts with domain experts",
+      "Draw context maps",
+      "Choose integration relationships"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Modularity and dependency management",
+     "objectives": [
+      "Measure coupling and cohesion",
+      "Apply dependency rules between modules",
+      "Detect cycles"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Integration and API design",
+     "objectives": [
+      "Choose synchronous or asynchronous integration",
+      "Design contracts and versioning",
+      "Use API gateways and backends for frontends"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Distributed concerns",
+   "lessons": [
+    {
+     "title": "Data ownership and consistency",
+     "objectives": [
+      "Apply database-per-service ownership",
+      "Use the outbox pattern",
+      "Coordinate with sagas"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Resilience patterns",
+     "objectives": [
+      "Apply timeouts, retries and circuit breakers",
+      "Use bulkheads and graceful degradation",
+      "Design for idempotency"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Observability and operability",
+     "objectives": [
+      "Design logs, metrics and traces",
+      "Define SLOs as architecture requirements",
+      "Plan deployment and operability"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Documenting and deciding",
+   "lessons": [
+    {
+     "title": "Diagrams with the C4 model",
+     "objectives": [
+      "Draw context, container and component diagrams",
+      "Keep diagrams as code",
+      "Choose the right level of detail"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Architecture decision records",
+     "objectives": [
+      "Write ADRs",
+      "Capture options and consequences",
+      "Manage the decision log"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Evaluating architectures",
+     "objectives": [
+      "Run lightweight ATAM-style reviews",
+      "Write fitness functions",
+      "Identify risks and technical debt"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Evolution and practice",
+   "lessons": [
+    {
+     "title": "Evolving architecture",
+     "objectives": [
+      "Apply the strangler fig and branch by abstraction",
+      "Plan incremental migrations",
+      "Manage architectural debt"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "The architect's role",
+     "objectives": [
+      "Communicate architecture to different audiences",
+      "Govern without bottlenecks",
+      "Grow architecture skills in teams"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Design an architecture for a realistic case",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}
