@@ -1,0 +1,7 @@
+{"title":"Check yourself: incident governance","pass_mark":70,"questions":[
+{"type":"single","prompt":"Severity criteria should be defined:","options":["During the incident","In advance, tied to risk appetite and regulations","By the attacker","Never"],"correct":1,"explanation":"Decide in calm times."},
+{"type":"single","prompt":"How was the card data leak classified?","options":["SEV3","SEV2","SEV1 (crisis)","Not an incident"],"correct":2,"explanation":"Score 8, above the SEV1 threshold of 6."},
+{"type":"single","prompt":"Who keeps a record of decisions and times?","options":["Nobody","A scribe","The attacker","The press"],"correct":1,"explanation":"Regulators will ask."},
+{"type":"single","prompt":"If facts are incomplete at the notification deadline, you should:","options":["Wait until everything is known","Notify on time with preliminary information and update later","Never notify","Ask the attacker"],"correct":1,"explanation":"Timely and partial."},
+{"type":"single","prompt":"Post-incident review results should feed into:","options":["Nothing","The risk register, controls, training and board reporting","Only HR","The bin"],"correct":1,"explanation":"Learning."},
+{"type":"truefalse","prompt":"Many cyber insurance policies require prompt notice and use of approved providers.","correct":true,"explanation":"Check your policy."}]}

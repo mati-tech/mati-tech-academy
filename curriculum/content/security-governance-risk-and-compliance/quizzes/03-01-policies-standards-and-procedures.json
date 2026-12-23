@@ -1,0 +1,7 @@
+{"title":"Check yourself: policies","pass_mark":70,"questions":[
+{"type":"single","prompt":"Where should specific technical requirements like TLS versions go?","options":["The board policy","A standard","A guideline","Nowhere"],"correct":1,"explanation":"Keep policies short."},
+{"type":"single","prompt":"Which statement is enforceable?","options":["Users should be careful","MFA is required for all remote access","Try to be secure","Avoid risks"],"correct":1,"explanation":"Measurable."},
+{"type":"single","prompt":"An exception should have:","options":["No end date","Justification, compensating controls, authorised approval and an expiry date","Only verbal approval","No record"],"correct":1,"explanation":"Time-limited."},
+{"type":"single","prompt":"Many exceptions to the same rule suggest:","options":["Users are bad","The rule or tooling needs fixing","More audits","Nothing"],"correct":1,"explanation":"Fix the cause."},
+{"type":"single","prompt":"Who typically approves the top-level information security policy?","options":["Any employee","Top management / board","The vendor","The auditor"],"correct":1,"explanation":"Leadership commitment."},
+{"type":"truefalse","prompt":"Policies describing processes that don't exist lead to audit nonconformities.","correct":true,"explanation":"Match reality."}]}

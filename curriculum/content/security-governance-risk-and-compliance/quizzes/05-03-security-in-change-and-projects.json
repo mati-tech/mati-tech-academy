@@ -1,0 +1,7 @@
+{"title":"Check yourself: security in projects","pass_mark":70,"questions":[
+{"type":"single","prompt":"When should security be involved in a project?","options":["The week before go-live","At initiation, proportionate to risk","Only after an incident","Never"],"correct":1,"explanation":"Early and risk-based."},
+{"type":"single","prompt":"Which project needs the deepest review?","options":["An internal wiki theme change","A customer app collecting location and purchase history via an external agency","A new printer","A desk move"],"correct":1,"explanation":"High risk."},
+{"type":"single","prompt":"GDPR Article 25 requires:","options":["Data protection by design and by default","Only encryption","Annual audits","Cookie banners"],"correct":0,"explanation":"Legal duty."},
+{"type":"single","prompt":"Emergency changes should be:","options":["Never reviewed","Reviewed after the fact","Forbidden","Hidden"],"correct":1,"explanation":"Keep control."},
+{"type":"single","prompt":"Security debt should be:","options":["Ignored","Recorded as risks with owners and plans","Deleted from documents","Only known by engineers"],"correct":1,"explanation":"Visible decisions."},
+{"type":"truefalse","prompt":"Paved roads make the secure way the easy way for development teams.","correct":true,"explanation":"Secure defaults."}]}

@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "slug": "security-governance-risk-and-compliance",
+ "title": "Security Governance, Risk and Compliance",
+ "division": "cybersecurity",
+ "level": "intermediate",
+ "summary": "Run security as a managed programme: ISO 27001 and NIST CSF, an ISMS, risk assessment and treatment, third-party risk, policies, roles and awareness, metrics for leaders, GDPR and 152-FZ, PCI DSS, SOC 2 and NIS2, audits, business continuity, breach notification and GRC automation.",
+ "audience": "Security analysts, IT managers and engineers who know security basics and want to manage risk, policies and compliance in an organisation.",
+ "outcomes": [
+  "Explain governance, risk and compliance and how they fit together",
+  "Build and run an ISMS using recognised frameworks",
+  "Assess, treat and report security risks",
+  "Write policies and define roles that people follow",
+  "Meet privacy and industry compliance requirements and pass audits",
+  "Plan business continuity and automate GRC work"
+ ],
+ "tools": [
+  "Spreadsheets or a GRC tool (for example CISO Assistant or Eramba)",
+  "Python 3 for risk models and evidence automation",
+  "Framework documents: ISO/IEC 27001, NIST CSF 2.0, CIS Controls"
+ ],
+ "tags": [
+  "grc",
+  "risk management",
+  "iso 27001",
+  "compliance",
+  "security governance",
+  "audit"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [
+  "introduction-to-cybersecurity"
+ ],
+ "sources": [
+  {
+   "title": "NIST Cybersecurity Framework 2.0",
+   "url": "https://www.nist.gov/cyberframework"
+  },
+  {
+   "title": "ISO/IEC 27001:2022 Information security management systems",
+   "url": "https://www.iso.org/standard/27001"
+  },
+  {
+   "title": "NIST SP 800-30 Rev. 1: Guide for conducting risk assessments",
+   "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What GRC is and why it matters",
+     "objectives": [
+      "Explain governance, risk management and compliance",
+      "Describe how GRC supports business goals",
+      "Identify GRC roles in an organisation"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Frameworks and standards",
+     "objectives": [
+      "Compare ISO 27001, NIST CSF 2.0 and CIS Controls",
+      "Map controls between frameworks",
+      "Choose frameworks for an organisation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Building an information security management system",
+     "objectives": [
+      "Define ISMS scope and context",
+      "Run the plan-do-check-act cycle",
+      "Produce a statement of applicability"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Risk management",
+   "lessons": [
+    {
+     "title": "Assessing risk",
+     "objectives": [
+      "Identify assets, threats and vulnerabilities",
+      "Score risks qualitatively",
+      "Estimate risk quantitatively with ranges"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Treating and tracking risk",
+     "objectives": [
+      "Choose to mitigate, transfer, avoid or accept",
+      "Maintain a risk register",
+      "Set and use risk appetite"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Third-party and supply chain risk",
+     "objectives": [
+      "Assess vendors proportionately",
+      "Use contracts and security clauses",
+      "Monitor suppliers over time"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Governance in practice",
+   "lessons": [
+    {
+     "title": "Policies, standards and procedures",
+     "objectives": [
+      "Write a clear policy hierarchy",
+      "Handle exceptions",
+      "Keep documents current"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Roles, accountability and security culture",
+     "objectives": [
+      "Define security roles and RACI",
+      "Run effective awareness programmes",
+      "Build a reporting culture"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Metrics and reporting to leadership",
+     "objectives": [
+      "Choose meaningful security metrics",
+      "Report risk to boards",
+      "Avoid vanity metrics"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Compliance",
+   "lessons": [
+    {
+     "title": "Privacy and data protection law",
+     "objectives": [
+      "Apply GDPR and 152-FZ principles",
+      "Handle data subject rights and transfers",
+      "Run data protection impact assessments"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Industry and sector regulations",
+     "objectives": [
+      "Explain PCI DSS v4.0, SOC 2, NIS2 and DORA",
+      "Recognise critical infrastructure rules such as 187-FZ",
+      "Plan for overlapping requirements"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Control testing and audits",
+     "objectives": [
+      "Design and test controls",
+      "Prepare evidence for audits",
+      "Handle findings and corrective actions"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Resilience",
+   "lessons": [
+    {
+     "title": "Business continuity and disaster recovery",
+     "objectives": [
+      "Run a business impact analysis",
+      "Set RTO and RPO",
+      "Test continuity plans"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Incident governance and breach notification",
+     "objectives": [
+      "Define incident roles and escalation",
+      "Meet notification deadlines",
+      "Learn from incidents"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Security in change and projects",
+     "objectives": [
+      "Embed security and privacy by design",
+      "Review architecture and changes for risk",
+      "Manage technical debt as risk"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Running the programme",
+   "lessons": [
+    {
+     "title": "GRC tools and automation",
+     "objectives": [
+      "Use GRC platforms",
+      "Automate evidence collection",
+      "Map controls to multiple frameworks in code"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Maturity and roadmaps",
+     "objectives": [
+      "Assess programme maturity",
+      "Prioritise improvements",
+      "Build a multi-year security roadmap"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Design a GRC programme for an organisation",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

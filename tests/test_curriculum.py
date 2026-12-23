@@ -295,6 +295,9 @@ def test_real_content_is_valid():
     scipycourse = contents["scientific-computing-with-python"]
     assert len(scipycourse.lessons) == 18 and all(l.quiz for l in scipycourse.lessons) and scipycourse.capstone
     assert sum(1 for l in scipycourse.lessons if l.practice) == 6
+    grccourse = contents["security-governance-risk-and-compliance"]
+    assert len(grccourse.lessons) == 18 and all(l.quiz for l in grccourse.lessons) and grccourse.capstone
+    assert sum(1 for l in grccourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

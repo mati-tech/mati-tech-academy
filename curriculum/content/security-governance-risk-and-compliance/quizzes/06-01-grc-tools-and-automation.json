@@ -1,0 +1,7 @@
+{"title":"Check yourself: GRC automation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which check failed for 'petrov'?","options":["Leavers disabled","Admins use phishing-resistant MFA","Storage encrypted","Backups immutable"],"correct":1,"explanation":"SMS isn't phishing-resistant."},
+{"type":"single","prompt":"Why is continuously collected evidence valuable for SOC 2 Type II?","options":["It's prettier","It shows controls operated throughout the observation period","It replaces auditors","It hides failures"],"correct":1,"explanation":"Operating effectiveness."},
+{"type":"single","prompt":"OSCAL is:","options":["A firewall","NIST's machine-readable format for controls and assessments","A ransomware family","A privacy law"],"correct":1,"explanation":"Open standard."},
+{"type":"single","prompt":"Policy engines like OPA help by:","options":["Writing policies in Word","Preventing non-compliant configurations automatically","Deleting logs","Sending marketing email"],"correct":1,"explanation":"Enforcement."},
+{"type":"single","prompt":"Automation scripts for evidence should use:","options":["Global admin credentials","Read-only, least-privilege access","Shared passwords","No authentication"],"correct":1,"explanation":"Least privilege."},
+{"type":"truefalse","prompt":"Buying a GRC tool creates a working GRC programme by itself.","correct":false,"explanation":"Processes first."}]}

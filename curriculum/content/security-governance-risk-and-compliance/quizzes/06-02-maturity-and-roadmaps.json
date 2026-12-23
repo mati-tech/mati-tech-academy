@@ -1,0 +1,7 @@
+{"title":"Check yourself: maturity and roadmaps","pass_mark":70,"questions":[
+{"type":"single","prompt":"The target maturity for each area should be:","options":["5 everywhere","Based on risk appetite and obligations","Whatever the vendor says","1"],"correct":1,"explanation":"Fit for purpose."},
+{"type":"single","prompt":"Which area ranked first by value per effort in the example?","options":["Logging and monitoring","Immutable backups and restore tests","Policies","Supplier risk"],"correct":1,"explanation":"High risk, low effort."},
+{"type":"single","prompt":"Why was logging and monitoring not in the year-1 plan?","options":["It's unimportant","It's a large effort that didn't fit the budget after higher-ratio items","It was complete","It's illegal"],"correct":1,"explanation":"8 person-months."},
+{"type":"single","prompt":"NIST CSF 2.0 describes current and desired states with:","options":["Profiles","Tickets","Invoices","Firewalls"],"correct":0,"explanation":"Current and target profiles."},
+{"type":"single","prompt":"Roadmaps should be presented to leadership in terms of:","options":["Tool names","Risks reduced, obligations met and options","Packet counts","Acronyms"],"correct":1,"explanation":"Business language."},
+{"type":"truefalse","prompt":"A roadmap should be reviewed regularly against progress and changing threats.","correct":true,"explanation":"Not static."}]}

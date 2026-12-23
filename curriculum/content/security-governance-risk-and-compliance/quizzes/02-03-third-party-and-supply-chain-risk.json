@@ -1,0 +1,7 @@
+{"title":"Check yourself: supplier risk","pass_mark":70,"questions":[
+{"type":"single","prompt":"Suppliers should be assessed:","options":["All with the same heavy questionnaire","In tiers proportionate to their data, criticality and access","Never","Only after a breach"],"correct":1,"explanation":"Proportionate."},
+{"type":"single","prompt":"Which supplier was tier 1 in the example?","options":["Office cleaning company","IT outsourcer with privileged remote access","Marketing email platform","None"],"correct":1,"explanation":"Critical + access + data."},
+{"type":"single","prompt":"When reviewing an ISO 27001 certificate, check:","options":["Its colour","That its scope covers the service you use","Only the logo","The price"],"correct":1,"explanation":"Scope matters."},
+{"type":"single","prompt":"A SOC 2 Type II report describes:","options":["Control design at a point in time only","Operating effectiveness of controls over a period","Financial results","Marketing claims"],"correct":1,"explanation":"Over time."},
+{"type":"single","prompt":"Why include breach notification deadlines in contracts?","options":["To meet your own legal notification duties","For decoration","To avoid audits","They're illegal"],"correct":0,"explanation":"You need to know fast."},
+{"type":"truefalse","prompt":"Open-source libraries should be managed as part of supply chain risk.","correct":true,"explanation":"SBOM and scanning."}]}

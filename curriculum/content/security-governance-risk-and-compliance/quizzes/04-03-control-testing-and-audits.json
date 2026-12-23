@@ -1,0 +1,7 @@
+{"title":"Check yourself: testing and audits","pass_mark":70,"questions":[
+{"type":"single","prompt":"Operating effectiveness asks:","options":["Would the control work if performed?","Was the control actually performed consistently over the period?","Who designed the control?","How much it cost"],"correct":1,"explanation":"Over time."},
+{"type":"single","prompt":"The strongest testing method is:","options":["Inquiry","Observation","Inspection","Re-performance"],"correct":3,"explanation":"Do it again."},
+{"type":"single","prompt":"With a sample of 10, a control failing 10% of the time passes about:","options":["1% of the time","35% of the time","90% of the time","Never"],"correct":1,"explanation":"0.9^10 ≈ 0.35."},
+{"type":"single","prompt":"Who should choose the sample?","options":["The control owner","The tester, randomly across the period","The CEO","Nobody"],"correct":1,"explanation":"Avoid bias."},
+{"type":"single","prompt":"A good corrective action addresses:","options":["Only the symptom","The root cause, and is verified","Nothing","The auditor"],"correct":1,"explanation":"Prevent recurrence."},
+{"type":"truefalse","prompt":"System-generated evidence is usually more reliable than screenshots provided by the control owner.","correct":true,"explanation":"Reliability."}]}

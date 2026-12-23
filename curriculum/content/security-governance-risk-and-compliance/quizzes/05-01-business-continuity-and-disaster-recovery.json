@@ -1,0 +1,7 @@
+{"title":"Check yourself: continuity","pass_mark":70,"questions":[
+{"type":"single","prompt":"RPO describes:","options":["How fast a system must be restored","How much data loss (in time) is acceptable","The cost of backups","The number of staff"],"correct":1,"explanation":"Recovery point."},
+{"type":"single","prompt":"RTO should be set:","options":["By IT preference","Below the maximum tolerable period of disruption, from a BIA","At zero for everything","After an incident"],"correct":1,"explanation":"Business-driven."},
+{"type":"single","prompt":"Which process had both RTO and RPO gaps in the example?","options":["Payroll","Online orders","Customer support","None"],"correct":1,"explanation":"48 h RTO, 24 h RPO."},
+{"type":"single","prompt":"Against ransomware, backups should be:","options":["On a domain-joined NAS in the same room","Immutable or offline, off-site and tested","Only on laptops","Encrypted by attackers"],"correct":1,"explanation":"Attackers target backups."},
+{"type":"single","prompt":"A tabletop exercise is:","options":["Buying furniture","A discussion-based walk-through of a scenario","A full failover","A vulnerability scan"],"correct":1,"explanation":"Cheap rehearsal."},
+{"type":"truefalse","prompt":"An untested recovery plan should be treated as unproven.","correct":true,"explanation":"Test it."}]}

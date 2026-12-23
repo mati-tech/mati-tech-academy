@@ -1,0 +1,7 @@
+{"title":"Check yourself: roles and culture","pass_mark":70,"questions":[
+{"type":"single","prompt":"In a RACI matrix, how many people or roles should be Accountable for an activity?","options":["None","Exactly one","Everyone","At least three"],"correct":1,"explanation":"Clear ownership."},
+{"type":"single","prompt":"What gap did the RACI check find?","options":["Patching had no owner","Backups had no Accountable role","Policy had two approvers","Training was missing"],"correct":1,"explanation":"Nobody owns restore tests."},
+{"type":"single","prompt":"The best behaviour metric for phishing awareness is often:","options":["Training completion only","Reporting rate and time to report","Number of slides","Number of fines"],"correct":1,"explanation":"Reporting enables response."},
+{"type":"single","prompt":"Publicly punishing people who click simulated phishing:","options":["Improves reporting","Suppresses reporting of real mistakes","Is required","Has no effect"],"correct":1,"explanation":"Fear hides incidents."},
+{"type":"single","prompt":"To stop fake bank-detail changes, require:","options":["Email confirmation","Verification by calling a known number from the supplier record","Faster payments","Nothing"],"correct":1,"explanation":"Out-of-band check."},
+{"type":"truefalse","prompt":"Security training should be tailored to people's roles.","correct":true,"explanation":"Role-based."}]}

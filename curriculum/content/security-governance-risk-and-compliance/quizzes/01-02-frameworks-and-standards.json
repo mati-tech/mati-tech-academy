@@ -1,0 +1,7 @@
+{"title":"Check yourself: frameworks","pass_mark":70,"questions":[
+{"type":"single","prompt":"How many controls are in ISO/IEC 27001:2022 Annex A?","options":["114","93","18","1,000+"],"correct":1,"explanation":"In four themes."},
+{"type":"single","prompt":"Which function was added in NIST CSF 2.0?","options":["Detect","Govern","Recover","Protect"],"correct":1,"explanation":"Six functions now."},
+{"type":"single","prompt":"CIS Controls Implementation Group 1 represents:","options":["Essential cyber hygiene","Only government","Physical security","Privacy law"],"correct":0,"explanation":"Small organisations' baseline."},
+{"type":"single","prompt":"Which is a certifiable management system standard?","options":["NIST CSF","ISO/IEC 27001","CIS Controls","OWASP Top 10"],"correct":1,"explanation":"Third-party certification."},
+{"type":"single","prompt":"A unified control map helps by:","options":["Adding frameworks","Implementing and testing each control once for several frameworks","Removing audits","Hiding gaps"],"correct":1,"explanation":"Efficiency."},
+{"type":"truefalse","prompt":"SOC 2 is an attestation report by an independent auditor on an organisation's controls.","correct":true,"explanation":"AICPA Trust Services Criteria."}]}

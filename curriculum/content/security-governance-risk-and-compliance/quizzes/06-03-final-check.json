@@ -1,0 +1,186 @@
+{
+ "title": "Final quiz: security governance, risk and compliance",
+ "pass_mark": 70,
+ "questions": [
+  {
+   "type": "single",
+   "prompt": "Who should own a business risk such as ransomware stopping order processing?",
+   "options": [
+    "The firewall vendor",
+    "A named business executive (risk owner)",
+    "The auditor",
+    "Every employee equally"
+   ],
+   "correct": 1,
+   "explanation": "Risk owners decide treatment."
+  },
+  {
+   "type": "single",
+   "prompt": "Which framework is a certifiable management system standard?",
+   "options": [
+    "NIST CSF 2.0",
+    "ISO/IEC 27001",
+    "CIS Controls",
+    "MITRE ATT&CK"
+   ],
+   "correct": 1,
+   "explanation": "Third-party certification."
+  },
+  {
+   "type": "single",
+   "prompt": "Excluding an Annex A control from the Statement of Applicability requires:",
+   "options": [
+    "Nothing",
+    "A documented justification",
+    "Board resignation",
+    "A new framework"
+   ],
+   "correct": 1,
+   "explanation": "Auditors check it."
+  },
+  {
+   "type": "single",
+   "prompt": "A weakness of 5×5 qualitative risk scoring is:",
+   "options": [
+    "It is impossible to communicate",
+    "Different risks can get the same score and scales are interpreted differently",
+    "It requires simulations",
+    "It is illegal"
+   ],
+   "correct": 1,
+   "explanation": "Ordinal limits."
+  },
+  {
+   "type": "single",
+   "prompt": "Cyber insurance is an example of which treatment?",
+   "options": [
+    "Avoid",
+    "Transfer",
+    "Accept",
+    "Detect"
+   ],
+   "correct": 1,
+   "explanation": "Financial transfer."
+  },
+  {
+   "type": "single",
+   "prompt": "A tier 1 supplier would typically be:",
+   "options": [
+    "The office cleaning company",
+    "An IT outsourcer with privileged remote access to production",
+    "A coffee supplier",
+    "A stationery shop"
+   ],
+   "correct": 1,
+   "explanation": "Data, access, criticality."
+  },
+  {
+   "type": "single",
+   "prompt": "Technical requirements like 'TLS 1.2 or higher' belong in:",
+   "options": [
+    "The board-level policy",
+    "A standard",
+    "A guideline only",
+    "A press release"
+   ],
+   "correct": 1,
+   "explanation": "Policy hierarchy."
+  },
+  {
+   "type": "single",
+   "prompt": "Which is a key risk indicator rather than a vanity metric?",
+   "options": [
+    "Emails scanned",
+    "High risks outside appetite",
+    "Attacks blocked",
+    "Number of policies"
+   ],
+   "correct": 1,
+   "explanation": "Informs decisions."
+  },
+  {
+   "type": "single",
+   "prompt": "Under 152-FZ, the initial notice of a personal data incident to Roskomnadzor is due within:",
+   "options": [
+    "24 hours",
+    "7 days",
+    "30 days",
+    "No deadline"
+   ],
+   "correct": 0,
+   "explanation": "Then 72 hours."
+  },
+  {
+   "type": "single",
+   "prompt": "The most effective way to reduce PCI DSS scope is often:",
+   "options": [
+    "More logging",
+    "Hosted payment pages and tokenisation so card data doesn't touch your systems",
+    "Annual training",
+    "Longer passwords"
+   ],
+   "correct": 1,
+   "explanation": "Scope reduction."
+  },
+  {
+   "type": "single",
+   "prompt": "A SOC 2 Type II report covers:",
+   "options": [
+    "Design only at a date",
+    "Operating effectiveness over a period",
+    "Financial statements",
+    "Penetration tests only"
+   ],
+   "correct": 1,
+   "explanation": "Over time."
+  },
+  {
+   "type": "single",
+   "prompt": "A sample of 10 for a control that fails 10% of the time:",
+   "options": [
+    "Always detects the failure",
+    "Lets it pass about a third of the time",
+    "Is statistically perfect",
+    "Is required by ISO"
+   ],
+   "correct": 1,
+   "explanation": "0.9^10 ≈ 35%."
+  },
+  {
+   "type": "single",
+   "prompt": "RTO must be set:",
+   "options": [
+    "Above the maximum tolerable period of disruption",
+    "Below the maximum tolerable period of disruption, from a BIA",
+    "By the vendor",
+    "At zero"
+   ],
+   "correct": 1,
+   "explanation": "Business-driven."
+  },
+  {
+   "type": "single",
+   "prompt": "When facts are incomplete at a notification deadline you should:",
+   "options": [
+    "Wait",
+    "Notify on time with preliminary information and update",
+    "Never notify",
+    "Delete logs"
+   ],
+   "correct": 1,
+   "explanation": "Timely and partial."
+  },
+  {
+   "type": "single",
+   "prompt": "Continuous control monitoring helps audits because it:",
+   "options": [
+    "Hides failures",
+    "Produces dated evidence showing controls operated throughout the period",
+    "Replaces policies",
+    "Removes the need for owners"
+   ],
+   "correct": 1,
+   "explanation": "Operating effectiveness."
+  }
+ ]
+}

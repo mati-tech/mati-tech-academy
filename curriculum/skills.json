@@ -1510,5 +1510,26 @@
   "school": "hpc-scientific-computing",
   "description": "Fits models with uncertainties, analyses data statistically, makes honest figures, and produces tested, reproducible computational results.",
   "evidence": "Publishes a reproducible computational study with tests and figures."
+ },
+ {
+  "slug": "security-risk-management",
+  "name": "Security risk management",
+  "school": "cybersecurity",
+  "description": "Identifies, assesses and treats information security risks, including third-party risks, using qualitative and quantitative methods and a maintained risk register.",
+  "evidence": "Produces a risk assessment and treatment plan for a real or realistic organisation."
+ },
+ {
+  "slug": "security-governance-policy",
+  "name": "Security governance and policy",
+  "school": "cybersecurity",
+  "description": "Builds an ISMS with frameworks such as ISO 27001 and NIST CSF, writes policies, defines roles, runs awareness and reports security to leadership.",
+  "evidence": "Designs an ISMS with policies, roles and metrics."
+ },
+ {
+  "slug": "compliance-audit",
+  "name": "Compliance and audit",
+  "school": "cybersecurity",
+  "description": "Meets privacy and industry requirements (GDPR, 152-FZ, PCI DSS, SOC 2, NIS2), tests controls, prepares audit evidence, and plans continuity and breach notification.",
+  "evidence": "Prepares a compliance gap analysis and audit evidence pack."
  }
 ]

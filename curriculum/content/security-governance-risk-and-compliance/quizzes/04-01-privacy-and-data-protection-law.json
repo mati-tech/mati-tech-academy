@@ -1,0 +1,7 @@
+{"title":"Check yourself: privacy law","pass_mark":70,"questions":[
+{"type":"single","prompt":"Under GDPR, a notifiable breach must be reported to the supervisory authority within:","options":["24 hours","72 hours","30 days","1 year"],"correct":1,"explanation":"Article 33."},
+{"type":"single","prompt":"Under 152-FZ, the initial notification of a personal data incident to Roskomnadzor is due within:","options":["24 hours","72 hours","10 days","No deadline"],"correct":0,"explanation":"Then 72 hours for investigation results."},
+{"type":"single","prompt":"Data minimisation means:","options":["Collecting as much as possible","Collecting only what's needed for the purpose","Deleting backups","Encrypting everything"],"correct":1,"explanation":"Principle."},
+{"type":"single","prompt":"Russia's localisation rule requires:","options":["All data deleted","Initial recording and storage of Russian citizens' personal data in databases in Russia","Data stored only abroad","Only paper records"],"correct":1,"explanation":"152-FZ article 18."},
+{"type":"single","prompt":"A DPIA is needed when processing:","options":["Is likely to result in high risk to individuals","Is very small","Uses spreadsheets","Is anonymous"],"correct":0,"explanation":"GDPR Article 35."},
+{"type":"truefalse","prompt":"Breach notification deadlines pause over weekends and holidays.","correct":false,"explanation":"Clock time."}]}

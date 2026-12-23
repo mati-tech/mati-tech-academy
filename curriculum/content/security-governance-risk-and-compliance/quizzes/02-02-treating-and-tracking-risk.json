@@ -1,0 +1,7 @@
+{"title":"Check yourself: risk treatment","pass_mark":70,"questions":[
+{"type":"single","prompt":"Buying cyber insurance is an example of:","options":["Avoidance","Transfer","Mitigation","Acceptance"],"correct":1,"explanation":"Shares financial impact."},
+{"type":"single","prompt":"Stopping storage of card numbers entirely is:","options":["Avoidance","Transfer","Acceptance","Detection"],"correct":0,"explanation":"Remove the activity."},
+{"type":"single","prompt":"Why was R-07 flagged in the register?","options":["It was overdue","A high risk was accepted by someone without the authority","It had no owner","It was closed"],"correct":1,"explanation":"Appetite rules."},
+{"type":"single","prompt":"Risk acceptance must be:","options":["Implicit","Explicit, by someone with authority, recorded and reviewed","Permanent","Secret"],"correct":1,"explanation":"Documented decision."},
+{"type":"single","prompt":"Each risk should have:","options":["A team as owner","One named person as owner","No owner","The auditor as owner"],"correct":1,"explanation":"Clear accountability."},
+{"type":"truefalse","prompt":"Insurance removes reputational and regulatory consequences of a breach.","correct":false,"explanation":"Only financial transfer."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: risk assessment","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is a well-written risk?","options":["Hackers","Cyber","Ransomware via phishing encrypts production servers, stopping orders for days","Bad security"],"correct":2,"explanation":"Concrete scenario."},
+{"type":"single","prompt":"Residual risk is:","options":["Risk before controls","Risk remaining after current controls","Risk transferred","Zero"],"correct":1,"explanation":"After controls."},
+{"type":"single","prompt":"A weakness of 5×5 scoring is that:","options":["It's slow","Very different risks can get the same score and scales can be interpreted differently","It uses money","It needs simulations"],"correct":1,"explanation":"Ordinal scales."},
+{"type":"single","prompt":"Quantitative risk models express risk as:","options":["Colours","Ranges of financial loss and frequency","Only text","Number of controls"],"correct":1,"explanation":"FAIR-style."},
+{"type":"single","prompt":"In the simulation, adding EDR and immutable backups:","options":["Increased expected loss","Reduced expected annual loss substantially","Had no effect","Removed all risk"],"correct":1,"explanation":"Lower frequency and impact."},
+{"type":"truefalse","prompt":"Risk assessments should be repeated regularly and after major changes.","correct":true,"explanation":"Risks change."}]}

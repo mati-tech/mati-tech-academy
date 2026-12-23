@@ -1,0 +1,7 @@
+{"title":"Check yourself: ISMS","pass_mark":70,"questions":[
+{"type":"single","prompt":"The Statement of Applicability lists:","options":["Employees","Every Annex A control with applicability, justification and status","Only purchased tools","Customer names"],"correct":1,"explanation":"Core ISMS document."},
+{"type":"single","prompt":"Excluding an Annex A control requires:","options":["Nothing","A justification","Paying a fee","Removing it from ISO"],"correct":1,"explanation":"Auditors check it."},
+{"type":"single","prompt":"Which clause covers internal audit and management review?","options":["Clause 4","Clause 6","Clause 9","Clause 10"],"correct":2,"explanation":"Performance evaluation."},
+{"type":"single","prompt":"How often is ISO 27001 recertification required?","options":["Every year","Every three years, with annual surveillance audits","Never","Every ten years"],"correct":1,"explanation":"Three-year cycle."},
+{"type":"single","prompt":"A good ISMS scope:","options":["Covers only the server room","Is meaningful to customers with clear interfaces","Excludes the product","Is secret"],"correct":1,"explanation":"Credible scope."},
+{"type":"truefalse","prompt":"PDCA stands for plan, do, check, act.","correct":true,"explanation":"Continual improvement."}]}

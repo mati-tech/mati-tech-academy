@@ -1,0 +1,7 @@
+{"title":"Check yourself: metrics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is a vanity metric?","options":["% of critical vulnerabilities fixed within SLA","Number of attacks blocked by the firewall","High risks outside appetite","% of accounts with MFA"],"correct":1,"explanation":"No decision follows."},
+{"type":"single","prompt":"A KRI is:","options":["A key risk indicator warning that risk is rising","A firewall rule","An audit report","A policy"],"correct":0,"explanation":"Early warning."},
+{"type":"single","prompt":"Which KPI was worsening in the example?","options":["EDR coverage","MFA coverage","Backups with recent restore tests","Phishing report rate"],"correct":2,"explanation":"80% → 60%."},
+{"type":"single","prompt":"Board reports should lead with:","options":["Technical tool lists","Top risks against appetite and decisions needed","Packet counts","Vendor names"],"correct":1,"explanation":"Business language."},
+{"type":"single","prompt":"Good metrics have:","options":["No targets","Targets, thresholds, owners and trends","Only colours","Secret definitions"],"correct":1,"explanation":"Actionable."},
+{"type":"truefalse","prompt":"Reporting only good news builds the board's trust over time.","correct":false,"explanation":"Trust needs honesty."}]}

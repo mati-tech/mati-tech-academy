@@ -42,6 +42,7 @@ EXISTING = {
     "endpoint": "managing-devices-and-endpoints",
     "net-services": "network-services-and-troubleshooting",
     "sci-py": "scientific-computing-with-python",
+    "grc": "security-governance-risk-and-compliance",
 }
 
 PLANNED = {

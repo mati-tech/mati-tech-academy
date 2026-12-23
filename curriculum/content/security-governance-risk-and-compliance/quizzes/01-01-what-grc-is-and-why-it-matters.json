@@ -1,0 +1,7 @@
+{"title":"Check yourself: GRC basics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Who is ultimately accountable for an organisation's risk appetite?","options":["The IT helpdesk","The board / top management","An external auditor","Each employee alone"],"correct":1,"explanation":"Accountability stays with leadership."},
+{"type":"single","prompt":"Which describes compliance?","options":["Deciding risk appetite","Meeting and proving legal, regulatory, contractual and policy obligations","Writing code","Buying firewalls"],"correct":1,"explanation":"Obligations and evidence."},
+{"type":"single","prompt":"Business risks should usually be owned by:","options":["The security team","Business managers (risk owners)","Auditors","Vendors"],"correct":1,"explanation":"They decide treatment."},
+{"type":"single","prompt":"In the three lines model, internal audit is:","options":["The first line","The second line","The third line, giving independent assurance","Not included"],"correct":2,"explanation":"Independent."},
+{"type":"single","prompt":"The goal of GRC is:","options":["Zero risk","Risk the organisation has chosen to accept, with evidence","More paperwork","Blocking all projects"],"correct":1,"explanation":"Managed risk."},
+{"type":"truefalse","prompt":"Passing an audit always means real risk was reduced.","correct":false,"explanation":"Checkbox compliance is a common failure."}]}

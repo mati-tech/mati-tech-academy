@@ -1,0 +1,7 @@
+{"title":"Check yourself: sector regulations","pass_mark":70,"questions":[
+{"type":"single","prompt":"Who must comply with PCI DSS?","options":["Only banks","Anyone storing, processing or transmitting cardholder data","Only EU companies","Only governments"],"correct":1,"explanation":"Card brands require it."},
+{"type":"single","prompt":"The most effective way to reduce PCI DSS cost is often to:","options":["Buy more firewalls","Reduce scope with hosted payment pages and tokenisation","Store more data","Skip scans"],"correct":1,"explanation":"Less in scope."},
+{"type":"single","prompt":"DORA applies to:","options":["EU financial entities and critical ICT providers","All Russian companies","Only hospitals","Card brands"],"correct":0,"explanation":"Financial sector resilience."},
+{"type":"single","prompt":"NIS2's early warning for a significant incident is due within:","options":["24 hours","7 days","1 month","No deadline"],"correct":0,"explanation":"Then 72 h notification."},
+{"type":"single","prompt":"Under 187-FZ, CII subjects must:","options":["Ignore incidents","Categorise objects, apply FSTEC requirements and report incidents through GosSOPKA","Only buy insurance","Publish source code"],"correct":1,"explanation":"Russian CII law."},
+{"type":"truefalse","prompt":"A SOC 2 Type I report proves that controls operated effectively over a period.","correct":false,"explanation":"That's Type II."}]}
