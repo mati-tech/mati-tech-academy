@@ -1,0 +1,7 @@
+{"title":"Check yourself: rendering and frameworks","pass_mark":70,"questions":[
+{"type":"single","prompt":"Hydration means:","options":["Compressing images","React attaching event handlers to server-rendered HTML","Fetching data","Building at deploy time"],"correct":1,"explanation":"Makes HTML interactive."},
+{"type":"single","prompt":"Which suits a blog or documentation site?","options":["CSR only","SSG","Server Actions only","WebSockets"],"correct":1,"explanation":"Built once, served fast."},
+{"type":"single","prompt":"Server Components:","options":["Run in the browser","Run on the server and ship no JavaScript for themselves","Can't fetch data","Require class components"],"correct":1,"explanation":"Less client JS."},
+{"type":"single","prompt":"Interactive components using state in Next.js App Router need:","options":["\"use server\"","\"use client\"","No directive","A class"],"correct":1,"explanation":"Client Components."},
+{"type":"single","prompt":"A hydration mismatch is often caused by:","options":["Using keys","Rendering Date.now() or window values differently on server and client","Using CSS Modules","Using TypeScript"],"correct":1,"explanation":"Deterministic rendering."},
+{"type":"truefalse","prompt":"Server Actions still need authorisation checks.","correct":true,"explanation":"Anyone can call them."}]}

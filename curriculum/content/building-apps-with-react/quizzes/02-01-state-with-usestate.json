@@ -1,0 +1,7 @@
+{"title":"Check yourself: useState","pass_mark":70,"questions":[
+{"type":"single","prompt":"Calling setCount(count + 1) three times in one handler (count = 0) results in:","options":["3","1","0","An error"],"correct":1,"explanation":"Each uses the same snapshot."},
+{"type":"single","prompt":"To build on the previous value, use:","options":["setCount(count++)","An updater: setCount(c => c + 1)","A global variable","useEffect"],"correct":1,"explanation":"Receives the latest queued value."},
+{"type":"single","prompt":"Why not mutate state arrays with push?","options":["push is slow","The reference stays the same, so React may not re-render and others see unexpected changes","push is deprecated","It throws"],"correct":1,"explanation":"Create new arrays."},
+{"type":"single","prompt":"Which returns a new array?","options":["sort","splice","filter","push"],"correct":2,"explanation":"Non-mutating."},
+{"type":"single","prompt":"If you store items, the total should be:","options":["Another state variable","Computed during render","Stored in localStorage","Ignored"],"correct":1,"explanation":"Avoid derived state."},
+{"type":"truefalse","prompt":"Hooks can be called inside if statements.","correct":false,"explanation":"Same order every render."}]}

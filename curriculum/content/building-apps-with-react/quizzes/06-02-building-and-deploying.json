@@ -1,0 +1,7 @@
+{"title":"Check yourself: building and deploying","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why are asset files named with content hashes?","options":["Security","They can be cached forever; new content gets new names","Smaller files","Required by React"],"correct":1,"explanation":"Cache busting."},
+{"type":"single","prompt":"Are VITE_ environment variables secret?","options":["Yes","No, they're inlined into the public bundle","Only in production","Only if encrypted"],"correct":1,"explanation":"Keep secrets server-side."},
+{"type":"single","prompt":"How should index.html be cached?","options":["For one year","With no-cache so new versions load","Never served","Only in localStorage"],"correct":1,"explanation":"Short or revalidated."},
+{"type":"single","prompt":"API calls go to localhost after deployment. Likely cause:","options":["CORS","VITE_API_URL wasn't set for the production build","React bug","DNS"],"correct":1,"explanation":"Build-time variable."},
+{"type":"single","prompt":"What shows a fallback UI when a component crashes?","options":["Suspense","An error boundary","useEffect","A reducer"],"correct":1,"explanation":"Avoid blank screens."},
+{"type":"truefalse","prompt":"SSR frameworks can always be deployed as plain static files.","correct":false,"explanation":"They need a server runtime (unless fully static)."}]}

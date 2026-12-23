@@ -1,0 +1,7 @@
+{"title":"Check yourself: routing","pass_mark":70,"questions":[
+{"type":"single","prompt":"Client-side navigation changes the URL with:","options":["A full page load","history.pushState","document.write","A new tab"],"correct":1,"explanation":"History API."},
+{"type":"single","prompt":"What did /courses/react/lessons/02-01 match?","options":["/courses/:courseId","/courses/:courseId/lessons/:lessonId with both params","404","/docs/*"],"correct":1,"explanation":"Most specific pattern."},
+{"type":"single","prompt":"Nested routes render inside the parent's:","options":["<div>","<Outlet />","<Link>","<Route>"],"correct":1,"explanation":"Layouts persist."},
+{"type":"single","prompt":"Why use <Link> instead of <a href> for internal links?","options":["Styling","It navigates without a full page reload","SEO only","It's required by HTML"],"correct":1,"explanation":"SPA navigation."},
+{"type":"single","prompt":"Reloading /courses/react gives a server 404. You need:","options":["A new router","SPA fallback serving index.html","More routes","HTTPS"],"correct":1,"explanation":"Server configuration."},
+{"type":"truefalse","prompt":"Loaders fetch route data before rendering, helping avoid waterfalls.","correct":true,"explanation":"Framework mode feature."}]}

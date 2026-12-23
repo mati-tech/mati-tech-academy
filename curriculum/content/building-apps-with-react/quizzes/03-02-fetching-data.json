@@ -1,0 +1,7 @@
+{"title":"Check yourself: fetching data","pass_mark":70,"questions":[
+{"type":"single","prompt":"fetch() rejects its promise on:","options":["HTTP 404","HTTP 500","Network errors (not HTTP error statuses)","Any status above 200"],"correct":2,"explanation":"Check response.ok."},
+{"type":"single","prompt":"In the demo, what did the naive version show for course 2?","options":["Course 2","Course 1 (stale result)","Nothing","An error"],"correct":1,"explanation":"Slow response arrived last."},
+{"type":"single","prompt":"How do you prevent race conditions in an effect?","options":["Remove dependencies","Abort or ignore outdated requests in the cleanup","Use setTimeout","Fetch twice"],"correct":1,"explanation":"Cleanup."},
+{"type":"single","prompt":"What does TanStack Query add over hand-written effects?","options":["JSX","Caching, deduplication, retries and invalidation","Routing","CSS"],"correct":1,"explanation":"Server-state management."},
+{"type":"single","prompt":"Updating the UI before the server confirms is:","options":["Waterfall","Optimistic update","Debouncing","Invalidation"],"correct":1,"explanation":"Roll back on failure."},
+{"type":"truefalse","prompt":"Debouncing a search input reduces the number of requests.","correct":true,"explanation":"Wait until typing pauses."}]}

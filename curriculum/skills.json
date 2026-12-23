@@ -1370,5 +1370,26 @@
   "school": "it-support-it-administration",
   "description": "Explains data centre power, cooling, tiers and efficiency, and runs physical operations, lifecycle and secure disposal.",
   "evidence": "Evaluates a data centre or colocation option against requirements."
+ },
+ {
+  "slug": "react-components-state",
+  "name": "React components and state",
+  "school": "web-engineering",
+  "description": "Builds React UIs from pure components with JSX, props, state, events, forms and well-placed shared state.",
+  "evidence": "Builds an interactive multi-component React interface."
+ },
+ {
+  "slug": "react-data-effects",
+  "name": "React effects, data and routing",
+  "school": "web-engineering",
+  "description": "Synchronises React apps with external systems using effects, data fetching, context, reducers, routing, custom hooks and TypeScript.",
+  "evidence": "Builds a routed React app that loads and updates server data."
+ },
+ {
+  "slug": "react-app-quality",
+  "name": "React app quality and delivery",
+  "school": "web-engineering",
+  "description": "Tests, optimises, makes accessible, builds and deploys React applications, choosing rendering strategies and frameworks.",
+  "evidence": "Ships a tested, accessible, deployed React application."
  }
 ]

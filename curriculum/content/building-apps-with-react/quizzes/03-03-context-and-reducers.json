@@ -1,0 +1,7 @@
+{"title":"Check yourself: context and reducers","pass_mark":70,"questions":[
+{"type":"single","prompt":"Context mainly solves:","options":["Slow rendering","Prop drilling","Routing","Styling"],"correct":1,"explanation":"Deep data passing."},
+{"type":"single","prompt":"Without a provider, useContext returns:","options":["undefined always","The context's default value","An error","null always"],"correct":1,"explanation":"createContext(default)."},
+{"type":"single","prompt":"A reducer must be:","options":["Asynchronous","Pure: (state, action) => newState","Connected to the API","Mutating"],"correct":1,"explanation":"Testable and predictable."},
+{"type":"single","prompt":"After all actions, the cart total was:","options":["9800","8820","15700","4410"],"correct":1,"explanation":"2 × 4900 with 10% off."},
+{"type":"single","prompt":"Why split state and dispatch into two contexts?","options":["Required by React","Components that only dispatch don't re-render on state changes","For TypeScript","To avoid providers"],"correct":1,"explanation":"Fewer re-renders."},
+{"type":"truefalse","prompt":"Generating random IDs inside the reducer keeps it pure.","correct":false,"explanation":"Generate them in the handler."}]}

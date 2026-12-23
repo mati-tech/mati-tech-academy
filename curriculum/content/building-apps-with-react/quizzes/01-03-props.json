@@ -1,0 +1,7 @@
+{"title":"Check yourself: props","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is 'children'?","options":["Child processes","The content nested between a component's tags","A list of subcomponents only","A hook"],"correct":1,"explanation":"Composition."},
+{"type":"single","prompt":"Can a component change its props?","options":["Yes, freely","No, props are read-only","Only in StrictMode","Only arrays"],"correct":1,"explanation":"One-way data flow."},
+{"type":"single","prompt":"Why did ImpureTicket show different numbers on each render?","options":["React bug","It changed a variable outside the component while rendering","Keys were missing","Props changed"],"correct":1,"explanation":"Impure render."},
+{"type":"single","prompt":"What does ...rest do in Button?","options":["Pauses rendering","Forwards extra props like aria-label to the button","Deletes props","Clones children"],"correct":1,"explanation":"Prop forwarding."},
+{"type":"single","prompt":"Instead of many boolean flags, prefer:","options":["More flags","Composition with children","Global variables","Inheritance"],"correct":1,"explanation":"Flexible components."},
+{"type":"truefalse","prompt":"A pure component returns the same JSX for the same props, state and context.","correct":true,"explanation":"Definition of purity."}]}

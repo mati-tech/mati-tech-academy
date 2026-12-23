@@ -35,6 +35,7 @@ EXISTING = {
     "appsec": "secure-coding-and-application-security",
     "arch": "software-architecture",
     "storage": "storage-backup-and-data-centres",
+    "react": "building-apps-with-react",
 }
 
 PLANNED = {

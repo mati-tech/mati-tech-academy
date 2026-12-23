@@ -1,0 +1,7 @@
+{"title":"Check yourself: effects","pass_mark":70,"questions":[
+{"type":"single","prompt":"When does an effect run?","options":["During render","After React commits the UI","Before the component exists","Only on the server"],"correct":1,"explanation":"After commit."},
+{"type":"single","prompt":"When does the cleanup run?","options":["Never","Before the effect re-runs and on unmount","Only on errors","During render"],"correct":1,"explanation":"Undo previous sync."},
+{"type":"single","prompt":"In the simulation, the second render with the same roomId:","options":["Reconnected","Did not reconnect","Crashed","Disconnected forever"],"correct":1,"explanation":"Dependencies unchanged."},
+{"type":"single","prompt":"A full name computed from first and last name should be:","options":["Stored in state by an effect","Computed during render","Fetched","Stored in a ref"],"correct":1,"explanation":"No effect needed."},
+{"type":"single","prompt":"Why do effects run twice in development with StrictMode?","options":["Bug","To expose missing cleanup","For speed","To fetch twice"],"correct":1,"explanation":"Mount, unmount, remount."},
+{"type":"truefalse","prompt":"Sending a request when the user clicks 'Buy' belongs in the click handler, not an effect.","correct":true,"explanation":"Event-specific logic."}]}

@@ -1,0 +1,16 @@
+{"title":"Final quiz: Building Apps with React","pass_mark":70,"questions":[
+{"type":"single","prompt":"React's rendering model is:","options":["Imperative DOM updates","Declarative: describe UI for the current data","Template strings only","Server-only"],"correct":1,"explanation":"React computes changes."},
+{"type":"single","prompt":"A good key for list items is:","options":["The index","A stable unique ID","Math.random()","The item's position"],"correct":1,"explanation":"Stable identity."},
+{"type":"single","prompt":"Props are:","options":["Mutable by the child","Read-only inputs from the parent","Global state","CSS"],"correct":1,"explanation":"One-way data flow."},
+{"type":"single","prompt":"setN(n + 1) called three times in one handler (n = 0) gives:","options":["3","1","0","NaN"],"correct":1,"explanation":"Snapshot; use updaters."},
+{"type":"single","prompt":"Updating an array in state should use:","options":["push","A new array (spread, map, filter)","splice","sort in place"],"correct":1,"explanation":"Immutability."},
+{"type":"single","prompt":"Shared state between siblings belongs:","options":["In both","In the closest common parent","In window","In a ref"],"correct":1,"explanation":"Lift state up."},
+{"type":"single","prompt":"An effect's cleanup runs:","options":["Never","Before re-running and on unmount","During render","Only in production"],"correct":1,"explanation":"Undo synchronisation."},
+{"type":"single","prompt":"A full name computed from first and last names needs:","options":["An effect","No effect: compute during render","A reducer","Context"],"correct":1,"explanation":"Derived value."},
+{"type":"single","prompt":"Out-of-order fetch responses are prevented by:","options":["More state","Aborting or ignoring outdated requests","Longer timeouts","Keys"],"correct":1,"explanation":"Race conditions."},
+{"type":"single","prompt":"A reducer is:","options":["An async function","A pure function (state, action) => newState","A component","A router"],"correct":1,"explanation":"Centralised transitions."},
+{"type":"single","prompt":"Nested routes render inside the parent's:","options":["<Link>","<Outlet />","<Suspense>","<main>"],"correct":1,"explanation":"Layouts."},
+{"type":"single","prompt":"Discriminated unions in TypeScript help by:","options":["Speeding up React","Making impossible states unrepresentable and enforcing case handling","Styling","Routing"],"correct":1,"explanation":"Compiler checks."},
+{"type":"single","prompt":"React Testing Library encourages querying by:","options":["CSS classes","Role and accessible name","Component internals","Test IDs first"],"correct":1,"explanation":"User perspective."},
+{"type":"single","prompt":"Thousands of list rows render slowly. Fix with:","options":["useCallback","Virtualisation or pagination","More context","Inline styles"],"correct":1,"explanation":"Render visible rows only."},
+{"type":"single","prompt":"Secrets in VITE_ variables are:","options":["Safe","Exposed in the public bundle","Encrypted","Server-only"],"correct":1,"explanation":"Keep secrets on the server."}]}

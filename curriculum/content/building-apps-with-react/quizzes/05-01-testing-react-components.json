@@ -1,0 +1,7 @@
+{"title":"Check yourself: testing React","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which query should you prefer in RTL?","options":["getByTestId","getByRole with an accessible name","querySelector by class","getByText only"],"correct":1,"explanation":"Like users and assistive tech."},
+{"type":"single","prompt":"What should component tests assert?","options":["Internal state values","What users see and the effects of their actions","Which hooks ran","CSS class names"],"correct":1,"explanation":"Behaviour, not implementation."},
+{"type":"single","prompt":"MSW mocks:","options":["React hooks","Network requests at the network level","CSS","The DOM"],"correct":1,"explanation":"Components use real fetching code."},
+{"type":"single","prompt":"How many of the reducer tests passed?","options":["0","1","2","3"],"correct":3,"explanation":"All three."},
+{"type":"single","prompt":"Elements that appear after loading should be queried with:","options":["getBy","findBy (async)","queryBy only","No query"],"correct":1,"explanation":"Waits for appearance."},
+{"type":"truefalse","prompt":"If an element can't be found by role, assistive technology users may struggle too.","correct":true,"explanation":"Tests reveal accessibility gaps."}]}

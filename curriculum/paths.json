@@ -890,9 +890,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Building apps with React",
-     "division": "web-engineering",
-     "note": "Coming soon."
+     "course": "building-apps-with-react"
     },
     {
      "title": "Web accessibility in practice",
@@ -945,9 +943,7 @@
      "course": "javascript-in-depth"
     },
     {
-     "title": "Building apps with React",
-     "division": "web-engineering",
-     "note": "Coming soon."
+     "course": "building-apps-with-react"
     },
     {
      "course": "web-apis-with-python-and-fastapi"

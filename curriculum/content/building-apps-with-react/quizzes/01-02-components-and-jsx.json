@@ -1,0 +1,7 @@
+{"title":"Check yourself: components and JSX","pass_mark":70,"questions":[
+{"type":"single","prompt":"In JSX, the HTML attribute 'class' is written:","options":["class","className","cssClass","klass"],"correct":1,"explanation":"Because class is a JS keyword."},
+{"type":"single","prompt":"How do you group elements without an extra DOM node?","options":["A div","A fragment <>...</>","A span","An array only"],"correct":1,"explanation":"Fragments."},
+{"type":"single","prompt":"What's a good list key?","options":["Math.random()","The array index","A stable unique ID from the data","The item's text length"],"correct":2,"explanation":"Stable across renders."},
+{"type":"single","prompt":"What does {count && <Badge />} render when count is 0?","options":["Nothing","The number 0","An error","The badge"],"correct":1,"explanation":"Use count > 0 &&."},
+{"type":"single","prompt":"In the example, the free course's price rendered as:","options":["0 ₽","<strong>Free</strong>","Nothing","An error"],"correct":1,"explanation":"Ternary in Price."},
+{"type":"truefalse","prompt":"Component names must start with a capital letter.","correct":true,"explanation":"Lower-case names are HTML tags."}]}

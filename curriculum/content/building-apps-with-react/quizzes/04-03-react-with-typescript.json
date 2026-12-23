@@ -1,0 +1,7 @@
+{"title":"Check yourself: React with TypeScript","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which type fits children that can be anything renderable?","options":["string","React.ReactNode","HTMLElement","any[]"],"correct":1,"explanation":"Elements, strings, arrays, null…"},
+{"type":"single","prompt":"Why use a discriminated union for loading/error/success?","options":["Shorter code","Impossible state combinations can't be written and each case must be handled","Faster rendering","Required by React"],"correct":1,"explanation":"Compiler-enforced."},
+{"type":"single","prompt":"What does const unreachable: never = action detect?","options":["Runtime errors","Unhandled cases in a switch","Network errors","Missing imports"],"correct":1,"explanation":"Exhaustiveness check."},
+{"type":"single","prompt":"How many errors did tsc report for mistakes.ts?","options":["0","2","4","10"],"correct":2,"explanation":"Course access, never, missing field, typo."},
+{"type":"single","prompt":"How should API responses be handled?","options":["Cast with 'as'","Validate at runtime with a schema and infer types","Trust them","Use any"],"correct":1,"explanation":"Types don't exist at runtime."},
+{"type":"truefalse","prompt":"Event handlers for inputs can be typed as React.ChangeEvent<HTMLInputElement>.","correct":true,"explanation":"Typed events."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance","pass_mark":70,"questions":[
+{"type":"single","prompt":"What should you do before optimising?","options":["Add memo everywhere","Measure with the Profiler","Rewrite in another framework","Remove state"],"correct":1,"explanation":"Find real bottlenecks."},
+{"type":"single","prompt":"Why can't memo skip re-renders with inline object props?","options":["memo is broken","A new object each render isn't shallowly equal","Objects are forbidden","Only strings work"],"correct":1,"explanation":"Referential equality."},
+{"type":"single","prompt":"A cheap first fix for slow typing that re-renders the whole page:","options":["Move state down closer to where it's used","Add a global store","Use classes","Disable StrictMode"],"correct":0,"explanation":"Smaller re-render scope."},
+{"type":"single","prompt":"Rendering 10,000 rows is best fixed by:","options":["useCallback","Virtualisation or pagination","More keys","Context"],"correct":1,"explanation":"Render only visible rows."},
+{"type":"single","prompt":"React.lazy with Suspense enables:","options":["Faster CSS","Code splitting","Server components","State persistence"],"correct":1,"explanation":"Load on demand."},
+{"type":"truefalse","prompt":"The React Compiler can add memoisation automatically at build time.","correct":true,"explanation":"Reduces manual useMemo."}]}

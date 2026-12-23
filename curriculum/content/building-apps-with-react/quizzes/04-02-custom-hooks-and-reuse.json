@@ -1,0 +1,7 @@
+{"title":"Check yourself: custom hooks","pass_mark":70,"questions":[
+{"type":"single","prompt":"A custom hook is:","options":["A class","A function starting with use that calls other hooks","A component","A CSS module"],"correct":1,"explanation":"Reusable logic."},
+{"type":"single","prompt":"Two components call useDebouncedValue. They:","options":["Share state","Each get their own state","Crash","Share only the timer"],"correct":1,"explanation":"Logic is shared, not state."},
+{"type":"single","prompt":"In the timing demo, seven keystrokes produced:","options":["7 updates","2 debounced updates","0 updates","1 update"],"correct":1,"explanation":"Updates after pauses."},
+{"type":"single","prompt":"Why can't hooks be called inside conditions?","options":["Syntax error","React identifies hooks by call order","Performance","They're async"],"correct":1,"explanation":"Order must be stable."},
+{"type":"single","prompt":"Which hook makes unique IDs for label–input pairs?","options":["useRef","useId","useMemo","useContext"],"correct":1,"explanation":"Stable across server and client."},
+{"type":"truefalse","prompt":"Naming a hook without the use prefix stops the linter from checking it.","correct":true,"explanation":"Convention matters."}]}

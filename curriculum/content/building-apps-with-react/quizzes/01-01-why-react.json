@@ -1,0 +1,7 @@
+{"title":"Check yourself: why React","pass_mark":70,"questions":[
+{"type":"single","prompt":"Declarative UI means:","options":["Writing DOM updates step by step","Describing what the UI should be for the current data","Using only CSS","Avoiding JavaScript"],"correct":1,"explanation":"React works out the DOM changes."},
+{"type":"single","prompt":"What must the render step be?","options":["Asynchronous","Pure: no side effects","Slow","Imperative"],"correct":1,"explanation":"Effects go elsewhere."},
+{"type":"single","prompt":"What does the commit step do?","options":["Saves to Git","Applies the minimal DOM changes","Fetches data","Compiles JSX"],"correct":1,"explanation":"After render."},
+{"type":"single","prompt":"For cart=0, the Header rendered:","options":["A badge with 0","No badge (the component returned null)","An error","Two headers"],"correct":1,"explanation":"Conditional rendering."},
+{"type":"single","prompt":"Which tool is recommended to start a single-page React project?","options":["create-react-app","Vite","jQuery","Webpack 1"],"correct":1,"explanation":"CRA is deprecated."},
+{"type":"truefalse","prompt":"StrictMode renders components twice in development to expose impure code.","correct":true,"explanation":"Development-only check."}]}

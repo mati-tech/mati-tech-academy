@@ -274,6 +274,9 @@ def test_real_content_is_valid():
     storbak = contents["storage-backup-and-data-centres"]
     assert len(storbak.lessons) == 18 and all(l.quiz for l in storbak.lessons) and storbak.capstone
     assert sum(1 for l in storbak.lessons if l.practice) == 6
+    reactapps = contents["building-apps-with-react"]
+    assert len(reactapps.lessons) == 18 and all(l.quiz for l in reactapps.lessons) and reactapps.capstone
+    assert sum(1 for l in reactapps.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

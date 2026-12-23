@@ -1,0 +1,7 @@
+{"title":"Check yourself: events and forms","pass_mark":70,"questions":[
+{"type":"single","prompt":"What's wrong with onClick={handleDelete()}?","options":["Nothing","It calls the function during render","It's too slow","It needs async"],"correct":1,"explanation":"Pass a function, don't call it."},
+{"type":"single","prompt":"A controlled input gets its value from:","options":["The DOM","React state","localStorage","The server only"],"correct":1,"explanation":"State is the source of truth."},
+{"type":"single","prompt":"Why call e.preventDefault() in onSubmit?","options":["To validate","To stop the browser's full-page form submission","To clear inputs","For accessibility"],"correct":1,"explanation":"Handle it in JS."},
+{"type":"single","prompt":"For 'anna@example', validate returned an error because:","options":["It's empty","It lacks a dot and top-level domain","It's too long","Terms weren't accepted"],"correct":1,"explanation":"Fails the pattern."},
+{"type":"single","prompt":"Why validate on the server as well?","options":["Faster","Client validation can be bypassed","Required by React","For styling"],"correct":1,"explanation":"Security."},
+{"type":"truefalse","prompt":"A 'show password' toggle button inside a form should have type=\"button\".","correct":true,"explanation":"Otherwise it submits."}]}

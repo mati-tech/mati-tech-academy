@@ -1,0 +1,7 @@
+{"title":"Check yourself: lifting state","pass_mark":70,"questions":[
+{"type":"single","prompt":"Two sibling components need the same state. Where should it live?","options":["In both","In their closest common parent","In a global variable","In the DOM"],"correct":1,"explanation":"Lift it up."},
+{"type":"single","prompt":"How do children request a change to lifted state?","options":["By mutating props","By calling a function passed as a prop","By using document","They can't"],"correct":1,"explanation":"Callbacks up."},
+{"type":"single","prompt":"With tag 'python' selected, how many courses were shown?","options":["1","2","3","4"],"correct":1,"explanation":"Python Fundamentals and pandas."},
+{"type":"single","prompt":"Instead of isSending and isSent booleans, use:","options":["Two more booleans","One status value","No state","A ref"],"correct":1,"explanation":"Avoid contradictions."},
+{"type":"single","prompt":"Search filters that users may share via link belong in:","options":["Local component state only","The URL","A cookie","Session storage only"],"correct":1,"explanation":"Shareable and bookmarkable."},
+{"type":"truefalse","prompt":"Changing a component's key resets its state.","correct":true,"explanation":"React treats it as a new component."}]}

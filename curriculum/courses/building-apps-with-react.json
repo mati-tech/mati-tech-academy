@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "slug": "building-apps-with-react",
+ "title": "Building Apps with React",
+ "division": "web-engineering",
+ "level": "intermediate",
+ "summary": "Build modern web front ends with React 19: components and JSX, props and state, events and forms, effects and data fetching, context and reducers, routing, TypeScript, testing, performance, accessibility, and deployment of a complete single-page application.",
+ "audience": "Developers who know HTML, CSS and modern JavaScript and want to build interactive web applications with React.",
+ "outcomes": [
+  "Build UIs from reusable components with JSX and props",
+  "Manage local, shared and server state",
+  "Handle events, forms and side effects correctly",
+  "Add routing, data fetching and TypeScript types",
+  "Test components and keep apps fast and accessible",
+  "Build and deploy a production React application"
+ ],
+ "tools": [
+  "Node.js 22 and npm",
+  "Vite",
+  "React 19 and React DOM",
+  "TypeScript",
+  "Vitest and React Testing Library",
+  "Browser developer tools and React DevTools"
+ ],
+ "tags": [
+  "react",
+  "javascript",
+  "typescript",
+  "frontend",
+  "spa",
+  "hooks"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "javascript-in-depth"
+ ],
+ "sources": [
+  {
+   "title": "React documentation",
+   "url": "https://react.dev/"
+  },
+  {
+   "title": "Vite documentation",
+   "url": "https://vite.dev/guide/"
+  },
+  {
+   "title": "MDN Web Docs",
+   "url": "https://developer.mozilla.org/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "React foundations",
+   "lessons": [
+    {
+     "title": "Why React",
+     "objectives": [
+      "Explain declarative UI and the component model",
+      "Set up a project with Vite",
+      "Describe how React renders"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Components and JSX",
+     "objectives": [
+      "Write function components with JSX",
+      "Compose components",
+      "Render lists and conditional content"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Props",
+     "objectives": [
+      "Pass data with props",
+      "Use children and composition",
+      "Keep components pure"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Interactivity",
+   "lessons": [
+    {
+     "title": "State with useState",
+     "objectives": [
+      "Add state to components",
+      "Update state immutably",
+      "Understand renders and snapshots"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Events and forms",
+     "objectives": [
+      "Handle events",
+      "Build controlled forms",
+      "Validate input"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Lifting state and data flow",
+     "objectives": [
+      "Share state between components",
+      "Choose where state lives",
+      "Avoid duplicated and derived state"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Effects and data",
+   "lessons": [
+    {
+     "title": "Effects",
+     "objectives": [
+      "Use useEffect to synchronise with external systems",
+      "Clean up effects",
+      "Know when you don't need an effect"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Fetching data",
+     "objectives": [
+      "Fetch data with loading and error states",
+      "Avoid race conditions",
+      "Use a data library such as TanStack Query"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Context and reducers",
+     "objectives": [
+      "Share data with context",
+      "Manage complex state with useReducer",
+      "Combine context and reducers"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Building real apps",
+   "lessons": [
+    {
+     "title": "Routing",
+     "objectives": [
+      "Add client-side routing",
+      "Use route parameters and nested layouts",
+      "Load data per route"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Custom hooks and reuse",
+     "objectives": [
+      "Extract custom hooks",
+      "Share logic without sharing state",
+      "Follow the rules of hooks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "React with TypeScript",
+     "objectives": [
+      "Type props and state",
+      "Type events and hooks",
+      "Model data with types"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Quality",
+   "lessons": [
+    {
+     "title": "Testing React components",
+     "objectives": [
+      "Test components with React Testing Library",
+      "Test user behaviour, not implementation",
+      "Mock network requests"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Performance",
+     "objectives": [
+      "Find unnecessary renders",
+      "Use memo, useMemo and useCallback wisely",
+      "Split code and lazy-load"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Accessibility and styling",
+     "objectives": [
+      "Build accessible components",
+      "Manage focus and ARIA",
+      "Choose a styling approach"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Shipping",
+   "lessons": [
+    {
+     "title": "Server rendering and frameworks",
+     "objectives": [
+      "Explain CSR, SSR and static generation",
+      "Know React Server Components",
+      "Choose a framework such as Next.js or React Router"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Building and deploying",
+     "objectives": [
+      "Build for production",
+      "Configure environment variables",
+      "Deploy a single-page app"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a complete React application",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}
