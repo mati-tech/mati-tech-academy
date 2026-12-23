@@ -1,0 +1,7 @@
+{"title":"Check yourself: ATT&CK and intelligence","pass_mark":70,"questions":[
+{"type":"single","prompt":"In ATT&CK, a tactic is:","options":["A malware sample","The attacker's goal at a stage","A file hash","A firewall rule"],"correct":1,"explanation":"Techniques are the methods."},
+{"type":"single","prompt":"Reading LSASS memory to get passwords is which tactic?","options":["Impact","Credential Access","Exfiltration","Reconnaissance"],"correct":1,"explanation":"T1003.001."},
+{"type":"single","prompt":"Which indicator is easiest for attackers to change?","options":["TTPs","Tools","Hash values","Behaviours"],"correct":2,"explanation":"Bottom of the pyramid of pain."},
+{"type":"single","prompt":"Why prefer behaviour-based detections?","options":["They're shorter","They're harder for attackers to evade","They need no logs","They never alert"],"correct":1,"explanation":"Attackers must change how they operate."},
+{"type":"single","prompt":"What's the most relevant threat intelligence source for you?","options":["Random blogs","Your own incidents","Social media only","None"],"correct":1,"explanation":"It reflects attacks on you."},
+{"type":"truefalse","prompt":"A good SOC must detect every ATT&CK technique before anything else.","correct":false,"explanation":"Prioritise relevant, common techniques."}]}

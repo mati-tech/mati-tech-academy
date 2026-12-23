@@ -1,0 +1,7 @@
+{"title":"Check yourself: automation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which step is safest to automate fully?","options":["Disabling the CEO's account","Enriching alerts with reputation data","Isolating domain controllers","Wiping servers"],"correct":1,"explanation":"Reversible and low impact."},
+{"type":"single","prompt":"Why did the playbook page on-call for dc01?","options":["A bug","It's on the never-isolate allow list","Low confidence","Rate limit"],"correct":1,"explanation":"Critical servers need approval."},
+{"type":"single","prompt":"What is a guardrail in automation?","options":["A firewall","A limit that prevents harmful automated actions","A log format","A SIEM"],"correct":1,"explanation":"Allow lists, rate limits."},
+{"type":"single","prompt":"Where should API keys for SOC scripts live?","options":["In the script","In a secrets manager","In a chat","On a sticky note"],"correct":1,"explanation":"Never hard-code."},
+{"type":"single","prompt":"Which is worse than a manual step?","options":["A logged automated step","An automated step that fails silently","A reviewed script","A case ticket"],"correct":1,"explanation":"Monitor automation."},
+{"type":"truefalse","prompt":"Automating a broken process fixes it.","correct":false,"explanation":"It makes mistakes faster."}]}

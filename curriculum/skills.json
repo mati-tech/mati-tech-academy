@@ -1167,5 +1167,26 @@
   "school": "scientific-research-innovation",
   "description": "Writes clear IMRaD papers with correct citation, designs figures, reviews others' work and presents research.",
   "evidence": "Writes a complete short paper and responds to peer review."
+ },
+ {
+  "slug": "security-monitoring-detection",
+  "name": "Security monitoring and detection",
+  "school": "cybersecurity",
+  "description": "Collects security telemetry into a SIEM, writes and tunes detections mapped to MITRE ATT&CK, and triages alerts.",
+  "evidence": "Builds and tests a set of detections with documented false-positive tuning."
+ },
+ {
+  "slug": "incident-response-handling",
+  "name": "Incident response",
+  "school": "cybersecurity",
+  "description": "Runs incidents through the response lifecycle with playbooks, containment, recovery, communication and post-incident review.",
+  "evidence": "Leads a simulated incident from detection to lessons learned with a written report."
+ },
+ {
+  "slug": "security-investigation-forensics",
+  "name": "Security investigation and forensics",
+  "school": "cybersecurity",
+  "description": "Investigates endpoints and networks, hunts threats, preserves evidence and builds incident timelines.",
+  "evidence": "Produces a forensic timeline and findings from endpoint and network data."
  }
 ]

@@ -1,0 +1,252 @@
+{
+ "schema": 1,
+ "slug": "security-operations-and-incident-response",
+ "title": "Security Operations and Incident Response",
+ "division": "cybersecurity",
+ "level": "intermediate",
+ "summary": "Work in a security operations centre: logs and telemetry, SIEM, detection engineering with Sigma, alert triage, threat intelligence and MITRE ATT&CK, endpoint and network investigation, the incident response lifecycle, forensics basics, ransomware and phishing playbooks, and automation.",
+ "audience": "Learners with networking, Linux and security basics who want to become SOC analysts or incident responders, and IT staff who handle security alerts.",
+ "outcomes": [
+  "Collect and normalise security logs into a SIEM",
+  "Write, test and tune detections mapped to MITRE ATT&CK",
+  "Triage alerts and investigate endpoints and network traffic",
+  "Run incidents through preparation, containment, eradication and recovery",
+  "Preserve evidence and build timelines",
+  "Automate response and measure SOC performance"
+ ],
+ "tools": [
+  "Python 3",
+  "Elastic Stack or Wazuh (free)",
+  "Sysmon and Windows Event Viewer",
+  "Sigma rules",
+  "Wireshark and Zeek",
+  "Velociraptor"
+ ],
+ "tags": [
+  "soc",
+  "siem",
+  "incident response",
+  "detection engineering",
+  "threat hunting",
+  "dfir",
+  "mitre att&ck"
+ ],
+ "duration_hours": [
+  32,
+  42
+ ],
+ "prerequisites": [
+  "introduction-to-cybersecurity",
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "NIST SP 800-61 Rev. 3: Incident response recommendations",
+   "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+  },
+  {
+   "title": "MITRE ATT&CK",
+   "url": "https://attack.mitre.org/"
+  },
+  {
+   "title": "SigmaHQ: Sigma rules",
+   "url": "https://github.com/SigmaHQ/sigma"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "The SOC",
+   "lessons": [
+    {
+     "title": "What a SOC does",
+     "objectives": [
+      "Describe SOC roles, tiers and shifts",
+      "Explain the detect–analyse–respond loop",
+      "Recognise SOC metrics such as MTTD and MTTR"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Logs and telemetry",
+     "objectives": [
+      "Identify key log sources for security",
+      "Explain Windows event IDs, Sysmon, Linux and cloud logs",
+      "Plan log retention and time synchronisation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "SIEM fundamentals",
+     "objectives": [
+      "Explain collection, parsing, normalisation and correlation",
+      "Write SIEM search queries",
+      "Build a simple dashboard"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Detection",
+   "lessons": [
+    {
+     "title": "Threat intelligence and MITRE ATT&CK",
+     "objectives": [
+      "Use ATT&CK tactics and techniques to describe attacks",
+      "Use indicators of compromise and their limits",
+      "Apply the pyramid of pain"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Detection engineering",
+     "objectives": [
+      "Write detections in Sigma",
+      "Test detections against attack data",
+      "Measure and reduce false positives"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Alert triage",
+     "objectives": [
+      "Triage alerts consistently",
+      "Enrich alerts with context",
+      "Decide escalate, close or monitor"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Investigation",
+   "lessons": [
+    {
+     "title": "Endpoint investigation",
+     "objectives": [
+      "Investigate processes, persistence and logons",
+      "Use EDR and Sysmon data",
+      "Recognise living-off-the-land techniques"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Network investigation",
+     "objectives": [
+      "Analyse traffic with Wireshark and Zeek logs",
+      "Detect beaconing and exfiltration",
+      "Use DNS and proxy logs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Threat hunting",
+     "objectives": [
+      "Form hunting hypotheses",
+      "Hunt with stack counting and baselines",
+      "Turn hunts into detections"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Incident response",
+   "lessons": [
+    {
+     "title": "The incident response lifecycle",
+     "objectives": [
+      "Apply the NIST incident response lifecycle",
+      "Classify incidents by severity",
+      "Build an incident response plan and team"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Containment, eradication and recovery",
+     "objectives": [
+      "Choose containment strategies",
+      "Eradicate attacker access",
+      "Recover systems safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Communication and lessons learned",
+     "objectives": [
+      "Communicate during incidents",
+      "Meet legal and notification duties",
+      "Run blameless post-incident reviews"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Forensics and playbooks",
+   "lessons": [
+    {
+     "title": "Digital forensics basics",
+     "objectives": [
+      "Preserve evidence and chain of custody",
+      "Collect volatile data in the right order",
+      "Build a timeline"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Phishing and account compromise",
+     "objectives": [
+      "Analyse a phishing email",
+      "Respond to compromised accounts",
+      "Write a phishing playbook"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Ransomware response",
+     "objectives": [
+      "Recognise ransomware stages",
+      "Contain and recover from ransomware",
+      "Prepare backups and decisions in advance"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Running a SOC",
+   "lessons": [
+    {
+     "title": "Automation and SOAR",
+     "objectives": [
+      "Automate enrichment and response",
+      "Design safe automated playbooks",
+      "Use scripts and APIs in the SOC"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Measuring and improving the SOC",
+     "objectives": [
+      "Track SOC metrics",
+      "Measure ATT&CK detection coverage",
+      "Run purple-team exercises"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Handle an incident end to end",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

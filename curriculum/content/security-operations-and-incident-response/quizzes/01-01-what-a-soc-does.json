@@ -1,0 +1,7 @@
+{"title":"Check yourself: the SOC","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does a Tier 1 analyst mainly do?","options":["Writes malware","Triages alerts and escalates","Signs contracts","Builds networks"],"correct":1,"explanation":"Following playbooks."},
+{"type":"single","prompt":"Which tool centralises log search and correlation?","options":["EDR","SIEM","VPN","IDE"],"correct":1,"explanation":"Security information and event management."},
+{"type":"single","prompt":"What does MTTD measure?","options":["Time to deploy","Mean time to detect an attack","Disk usage","Ticket count"],"correct":1,"explanation":"Detection speed."},
+{"type":"single","prompt":"What is dwell time?","options":["Shift length","How long attackers stay undetected","Alert latency","Backup time"],"correct":1,"explanation":"Lower is better."},
+{"type":"single","prompt":"What causes alert fatigue?","options":["Too few logs","Large volumes of low-value alerts","Strong passwords","MFA"],"correct":1,"explanation":"Real threats get missed."},
+{"type":"truefalse","prompt":"An EDR can isolate a compromised host from the network.","correct":true,"explanation":"A common containment action."}]}

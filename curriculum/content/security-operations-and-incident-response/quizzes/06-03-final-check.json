@@ -1,0 +1,16 @@
+{"title":"Final quiz: Security Operations and Incident Response","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does MTTR measure in a SOC?","options":["Mean time to respond or contain","Monthly ticket total","Malware type","Memory usage"],"correct":0,"explanation":"Speed of response."},
+{"type":"single","prompt":"Windows event 4625 records:","options":["A successful logon","A failed logon","Log cleared","A new service"],"correct":1,"explanation":"4624 is success."},
+{"type":"single","prompt":"Why normalise logs in a SIEM?","options":["To delete them","So one rule works across sources","To encrypt them","For billing"],"correct":1,"explanation":"Common schema."},
+{"type":"single","prompt":"Which indicator is hardest for attackers to change?","options":["Hash","IP address","TTPs","Domain"],"correct":2,"explanation":"Top of the pyramid of pain."},
+{"type":"single","prompt":"Sigma rules are:","options":["Vendor-neutral YAML detections","Malware","A SIEM","Network packets"],"correct":0,"explanation":"Converted to SIEM queries."},
+{"type":"single","prompt":"Authorised admin activity that triggers a rule is a:","options":["False positive","Benign true positive","Incident","Hunt"],"correct":1,"explanation":"Real, but allowed."},
+{"type":"single","prompt":"Excel spawning powershell.exe with -enc suggests:","options":["Normal use","A malicious macro","An update","Printing"],"correct":1,"explanation":"Decode it."},
+{"type":"single","prompt":"Very regular outbound connections every 60 seconds suggest:","options":["Beaconing","Browsing","DHCP","Backups only"],"correct":0,"explanation":"Check rarity and process."},
+{"type":"single","prompt":"Stack counting in hunting surfaces:","options":["Common values","Rare values","Passwords","Encrypted data"],"correct":1,"explanation":"Rare is a lead."},
+{"type":"single","prompt":"Which IR phase decides most of the outcome?","options":["Preparation","Post-incident","Eradication","Reporting"],"correct":0,"explanation":"Plans, logs, backups, practice."},
+{"type":"single","prompt":"For a stealthy intruder, you should usually:","options":["Remove one piece at a time","Scope, then cut all access at once","Do nothing","Reboot everything"],"correct":1,"explanation":"Avoid tipping them off."},
+{"type":"single","prompt":"Under GDPR, notify the authority of a risky breach within:","options":["24 hours","72 hours","30 days","Never"],"correct":1,"explanation":"From awareness."},
+{"type":"single","prompt":"Which evidence is collected first?","options":["Disk image","Memory","Backups","Archived logs"],"correct":1,"explanation":"Order of volatility."},
+{"type":"single","prompt":"What's often missed after a mailbox compromise?","options":["Password reset","Inbox forwarding rules and attacker MFA devices","Spam filter","Signature"],"correct":1,"explanation":"Persistence."},
+{"type":"single","prompt":"Which automated action needs human approval?","options":["Alert enrichment","Opening a ticket","Isolating a production server","Notifying on-call"],"correct":2,"explanation":"Disruptive actions need approval."}]}

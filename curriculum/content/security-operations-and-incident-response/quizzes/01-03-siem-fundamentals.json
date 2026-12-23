@@ -1,0 +1,7 @@
+{"title":"Check yourself: SIEM","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does normalisation do?","options":["Deletes logs","Maps fields from different sources to one schema","Encrypts logs","Compresses data"],"correct":1,"explanation":"Rules then work across sources."},
+{"type":"single","prompt":"What is the common pattern of detection queries?","options":["Sort → print","Filter → aggregate → threshold","Join → delete","Insert → update"],"correct":1,"explanation":"Across SPL, KQL, ES|QL."},
+{"type":"single","prompt":"Adding geolocation and asset owner to events is:","options":["Parsing","Enrichment","Retention","Correlation"],"correct":1,"explanation":"Context for analysts."},
+{"type":"single","prompt":"Why did the lesson's correlation lowercase host names?","options":["Style","So FIN-07 and fin-07 match across sources","Speed","Required by Windows"],"correct":1,"explanation":"Consistent fields enable joins."},
+{"type":"single","prompt":"Which dashboard panel often reveals trouble first?","options":["Logo","Log source health","Weather","Staff list"],"correct":1,"explanation":"A silent source may mean tampering or failure."},
+{"type":"truefalse","prompt":"Correlation can find attacks where each single event looks harmless.","correct":true,"explanation":"Sequences reveal intent."}]}

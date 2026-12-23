@@ -1,0 +1,7 @@
+{"title":"Check yourself: logs","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which Windows event ID records a failed logon?","options":["4624","4625","7045","1102"],"correct":1,"explanation":"4624 is success."},
+{"type":"single","prompt":"Event 1102 means:","options":["New service","Security log cleared","Scheduled task created","User created"],"correct":1,"explanation":"Often an attacker covering tracks."},
+{"type":"single","prompt":"Which Sysmon event records process creation with parent and hashes?","options":["1","3","22","10"],"correct":0,"explanation":"Event 1."},
+{"type":"single","prompt":"Why forward logs off the host quickly?","options":["To save disk","Attackers may clear local logs","For speed only","It's required by NTP"],"correct":1,"explanation":"Preserve integrity."},
+{"type":"single","prompt":"Why must clocks be synchronised?","options":["For billing","So timelines across systems are accurate","For encryption speed","They don't need to be"],"correct":1,"explanation":"Correlation depends on time."},
+{"type":"single","prompt":"Logon type 10 indicates:","options":["Interactive console","Network share","Remote desktop","Service"],"correct":2,"explanation":"RemoteInteractive."}]}

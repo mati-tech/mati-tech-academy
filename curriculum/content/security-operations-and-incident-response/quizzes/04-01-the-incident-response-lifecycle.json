@@ -1,0 +1,7 @@
+{"title":"Check yourself: IR lifecycle","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which phase decides most of IR success?","options":["Preparation","Post-incident","Eradication","Recovery"],"correct":0,"explanation":"Plans, tools, logs and practice."},
+{"type":"single","prompt":"What does the incident commander do?","options":["All forensics personally","Coordinates and makes decisions","Writes malware","Only talks to press"],"correct":1,"explanation":"Hands-on work goes to the technical lead."},
+{"type":"single","prompt":"Ransomware spreading across servers is severity:","options":["Low","Medium","Critical","Informational"],"correct":2,"explanation":"Immediate response."},
+{"type":"single","prompt":"Why use out-of-band communication?","options":["It's faster","Attackers may be reading compromised email or chat","For fun","Regulation requires it everywhere"],"correct":1,"explanation":"Protect response coordination."},
+{"type":"single","prompt":"What is a tabletop exercise?","options":["A real attack","A discussion-based rehearsal of an incident scenario","A furniture purchase","A backup test only"],"correct":1,"explanation":"Finds gaps safely."},
+{"type":"truefalse","prompt":"Every SIEM alert is an incident.","correct":false,"explanation":"Most alerts aren't."}]}

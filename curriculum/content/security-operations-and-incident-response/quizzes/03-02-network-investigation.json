@@ -1,0 +1,7 @@
+{"title":"Check yourself: network investigation","pass_mark":70,"questions":[
+{"type":"single","prompt":"What makes beaconing detectable?","options":["Large files","Very regular connection intervals","Encryption","Port 80"],"correct":1,"explanation":"Low variation in gaps."},
+{"type":"single","prompt":"Which log still shows domains for encrypted traffic?","options":["DNS logs","Printer logs","Antivirus updates","None"],"correct":0,"explanation":"Plus TLS SNI."},
+{"type":"single","prompt":"Many random-looking domains with NXDOMAIN responses suggest:","options":["Normal browsing","A domain generation algorithm","A printer","Backups"],"correct":1,"explanation":"Malware trying many generated domains."},
+{"type":"single","prompt":"A workstation uploads 4 GB at night to a hosting IP. Likely:","options":["Software update","Exfiltration","Normal email","DHCP"],"correct":1,"explanation":"Investigate the process and destination."},
+{"type":"single","prompt":"Which Wireshark feature shows who talked to whom?","options":["Statistics → Conversations","Edit → Preferences","Help","View → Zoom"],"correct":0,"explanation":"A good starting point."},
+{"type":"truefalse","prompt":"Encrypted traffic gives investigators no useful information.","correct":false,"explanation":"Timing, volume, destinations and fingerprints remain."}]}

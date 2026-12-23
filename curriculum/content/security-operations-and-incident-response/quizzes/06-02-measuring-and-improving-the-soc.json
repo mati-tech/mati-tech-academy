@@ -1,0 +1,7 @@
+{"title":"Check yourself: SOC metrics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why prefer median MTTR over mean?","options":["It's larger","A few huge incidents distort the mean","Means are illegal","No reason"],"correct":1,"explanation":"Report percentiles too."},
+{"type":"single","prompt":"'We blocked 4 million attacks' is usually:","options":["A great outcome metric","A vanity metric","Coverage","MTTR"],"correct":1,"explanation":"Mostly automated noise."},
+{"type":"single","prompt":"What counts as real ATT&CK coverage?","options":["Rules that exist","Detections that have been tested","Buying a tool","Reading reports"],"correct":1,"explanation":"Test them."},
+{"type":"single","prompt":"Purple teaming means:","options":["Red and blue teams testing detections together","Painting the SOC","Outsourcing","Only red team"],"correct":0,"explanation":"Fix gaps on the spot."},
+{"type":"single","prompt":"Which rule should you tune first?","options":["The one with highest precision","The noisiest rule with lowest precision","A rule that never fires","None"],"correct":1,"explanation":"Cuts most noise."},
+{"type":"truefalse","prompt":"Metrics should be used mainly to rank and blame analysts.","correct":false,"explanation":"Use them to improve the system."}]}

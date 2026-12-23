@@ -1,0 +1,7 @@
+{"title":"Check yourself: communication and lessons learned","pass_mark":70,"questions":[
+{"type":"single","prompt":"Under GDPR, notify the supervisory authority of a risky personal data breach within:","options":["24 hours","72 hours","30 days","1 year"],"correct":1,"explanation":"From becoming aware."},
+{"type":"single","prompt":"Why use a fixed update cadence?","options":["It's fun","So leaders don't improvise without information","Law requires hourly updates","To slow response"],"correct":1,"explanation":"Predictable communication."},
+{"type":"single","prompt":"What does 'blameless' mean in a post-incident review?","options":["No one is responsible for actions","Focus on systemic causes rather than punishing individuals","Skip the review","Blame vendors"],"correct":1,"explanation":"Encourages honest reporting."},
+{"type":"single","prompt":"What must every action item have?","options":["A meme","An owner and a due date","A logo","Nothing"],"correct":1,"explanation":"Otherwise it's never done."},
+{"type":"single","prompt":"Who should talk to the media about an incident?","options":["Any employee","Designated spokespeople with legal review","The attacker","The SOC intern"],"correct":1,"explanation":"One voice."},
+{"type":"truefalse","prompt":"It's best to speculate publicly about the attacker's identity early.","correct":false,"explanation":"State confirmed facts only."}]}

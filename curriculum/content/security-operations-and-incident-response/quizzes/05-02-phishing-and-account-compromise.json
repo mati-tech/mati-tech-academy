@@ -1,0 +1,7 @@
+{"title":"Check yourself: phishing","pass_mark":70,"questions":[
+{"type":"single","prompt":"DMARC fails for a message claiming to be from your domain. This means:","options":["It's definitely safe","The From domain is likely spoofed","The user mistyped","Nothing"],"correct":1,"explanation":"Authentication didn't align."},
+{"type":"single","prompt":"Where should suspicious attachments be analysed?","options":["Your laptop","A sandbox","The CEO's PC","Email preview"],"correct":1,"explanation":"Isolated environment."},
+{"type":"single","prompt":"After a credential compromise, which is often missed?","options":["Password reset","Inbox forwarding rules and attacker MFA devices","Screen brightness","Antivirus update"],"correct":1,"explanation":"Persistence in the mailbox."},
+{"type":"single","prompt":"One user reports phishing. The next step is to:","options":["Delete only their copy","Scope and purge the whole campaign","Ignore","Email everyone the attachment"],"correct":1,"explanation":"Find all recipients and clicks."},
+{"type":"single","prompt":"BEC attacks often aim at:","options":["Defacing websites","Payment fraud via changed bank details","DDoS","Printer hacking"],"correct":1,"explanation":"Warn finance."},
+{"type":"truefalse","prompt":"Scolding users who clicked improves reporting.","correct":false,"explanation":"It discourages reports."}]}

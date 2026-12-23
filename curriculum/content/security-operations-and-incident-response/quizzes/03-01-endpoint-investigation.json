@@ -1,0 +1,7 @@
+{"title":"Check yourself: endpoints","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which parent–child pair is most suspicious?","options":["explorer.exe → WINWORD.EXE","WINWORD.EXE → powershell.exe","services.exe → svchost.exe","explorer.exe → chrome.exe"],"correct":1,"explanation":"Typical of malicious macros."},
+{"type":"single","prompt":"What does a scheduled task created to run at logon from Temp indicate?","options":["Updates","Persistence","Backup","Nothing"],"correct":1,"explanation":"Survives reboot."},
+{"type":"single","prompt":"What is a LOLBin?","options":["Malware family","A legitimate system binary abused by attackers","A log format","A firewall"],"correct":1,"explanation":"Signed and trusted tools."},
+{"type":"single","prompt":"Which tool shows all Windows persistence locations in one view?","options":["Notepad","Autoruns","Paint","Ping"],"correct":1,"explanation":"Sysinternals Autoruns."},
+{"type":"single","prompt":"IIS (w3wp.exe) spawning cmd.exe suggests:","options":["Normal operation","A web shell or exploited web app","A printer issue","An update"],"correct":1,"explanation":"Web servers shouldn't spawn shells."},
+{"type":"truefalse","prompt":"You should reimage a suspicious host immediately, before collecting any evidence.","correct":false,"explanation":"Collect evidence first, after containing."}]}

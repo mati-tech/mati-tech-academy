@@ -2145,9 +2145,7 @@
      "course": "network-security-and-monitoring"
     },
     {
-     "title": "Security operations and incident response",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "security-operations-and-incident-response"
     }
    ]
   },
@@ -2188,9 +2186,7 @@
      "course": "network-security-and-monitoring"
     },
     {
-     "title": "Security operations and incident response",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "security-operations-and-incident-response"
     },
     {
      "title": "Digital forensics",
@@ -2452,9 +2448,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Security operations and incident response",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "security-operations-and-incident-response"
     },
     {
      "title": "Malware analysis in a safe lab",

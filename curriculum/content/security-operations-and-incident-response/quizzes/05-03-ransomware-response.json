@@ -1,0 +1,7 @@
+{"title":"Check yourself: ransomware","pass_mark":70,"questions":[
+{"type":"single","prompt":"What usually happens before encryption in human-operated ransomware?","options":["Nothing","Weeks of intrusion, credential theft, exfiltration and backup deletion","A warning email","A software update"],"correct":1,"explanation":"Encryption is the end stage."},
+{"type":"single","prompt":"vssadmin delete shadows /all is a sign of:","options":["Normal cleanup","Recovery inhibition before encryption","Backup success","Printer error"],"correct":1,"explanation":"T1490."},
+{"type":"single","prompt":"What must be protected first in the first hour?","options":["Wallpapers","Backups","Printers","Marketing site"],"correct":1,"explanation":"Confirm and disconnect them."},
+{"type":"single","prompt":"Why eradicate before restoring?","options":["It's quicker","Otherwise attackers can encrypt the restored systems again","Backups require it","No reason"],"correct":1,"explanation":"Remove footholds first."},
+{"type":"single","prompt":"Where can you look for free decryptors?","options":["No More Ransom","The attacker's site only","Social media","Nowhere"],"correct":0,"explanation":"nomoreransom.org."},
+{"type":"truefalse","prompt":"Paying the ransom guarantees your data is restored and deleted by attackers.","correct":false,"explanation":"No guarantee."}]}

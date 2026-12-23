@@ -1,0 +1,7 @@
+{"title":"Check yourself: forensics basics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which evidence should usually be collected first?","options":["Backups","Memory (RAM)","Disk image","Printed reports"],"correct":1,"explanation":"Most volatile."},
+{"type":"single","prompt":"What proves evidence wasn't altered?","options":["A screenshot","A cryptographic hash recorded at collection","A file name","An email"],"correct":1,"explanation":"Verify later."},
+{"type":"single","prompt":"What is chain of custody?","options":["A Kerberos ticket","Records of who handled evidence, when and how","A firewall chain","A blockchain"],"correct":1,"explanation":"Needed for admissibility."},
+{"type":"single","prompt":"Why use one time zone in a timeline?","options":["Style","So events from all sources order correctly","It's faster","Tools require it"],"correct":1,"explanation":"Usually UTC."},
+{"type":"single","prompt":"Which Windows artefact shows programs that ran on a workstation?","options":["Prefetch","hosts file","Wallpaper","Fonts folder"],"correct":0,"explanation":"Also Amcache."},
+{"type":"truefalse","prompt":"Shutting down a compromised server first is the best way to preserve evidence.","correct":false,"explanation":"It destroys memory evidence."}]}

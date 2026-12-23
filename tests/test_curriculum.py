@@ -244,6 +244,9 @@ def test_real_content_is_valid():
     resmeth = contents["research-methods-and-scientific-writing"]
     assert len(resmeth.lessons) == 18 and all(l.quiz for l in resmeth.lessons) and resmeth.capstone
     assert sum(1 for l in resmeth.lessons if l.practice) == 6
+    socir = contents["security-operations-and-incident-response"]
+    assert len(socir.lessons) == 18 and all(l.quiz for l in socir.lessons) and socir.capstone
+    assert sum(1 for l in socir.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

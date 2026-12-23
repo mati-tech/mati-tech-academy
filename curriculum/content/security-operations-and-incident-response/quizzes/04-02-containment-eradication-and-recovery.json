@@ -1,0 +1,7 @@
+{"title":"Check yourself: containment and recovery","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why isolate a host with EDR instead of powering it off?","options":["It's cheaper","Memory evidence is preserved and it's reversible","Power-off is illegal","It deletes malware"],"correct":1,"explanation":"Forensics stays possible."},
+{"type":"single","prompt":"For a stealthy intruder with unknown footprint, the usual strategy is:","options":["Remove things one at a time","Scope first, then cut all access in one coordinated action","Do nothing","Publish a press release"],"correct":1,"explanation":"Avoid tipping them off."},
+{"type":"single","prompt":"Why is rebuilding often better than cleaning a server?","options":["It's faster always","You can rarely prove a cleaned system is clean","Cleaning is illegal","It saves licences"],"correct":1,"explanation":"Known-good images."},
+{"type":"single","prompt":"What must be reset twice after a domain compromise?","options":["Every printer","The krbtgt account","The CEO's password","DHCP"],"correct":1,"explanation":"Invalidates forged tickets."},
+{"type":"single","prompt":"In recovery, which usually comes first?","options":["The web shop","Identity infrastructure like domain controllers","Email signatures","Marketing site"],"correct":1,"explanation":"Others depend on it."},
+{"type":"truefalse","prompt":"Restoring the latest backup is always safe.","correct":false,"explanation":"It may contain the attacker's footholds."}]}

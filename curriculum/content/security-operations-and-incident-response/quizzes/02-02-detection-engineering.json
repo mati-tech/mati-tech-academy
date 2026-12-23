@@ -1,0 +1,7 @@
+{"title":"Check yourself: detection engineering","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is Sigma?","options":["A SIEM product","A vendor-neutral format for log detections","Malware","An EDR"],"correct":1,"explanation":"Converted to SPL, KQL and others."},
+{"type":"single","prompt":"In the lesson's test, why didn't the approved add-in alert?","options":["Wrong parent","The filter excluded its exact path","Bad logs","The rule was off"],"correct":1,"explanation":"A precise exclusion."},
+{"type":"single","prompt":"How should a new detection usually be deployed first?","options":["Alerting everyone at once","In monitoring mode to measure noise","Never","Only on weekends"],"correct":1,"explanation":"Then tune and enable alerting."},
+{"type":"single","prompt":"A rule fires 500 times a day with one real hit. Its precision is:","options":["High","Very low","100%","Unknown"],"correct":1,"explanation":"1/500."},
+{"type":"single","prompt":"Which exclusion is safest?","options":["All IT laptops","An exact signed binary path","Any user named admin","All PowerShell"],"correct":1,"explanation":"Narrow exclusions."},
+{"type":"truefalse","prompt":"Detecting only on a process's file name is robust because attackers can't rename files.","correct":false,"explanation":"Renaming is trivial."}]}

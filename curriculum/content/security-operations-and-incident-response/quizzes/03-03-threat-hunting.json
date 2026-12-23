@@ -1,0 +1,7 @@
+{"title":"Check yourself: threat hunting","pass_mark":70,"questions":[
+{"type":"single","prompt":"What starts a good hunt?","options":["Random browsing","A specific, testable hypothesis","Rebooting servers","Buying a tool"],"correct":1,"explanation":"From intel, ATT&CK or incidents."},
+{"type":"single","prompt":"What does stack counting surface?","options":["The most common values","Rare values worth checking","Encrypted data","Passwords"],"correct":1,"explanation":"Malware is usually rare."},
+{"type":"single","prompt":"A hunt found nothing. Was it worthless?","options":["Yes","No: it confirms an area and may reveal visibility gaps","Only if logged","Delete the notes"],"correct":1,"explanation":"Document it."},
+{"type":"single","prompt":"What should happen to a precise hunting query that found an attack?","options":["Forget it","Turn it into a scheduled detection","Publish it on social media","Delete the data"],"correct":1,"explanation":"Feed back into detection."},
+{"type":"single","prompt":"Which data source helps hunt LSASS credential dumping?","options":["Sysmon event 10 (ProcessAccess)","Printer logs","Email signatures","CPU temperature"],"correct":0,"explanation":"Processes opening lsass.exe."},
+{"type":"truefalse","prompt":"Anything rare in the environment is malicious.","correct":false,"explanation":"Rare is a lead, not a verdict."}]}

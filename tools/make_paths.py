@@ -25,6 +25,7 @@ EXISTING = {
     "electronics": "digital-electronics",
     "iam": "identity-and-access-management",
     "research": "research-methods-and-scientific-writing",
+    "soc": "security-operations-and-incident-response",
 }
 
 PLANNED = {

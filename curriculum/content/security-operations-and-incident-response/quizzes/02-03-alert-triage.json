@@ -1,0 +1,7 @@
+{"title":"Check yourself: triage","pass_mark":70,"questions":[
+{"type":"single","prompt":"An admin's approved maintenance triggers 'new service installed'. The verdict is:","options":["False positive","Benign true positive","Incident","Ignore without notes"],"correct":1,"explanation":"Real activity, authorised."},
+{"type":"single","prompt":"Why build a timeline around an alert?","options":["For dashboards","To see what happened before and after on the same host and user","To slow triage","It isn't useful"],"correct":1,"explanation":"Context reveals intent."},
+{"type":"single","prompt":"A domain registered three days ago appears in an alert. This suggests:","options":["Safe","Higher suspicion","A software update","Nothing"],"correct":1,"explanation":"New domains are common in attacks."},
+{"type":"single","prompt":"When in doubt about an alert you should:","options":["Close it","Escalate it with your notes","Delete it","Wipe the host"],"correct":1,"explanation":"Missed intrusions cost more."},
+{"type":"single","prompt":"Why record a reason for every closed alert?","options":["Bureaucracy only","For audits and for tuning detections","For billing","It's optional"],"correct":1,"explanation":"Engineers use the data."},
+{"type":"truefalse","prompt":"Uploading confidential documents to VirusTotal is always safe.","correct":false,"explanation":"Submissions can be shared with others."}]}
