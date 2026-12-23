@@ -156,27 +156,27 @@
     {
      "title": "IoT platforms and device management",
      "objectives": [
-      "Compare IoT cloud and open-source platforms",
-      "Use device twins and shadows",
-      "Manage device configuration"
+      "Describe IoT platform components",
+      "Use device shadows and twins",
+      "Provision and manage devices at scale"
      ],
      "minutes": 30
     },
     {
      "title": "Time-series data and dashboards",
      "objectives": [
-      "Store sensor data in time-series databases",
-      "Downsample and retain data",
-      "Build dashboards and alerts"
+      "Model and store IoT time series",
+      "Resample, align and detect gaps",
+      "Design useful operational dashboards"
      ],
      "minutes": 30
     },
     {
      "title": "Digital twins and integration",
      "objectives": [
-      "Model assets as digital twins",
+      "Explain digital twins and their levels",
       "Integrate IoT data with business systems",
-      "Use rules engines and flows"
+      "Use events and APIs"
      ],
      "minutes": 30
     }
@@ -188,27 +188,27 @@
     {
      "title": "IoT security threats and standards",
      "objectives": [
-      "Recognise common IoT vulnerabilities",
-      "Apply ETSI EN 303 645 and the OWASP IoT Top 10",
-      "Threat-model a device"
+      "Describe common IoT attacks",
+      "Apply baseline security standards",
+      "Know the regulations for connected products"
      ],
      "minutes": 30
     },
     {
      "title": "Device identity and secure communication",
      "objectives": [
-      "Give devices unique identities",
-      "Use TLS with certificates",
-      "Provision devices securely"
+      "Issue device certificates",
+      "Use mutual TLS for devices",
+      "Store keys securely in hardware"
      ],
      "minutes": 30
     },
     {
      "title": "Secure firmware updates",
      "objectives": [
-      "Design OTA update systems",
-      "Sign and verify firmware",
-      "Handle rollback and failures"
+      "Design signed OTA updates",
+      "Use secure boot and A/B partitions",
+      "Roll out updates safely"
      ],
      "minutes": 30
     }
@@ -221,17 +221,17 @@
      "title": "Deploying and operating fleets",
      "objectives": [
       "Plan installation and commissioning",
-      "Monitor fleet health",
-      "Manage the device lifecycle"
+      "Monitor fleet health with metrics",
+      "Run IoT operations and support"
      ],
      "minutes": 30
     },
     {
      "title": "Industrial IoT",
      "objectives": [
-      "Explain Modbus and OPC UA",
-      "Bridge OT and IT safely",
-      "Apply IIoT to predictive maintenance"
+      "Explain OT systems and the Purdue model",
+      "Read data from Modbus and OPC UA",
+      "Secure industrial connections"
      ],
      "minutes": 30
     },
@@ -239,7 +239,7 @@
      "title": "Final check",
      "objectives": [
       "Review the main ideas of the whole course",
-      "Design an IoT solution end to end",
+      "Design an end-to-end IoT system",
       "Show the course outcomes in a final quiz"
      ],
      "minutes": 30
