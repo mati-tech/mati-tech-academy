@@ -1,0 +1,7 @@
+{"title":"Check yourself: stakeholders and proposals","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does an executive sponsor usually need most?","options":["Code samples","A short summary of options with cost, benefit, risk and a recommendation","Every diagram","Database schemas"],"correct":1,"explanation":"Decision focus."},
+{"type":"single","prompt":"Why does summing 'most likely' estimates underestimate?","options":["Maths error","Overruns tend to be larger than underruns","Estimates are always high","Tasks are independent"],"correct":1,"explanation":"Skewed distributions."},
+{"type":"single","prompt":"Which work package had the largest uncertainty in the example?","options":["Payment integration","ERP integration","Deployment","Discovery"],"correct":1,"explanation":"Unknown legacy API."},
+{"type":"single","prompt":"An honest RFP response to a partly supported requirement is:","options":["Fully compliant","Partially supported, with the workaround or custom effort explained","No answer","Change the requirement silently"],"correct":1,"explanation":"Credibility."},
+{"type":"single","prompt":"To reduce a big estimation uncertainty early, run:","options":["A party","A technical spike","More meetings only","Nothing"],"correct":1,"explanation":"Investigate."},
+{"type":"truefalse","prompt":"Security and operations teams should be engaged early in solution design.","correct":true,"explanation":"Avoid late blockers."}]}

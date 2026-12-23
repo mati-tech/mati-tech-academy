@@ -1,0 +1,7 @@
+{"title":"Check yourself: data architecture","pass_mark":70,"questions":[
+{"type":"single","prompt":"A sensible default store for most business systems is:","options":["A graph database","A relational database","A search engine","Object storage only"],"correct":1,"explanation":"Transactions, relationships, queries."},
+{"type":"single","prompt":"Full-text product search with facets fits best in:","options":["Redis only","A search engine such as OpenSearch","A spreadsheet","A wide-column store"],"correct":1,"explanation":"Search-optimised."},
+{"type":"single","prompt":"Across microservices, instead of distributed transactions use:","options":["Sagas with compensating actions","Shared tables","Manual fixes","Two-phase commit everywhere"],"correct":0,"explanation":"Local transactions."},
+{"type":"single","prompt":"What did the sizing estimate show?","options":["A distributed database is needed","Data and write rates are comfortable for a single well-run PostgreSQL with replicas","Storage is unlimited","Writes exceed 1 million per second"],"correct":1,"explanation":"Do the arithmetic."},
+{"type":"single","prompt":"Heavy cross-system analytics should run on:","options":["The production transactional database","A data warehouse or analytical store fed by pipelines","Users' laptops","The cache"],"correct":1,"explanation":"Separate workloads."},
+{"type":"truefalse","prompt":"Every data item should have one system of record.","correct":true,"explanation":"Avoid divergence."}]}

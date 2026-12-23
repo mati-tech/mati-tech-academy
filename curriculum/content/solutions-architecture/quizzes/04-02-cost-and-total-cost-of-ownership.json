@@ -1,0 +1,7 @@
+{"title":"Check yourself: cost","pass_mark":70,"questions":[
+{"type":"single","prompt":"The largest TCO component is often:","options":["Licence price","People to build, integrate, maintain and operate","Electricity","Office rent"],"correct":1,"explanation":"Ongoing effort."},
+{"type":"single","prompt":"Which cloud cost is commonly forgotten?","options":["Compute","Data egress and log/backup storage","CPU","Nothing"],"correct":1,"explanation":"Hidden costs."},
+{"type":"single","prompt":"Why can per-user SaaS pricing overtake a build option over time?","options":["SaaS gets cheaper","Costs grow with users and price increases","Build costs grow faster","It can't"],"correct":1,"explanation":"Growth drivers."},
+{"type":"single","prompt":"Steady 24/7 workloads are usually cheapest with:","options":["Spot instances","Reserved or committed-use capacity","On-demand only","No servers"],"correct":1,"explanation":"Commitment discounts."},
+{"type":"single","prompt":"TCO estimates should be presented as:","options":["Exact numbers","Ranges with assumptions and sensitivity","Secrets","Only monthly totals"],"correct":1,"explanation":"Honest uncertainty."},
+{"type":"truefalse","prompt":"Tagging resources by team helps assign cost ownership.","correct":true,"explanation":"FinOps practice."}]}

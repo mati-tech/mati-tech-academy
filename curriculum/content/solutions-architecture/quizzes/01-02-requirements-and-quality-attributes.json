@@ -1,0 +1,7 @@
+{"title":"Check yourself: requirements","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is a measurable quality attribute?","options":["The system must be fast","95% of checkout requests complete in under 800 ms at 500 orders/min","Users must like it","It must scale"],"correct":1,"explanation":"Scenario with response measure."},
+{"type":"single","prompt":"Architecture is driven most by:","options":["Colours of the UI","Quality attributes and constraints","The number of features alone","Logo design"],"correct":1,"explanation":"Qualities shape structure."},
+{"type":"single","prompt":"In the utility tree, which requirement was a candidate to drop or defer?","options":["Checkout availability","Cloud portability within 6 months","No card data stored","Data residency"],"correct":1,"explanation":"Low importance, high difficulty."},
+{"type":"single","prompt":"A mandated company cloud platform is a:","options":["Assumption","Constraint","Quality attribute","Use case"],"correct":1,"explanation":"Non-negotiable."},
+{"type":"single","prompt":"Assumptions should be:","options":["Hidden","Written down, owned and validated","Treated as facts","Ignored"],"correct":1,"explanation":"Broken assumptions sink projects."},
+{"type":"truefalse","prompt":"All quality attributes can usually be maximised at the same time.","correct":false,"explanation":"They trade off."}]}

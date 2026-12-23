@@ -298,6 +298,9 @@ def test_real_content_is_valid():
     grccourse = contents["security-governance-risk-and-compliance"]
     assert len(grccourse.lessons) == 18 and all(l.quiz for l in grccourse.lessons) and grccourse.capstone
     assert sum(1 for l in grccourse.lessons if l.practice) == 6
+    solarch = contents["solutions-architecture"]
+    assert len(solarch.lessons) == 18 and all(l.quiz for l in solarch.lessons) and solarch.capstone
+    assert sum(1 for l in solarch.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

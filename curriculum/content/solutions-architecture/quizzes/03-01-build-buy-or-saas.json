@@ -1,0 +1,7 @@
+{"title":"Check yourself: build or buy","pass_mark":70,"questions":[
+{"type":"single","prompt":"Payroll for most companies is best treated as:","options":["A differentiator to build","A commodity to buy or use as SaaS","A research project","Something to avoid"],"correct":1,"explanation":"Utility."},
+{"type":"single","prompt":"A bank's credit decision models are usually:","options":["A commodity","Differentiating, so built or tightly controlled","Unimportant","Outsourced to marketing"],"correct":1,"explanation":"Competitive advantage."},
+{"type":"single","prompt":"The biggest hidden cost of bought software is often:","options":["The logo","Heavy customisation that complicates upgrades","Documentation","Training slides"],"correct":1,"explanation":"Upgrade pain."},
+{"type":"single","prompt":"Which reduces lock-in risk?","options":["Proprietary export only","Full data export, open APIs and exit clauses","Longer contracts without caps","Custom code inside the package"],"correct":1,"explanation":"Portability."},
+{"type":"single","prompt":"SaaS subscription costs typically:","options":["Stay flat forever","Grow with users or usage","Disappear after a year","Are paid once"],"correct":1,"explanation":"Per-user/usage pricing."},
+{"type":"truefalse","prompt":"Sanctions and regulatory changes can make a SaaS vendor suddenly unavailable.","correct":true,"explanation":"Vendor viability includes availability risk."}]}

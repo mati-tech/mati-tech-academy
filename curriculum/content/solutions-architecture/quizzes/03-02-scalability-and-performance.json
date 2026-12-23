@@ -1,0 +1,7 @@
+{"title":"Check yourself: scalability","pass_mark":70,"questions":[
+{"type":"single","prompt":"Little's law says the number of requests in flight equals:","options":["Arrival rate × time in system","Users ÷ servers","CPU × RAM","Latency ÷ rate"],"correct":0,"explanation":"L = λW."},
+{"type":"single","prompt":"In the ticket example, what drove the design?","options":["Average load","The on-sale spike","Night traffic","Static images"],"correct":1,"explanation":"20× peak."},
+{"type":"single","prompt":"Thousands of writes to the same popular seats per second is mainly a problem of:","options":["Too few app servers","Contention on hot rows","DNS","Image size"],"correct":1,"explanation":"More servers won't fix it."},
+{"type":"single","prompt":"A virtual waiting room helps by:","options":["Adding features","Admitting users at a rate the system can handle","Removing authentication","Caching passwords"],"correct":1,"explanation":"Load shedding."},
+{"type":"single","prompt":"Latency should be measured with:","options":["Averages only","Percentiles such as p95 and p99","Daily totals","Guesses"],"correct":1,"explanation":"Tails matter."},
+{"type":"truefalse","prompt":"Load testing at and beyond expected peak should happen before launch.","correct":true,"explanation":"Find limits early."}]}

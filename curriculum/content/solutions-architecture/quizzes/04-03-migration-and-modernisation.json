@@ -1,0 +1,7 @@
+{"title":"Check yourself: migration","pass_mark":70,"questions":[
+{"type":"single","prompt":"Moving an application as-is to new infrastructure is:","options":["Refactor","Rehost (lift and shift)","Retire","Repurchase"],"correct":1,"explanation":"No changes."},
+{"type":"single","prompt":"Replacing a commodity system with SaaS is:","options":["Repurchase","Retain","Relocate","Rehost"],"correct":0,"explanation":"New product."},
+{"type":"single","prompt":"Why was identity in the first wave?","options":["It's the cheapest","Other applications depend on it","It's unused","It's being retired"],"correct":1,"explanation":"Dependency order."},
+{"type":"single","prompt":"The strangler fig pattern:","options":["Rewrites everything at once","Replaces a system piece by piece behind a façade","Deletes the old system first","Only moves data"],"correct":1,"explanation":"Incremental."},
+{"type":"single","prompt":"Before cut-over you should:","options":["Skip testing","Rehearse, validate data and have a tested rollback plan","Delete backups","Avoid communication"],"correct":1,"explanation":"Manage risk."},
+{"type":"truefalse","prompt":"Big-bang rewrites of large systems have a strong track record of finishing on time.","correct":false,"explanation":"Incremental is safer."}]}

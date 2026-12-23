@@ -1,0 +1,7 @@
+{"title":"Check yourself: reliability","pass_mark":70,"questions":[
+{"type":"single","prompt":"Two components each 99.9% available, both required (in series), give about:","options":["99.9%","99.8%","99.99%","100%"],"correct":1,"explanation":"0.999 × 0.999."},
+{"type":"single","prompt":"Two redundant components at 99.9%, either sufficient, give about:","options":["99.8%","99.9999%","99%","50%"],"correct":1,"explanation":"1 − 0.001²."},
+{"type":"single","prompt":"In the example, what capped the redundant design's availability?","options":["DNS","The external payment provider in series","Too many app servers","The CDN"],"correct":1,"explanation":"Remaining single dependency."},
+{"type":"single","prompt":"A 99.9% monthly SLO leaves an error budget of about:","options":["4 minutes","43 minutes","7 hours","3 days"],"correct":1,"explanation":"30-day month."},
+{"type":"single","prompt":"Graceful degradation means:","options":["Turning everything off","Continuing core functions when optional parts fail","Slower deployments","Removing monitoring"],"correct":1,"explanation":"Reduced functionality."},
+{"type":"truefalse","prompt":"Two servers in the same rack provide protection against a rack failure.","correct":false,"explanation":"Same failure domain."}]}

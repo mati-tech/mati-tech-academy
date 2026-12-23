@@ -3424,9 +3424,7 @@
      "course": "system-design"
     },
     {
-     "title": "Solutions architecture",
-     "division": "enterprise-architecture",
-     "note": "Coming soon."
+     "course": "solutions-architecture"
     },
     {
      "course": "cloud-architecture-and-design"
@@ -3462,9 +3460,7 @@
    ],
    "steps": [
     {
-     "title": "Solutions architecture",
-     "division": "enterprise-architecture",
-     "note": "Coming soon."
+     "course": "solutions-architecture"
     },
     {
      "title": "Enterprise architecture",

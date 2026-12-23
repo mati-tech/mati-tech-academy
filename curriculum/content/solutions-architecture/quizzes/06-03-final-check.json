@@ -1,0 +1,186 @@
+{
+ "title": "Final quiz: solutions architecture",
+ "pass_mark": 70,
+ "questions": [
+  {
+   "type": "single",
+   "prompt": "A solutions architect's first step on a new request is usually to:",
+   "options": [
+    "Choose the cloud provider",
+    "Understand the business problem, users, constraints and success measures",
+    "Draw microservices",
+    "Write code"
+   ],
+   "correct": 1,
+   "explanation": "Problem first."
+  },
+  {
+   "type": "single",
+   "prompt": "Which is a measurable quality attribute scenario?",
+   "options": [
+    "The system must be scalable",
+    "At 3× peak, 95% of checkouts complete within 1 second",
+    "It must be modern",
+    "Users must be happy"
+   ],
+   "correct": 1,
+   "explanation": "Stimulus and response."
+  },
+  {
+   "type": "single",
+   "prompt": "An ADR records:",
+   "options": [
+    "Only the final decision",
+    "Context, decision, alternatives, consequences and revisit triggers",
+    "Meeting minutes",
+    "Source code"
+   ],
+   "correct": 1,
+   "explanation": "Reasoning."
+  },
+  {
+   "type": "single",
+   "prompt": "A small team with a young product should usually start with:",
+   "options": [
+    "Dozens of microservices",
+    "A modular monolith",
+    "No structure",
+    "A shared database between apps"
+   ],
+   "correct": 1,
+   "explanation": "Boundaries without distribution."
+  },
+  {
+   "type": "single",
+   "prompt": "Retries of an integration message must be safe; this requires:",
+   "options": [
+    "Faster networks",
+    "Idempotency",
+    "Shared databases",
+    "Bigger servers"
+   ],
+   "correct": 1,
+   "explanation": "Same effect once or twice."
+  },
+  {
+   "type": "single",
+   "prompt": "Commodity capabilities such as payroll are usually best:",
+   "options": [
+    "Built in-house",
+    "Bought or used as SaaS",
+    "Ignored",
+    "Outsourced to marketing"
+   ],
+   "correct": 1,
+   "explanation": "Build differentiators only."
+  },
+  {
+   "type": "single",
+   "prompt": "Little's law relates:",
+   "options": [
+    "Cost and time",
+    "Concurrency, arrival rate and time in system",
+    "Users and passwords",
+    "Disk and RAM"
+   ],
+   "correct": 1,
+   "explanation": "L = λW."
+  },
+  {
+   "type": "single",
+   "prompt": "Five components at 99.95% each, all required, give availability of about:",
+   "options": [
+    "99.95%",
+    "99.75%",
+    "99.99%",
+    "95%"
+   ],
+   "correct": 1,
+   "explanation": "0.9995⁵."
+  },
+  {
+   "type": "single",
+   "prompt": "STRIDE is used for:",
+   "options": [
+    "Cost estimation",
+    "Threat modelling",
+    "Load testing",
+    "Data modelling"
+   ],
+   "correct": 1,
+   "explanation": "Threat categories."
+  },
+  {
+   "type": "single",
+   "prompt": "Which cloud cost is often forgotten in estimates?",
+   "options": [
+    "Compute",
+    "Data egress and log/backup storage",
+    "CPU",
+    "Licences"
+   ],
+   "correct": 1,
+   "explanation": "Hidden costs."
+  },
+  {
+   "type": "single",
+   "prompt": "Replacing a large legacy system gradually behind a façade is the:",
+   "options": [
+    "Big bang",
+    "Strangler fig pattern",
+    "Lift and shift",
+    "Retire strategy"
+   ],
+   "correct": 1,
+   "explanation": "Incremental."
+  },
+  {
+   "type": "single",
+   "prompt": "C4's container diagram shows:",
+   "options": [
+    "Classes",
+    "Separately runnable parts such as apps, APIs and databases and how they communicate",
+    "Office layout",
+    "Only users"
+   ],
+   "correct": 1,
+   "explanation": "Level 2."
+  },
+  {
+   "type": "single",
+   "prompt": "Summing 'most likely' task estimates tends to:",
+   "options": [
+    "Overestimate",
+    "Underestimate, because overruns exceed underruns",
+    "Be exact",
+    "Double the effort"
+   ],
+   "correct": 1,
+   "explanation": "Skewed risks."
+  },
+  {
+   "type": "single",
+   "prompt": "Architecture reviews work best when they are:",
+   "options": [
+    "Late approval gates",
+    "Early, risk-triggered conversations",
+    "Applied to every commit",
+    "Secret"
+   ],
+   "correct": 1,
+   "explanation": "Lightweight governance."
+  },
+  {
+   "type": "single",
+   "prompt": "A fitness function:",
+   "options": [
+    "Replaces requirements",
+    "Automatically checks that an architectural quality or rule still holds",
+    "Is a diagram",
+    "Is a contract clause"
+   ],
+   "correct": 1,
+   "explanation": "Continuous verification."
+  }
+ ]
+}

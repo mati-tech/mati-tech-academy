@@ -1,0 +1,245 @@
+{
+ "schema": 1,
+ "slug": "solutions-architecture",
+ "title": "Solutions Architecture",
+ "division": "enterprise-architecture",
+ "level": "intermediate",
+ "summary": "Design end-to-end solutions that meet business needs: the architect's role, requirements, quality attributes, decision records, architecture styles, integration and data choices, build vs buy, scalability, reliability, security, TCO, migration, C4 diagrams, proposals and governance.",
+ "audience": "Experienced developers, engineers and consultants moving into solution design, presales or architecture roles.",
+ "outcomes": [
+  "Turn business goals into clear functional and quality requirements",
+  "Compare solution options and record decisions with trade-offs",
+  "Choose architecture styles, integration patterns and data stores that fit",
+  "Design for scale, reliability, security and cost",
+  "Plan migrations and build-versus-buy decisions",
+  "Communicate designs to technical and business stakeholders"
+ ],
+ "tools": [
+  "A diagramming tool (draw.io, Structurizr or PlantUML)",
+  "Python 3 or a spreadsheet for estimates",
+  "A cloud provider's pricing calculator"
+ ],
+ "tags": [
+  "solutions architecture",
+  "system design",
+  "cloud",
+  "integration",
+  "architecture decisions",
+  "presales"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [],
+ "sources": [
+  {
+   "title": "AWS Well-Architected Framework",
+   "url": "https://aws.amazon.com/architecture/well-architected/"
+  },
+  {
+   "title": "The C4 model for visualising software architecture",
+   "url": "https://c4model.com/"
+  },
+  {
+   "title": "Bass, Clements, Kazman: Software Architecture in Practice (SEI)",
+   "url": "https://www.sei.cmu.edu/library/software-architecture-in-practice-fourth-edition/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "The role and the requirements",
+   "lessons": [
+    {
+     "title": "What a solutions architect does",
+     "objectives": [
+      "Describe the solutions architect role",
+      "Distinguish solution, enterprise and software architecture",
+      "Explain how architects create value"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Requirements and quality attributes",
+     "objectives": [
+      "Elicit functional requirements",
+      "Specify measurable quality attributes",
+      "Handle constraints and assumptions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Decisions and trade-offs",
+     "objectives": [
+      "Compare options with weighted criteria",
+      "Record decisions as ADRs",
+      "Recognise one-way and two-way doors"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Building blocks",
+   "lessons": [
+    {
+     "title": "Architecture styles",
+     "objectives": [
+      "Compare monoliths, modular monoliths, microservices and event-driven designs",
+      "Match styles to team and domain",
+      "Avoid distributed-monolith traps"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Integration patterns",
+     "objectives": [
+      "Choose between APIs, messaging, files and ETL",
+      "Design for idempotency and failure",
+      "Use integration platforms appropriately"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Data architecture choices",
+     "objectives": [
+      "Choose relational, document, key-value and analytical stores",
+      "Plan data ownership and consistency",
+      "Handle reporting and analytics needs"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Designing for qualities",
+   "lessons": [
+    {
+     "title": "Build, buy or SaaS",
+     "objectives": [
+      "Evaluate build-versus-buy decisions",
+      "Assess vendor and lock-in risk",
+      "Plan customisation and integration of packages"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Scalability and performance",
+     "objectives": [
+      "Estimate load and capacity",
+      "Use caching, partitioning and asynchronous processing",
+      "Set latency budgets"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Reliability and availability",
+     "objectives": [
+      "Calculate availability of compositions",
+      "Design redundancy and failover",
+      "Set SLOs and error budgets"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Security, cost and change",
+   "lessons": [
+    {
+     "title": "Security and compliance by design",
+     "objectives": [
+      "Threat-model a solution",
+      "Design identity and data protection",
+      "Meet compliance and data residency needs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Cost and total cost of ownership",
+     "objectives": [
+      "Estimate cloud and licence costs",
+      "Compare TCO over several years",
+      "Design for cost efficiency"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Migration and modernisation",
+     "objectives": [
+      "Choose migration strategies (the 6 Rs)",
+      "Plan phased migrations like the strangler fig",
+      "Manage cut-over risk"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Communicating and governing",
+   "lessons": [
+    {
+     "title": "Documenting architecture with C4",
+     "objectives": [
+      "Draw context, container and component diagrams",
+      "Write a solution design document",
+      "Keep documentation useful"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Stakeholders, proposals and presales",
+     "objectives": [
+      "Tailor messages to stakeholders",
+      "Respond to RFPs and write proposals",
+      "Estimate effort and risk honestly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Architecture governance and review",
+     "objectives": [
+      "Run lightweight architecture reviews",
+      "Use principles and reference architectures",
+      "Align solutions with enterprise roadmaps"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: end-to-end design",
+     "objectives": [
+      "Apply the full design process to a realistic case",
+      "Balance competing quality attributes",
+      "Present a recommended solution"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Evolving architectures",
+     "objectives": [
+      "Use fitness functions to protect qualities",
+      "Manage technical debt deliberately",
+      "Plan for change"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Design a solution from a brief",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

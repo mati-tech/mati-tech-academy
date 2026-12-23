@@ -1,0 +1,7 @@
+{"title":"Check yourself: case study","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why was a commerce platform chosen for the storefront?","options":["It's the most fun","Storefront is a commodity, the deadline is short and the team is small","Building is always cheaper","The ERP requires it"],"correct":1,"explanation":"Buy commodity."},
+{"type":"single","prompt":"Why was the fulfilment service built in-house?","options":["It's a commodity","It's differentiating (slots, substitutions, store picking)","Vendors forbid it","No reason"],"correct":1,"explanation":"Build differentiators."},
+{"type":"single","prompt":"Why keep ERP calls off the synchronous checkout path?","options":["ERP is too fast","ERP's limited API and availability would reduce checkout availability and performance","To save licences","It's illegal"],"correct":1,"explanation":"Asynchronous integration."},
+{"type":"single","prompt":"Stock availability in the design comes from:","options":["Live ERP queries for each page","A read model updated with stock deltas every ~10 minutes","Customers","Guesses"],"correct":1,"explanation":"Replicated read model."},
+{"type":"single","prompt":"Where is customer data hosted?","options":["Any region","Russian cloud regions, for data residency","Only on laptops","Abroad"],"correct":1,"explanation":"152-FZ localisation."},
+{"type":"truefalse","prompt":"A pilot in a few regions before full rollout reduces delivery risk.","correct":true,"explanation":"Learn before scaling."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: the role","pass_mark":70,"questions":[
+{"type":"single","prompt":"Solutions architecture typically focuses on:","options":["The whole organisation's portfolio","One business problem end to end","Internal module structure only","Hardware repair"],"correct":1,"explanation":"Between enterprise and software."},
+{"type":"single","prompt":"A key way architects create value is by:","options":["Writing all the code","Avoiding expensive, hard-to-reverse mistakes and making trade-offs explicit","Choosing the newest technology","Avoiding stakeholders"],"correct":1,"explanation":"Decisions and alignment."},
+{"type":"single","prompt":"The first step on a new request should be:","options":["Choose a cloud provider","Understand the business problem, users and constraints","Draw a microservices diagram","Order servers"],"correct":1,"explanation":"Problem first."},
+{"type":"single","prompt":"'Ivory tower' architecture means:","options":["Designs disconnected from teams and delivery reality","Very tall buildings","On-premises data centres","Secure designs"],"correct":0,"explanation":"Stay close to delivery."},
+{"type":"single","prompt":"Enterprise architecture usually has a time horizon of:","options":["Days","Years","Hours","One sprint"],"correct":1,"explanation":"Roadmaps."},
+{"type":"truefalse","prompt":"Operations, support and cost are part of a solution design.","correct":true,"explanation":"End to end."}]}

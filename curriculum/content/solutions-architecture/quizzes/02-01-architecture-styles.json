@@ -1,0 +1,7 @@
+{"title":"Check yourself: architecture styles","pass_mark":70,"questions":[
+{"type":"single","prompt":"A key cost of microservices is:","options":["Simple debugging","Distributed systems complexity and platform overhead","No deployment","Shared database simplicity"],"correct":1,"explanation":"Network, consistency, observability."},
+{"type":"single","prompt":"Conway's law says:","options":["Systems mirror the organisation's communication structure","Code doubles every year","Databases must be relational","Monoliths are always bad"],"correct":0,"explanation":"Teams shape systems."},
+{"type":"single","prompt":"A good default for a small team with a young product is often:","options":["50 microservices","A modular monolith","No architecture","Serverless only"],"correct":1,"explanation":"Boundaries without distribution."},
+{"type":"single","prompt":"A symptom of a distributed monolith is:","options":["Services deployed independently","One change requires deploying several services together","Each service owns its data","Asynchronous events"],"correct":1,"explanation":"Tight coupling."},
+{"type":"single","prompt":"Service boundaries should align with:","options":["Technical layers","Business capabilities / bounded contexts","Developer names","Random choice"],"correct":1,"explanation":"Domain-driven design."},
+{"type":"truefalse","prompt":"Services sharing one database is a common cause of tight coupling.","correct":true,"explanation":"Own your data."}]}

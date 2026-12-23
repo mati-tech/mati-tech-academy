@@ -1,0 +1,7 @@
+{"title":"Check yourself: decisions","pass_mark":70,"questions":[
+{"type":"single","prompt":"What happened when 'fit to requirements' was weighted 40%?","options":["Nothing changed","The custom build became the top option","The ERP extension won","All tied"],"correct":1,"explanation":"Close options are sensitive to weights."},
+{"type":"single","prompt":"An ADR should include:","options":["Only the decision","Context, decision, alternatives, consequences and when to revisit","Source code","Meeting attendance"],"correct":1,"explanation":"Reasoning matters."},
+{"type":"single","prompt":"When an accepted decision changes, you should:","options":["Edit the old ADR silently","Write a new ADR that supersedes it","Delete it","Ignore it"],"correct":1,"explanation":"Keep history."},
+{"type":"single","prompt":"Which is a one-way door?","options":["A logging library inside one service","The core data model and a five-year vendor contract","A feature flag","A button colour"],"correct":1,"explanation":"Hard to reverse."},
+{"type":"single","prompt":"Choosing weights after scoring to favour an option is:","options":["Good practice","A bias that undermines the analysis","Required","Faster and fine"],"correct":1,"explanation":"Set weights first."},
+{"type":"truefalse","prompt":"Two-way-door decisions should usually be made quickly by the team.","correct":true,"explanation":"Cheap to reverse."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: C4 and documentation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which C4 level shows the solution as one box with its users and external systems?","options":["System context","Container","Component","Code"],"correct":0,"explanation":"Level 1."},
+{"type":"single","prompt":"In C4, a 'container' is:","options":["A Docker container only","A separately runnable or deployable unit such as a web app, API or database","A shipping container","A class"],"correct":1,"explanation":"Any runnable part."},
+{"type":"single","prompt":"Every arrow in a good diagram should:","options":["Be double-headed","Have a direction and a label saying what flows and how","Be red","Be omitted"],"correct":1,"explanation":"Meaningful relationships."},
+{"type":"single","prompt":"Diagrams as code help because they:","options":["Look prettier","Can be versioned, reviewed and kept consistent","Replace requirements","Are secret"],"correct":1,"explanation":"Docs-as-code."},
+{"type":"single","prompt":"Which section belongs in a solution design document?","options":["Key decisions and alternatives","Holiday plans","Marketing slogans only","Personal opinions without reasons"],"correct":0,"explanation":"Link to ADRs."},
+{"type":"truefalse","prompt":"Most solutions need detailed code-level (level 4) diagrams for every container.","correct":false,"explanation":"Rarely needed."}]}

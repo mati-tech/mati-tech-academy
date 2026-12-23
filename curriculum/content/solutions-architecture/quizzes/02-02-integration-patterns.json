@@ -1,0 +1,7 @@
+{"title":"Check yourself: integration","pass_mark":70,"questions":[
+{"type":"single","prompt":"A system that is down every night should be integrated using:","options":["Synchronous calls that fail at night","Asynchronous messaging that queues work until it's back","A shared database","Manual emails"],"correct":1,"explanation":"Decoupled in time."},
+{"type":"single","prompt":"Idempotency protects against:","options":["Slow networks","Duplicate effects from retries and redeliveries","Encryption","Large files"],"correct":1,"explanation":"Same effect once or twice."},
+{"type":"single","prompt":"In the demo, how many orders were created in the ERP from 10 received messages?","options":["10","8, each exactly once","5","0"],"correct":1,"explanation":"Duplicates ignored."},
+{"type":"single","prompt":"The transactional outbox avoids:","options":["Saved-but-not-sent or sent-but-not-saved inconsistencies","Network latency","Schema design","API documentation"],"correct":0,"explanation":"Same transaction."},
+{"type":"single","prompt":"Which integration approach is almost never a good idea between systems?","options":["Messaging","A shared database","APIs","Files for bulk transfers"],"correct":1,"explanation":"Tight coupling."},
+{"type":"truefalse","prompt":"Daily reconciliation between systems helps detect integration mismatches early.","correct":true,"explanation":"Compare totals."}]}

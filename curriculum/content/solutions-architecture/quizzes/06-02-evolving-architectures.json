@@ -1,0 +1,7 @@
+{"title":"Check yourself: evolving architectures","pass_mark":70,"questions":[
+{"type":"single","prompt":"A fitness function is:","options":["A gym schedule","An automated check that an architectural quality or rule still holds","A UML diagram","A database index"],"correct":1,"explanation":"Continuous verification."},
+{"type":"single","prompt":"Why did the module check fail in the demo?","options":["Syntax error","Payments depended on orders, and orders used customers' internals instead of its API","Too many files","No modules"],"correct":1,"explanation":"Boundary violations."},
+{"type":"single","prompt":"Prudent deliberate technical debt is:","options":["Always wrong","A conscious trade-off that should be recorded and repaid","Accidental","Reckless"],"correct":1,"explanation":"Fowler's quadrant."},
+{"type":"single","prompt":"A good practice for debt repayment is:","options":["Never repay","Budget regular capacity and prioritise by impact","Rewrite everything every year","Hide it"],"correct":1,"explanation":"Continuous improvement."},
+{"type":"single","prompt":"Revisit triggers in ADRs help by:","options":["Making decisions permanent","Prompting reconsideration when assumptions change","Removing documentation","Speeding builds"],"correct":1,"explanation":"Plan for change."},
+{"type":"truefalse","prompt":"Adding abstraction everywhere is the best way to stay flexible.","correct":false,"explanation":"Only at real seams."}]}

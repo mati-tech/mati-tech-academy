@@ -1531,5 +1531,26 @@
   "school": "cybersecurity",
   "description": "Meets privacy and industry requirements (GDPR, 152-FZ, PCI DSS, SOC 2, NIS2), tests controls, prepares audit evidence, and plans continuity and breach notification.",
   "evidence": "Prepares a compliance gap analysis and audit evidence pack."
+ },
+ {
+  "slug": "solution-requirements-design",
+  "name": "Solution requirements and design",
+  "school": "enterprise-architecture",
+  "description": "Turns business goals into functional and quality requirements and designs end-to-end solutions with suitable styles, integrations, data stores and build-or-buy choices.",
+  "evidence": "Produces a solution design for a business problem from requirements."
+ },
+ {
+  "slug": "solution-quality-tradeoffs",
+  "name": "Solution qualities and trade-offs",
+  "school": "enterprise-architecture",
+  "description": "Designs for scalability, reliability, security, cost and migration, quantifying trade-offs with estimates and recording decisions.",
+  "evidence": "Justifies design decisions with capacity, availability and cost estimates."
+ },
+ {
+  "slug": "solution-communication-governance",
+  "name": "Architecture communication and governance",
+  "school": "enterprise-architecture",
+  "description": "Communicates designs with C4 diagrams, design documents and proposals, and runs lightweight architecture reviews aligned with enterprise roadmaps.",
+  "evidence": "Presents and defends a solution design to technical and business stakeholders."
  }
 ]

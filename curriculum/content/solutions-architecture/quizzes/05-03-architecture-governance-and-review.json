@@ -1,0 +1,7 @@
+{"title":"Check yourself: governance","pass_mark":70,"questions":[
+{"type":"single","prompt":"Architecture reviews are most useful:","options":["After go-live","Early, before significant decisions are hard to change","Never","Only for tiny changes"],"correct":1,"explanation":"Cheap to change."},
+{"type":"single","prompt":"Which is a usable architecture principle?","options":["We value excellence","Data has one system of record","Be good","Use technology"],"correct":1,"explanation":"Actionable with implications."},
+{"type":"single","prompt":"Reviews should be triggered:","options":["For every commit","By risk: new systems, technologies, sensitive data, high cost","Randomly","Only by auditors"],"correct":1,"explanation":"Proportionate."},
+{"type":"single","prompt":"If many teams request exceptions to a standard:","options":["Punish them","The standard probably needs updating","Ignore it","Add more gates"],"correct":1,"explanation":"Feedback loop."},
+{"type":"single","prompt":"A technology radar classifies technologies as:","options":["Adopt, trial, assess, hold","Red, green, blue","Old and new","Cheap and expensive"],"correct":0,"explanation":"Thoughtworks-style."},
+{"type":"truefalse","prompt":"Effective architecture governance is mostly advisory, with a few firm guardrails.","correct":true,"explanation":"Lightweight."}]}

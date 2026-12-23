@@ -1,0 +1,7 @@
+{"title":"Check yourself: security by design","pass_mark":70,"questions":[
+{"type":"single","prompt":"In STRIDE, 'I' stands for:","options":["Integrity","Information disclosure","Identity","Injection"],"correct":1,"explanation":"Data leaks."},
+{"type":"single","prompt":"Threat modelling should focus especially on:","options":["Font choices","Trust boundaries and valuable data","Code style","Office furniture"],"correct":1,"explanation":"Where risk concentrates."},
+{"type":"single","prompt":"Zero trust means:","options":["Trusting the internal network","Authenticating and authorising every request regardless of network location","No authentication","Only VPNs"],"correct":1,"explanation":"Assume breach."},
+{"type":"single","prompt":"Secrets such as database passwords should be stored in:","options":["Source code","A secrets vault","Container images","Email"],"correct":1,"explanation":"Managed secrets."},
+{"type":"single","prompt":"Data residency requirements should be identified:","options":["After launch","During requirements, as design inputs","Only by lawyers after audits","Never"],"correct":1,"explanation":"They shape placement."},
+{"type":"truefalse","prompt":"Using production personal data in test environments is good practice.","correct":false,"explanation":"Mask or synthesise."}]}
