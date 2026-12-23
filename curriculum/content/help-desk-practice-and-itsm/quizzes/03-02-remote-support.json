@@ -1,0 +1,7 @@
+{"title":"Check yourself: remote support","pass_mark":70,"questions":[
+{"type":"single","prompt":"Before connecting to a user's screen you should:","options":["Just connect","Explain and get their consent","Ask for their password","Reboot their PC"],"correct":1,"explanation":"Consent and transparency."},
+{"type":"single","prompt":"Should a user tell you their password during support?","options":["Yes","No, they type it or you use admin tools","Only by email","Only on Mondays"],"correct":1,"explanation":"Never collect passwords."},
+{"type":"single","prompt":"Why limit organisations to a small set of approved remote tools?","options":["Cost only","Unapproved tools are commonly abused by attackers","They're slower","Licensing law"],"correct":1,"explanation":"CISA warns of RMM misuse."},
+{"type":"single","prompt":"A cold call asks a user to install remote software. This is likely:","options":["Normal IT practice","A tech support scam","A software update","A survey"],"correct":1,"explanation":"Refuse and report."},
+{"type":"single","prompt":"Unattended remote actions like remote wipe use:","options":["Screen sharing","Device management agents (e.g. Intune)","Email","Phone calls"],"correct":1,"explanation":"Management tools."},
+{"type":"truefalse","prompt":"You should disconnect and remove temporary access when the session ends.","correct":true,"explanation":"Least privilege."}]}

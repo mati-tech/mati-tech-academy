@@ -1,0 +1,7 @@
+{"title":"Check yourself: ITSM tools","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which are open-source ITSM tools?","options":["ServiceNow and Freshservice","GLPI and iTop","Zendesk and Jira","None exist"],"correct":1,"explanation":"Open source options."},
+{"type":"single","prompt":"What does a CMDB record?","options":["Only passwords","Configuration items and their relationships","Only tickets","Emails"],"correct":1,"explanation":"Supports impact analysis."},
+{"type":"single","prompt":"What did the rule do for INC-203 (pending 8 days, already reminded)?","options":["Remind again","Resolve with a reopen note","Delete it","Nothing"],"correct":1,"explanation":"Clean queues fairly."},
+{"type":"single","prompt":"Too many required fields usually lead to:","options":["Better data","Agents entering rubbish to proceed","Faster tickets","Automation"],"correct":1,"explanation":"Keep forms lean."},
+{"type":"single","prompt":"When should you automate a process?","options":["Before defining it","After it's clear and agreed","Never","Only on weekends"],"correct":1,"explanation":"Optimise, then automate."},
+{"type":"truefalse","prompt":"Automated actions should be logged on the ticket.","correct":true,"explanation":"Transparency."}]}

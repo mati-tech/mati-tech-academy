@@ -1412,5 +1412,26 @@
   "school": "data-science-analytics",
   "description": "Explores data with summaries, group comparisons, time series and charts, and reports findings reproducibly.",
   "evidence": "Produces a reproducible analysis report answering business questions."
+ },
+ {
+  "slug": "service-desk-operations",
+  "name": "Service desk operations",
+  "school": "enterprise-it-itsm",
+  "description": "Handles contacts professionally, manages tickets through their lifecycle with priorities and SLAs, writes knowledge and measures performance.",
+  "evidence": "Runs a ticket queue meeting SLA and quality targets."
+ },
+ {
+  "slug": "itsm-processes",
+  "name": "ITSM processes (ITIL 4)",
+  "school": "enterprise-it-itsm",
+  "description": "Applies ITIL 4 incident, major incident, problem, request, change and knowledge practices with an ITSM tool.",
+  "evidence": "Designs and documents service desk processes in an ITSM tool."
+ },
+ {
+  "slug": "end-user-troubleshooting",
+  "name": "End-user troubleshooting",
+  "school": "it-support-it-administration",
+  "description": "Diagnoses and resolves common account, device, network, email, printing and software issues methodically, locally and remotely.",
+  "evidence": "Resolves a set of realistic support scenarios with documented steps."
  }
 ]

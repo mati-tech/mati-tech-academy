@@ -1,0 +1,7 @@
+{"title":"Check yourself: common end-user issues","pass_mark":70,"questions":[
+{"type":"single","prompt":"An account locks every morning. A common cause is:","options":["A virus always","An old password saved on another device or service","A full disk","Wrong printer"],"correct":1,"explanation":"Find the lockout source."},
+{"type":"single","prompt":"A laptop has IP 169.254.10.20. This means:","options":["Normal corporate address","It didn't get an address from DHCP","DNS works","VPN is connected"],"correct":1,"explanation":"Self-assigned."},
+{"type":"single","prompt":"Internet works but intranet names don't resolve. Check:","options":["Printer drivers","DNS (nslookup) and VPN","Disk space","Keyboard"],"correct":1,"explanation":"Name resolution."},
+{"type":"single","prompt":"Print jobs are stuck in the queue. A standard fix:","options":["Reinstall Windows","Clear the queue and restart the print spooler","Replace the printer","Reset the password"],"correct":1,"explanation":"Spooler."},
+{"type":"single","prompt":"A user's password 'doesn't work' right after typing it correctly. Check:","options":["The keyboard layout and Caps Lock","The monitor","The printer","The Wi-Fi"],"correct":0,"explanation":"РУ/EN layouts."},
+{"type":"truefalse","prompt":"Many users at one site losing network access is still a single-device issue.","correct":false,"explanation":"Escalate as a service incident."}]}

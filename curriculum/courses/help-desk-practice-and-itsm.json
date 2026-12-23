@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "help-desk-practice-and-itsm",
+ "title": "Help Desk Practice and ITSM",
+ "division": "enterprise-it-itsm",
+ "level": "beginner",
+ "summary": "Work on a modern service desk: customer communication, the ticket lifecycle, priorities and SLAs, structured troubleshooting, remote support, common end-user issues, ITIL 4 incident, problem, request and change practices, knowledge management, ITSM tools, metrics and security.",
+ "audience": "Beginners starting in IT support or help desk roles, and staff who want to run a service desk with ITIL 4 practices.",
+ "outcomes": [
+  "Handle requests professionally by phone, chat and tickets",
+  "Log, prioritise, route and resolve tickets within SLAs",
+  "Troubleshoot common end-user problems methodically and safely",
+  "Apply ITIL 4 incident, problem, request and change practices",
+  "Create and use knowledge articles",
+  "Measure and improve service desk performance"
+ ],
+ "tools": [
+  "An ITSM tool such as Jira Service Management, GLPI, iTop or Zammad (free tiers or self-hosted)",
+  "Remote support tools",
+  "Windows and macOS clients",
+  "Python 3 (metrics examples)"
+ ],
+ "tags": [
+  "help desk",
+  "service desk",
+  "itsm",
+  "itil 4",
+  "it support",
+  "sla"
+ ],
+ "duration_hours": [
+  25,
+  35
+ ],
+ "prerequisites": [
+  "computer-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "AXELOS / PeopleCert: ITIL 4",
+   "url": "https://www.axelos.com/certifications/itil-service-management"
+  },
+  {
+   "title": "HDI (Help Desk Institute) resources",
+   "url": "https://www.thinkhdi.com/"
+  },
+  {
+   "title": "Consortium for Service Innovation: KCS",
+   "url": "https://www.serviceinnovation.org/kcs/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What a service desk does",
+     "objectives": [
+      "Describe the role of a service desk",
+      "Distinguish incidents and service requests",
+      "Explain support tiers and escalation"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "ITIL 4 essentials",
+     "objectives": [
+      "Explain services, value and the service value system",
+      "Name the key ITIL practices for support",
+      "Apply the guiding principles"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Customer communication",
+     "objectives": [
+      "Communicate clearly by phone, chat and email",
+      "Handle difficult conversations",
+      "Write good ticket updates"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Working with tickets",
+   "lessons": [
+    {
+     "title": "The ticket lifecycle",
+     "objectives": [
+      "Log complete tickets",
+      "Move tickets through statuses",
+      "Close tickets properly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Priorities and SLAs",
+     "objectives": [
+      "Set priority from impact and urgency",
+      "Calculate SLA targets in business hours",
+      "Handle breaches and escalations"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Categorisation and routing",
+     "objectives": [
+      "Categorise tickets usefully",
+      "Route to the right team",
+      "Avoid ticket ping-pong"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Troubleshooting",
+   "lessons": [
+    {
+     "title": "A troubleshooting method",
+     "objectives": [
+      "Follow a structured troubleshooting process",
+      "Ask good diagnostic questions",
+      "Document findings"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Remote support",
+     "objectives": [
+      "Use remote support tools safely",
+      "Get consent and protect privacy",
+      "Support users who aren't technical"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Common end-user issues",
+     "objectives": [
+      "Resolve account and password issues",
+      "Fix connectivity, email and printing problems",
+      "Handle slow computers and software issues"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "ITSM practices",
+   "lessons": [
+    {
+     "title": "Incident management and major incidents",
+     "objectives": [
+      "Restore service quickly",
+      "Run a major incident",
+      "Communicate during outages"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Problem management",
+     "objectives": [
+      "Find root causes",
+      "Manage known errors and workarounds",
+      "Prevent repeat incidents"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Requests and change enablement",
+     "objectives": [
+      "Fulfil standard requests with catalogues",
+      "Understand change types and approval",
+      "Link changes to incidents"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Knowledge, tools and metrics",
+   "lessons": [
+    {
+     "title": "Knowledge management",
+     "objectives": [
+      "Write useful knowledge articles",
+      "Apply Knowledge-Centred Service",
+      "Enable self-service"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "ITSM tools and automation",
+     "objectives": [
+      "Configure an ITSM tool",
+      "Automate routing, notifications and SLAs",
+      "Use a CMDB to support tickets"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Metrics and reporting",
+     "objectives": [
+      "Measure SLA compliance, resolution times and first-contact resolution",
+      "Use customer satisfaction and experience metrics",
+      "Avoid harmful metrics"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Security and growth",
+   "lessons": [
+    {
+     "title": "Security on the service desk",
+     "objectives": [
+      "Verify identity before helping",
+      "Recognise social engineering",
+      "Handle security incidents and data"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Continual improvement and careers",
+     "objectives": [
+      "Improve services with feedback and data",
+      "Shift left and reduce ticket volume",
+      "Plan a career in IT service management"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Design a small service desk",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

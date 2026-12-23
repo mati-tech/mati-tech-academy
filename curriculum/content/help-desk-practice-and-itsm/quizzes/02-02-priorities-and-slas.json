@@ -1,0 +1,7 @@
+{"title":"Check yourself: priorities and SLAs","pass_mark":70,"questions":[
+{"type":"single","prompt":"Priority should be based on:","options":["Job title","Impact and urgency","Who calls first","Ticket length"],"correct":1,"explanation":"Business effect."},
+{"type":"single","prompt":"Whole company can't access email; no workaround. Priority?","options":["P1","P3","P4","P5"],"correct":0,"explanation":"High impact, high urgency."},
+{"type":"single","prompt":"Why was the Kazan ticket due on 11 January?","options":["A bug","New Year holidays stopped the business-hours clock","It was P5","The user was away"],"correct":1,"explanation":"Calendars matter."},
+{"type":"single","prompt":"Targets between internal IT teams are:","options":["SLAs","OLAs","Contracts with users","KPIs only"],"correct":1,"explanation":"Operational level agreements."},
+{"type":"single","prompt":"When should you act on a ticket nearing its SLA target?","options":["After the breach","Before it breaches, for example at 75% of the time","Never","Only for P5"],"correct":1,"explanation":"Escalate early."},
+{"type":"truefalse","prompt":"Marking every ticket P1 improves service.","correct":false,"explanation":"Then nothing is prioritised."}]}

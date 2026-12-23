@@ -1,0 +1,7 @@
+{"title":"Check yourself: incident management","pass_mark":70,"questions":[
+{"type":"single","prompt":"The main goal of incident management is:","options":["Find root causes","Restore normal service as quickly as possible","Close tickets","Blame vendors"],"correct":1,"explanation":"Root causes are for problem management."},
+{"type":"single","prompt":"The incident commander's role is to:","options":["Fix the server personally","Lead and coordinate the response","Write code","Talk only to the press"],"correct":1,"explanation":"Coordination."},
+{"type":"single","prompt":"A good outage update includes:","options":["Speculation about who's to blame","Impact, actions, workarounds and the next update time","Technical logs only","Nothing until fixed"],"correct":1,"explanation":"Reduce uncertainty and calls."},
+{"type":"single","prompt":"What was the mean time to restore for P1 incidents in the example?","options":["About 1.3 h","About 2.0 h","About 5.5 h","About 20 h"],"correct":1,"explanation":"(1.3 + 2.75) / 2 ≈ 2.0 h."},
+{"type":"single","prompt":"Under pressure, prefer:","options":["Risky untested fixes","Reversible mitigations such as rollback or failover","Waiting","Rebooting everything"],"correct":1,"explanation":"Lower risk."},
+{"type":"truefalse","prompt":"It's better to declare a major incident early and stand down than declare it late.","correct":true,"explanation":"Faster coordination."}]}

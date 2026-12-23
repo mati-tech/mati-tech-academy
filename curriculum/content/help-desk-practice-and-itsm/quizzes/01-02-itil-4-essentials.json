@@ -1,0 +1,7 @@
+{"title":"Check yourself: ITIL 4","pass_mark":70,"questions":[
+{"type":"single","prompt":"A service that's available and secure but doesn't do what users need lacks:","options":["Warranty","Utility","Governance","Capacity"],"correct":1,"explanation":"Fit for purpose."},
+{"type":"single","prompt":"Which practice aims to restore service as quickly as possible?","options":["Problem management","Incident management","Change enablement","Asset management"],"correct":1,"explanation":"Minimise impact."},
+{"type":"single","prompt":"Which practice finds and addresses causes of incidents?","options":["Service desk","Problem management","Request management","Monitoring"],"correct":1,"explanation":"Prevent recurrence."},
+{"type":"single","prompt":"'Optimise and automate' advises:","options":["Automate first","Improve the process first, then automate","Never automate","Buy new tools"],"correct":1,"explanation":"Don't automate waste."},
+{"type":"single","prompt":"The certifiable international standard for service management is:","options":["ITIL 4","ISO/IEC 20000-1","COBIT","Scrum"],"correct":1,"explanation":"ITIL is guidance."},
+{"type":"truefalse","prompt":"Value is co-created by the provider and the consumer.","correct":true,"explanation":"Core ITIL 4 idea."}]}

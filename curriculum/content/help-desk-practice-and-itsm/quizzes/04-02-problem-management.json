@@ -1,0 +1,7 @@
+{"title":"Check yourself: problem management","pass_mark":70,"questions":[
+{"type":"single","prompt":"A problem is:","options":["A single user complaint","A cause or potential cause of incidents","A change request","A closed ticket"],"correct":1,"explanation":"ITIL definition."},
+{"type":"single","prompt":"A known error has:","options":["No information","An analysed cause or documented workaround","Been fixed permanently","No impact"],"correct":1,"explanation":"Not yet resolved."},
+{"type":"single","prompt":"In the example, VPN incidents clustered in:","options":["Moscow mornings","Kazan in the afternoon (15:00–16:59)","All sites equally","Night shifts"],"correct":1,"explanation":"A pattern worth investigating."},
+{"type":"single","prompt":"'Human error' in a root cause analysis should be:","options":["The final answer","A starting point to examine systems and processes","Ignored","Punished"],"correct":1,"explanation":"Blameless focus."},
+{"type":"single","prompt":"Permanent fixes should usually go through:","options":["No process","Change enablement","Email only","The user"],"correct":1,"explanation":"Avoid new incidents."},
+{"type":"truefalse","prompt":"Many incidents follow changes, so the change log is a good first place to look.","correct":true,"explanation":"Change correlation."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: knowledge management","pass_mark":70,"questions":[
+{"type":"single","prompt":"Article titles should use:","options":["Internal jargon","The user's words for the symptom","Ticket numbers","Agent names"],"correct":1,"explanation":"Findable."},
+{"type":"single","prompt":"KCS says knowledge should be created:","options":["In a yearly project","While solving tickets, then reused and improved","Only by managers","Never"],"correct":1,"explanation":"Part of the workflow."},
+{"type":"single","prompt":"'Flag it or fix it' means:","options":["Delete old articles","Anyone using an article improves or flags it","Only owners edit","Print articles"],"correct":1,"explanation":"Continuous improvement."},
+{"type":"single","prompt":"Why add keywords in other languages and misspellings?","options":["Decoration","Users search in their own words","SEO only","It's required"],"correct":1,"explanation":"Better search."},
+{"type":"single","prompt":"A chatbot's answers are only as good as:","options":["Its colour","The knowledge articles behind it","The number of buttons","The server"],"correct":1,"explanation":"Quality in, quality out."},
+{"type":"truefalse","prompt":"Every article should have an owner and a review date.","correct":true,"explanation":"Prevents outdated content."}]}

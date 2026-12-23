@@ -1,0 +1,7 @@
+{"title":"Check yourself: requests and changes","pass_mark":70,"questions":[
+{"type":"single","prompt":"A list of requestable services with forms and approvals is the:","options":["CMDB","Service catalogue","KEDB","Change calendar"],"correct":1,"explanation":"Standardised requests."},
+{"type":"single","prompt":"Adding a printer using a documented, low-risk procedure is a:","options":["Normal change","Standard change","Emergency change","Major incident"],"correct":1,"explanation":"Pre-authorised."},
+{"type":"single","prompt":"Patching an actively exploited vulnerability today is usually a:","options":["Standard change","Emergency change","Service request","Problem"],"correct":1,"explanation":"Expedited."},
+{"type":"single","prompt":"Every change record should include:","options":["Only the date","Test and rollback plans","The user's password","Nothing"],"correct":1,"explanation":"Safe implementation."},
+{"type":"single","prompt":"DORA research found heavy external change boards:","options":["Greatly reduce failures","Don't reduce failures and slow delivery","Are required by law","Speed up delivery"],"correct":1,"explanation":"Prefer peer review and automation."},
+{"type":"truefalse","prompt":"The service desk should check the change calendar when new incidents arrive.","correct":true,"explanation":"Changes often cause incidents."}]}

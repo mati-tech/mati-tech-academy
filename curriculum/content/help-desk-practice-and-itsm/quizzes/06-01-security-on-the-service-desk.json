@@ -1,0 +1,7 @@
+{"title":"Check yourself: security on the service desk","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is a strong way to verify a caller?","options":["Their employee ID","A callback to the number in the HR directory","Their manager's name","Their date of birth"],"correct":1,"explanation":"Public details are weak."},
+{"type":"single","prompt":"A caller claims to be a director and demands an urgent reset. You should:","options":["Skip verification","Follow verification policy regardless of seniority","Hang up","Give them a temporary password by SMS"],"correct":1,"explanation":"Urgency is a red flag."},
+{"type":"single","prompt":"Repeated push MFA requests until the user taps approve is:","options":["Pretexting","MFA fatigue","Phishing email","A normal login"],"correct":1,"explanation":"Report and block."},
+{"type":"single","prompt":"A laptop shows signs of malware. Before wiping it:","options":["Wipe immediately","Isolate it and involve the security team to preserve evidence","Email it to everyone","Restart repeatedly"],"correct":1,"explanation":"Evidence matters."},
+{"type":"single","prompt":"Which attack group was known for help desk social engineering, including MGM in 2023?","options":["Scattered Spider","Lazarus only","Anonymous","None"],"correct":0,"explanation":"Help desk impersonation."},
+{"type":"truefalse","prompt":"IT should never ask users for their password or MFA codes.","correct":true,"explanation":"Teach users this rule."}]}

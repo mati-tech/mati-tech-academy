@@ -1,0 +1,7 @@
+{"title":"Check yourself: customer communication","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why summarise the problem back to the user?","options":["To fill time","To confirm understanding before acting","To avoid logging","It's required by ITIL"],"correct":1,"explanation":"Prevents wrong fixes."},
+{"type":"single","prompt":"Which is the best instruction style?","options":["Jargon-heavy one-liners","Numbered plain-language steps with expected results","Links only","Voice notes"],"correct":1,"explanation":"Easy to follow."},
+{"type":"single","prompt":"A user is angry about a missed deadline. First you should:","options":["Argue","Acknowledge the impact and focus on what you can do","Hang up","Escalate immediately without listening"],"correct":1,"explanation":"Empathy and action."},
+{"type":"single","prompt":"A good ticket update includes:","options":["'checked'","What was done, found, next steps and next update time","The user's password","Nothing"],"correct":1,"explanation":"Actionable for everyone."},
+{"type":"single","prompt":"Technical details for colleagues belong in:","options":["The public reply","Internal notes","The ticket title only","Email to everyone"],"correct":1,"explanation":"Separate audiences."},
+{"type":"truefalse","prompt":"You should close tickets only after confirming the fix works for the user.","correct":true,"explanation":"Confirm and close."}]}

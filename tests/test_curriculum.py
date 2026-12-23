@@ -280,6 +280,9 @@ def test_real_content_is_valid():
     pandasda = contents["data-analysis-with-pandas"]
     assert len(pandasda.lessons) == 18 and all(l.quiz for l in pandasda.lessons) and pandasda.capstone
     assert sum(1 for l in pandasda.lessons if l.practice) == 6
+    helpdesk = contents["help-desk-practice-and-itsm"]
+    assert len(helpdesk.lessons) == 18 and all(l.quiz for l in helpdesk.lessons) and helpdesk.capstone
+    assert sum(1 for l in helpdesk.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

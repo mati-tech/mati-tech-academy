@@ -1,0 +1,7 @@
+{"title":"Check yourself: categorisation and routing","pass_mark":70,"questions":[
+{"type":"single","prompt":"Categories should mainly reflect:","options":["The org chart","Services and symptoms users experience","Agent names","Ticket numbers"],"correct":1,"explanation":"Teams change; services persist."},
+{"type":"single","prompt":"Why record both opening and closing categories?","options":["Duplicates data","Shows where triage misjudges tickets","Required by law","For colours"],"correct":1,"explanation":"Improve triage."},
+{"type":"single","prompt":"Where did 'Outlook asks for password again and again' route?","options":["Service desk (password)","Messaging team (email rule matched first)","Network team","Unclassified"],"correct":1,"explanation":"Rule order matters."},
+{"type":"single","prompt":"A team rejecting a ticket should:","options":["Just reassign it back","Say where it belongs and why, or keep it","Close it","Delete it"],"correct":1,"explanation":"Avoid ping-pong."},
+{"type":"single","prompt":"Which metric signals routing problems?","options":["Ticket length","Reassignment count","Number of agents","Office temperature"],"correct":1,"explanation":"Bouncing tickets."},
+{"type":"truefalse","prompt":"Every routing rule set needs a fallback to human triage.","correct":true,"explanation":"Unmatched tickets must go somewhere."}]}

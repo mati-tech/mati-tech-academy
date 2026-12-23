@@ -1,0 +1,7 @@
+{"title":"Check yourself: metrics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why report median and P90 resolution times?","options":["Averages are illegal","A few long tickets distort averages","They're bigger","For colour"],"correct":1,"explanation":"Skewed distributions."},
+{"type":"single","prompt":"FCR rises sharply while reopens double. Likely:","options":["Real improvement","Premature closures","Better tools","Fewer tickets"],"correct":1,"explanation":"Gaming the metric."},
+{"type":"single","prompt":"Goodhart's law says:","options":["Measure everything","When a measure becomes a target, it stops being a good measure","Targets always help","Metrics are useless"],"correct":1,"explanation":"Beware incentives."},
+{"type":"single","prompt":"CSAT results should be reported with:","options":["Nothing","The response rate","Agent salaries","Ticket IDs"],"correct":1,"explanation":"Sample matters."},
+{"type":"single","prompt":"Which metric reflects routing quality?","options":["Reassignment count","Ticket colour","Number of agents","Uptime"],"correct":0,"explanation":"Ping-pong."},
+{"type":"truefalse","prompt":"Metrics should be used mainly for learning and improvement, not individual punishment.","correct":true,"explanation":"Avoid gaming."}]}

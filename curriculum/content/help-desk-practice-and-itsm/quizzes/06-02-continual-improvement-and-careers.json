@@ -1,0 +1,7 @@
+{"title":"Check yourself: improvement and careers","pass_mark":70,"questions":[
+{"type":"single","prompt":"What comes before setting improvement targets?","options":["Buying a tool","Measuring the current baseline","Hiring","Closing tickets"],"correct":1,"explanation":"Where are we now?"},
+{"type":"single","prompt":"Which improvement saved the most desk hours in the example plan?","options":["Printing","Password reset","Email","Other"],"correct":1,"explanation":"High volume, high reduction."},
+{"type":"single","prompt":"A 'watermelon SLA' means:","options":["Seasonal targets","Green metrics hiding unhappy users","Fruit delivery","A failed SLA"],"correct":1,"explanation":"Green outside, red inside."},
+{"type":"single","prompt":"Why prioritise by hours saved rather than ticket count alone?","options":["Hours include time per ticket, showing real effort saved","It's random","Counts are wrong","Required by ITIL"],"correct":0,"explanation":"Volume × effort."},
+{"type":"single","prompt":"A typical first certification for support roles is:","options":["CISSP","CompTIA A+","PMP","AWS Solutions Architect Professional"],"correct":1,"explanation":"Entry-level support."},
+{"type":"truefalse","prompt":"Agents' ideas are a valuable source of improvements.","correct":true,"explanation":"They see problems first."}]}

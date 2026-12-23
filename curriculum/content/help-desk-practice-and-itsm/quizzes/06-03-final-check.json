@@ -1,0 +1,16 @@
+{"title":"Final quiz: Help Desk Practice and ITSM","pass_mark":70,"questions":[
+{"type":"single","prompt":"'Please install Adobe Reader' is:","options":["An incident","A service request","A problem","A change advisory board"],"correct":1,"explanation":"Standard request."},
+{"type":"single","prompt":"Moving a ticket to a team with more expertise is:","options":["Hierarchical escalation","Functional escalation","Closure","Deflection"],"correct":1,"explanation":"Expertise-based."},
+{"type":"single","prompt":"A service fit for purpose but often unavailable lacks:","options":["Utility","Warranty","Value","Governance"],"correct":1,"explanation":"Fit for use."},
+{"type":"single","prompt":"Priority is derived from:","options":["Seniority","Impact and urgency","Ticket length","Channel"],"correct":1,"explanation":"Business effect."},
+{"type":"single","prompt":"Business-hours SLA clocks stop during:","options":["Lunch only","Nights, weekends and holidays in the calendar","Never","Major incidents"],"correct":1,"explanation":"Calendars matter."},
+{"type":"single","prompt":"Ticket ping-pong is reduced by:","options":["More categories","Diagnosis and clear notes before escalation, plus ownership rules","Closing tickets","Ignoring routing"],"correct":1,"explanation":"Clear hand-offs."},
+{"type":"single","prompt":"The first step of troubleshooting is:","options":["Implement a fix","Identify the problem","Document","Reboot"],"correct":1,"explanation":"Gather information."},
+{"type":"single","prompt":"A laptop with IP 169.254.x.x:","options":["Is fine","Didn't get a DHCP address","Has a VPN","Is a server"],"correct":1,"explanation":"Self-assigned."},
+{"type":"single","prompt":"During a major incident the incident commander:","options":["Fixes servers","Coordinates and decides","Ignores users","Writes code"],"correct":1,"explanation":"Leadership."},
+{"type":"single","prompt":"Finding the root cause of repeat incidents is:","options":["Incident management","Problem management","Request fulfilment","Asset management"],"correct":1,"explanation":"Prevent recurrence."},
+{"type":"single","prompt":"A pre-authorised, low-risk, repeatable change is:","options":["Emergency","Standard","Normal","Major"],"correct":1,"explanation":"Just log it."},
+{"type":"single","prompt":"KCS means knowledge is:","options":["Written yearly","Captured and improved while solving tickets","Kept secret","Owned by one expert"],"correct":1,"explanation":"Part of the workflow."},
+{"type":"single","prompt":"FCR rises while reopens double. This suggests:","options":["Better service","Premature closures","More staff","Better tools"],"correct":1,"explanation":"Gaming."},
+{"type":"single","prompt":"Strong caller verification uses:","options":["Employee ID","A callback to the HR directory number or registered MFA","Manager's name","Job title"],"correct":1,"explanation":"Public data is weak."},
+{"type":"single","prompt":"'Watermelon SLAs' are:","options":["Seasonal targets","Green metrics hiding a poor experience","Missed SLAs","Vendor contracts"],"correct":1,"explanation":"Watch experience."}]}

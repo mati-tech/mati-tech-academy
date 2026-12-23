@@ -1,0 +1,7 @@
+{"title":"Check yourself: the ticket lifecycle","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is the best summary line?","options":["Help","Outlook prompts for password repeatedly — Finance, since 09:00","Problem with computer","Urgent!!!"],"correct":1,"explanation":"What, who, since when."},
+{"type":"single","prompt":"When should a ticket be in Pending?","options":["To hide SLA breaches","When legitimately waiting on the user, a vendor or a change","Always after logging","Never"],"correct":1,"explanation":"Defined reasons only."},
+{"type":"single","prompt":"The problem returns two days after resolution. You should:","options":["Open a new ticket","Reopen the original ticket","Ignore it","Close it again"],"correct":1,"explanation":"Reopen rates show quality."},
+{"type":"single","prompt":"Which queue order is best?","options":["Easiest first","By priority and SLA due time","Newest first always","Alphabetical"],"correct":1,"explanation":"Business impact."},
+{"type":"single","prompt":"What should a resolution note contain?","options":["'fixed'","The cause and what was done, in clear words","The user's password","Nothing"],"correct":1,"explanation":"Reusable knowledge."},
+{"type":"truefalse","prompt":"Exact error messages should be copied into the ticket.","correct":true,"explanation":"Essential for diagnosis and search."}]}

@@ -83,9 +83,7 @@
      "course": "windows-and-active-directory-administration"
     },
     {
-     "title": "Help desk practice and ITSM",
-     "division": "enterprise-it-itsm",
-     "note": "Coming soon."
+     "course": "help-desk-practice-and-itsm"
     }
    ]
   },
@@ -120,9 +118,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Help desk practice and ITSM",
-     "division": "enterprise-it-itsm",
-     "note": "Coming soon."
+     "course": "help-desk-practice-and-itsm"
     },
     {
      "course": "pc-hardware-and-troubleshooting"

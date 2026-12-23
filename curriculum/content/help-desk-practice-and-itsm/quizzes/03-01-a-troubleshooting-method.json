@@ -1,0 +1,7 @@
+{"title":"Check yourself: troubleshooting method","pass_mark":70,"questions":[
+{"type":"single","prompt":"What's the first step of the method?","options":["Implement a fix","Identify the problem","Document","Reboot"],"correct":1,"explanation":"Gather information first."},
+{"type":"single","prompt":"Only one user has the problem; colleagues are fine. This suggests:","options":["A service-wide outage","A device or account issue","A data centre fire","Nothing"],"correct":1,"explanation":"Scope narrows causes."},
+{"type":"single","prompt":"Why change one thing at a time?","options":["It's slower","To know what fixed or broke something","Required by ITIL","For logging"],"correct":1,"explanation":"Clear cause and effect."},
+{"type":"single","prompt":"Which question often finds the cause fastest?","options":["What colour is your laptop?","What changed recently?","Who is your manager?","How long have you worked here?"],"correct":1,"explanation":"Most faults follow changes."},
+{"type":"single","prompt":"The same workaround is needed every week. You should:","options":["Keep applying it","Raise a problem to find the root cause","Close tickets faster","Stop answering"],"correct":1,"explanation":"Problem management."},
+{"type":"truefalse","prompt":"Back up user data before risky actions like rebuilding a profile.","correct":true,"explanation":"Avoid making things worse."}]}
