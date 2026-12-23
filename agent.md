@@ -294,7 +294,7 @@ Newest first. Every agent adds an entry for every task.
   - Secure Coding and Application Security (`secure-coding-and-application-security`, `appsec`, d2a7365)
   - Software Architecture (`software-architecture`, `arch`, c4e144a)
   - Storage, Backup and Data Centres (`storage-backup-and-data-centres`, `storage`, 74af64e)
-- Checked: validator and 22 tests after every course; CI green for the first six commits (check the last four runs). Every Python, SQL, C and shell example ran here with real output; numbers in the text were corrected to match the output.
+- Checked: validator and 22 tests after every course; CI green for all 10 course commits and the log update. Every Python, SQL, C and shell example ran here with real output; numbers in the text were corrected to match the output.
 - Not verified or left open: GDScript, Ghidra, YARA, Semgrep/ZAP, mdadm/ZFS/fio/restic weren't run (section 8). The 10 courses are imported as outlines only after Render deploys again (it's suspended) and then need publishing by Mati.
 - Next: Building apps with React, Data analysis with pandas, Help desk practice and ITSM, Managing devices and endpoints; the N+1 query fix.
 
