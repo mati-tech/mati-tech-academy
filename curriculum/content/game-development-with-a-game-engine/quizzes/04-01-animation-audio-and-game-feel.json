@@ -1,0 +1,7 @@
+{"title":"Check yourself: animation and game feel","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which node keyframes any property over time?","options":["AnimationPlayer","Timer","Area2D","Label"],"correct":0,"explanation":"Including function calls."},
+{"type":"single","prompt":"What does an ease-out curve do?","options":["Starts slow, ends fast","Starts fast and settles gently","Constant speed","Jumps instantly"],"correct":1,"explanation":"Natural settling."},
+{"type":"single","prompt":"Why vary sound effect pitch slightly?","options":["To save memory","So repeated sounds don't become irritating","It's required","To change music"],"correct":1,"explanation":"Variety."},
+{"type":"single","prompt":"What is hit stop?","options":["A pause menu","A very brief freeze when a strong hit lands","A collision layer","Game over"],"correct":1,"explanation":"Adds impact."},
+{"type":"single","prompt":"Why use audio buses?","options":["For physics","To control and process groups of sounds such as music and SFX separately","For networking","To load scenes"],"correct":1,"explanation":"Volume sliders and effects."},
+{"type":"truefalse","prompt":"More screen shake is always better.","correct":false,"explanation":"Use moderation and an accessibility option."}]}

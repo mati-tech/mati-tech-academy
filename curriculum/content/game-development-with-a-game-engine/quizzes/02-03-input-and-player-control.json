@@ -1,0 +1,7 @@
+{"title":"Check yourself: input","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why use input map actions instead of key codes?","options":["They're faster","Rebinding and gamepad support work automatically","Keys are deprecated","No reason"],"correct":1,"explanation":"Several inputs per action."},
+{"type":"single","prompt":"Which call should trigger a jump?","options":["is_action_pressed","is_action_just_pressed","get_axis","is_action_just_released"],"correct":1,"explanation":"Once per press."},
+{"type":"single","prompt":"What is coyote time?","options":["A cheat code","A short grace period to jump after leaving a ledge","Slow motion","An enemy"],"correct":1,"explanation":"Forgiveness."},
+{"type":"single","prompt":"Jump buffering means:","options":["Double jumping","A jump pressed shortly before landing still happens","Jumping higher","Disabling jumps"],"correct":1,"explanation":"Remember the press."},
+{"type":"single","prompt":"What prevents analog stick drift?","options":["Coyote time","A dead zone","Gravity","A camera"],"correct":1,"explanation":"Ignore small values."},
+{"type":"truefalse","prompt":"Players perceive strict, frame-perfect jump timing as fair.","correct":false,"explanation":"Forgiveness feels better."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: vectors and movement","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why normalise diagonal input?","options":["To slow the game","Otherwise diagonal movement is about 41% faster","To rotate sprites","It's required by Godot"],"correct":1,"explanation":"Length of (1,1) is √2."},
+{"type":"single","prompt":"The direction from an enemy to the player is:","options":["enemy + player","(player − enemy).normalized()","enemy × player","player.length()"],"correct":1,"explanation":"Subtract, then normalise."},
+{"type":"single","prompt":"A dot product of 1 between two unit vectors means:","options":["Perpendicular","Same direction","Opposite","Undefined"],"correct":1,"explanation":"Fully aligned."},
+{"type":"single","prompt":"In Godot 2D, which way does positive y point?","options":["Up","Down","Left","Into the screen"],"correct":1,"explanation":"Screen coordinates."},
+{"type":"single","prompt":"What does move_and_slide() use?","options":["position directly","The body's velocity, applying delta and handling collisions","Only gravity","Input actions"],"correct":1,"explanation":"Don't pre-multiply by delta."},
+{"type":"truefalse","prompt":"Setting velocity to full speed instantly always feels best.","correct":false,"explanation":"Acceleration and friction improve feel."}]}

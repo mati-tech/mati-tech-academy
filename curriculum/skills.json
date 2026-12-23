@@ -1251,5 +1251,26 @@
   "school": "database-systems",
   "description": "Applies transactions, isolation, locking and MVCC correctly and scales databases with partitioning, replication and pooling.",
   "evidence": "Builds a concurrent workload that stays correct, and a scaling plan with replication and partitioning."
+ },
+ {
+  "slug": "game-engine-scripting",
+  "name": "Game engine scripting",
+  "school": "game-engineering",
+  "description": "Builds scenes from nodes and scripts game objects, signals and UI in a game engine such as Godot.",
+  "evidence": "Builds a playable scene with scripted objects, signals and UI."
+ },
+ {
+  "slug": "gameplay-programming",
+  "name": "Gameplay programming",
+  "school": "game-engineering",
+  "description": "Implements frame-rate-independent movement, physics, collisions, enemy AI, pathfinding and saving.",
+  "evidence": "Implements a responsive player controller and enemies with state machines and pathfinding."
+ },
+ {
+  "slug": "game-design-production",
+  "name": "Game design and production",
+  "school": "game-engineering",
+  "description": "Designs core loops and difficulty, playtests, optimises and publishes complete games.",
+  "evidence": "Publishes a complete, playtested game with a design document."
  }
 ]

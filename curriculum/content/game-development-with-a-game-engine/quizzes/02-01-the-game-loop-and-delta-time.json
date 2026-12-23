@@ -1,0 +1,7 @@
+{"title":"Check yourself: game loop and delta","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why multiply speed by delta?","options":["To make code longer","So movement is the same at any frame rate","To slow the game","For physics only"],"correct":1,"explanation":"Per-second units."},
+{"type":"single","prompt":"At 60 FPS, delta is about:","options":["1 s","0.0167 s","60 s","0.6 s"],"correct":1,"explanation":"1 ÷ 60."},
+{"type":"single","prompt":"_physics_process runs:","options":["Every rendered frame","At a fixed rate (60 Hz by default)","Once","Only on input"],"correct":1,"explanation":"Stable physics."},
+{"type":"single","prompt":"Per-frame movement of 4 px at 144 FPS moves how far per second?","options":["200 px","576 px","4 px","144 px"],"correct":1,"explanation":"4 × 144."},
+{"type":"single","prompt":"How should a 2-second cooldown be implemented?","options":["Count 120 frames","Subtract delta until zero, or use a Timer","Sleep the thread","Ignore"],"correct":1,"explanation":"Time-based."},
+{"type":"truefalse","prompt":"Testing only on a 60 Hz monitor guarantees the game behaves the same everywhere.","correct":false,"explanation":"Frame rates vary."}]}

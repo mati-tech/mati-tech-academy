@@ -1,0 +1,7 @@
+{"title":"Check yourself: UI","pass_mark":70,"questions":[
+{"type":"single","prompt":"Where should a HUD live so it doesn't move with the camera?","options":["As a child of the player","In a CanvasLayer","In the TileMap","In an autoload only"],"correct":1,"explanation":"Fixed on screen."},
+{"type":"single","prompt":"Why use containers instead of fixed positions?","options":["They're required","Layouts adapt to resolutions and text length","They're faster to draw","For physics"],"correct":1,"explanation":"Responsive UI."},
+{"type":"single","prompt":"How do you pause the game?","options":["Engine.time_scale = 0 only","get_tree().paused = true","Delete nodes","Stop the camera"],"correct":1,"explanation":"Respects process_mode."},
+{"type":"single","prompt":"Why set the pause menu's process_mode to Always?","options":["For speed","So it keeps working while the tree is paused","To hide it","For audio"],"correct":1,"explanation":"Otherwise it freezes too."},
+{"type":"single","prompt":"What makes menus usable with a gamepad?","options":["Mouse only","Focus navigation and grab_focus()","Bigger fonts only","Tooltips"],"correct":1,"explanation":"Focus neighbours."},
+{"type":"truefalse","prompt":"The HUD script should contain the game's rules, such as when the player dies.","correct":false,"explanation":"UI displays; logic lives elsewhere."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: enemy AI","pass_mark":70,"questions":[
+{"type":"single","prompt":"In a finite state machine, an enemy is in how many states at once?","options":["Any number","Exactly one","Two","None"],"correct":1,"explanation":"One active state."},
+{"type":"single","prompt":"How do you check that walls don't block an enemy's view?","options":["Distance only","A raycast towards the player masked to walls","A Timer","An Area2D on the player"],"correct":1,"explanation":"Line of sight."},
+{"type":"single","prompt":"Why telegraph attacks?","options":["To slow the game","So players can read and react, making damage feel fair","For performance","It's required"],"correct":1,"explanation":"Readable AI."},
+{"type":"single","prompt":"Where should 'enter state' actions live?","options":["Scattered everywhere","In one change_state function or state enter method","In the HUD","In the camera"],"correct":1,"explanation":"Organised transitions."},
+{"type":"single","prompt":"Which approach scores possible actions and picks the best?","options":["Utility AI","Coyote time","Instancing","Tilemaps"],"correct":0,"explanation":"Useful for complex choices."},
+{"type":"truefalse","prompt":"The smartest, most precise AI is always the most fun.","correct":false,"explanation":"Fair and outplayable is more fun."}]}

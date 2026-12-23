@@ -1,0 +1,7 @@
+{"title":"Check yourself: how games are made","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is NOT usually provided by a game engine?","options":["Rendering","Physics","Your game's design and rules","Input handling"],"correct":2,"explanation":"That's your job."},
+{"type":"single","prompt":"Godot's licence is:","options":["Commercial with royalties","Free and open-source (MIT)","Subscription only","Closed source"],"correct":1,"explanation":"No fees or royalties."},
+{"type":"single","prompt":"What should a prototype test first?","options":["Final art","Whether the core mechanic is fun","Marketing","Store page"],"correct":1,"explanation":"Fun first, polish later."},
+{"type":"single","prompt":"What is a vertical slice?","options":["A 3D cut","One small part of the game fully polished","The main menu","A bug report"],"correct":1,"explanation":"Shows the final quality."},
+{"type":"single","prompt":"The biggest risk for beginner game developers is usually:","options":["Engine bugs","Too much scope","Too little RAM","Licences"],"correct":1,"explanation":"Start small and finish."},
+{"type":"truefalse","prompt":"Concepts like vectors and state machines only apply to Godot.","correct":false,"explanation":"They transfer to any engine."}]}

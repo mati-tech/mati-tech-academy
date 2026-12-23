@@ -1,0 +1,7 @@
+{"title":"Check yourself: game design","pass_mark":70,"questions":[
+{"type":"single","prompt":"In MDA, what do players directly experience?","options":["Mechanics","Aesthetics (emotional experience)","Source code","Assets"],"correct":1,"explanation":"Designers set mechanics."},
+{"type":"single","prompt":"What is a core loop?","options":["The main menu","The main repeated activity with its reward","A for loop","A level"],"correct":1,"explanation":"Must be fun on its own."},
+{"type":"single","prompt":"Flow happens when:","options":["The game is very hard","Challenge matches the player's skill","There's no challenge","There's lots of text"],"correct":1,"explanation":"Neither anxiety nor boredom."},
+{"type":"single","prompt":"60% of testers die at the same spot. This likely indicates:","options":["Great design","A difficulty spike to investigate","Bad testers","Nothing"],"correct":1,"explanation":"Look at patterns."},
+{"type":"single","prompt":"During a playtest you should:","options":["Explain how to play constantly","Watch without helping and note problems","Ask 'didn't you love it?'","Skip it"],"correct":1,"explanation":"Observe."},
+{"type":"truefalse","prompt":"Players are reliable at proposing the exact fix for design problems.","correct":false,"explanation":"They're better at showing where the problem is."}]}

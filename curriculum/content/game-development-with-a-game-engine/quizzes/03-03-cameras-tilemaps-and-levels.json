@@ -1,0 +1,7 @@
+{"title":"Check yourself: cameras and levels","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why use several TileMapLayers?","options":["Required by Godot","To separate decoration, collision, hazards and foreground","To use more memory","For audio"],"correct":1,"explanation":"Different purposes."},
+{"type":"single","prompt":"What do camera limits do?","options":["Limit FPS","Stop the camera showing outside the level","Zoom in","Shake the screen"],"correct":1,"explanation":"Level edges."},
+{"type":"single","prompt":"What does a drag margin do?","options":["Lets the player move within a box before the camera follows","Speeds up the camera","Removes the camera","Adds collisions"],"correct":0,"explanation":"Less constant motion."},
+{"type":"single","prompt":"Where should the player's total score live across levels?","options":["In the level scene","In an autoload or save file","In the TileSet","In the camera"],"correct":1,"explanation":"Levels are freed on change."},
+{"type":"single","prompt":"Which converts a world position to a tile cell?","options":["map_to_local","local_to_map","to_global","set_cell"],"correct":1,"explanation":"World to grid."},
+{"type":"truefalse","prompt":"Players should face the hardest combination of mechanics in the first room.","correct":false,"explanation":"Teach safely first."}]}

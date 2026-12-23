@@ -1306,9 +1306,7 @@
      "course": "linear-algebra-for-computing"
     },
     {
-     "title": "Game development with a game engine",
-     "division": "game-engineering",
-     "note": "Coming soon."
+     "course": "game-development-with-a-game-engine"
     },
     {
      "title": "Computer graphics and rendering",
@@ -2901,9 +2899,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Game development with a game engine",
-     "division": "game-engineering",
-     "note": "Coming soon.",
+     "course": "game-development-with-a-game-engine",
      "optional": true
     }
    ]
@@ -2942,9 +2938,7 @@
      "course": "linear-algebra-for-computing"
     },
     {
-     "title": "Game development with a game engine",
-     "division": "game-engineering",
-     "note": "Coming soon."
+     "course": "game-development-with-a-game-engine"
     },
     {
      "title": "AR and VR development",

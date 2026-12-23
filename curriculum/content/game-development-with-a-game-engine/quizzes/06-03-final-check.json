@@ -1,0 +1,16 @@
+{"title":"Final quiz: Game Development with a Game Engine","pass_mark":70,"questions":[
+{"type":"single","prompt":"In Godot, a saved tree of nodes is a:","options":["Signal","Scene","Resource pack","Group"],"correct":1,"explanation":"Reusable with instancing."},
+{"type":"single","prompt":"Where should character movement code go?","options":["_process","_physics_process","_init","_exit_tree"],"correct":1,"explanation":"Fixed physics rate."},
+{"type":"single","prompt":"Speed should be multiplied by delta because:","options":["Godot requires it","Movement then doesn't depend on frame rate","It looks nicer","It saves memory"],"correct":1,"explanation":"Per-second units."},
+{"type":"single","prompt":"Why normalise diagonal input?","options":["To rotate sprites","So diagonal movement isn't faster","For physics layers","For audio"],"correct":1,"explanation":"Length √2 otherwise."},
+{"type":"single","prompt":"Which technique allows jumping just after leaving a ledge?","options":["Hit stop","Coyote time","Jump buffer","Pooling"],"correct":1,"explanation":"Grace period."},
+{"type":"single","prompt":"Which node detects pickups without physical collision?","options":["RigidBody2D","Area2D","StaticBody2D","CharacterBody2D"],"correct":1,"explanation":"Overlap detection."},
+{"type":"single","prompt":"Object A detects B when:","options":["A's mask includes one of B's layers","A and B have the same name","Always","A's layer is 1"],"correct":0,"explanation":"Layers and masks."},
+{"type":"single","prompt":"'Call down, signal up' keeps scenes:","options":["Tightly coupled","Loosely coupled","Slower","Untyped"],"correct":1,"explanation":"Children signal parents."},
+{"type":"single","prompt":"Where should the HUD live?","options":["In the player","In a CanvasLayer","In the TileMap","In the camera"],"correct":1,"explanation":"Fixed on screen."},
+{"type":"single","prompt":"What does a brief freeze when a hit lands add?","options":["Bugs","Impact (hit stop)","Saving","Pathfinding"],"correct":1,"explanation":"Game feel."},
+{"type":"single","prompt":"An enemy in a finite state machine is in how many states at once?","options":["One","Two","All","None"],"correct":0,"explanation":"One active state."},
+{"type":"single","prompt":"A* expands nodes by lowest:","options":["g","h","g + h","Random"],"correct":2,"explanation":"Cost plus heuristic."},
+{"type":"single","prompt":"Exported games should save to:","options":["res://","user://","The desktop","C:\\Windows"],"correct":1,"explanation":"Writable per-user folder."},
+{"type":"single","prompt":"Why use an object pool for bullets?","options":["Prettier bullets","Avoid creation and freeing costs and stutters","More bullets per frame","Collisions"],"correct":1,"explanation":"Reuse objects."},
+{"type":"single","prompt":"The most important design tool for finding problems is:","options":["Bigger levels","Playtesting","More features","Higher resolution"],"correct":1,"explanation":"Watch real players."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: pathfinding","pass_mark":70,"questions":[
+{"type":"single","prompt":"A* expands the node with the lowest:","options":["g","h","f = g + h","Random"],"correct":2,"explanation":"Cost so far plus estimate."},
+{"type":"single","prompt":"Dijkstra's algorithm is A* with:","options":["h = 0","g = 0","Diagonal moves","No goal"],"correct":0,"explanation":"No heuristic."},
+{"type":"single","prompt":"Which heuristic suits 4-direction grid movement?","options":["Euclidean only","Manhattan distance","Random","Zero always"],"correct":1,"explanation":"|dx| + |dy|."},
+{"type":"single","prompt":"What does an admissible heuristic guarantee?","options":["Fastest search","Shortest path","No walls","Fewer enemies"],"correct":1,"explanation":"Never overestimates."},
+{"type":"single","prompt":"Which Godot node follows navigation paths with avoidance?","options":["NavigationAgent2D","Timer","Camera2D","RayCast2D"],"correct":0,"explanation":"Set target_position."},
+{"type":"truefalse","prompt":"Every enemy should recompute its path every frame.","correct":false,"explanation":"Recompute when needed."}]}

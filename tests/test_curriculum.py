@@ -256,6 +256,9 @@ def test_real_content_is_valid():
     advdb = contents["advanced-database-design-and-performance"]
     assert len(advdb.lessons) == 18 and all(l.quiz for l in advdb.lessons) and advdb.capstone
     assert sum(1 for l in advdb.lessons if l.practice) == 6
+    gamedev = contents["game-development-with-a-game-engine"]
+    assert len(gamedev.lessons) == 18 and all(l.quiz for l in gamedev.lessons) and gamedev.capstone
+    assert sum(1 for l in gamedev.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

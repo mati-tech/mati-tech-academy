@@ -1,0 +1,7 @@
+{"title":"Check yourself: saving","pass_mark":70,"questions":[
+{"type":"single","prompt":"Where should an exported Godot game write save files?","options":["res://","user://","The game's install folder","/tmp only"],"correct":1,"explanation":"res:// is read-only when exported."},
+{"type":"single","prompt":"What should you save?","options":["Entire scene trees","The data needed to rebuild state","Screenshots only","Nothing"],"correct":1,"explanation":"Data, not nodes."},
+{"type":"single","prompt":"Why store a version number in saves?","options":["Decoration","To migrate old saves after updates","For speed","Required by JSON"],"correct":1,"explanation":"Keeps old saves working."},
+{"type":"single","prompt":"Why write to a temporary file and then rename?","options":["Faster","A crash mid-write can't destroy the existing save","Smaller files","Encryption"],"correct":1,"explanation":"Atomic replacement."},
+{"type":"single","prompt":"Which format suits settings?","options":["ConfigFile","PNG","WAV","TileSet"],"correct":0,"explanation":"INI-style."},
+{"type":"truefalse","prompt":"Loading .tres resource files shared by strangers is always safe.","correct":false,"explanation":"They can contain scripts."}]}

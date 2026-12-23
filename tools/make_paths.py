@@ -29,6 +29,7 @@ EXISTING = {
     "stats": "statistics-for-data-analysis",
     "pm": "it-project-management",
     "db-perf": "advanced-database-design-and-performance",
+    "game": "game-development-with-a-game-engine",
 }
 
 PLANNED = {

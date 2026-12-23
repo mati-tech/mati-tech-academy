@@ -1,0 +1,7 @@
+{"title":"Check yourself: physics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which node suits a player moved by your code?","options":["RigidBody2D","CharacterBody2D","StaticBody2D","Area2D"],"correct":1,"explanation":"move_and_slide."},
+{"type":"single","prompt":"Which node suits a coin pickup?","options":["Area2D","RigidBody2D","StaticBody2D","Camera2D"],"correct":0,"explanation":"Detects overlaps."},
+{"type":"single","prompt":"Object A detects object B when:","options":["A's layer equals B's layer","A's mask includes one of B's layers","Both are on layer 1","Always"],"correct":1,"explanation":"Mask looks for layers."},
+{"type":"single","prompt":"How should a rigid body be moved?","options":["Set position every frame","Apply forces or impulses","Use move_and_slide","Scale it"],"correct":1,"explanation":"Let physics simulate."},
+{"type":"single","prompt":"A fast bullet passes through a thin wall. This is:","options":["A layer bug","Tunnelling","Coyote time","Interpolation"],"correct":1,"explanation":"Use raycasts or CCD."},
+{"type":"truefalse","prompt":"Putting every object on layer 1 with mask 1 is a good default for a shooter.","correct":false,"explanation":"Everything collides with everything."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: exporting and publishing","pass_mark":70,"questions":[
+{"type":"single","prompt":"What must be installed to export from Godot?","options":["Steam","Export templates matching the Godot version","Blender","Python"],"correct":1,"explanation":"Editor → Manage Export Templates."},
+{"type":"single","prompt":"Which build should players receive?","options":["Debug","Release","Editor","Profiler"],"correct":1,"explanation":"Optimised, no debug features."},
+{"type":"single","prompt":"Why publish a web build on itch.io first?","options":["It's required","Players can try it instantly in the browser","Better graphics","No testing needed"],"correct":1,"explanation":"Easy discovery and feedback."},
+{"type":"single","prompt":"What does Android publishing require?","options":["A Mac","A signing key (keystore) and the Android SDK","A console devkit","Nothing"],"correct":1,"explanation":"Signed builds."},
+{"type":"single","prompt":"What should a store page show in the first seconds?","options":["Legal text","Gameplay footage (GIF or trailer)","Source code","The team's photo"],"correct":1,"explanation":"Show the game."},
+{"type":"truefalse","prompt":"Music found on the internet can be used commercially without permission.","correct":false,"explanation":"Check licences."}]}

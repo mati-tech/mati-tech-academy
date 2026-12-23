@@ -1,0 +1,7 @@
+{"title":"Check yourself: scenes and nodes","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which node do you usually use for a player moved by code?","options":["Sprite2D","CharacterBody2D","Label","Timer"],"correct":1,"explanation":"Kinematic body with move_and_slide."},
+{"type":"single","prompt":"What gives a physics body its shape?","options":["Sprite2D","CollisionShape2D","Camera2D","AudioStreamPlayer"],"correct":1,"explanation":"Child collision shape."},
+{"type":"single","prompt":"Which node detects a coin being touched?","options":["Area2D","Node","Label","Timer"],"correct":0,"explanation":"Overlap detection."},
+{"type":"single","prompt":"What is a scene instance?","options":["A screenshot","A copy of a saved scene placed inside another scene","A save file","A camera"],"correct":1,"explanation":"Reusable components."},
+{"type":"single","prompt":"Moving a parent node:","options":["Leaves children in place","Moves its children too","Deletes children","Duplicates them"],"correct":1,"explanation":"Inherited transform."},
+{"type":"truefalse","prompt":"Scaling a CollisionShape2D's parent is the recommended way to resize collisions.","correct":false,"explanation":"Edit the shape's size instead."}]}

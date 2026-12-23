@@ -1,0 +1,7 @@
+{"title":"Check yourself: GDScript","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which callback runs once when a node and its children are ready?","options":["_process","_ready","_input","_exit_tree"],"correct":1,"explanation":"Set up here."},
+{"type":"single","prompt":"What does @export do?","options":["Deletes a variable","Shows it in the Inspector for editing","Makes it global","Saves it to disk"],"correct":1,"explanation":"Designers can tune it."},
+{"type":"single","prompt":"Where should character movement code usually go?","options":["_process","_physics_process","_init","_exit_tree"],"correct":1,"explanation":"Fixed physics rate."},
+{"type":"single","prompt":"$Sprite2D is shorthand for:","options":["A global","get_node(\"Sprite2D\")","A signal","A constant"],"correct":1,"explanation":"Node path."},
+{"type":"single","prompt":"How should you remove an enemy during gameplay?","options":["free()","queue_free()","delete","null"],"correct":1,"explanation":"Safe end-of-frame deletion."},
+{"type":"truefalse","prompt":"Static typing in GDScript is required.","correct":false,"explanation":"Optional but recommended."}]}

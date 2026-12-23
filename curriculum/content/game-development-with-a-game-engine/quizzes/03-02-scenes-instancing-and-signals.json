@@ -1,0 +1,7 @@
+{"title":"Check yourself: instancing and signals","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why add a bullet to the level instead of as a child of the player?","options":["Speed","So it doesn't move with the player","It's required","For collisions only"],"correct":1,"explanation":"Children inherit transforms."},
+{"type":"single","prompt":"What does a signal let an object do?","options":["Delete others","Announce an event without knowing who listens","Load scenes","Save games"],"correct":1,"explanation":"Observer pattern."},
+{"type":"single","prompt":"'Call down, signal up' means:","options":["Children call parents directly","Parents call children; children signal upwards","Never use signals","Use only autoloads"],"correct":1,"explanation":"Keeps coupling low."},
+{"type":"single","prompt":"How do you stun every enemy at once?","options":["Loop over hard-coded paths","get_tree().call_group(\"enemies\", \"stun\")","Restart the scene","Autoload every enemy"],"correct":1,"explanation":"Groups."},
+{"type":"single","prompt":"What belongs in an autoload?","options":["Everything","Truly global state such as settings or progress","Every enemy's health","Level geometry"],"correct":1,"explanation":"Use sparingly."},
+{"type":"truefalse","prompt":"Connecting the same signal every time a scene is re-entered can cause duplicate calls.","correct":true,"explanation":"Connect once or disconnect."}]}

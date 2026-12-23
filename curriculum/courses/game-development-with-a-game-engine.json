@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "slug": "game-development-with-a-game-engine",
+ "title": "Game Development with a Game Engine",
+ "division": "game-engineering",
+ "level": "intermediate",
+ "summary": "Make 2D games with the free, open-source Godot 4 engine: scenes and nodes, GDScript, the game loop, vectors and movement, input, physics, signals, levels and cameras, animation and audio, enemy AI and pathfinding, UI, saving, design and playtesting, optimisation and publishing.",
+ "audience": "Learners who can program (for example in Python) and want to build and publish their own games, or start a career in game development.",
+ "outcomes": [
+  "Build scenes from nodes and script them in GDScript",
+  "Implement movement, input, physics and collisions with frame-rate-independent code",
+  "Structure games with scenes, instancing and signals",
+  "Add animation, audio, UI and saving",
+  "Program enemy behaviour with state machines and pathfinding",
+  "Design, playtest, optimise and publish a complete game"
+ ],
+ "tools": [
+  "Godot 4 (free)",
+  "Python 3 (for maths examples)",
+  "Krita, Aseprite or LibreSprite for art",
+  "Audacity or sfxr-style tools for sound",
+  "itch.io account for publishing"
+ ],
+ "tags": [
+  "game development",
+  "godot",
+  "gdscript",
+  "2d games",
+  "game design",
+  "game ai"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python"
+ ],
+ "sources": [
+  {
+   "title": "Godot Engine documentation",
+   "url": "https://docs.godotengine.org/en/stable/"
+  },
+  {
+   "title": "Game Programming Patterns (Robert Nystrom)",
+   "url": "https://gameprogrammingpatterns.com/"
+  },
+  {
+   "title": "Red Blob Games: interactive tutorials",
+   "url": "https://www.redblobgames.com/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Getting started",
+   "lessons": [
+    {
+     "title": "How games are made",
+     "objectives": [
+      "Describe what a game engine does",
+      "Explain roles and the production pipeline",
+      "Compare Godot, Unity and Unreal"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Scenes and nodes in Godot",
+     "objectives": [
+      "Navigate the Godot editor",
+      "Build scenes from nodes",
+      "Organise a project"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "GDScript basics",
+     "objectives": [
+      "Write GDScript with variables, functions and types",
+      "Use lifecycle callbacks such as _ready and _process",
+      "Export variables to the editor"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Movement and input",
+   "lessons": [
+    {
+     "title": "The game loop and delta time",
+     "objectives": [
+      "Explain the game loop",
+      "Write frame-rate-independent code with delta",
+      "Distinguish _process and _physics_process"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Vectors and movement",
+     "objectives": [
+      "Use vectors for position, velocity and direction",
+      "Normalise, add and scale vectors",
+      "Implement acceleration and friction"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Input and player control",
+     "objectives": [
+      "Use the input map and actions",
+      "Build a responsive platformer controller",
+      "Handle keyboard, gamepad and touch"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Building worlds",
+   "lessons": [
+    {
+     "title": "Physics and collisions",
+     "objectives": [
+      "Choose between character, rigid and static bodies",
+      "Use collision layers and masks",
+      "Detect overlaps with areas"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Scenes, instancing and signals",
+     "objectives": [
+      "Instance scenes at runtime",
+      "Connect and emit signals",
+      "Use groups and autoloads"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Cameras, tilemaps and levels",
+     "objectives": [
+      "Build levels with TileMap layers",
+      "Follow the player with a camera",
+      "Load and switch levels"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Life and behaviour",
+   "lessons": [
+    {
+     "title": "Animation, audio and game feel",
+     "objectives": [
+      "Animate sprites and properties",
+      "Add sound effects and music",
+      "Improve game feel with juice"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Enemy AI and state machines",
+     "objectives": [
+      "Model behaviour with finite state machines",
+      "Implement patrol, chase and attack",
+      "Keep AI fair and readable"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Pathfinding",
+     "objectives": [
+      "Explain grid graphs and A*",
+      "Use Godot navigation and AStarGrid2D",
+      "Choose heuristics"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "A complete game",
+   "lessons": [
+    {
+     "title": "User interface and menus",
+     "objectives": [
+      "Build HUDs and menus with Control nodes",
+      "Use containers and themes",
+      "Pause and resume the game"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Saving, loading and game state",
+     "objectives": [
+      "Save and load data to user files",
+      "Use resources and JSON",
+      "Manage global game state"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Game design basics",
+     "objectives": [
+      "Describe core loops and mechanics",
+      "Balance difficulty and rewards",
+      "Run playtests and act on feedback"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Shipping",
+   "lessons": [
+    {
+     "title": "Performance and optimisation",
+     "objectives": [
+      "Profile a Godot game",
+      "Reduce draw calls and physics cost",
+      "Use object pooling"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Exporting and publishing",
+     "objectives": [
+      "Export for desktop, web and Android",
+      "Publish on itch.io and other stores",
+      "Plan updates and community"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a game from idea to release",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

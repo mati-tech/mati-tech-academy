@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is the frame budget at 60 FPS?","options":["1 s","About 16.7 ms","60 ms","1 ms"],"correct":1,"explanation":"1000 ÷ 60."},
+{"type":"single","prompt":"What should you do before optimising?","options":["Rewrite in C++","Profile on target hardware","Delete features","Lower resolution"],"correct":1,"explanation":"Measure first."},
+{"type":"single","prompt":"Why use an object pool for bullets?","options":["Better graphics","Avoid the cost and stutter of constantly creating and freeing nodes","More collisions","Smaller files"],"correct":1,"explanation":"Reuse objects."},
+{"type":"single","prompt":"What reduces draw calls?","options":["Many unique textures","Texture atlases and shared materials","More lights","Bigger sprites"],"correct":1,"explanation":"Batching."},
+{"type":"single","prompt":"Where should performance be tested?","options":["Only in the editor","In release builds on the weakest target device","Never","Only on the developer's PC"],"correct":1,"explanation":"Realistic conditions."},
+{"type":"truefalse","prompt":"A good average FPS means there are no stutters.","correct":false,"explanation":"Watch frame-time spikes."}]}
