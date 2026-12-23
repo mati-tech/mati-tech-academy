@@ -1,0 +1,7 @@
+{"title":"Check yourself: linear algebra","pass_mark":70,"questions":[
+{"type":"single","prompt":"To solve Ax = b you should use:","options":["np.linalg.inv(A) @ b","np.linalg.solve(A, b)","A / b","A loop"],"correct":1,"explanation":"Faster and more accurate."},
+{"type":"single","prompt":"With condition number about 1e16, how many correct digits can you expect in double precision?","options":["16","About 0","8","32"],"correct":1,"explanation":"Lose log10(κ) digits."},
+{"type":"single","prompt":"A tiny residual for an ill-conditioned system means:","options":["The solution is accurate","The solution may still be inaccurate","The matrix is singular","Nothing can be computed"],"correct":1,"explanation":"Residual ≠ error."},
+{"type":"single","prompt":"Why avoid the normal equations for poorly conditioned least squares?","options":["They're slower to type","κ(AᵀA) = κ(A)²","They don't exist","They need integers"],"correct":1,"explanation":"Squares conditioning."},
+{"type":"single","prompt":"What did the fit estimate for g?","options":["About 9.8 m/s²","About 1.5 m/s²","About 0.5 m/s²","About 20 m/s²"],"correct":0,"explanation":"−2 × c2."},
+{"type":"truefalse","prompt":"Patterns in residuals suggest the model is missing something.","correct":true,"explanation":"Check residuals."}]}

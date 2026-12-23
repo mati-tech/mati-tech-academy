@@ -3021,9 +3021,7 @@
      "course": "c-programming"
     },
     {
-     "title": "Scientific computing with Python",
-     "division": "hpc-scientific-computing",
-     "note": "Coming soon."
+     "course": "scientific-computing-with-python"
     },
     {
      "title": "Parallel and high-performance computing",
@@ -3667,9 +3665,7 @@
      "course": "software-testing-fundamentals"
     },
     {
-     "title": "Scientific computing with Python",
-     "division": "hpc-scientific-computing",
-     "note": "Coming soon."
+     "course": "scientific-computing-with-python"
     },
     {
      "course": "research-methods-and-scientific-writing"

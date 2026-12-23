@@ -1,0 +1,7 @@
+{"title":"Check yourself: arrays","pass_mark":70,"questions":[
+{"type":"single","prompt":"For an array of shape (3, 4), g.sum(axis=0) has shape:","options":["(3,)","(4,)","(3, 4)","()"],"correct":1,"explanation":"One result per column."},
+{"type":"single","prompt":"Can a (4, 3) array be added to a (4,) array directly?","options":["Yes","No; shapes align from the right, so make it (4, 1)","Only for integers","Only with loops"],"correct":1,"explanation":"Broadcasting rules."},
+{"type":"single","prompt":"Changing an element of a slice x[1:4]:","options":["Never affects x","Changes x because the slice is a view","Raises an error","Copies x"],"correct":1,"explanation":"Views share memory."},
+{"type":"single","prompt":"Which creates a copy?","options":["x[1:4]","x[[1, 2, 3]]","x.T","x.reshape(2, 3)"],"correct":1,"explanation":"Fancy indexing."},
+{"type":"single","prompt":"For a floating-point grid from 0 to 1 with 5 points, prefer:","options":["np.arange(0, 1.25, 0.25)","np.linspace(0, 1, 5)","A Python loop","np.zeros(5)"],"correct":1,"explanation":"Exact endpoints and count."},
+{"type":"truefalse","prompt":"Calling np.append inside a long loop is slow because it copies the array every time.","correct":true,"explanation":"Preallocate instead."}]}

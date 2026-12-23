@@ -41,6 +41,7 @@ EXISTING = {
     "iot": "iot-systems-and-edge-computing",
     "endpoint": "managing-devices-and-endpoints",
     "net-services": "network-services-and-troubleshooting",
+    "sci-py": "scientific-computing-with-python",
 }
 
 PLANNED = {

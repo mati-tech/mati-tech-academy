@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance","pass_mark":70,"questions":[
+{"type":"single","prompt":"The first step to speed up slow code is:","options":["Rewrite in C","Profile to find the bottleneck","Parallelise","Use float16"],"correct":1,"explanation":"Measure first."},
+{"type":"single","prompt":"Counting close pairs by brute force has complexity:","options":["O(n)","O(n²)","O(log n)","O(1)"],"correct":1,"explanation":"All pairs."},
+{"type":"single","prompt":"Which data structure sped up neighbour search in the example?","options":["A list","A k-d tree","A queue","A string"],"correct":1,"explanation":"cKDTree."},
+{"type":"single","prompt":"Numba is most useful for:","options":["Loops that can't be vectorised","Plotting","Reading CSV","Git"],"correct":0,"explanation":"JIT-compiled loops."},
+{"type":"single","prompt":"While optimising, protect correctness by:","options":["Deleting tests","Keeping a test comparing results with the slow version","Changing outputs","Using random seeds only"],"correct":1,"explanation":"Regression test."},
+{"type":"truefalse","prompt":"A better algorithm usually gives bigger gains than micro-optimisation.","correct":true,"explanation":"Complexity matters."}]}

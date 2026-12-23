@@ -1,0 +1,7 @@
+{"title":"Check yourself: Monte Carlo","pass_mark":70,"questions":[
+{"type":"single","prompt":"The recommended way to create random numbers in modern NumPy is:","options":["np.random.seed + np.random.rand","rng = np.random.default_rng(seed)","random.random() in a loop","time-based numbers"],"correct":1,"explanation":"Generator API."},
+{"type":"single","prompt":"Monte Carlo standard error decreases like:","options":["1/N","1/√N","1/N²","It doesn't"],"correct":1,"explanation":"100× samples → 10× accuracy."},
+{"type":"single","prompt":"For independent parallel streams, use:","options":["Seeds 1, 2, 3","SeedSequence.spawn","The same seed everywhere","No seed"],"correct":1,"explanation":"Statistically independent."},
+{"type":"single","prompt":"In the pendulum example, the uncertainty was dominated by:","options":["g","The length L","π","The number of samples"],"correct":1,"explanation":"Larger relative uncertainty."},
+{"type":"single","prompt":"Roughly how many samples to estimate p ≈ 1e-4 with 10% relative error?","options":["1,000","10,000","1,000,000","10"],"correct":2,"explanation":"pN ≈ 100."},
+{"type":"truefalse","prompt":"Pseudo-random generators from NumPy are suitable for cryptographic keys.","correct":false,"explanation":"Use secrets for cryptography."}]}

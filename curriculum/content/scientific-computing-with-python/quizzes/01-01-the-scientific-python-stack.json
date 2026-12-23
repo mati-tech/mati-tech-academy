@@ -1,0 +1,7 @@
+{"title":"Check yourself: the stack","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which library provides ODE solvers, optimisation and sparse matrices?","options":["SciPy","Matplotlib","pandas","Requests"],"correct":0,"explanation":"Numerical algorithms."},
+{"type":"single","prompt":"NumPy arrays are fast mainly because:","options":["They use Python objects","They store typed numbers contiguously and run compiled loops","They use the GPU always","They're written in JavaScript"],"correct":1,"explanation":"Contiguous typed memory."},
+{"type":"single","prompt":"To make an environment reproducible you should:","options":["Install into system Python","Pin package versions in a file","Avoid Git","Use random seeds only"],"correct":1,"explanation":"requirements.txt or environment.yml."},
+{"type":"single","prompt":"Raw data files should be:","options":["Edited by hand to fix errors","Kept unchanged; processing done by code","Deleted after loading","Stored only in notebooks"],"correct":1,"explanation":"Traceable processing."},
+{"type":"single","prompt":"Which library is for symbolic maths?","options":["SymPy","NumPy","SciPy","Matplotlib"],"correct":0,"explanation":"Exact algebra."},
+{"type":"truefalse","prompt":"Recording library versions with results helps others reproduce them.","correct":true,"explanation":"Versions change behaviour."}]}

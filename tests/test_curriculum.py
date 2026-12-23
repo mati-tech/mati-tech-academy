@@ -292,6 +292,9 @@ def test_real_content_is_valid():
     netsvc = contents["network-services-and-troubleshooting"]
     assert len(netsvc.lessons) == 18 and all(l.quiz for l in netsvc.lessons) and netsvc.capstone
     assert sum(1 for l in netsvc.lessons if l.practice) == 6
+    scipycourse = contents["scientific-computing-with-python"]
+    assert len(scipycourse.lessons) == 18 and all(l.quiz for l in scipycourse.lessons) and scipycourse.capstone
+    assert sum(1 for l in scipycourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

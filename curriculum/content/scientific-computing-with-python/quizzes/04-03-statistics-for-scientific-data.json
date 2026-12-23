@@ -1,0 +1,7 @@
+{"title":"Check yourself: statistics","pass_mark":70,"questions":[
+{"type":"single","prompt":"A p-value of 0.03 means:","options":["There's a 3% chance the hypothesis is true","Data at least this extreme would occur 3% of the time if there were no real effect","The effect is 3% large","The result is certainly true"],"correct":1,"explanation":"Conditional on the null."},
+{"type":"single","prompt":"With 100 tests and no real effects, about how many are 'significant' at 0.05 by chance?","options":["0","About 5","50","100"],"correct":1,"explanation":"5% false positives."},
+{"type":"single","prompt":"For two groups with possibly different variances, use:","options":["Welch's t-test","A paired test","No test","Chi-squared on means"],"correct":0,"explanation":"equal_var=False."},
+{"type":"single","prompt":"The bootstrap estimates uncertainty by:","options":["Assuming normality","Resampling the data with replacement","Adding noise","Deleting outliers"],"correct":1,"explanation":"Empirical distribution."},
+{"type":"single","prompt":"Which describes the spread of individual measurements?","options":["Standard error","Standard deviation","p-value","Effect size"],"correct":1,"explanation":"SE is for the mean."},
+{"type":"truefalse","prompt":"Results should report effect sizes and confidence intervals, not just p-values.","correct":true,"explanation":"Size and precision."}]}

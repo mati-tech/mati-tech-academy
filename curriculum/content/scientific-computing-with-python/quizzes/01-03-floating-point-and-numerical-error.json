@@ -1,0 +1,7 @@
+{"title":"Check yourself: floating point","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why is 0.1 + 0.2 == 0.3 False in Python?","options":["A Python bug","0.1, 0.2 and 0.3 can't be represented exactly in binary","Integers are used","Overflow"],"correct":1,"explanation":"Binary representation."},
+{"type":"single","prompt":"Float64 machine epsilon is about:","options":["1e-3","2.2e-16","1e-308","0.1"],"correct":1,"explanation":"Relative spacing near 1."},
+{"type":"single","prompt":"How should floats be compared?","options":["With ==","With a tolerance, e.g. np.isclose","As strings","With is"],"correct":1,"explanation":"Rounding."},
+{"type":"single","prompt":"In the quadratic example, the naive formula failed because of:","options":["Overflow","Catastrophic cancellation","NaN","Integer division"],"correct":1,"explanation":"-b + sqrt(b² − 4ac) with b² ≫ 4ac."},
+{"type":"single","prompt":"For exp(x) − 1 with tiny x, use:","options":["np.exp(x) - 1","np.expm1(x)","np.log(x)","x ** 2"],"correct":1,"explanation":"Stable function."},
+{"type":"truefalse","prompt":"Accumulating a time step by repeated addition over millions of steps can build up significant error.","correct":true,"explanation":"Compute from counts instead."}]}

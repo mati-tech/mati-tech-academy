@@ -1,0 +1,186 @@
+{
+ "title": "Final quiz: scientific computing with Python",
+ "pass_mark": 70,
+ "questions": [
+  {
+   "type": "single",
+   "prompt": "Why is vectorised NumPy code faster than Python loops?",
+   "options": [
+    "It uses a different language syntax",
+    "Operations run as compiled loops over contiguous typed memory",
+    "It skips calculations",
+    "It uses less precision"
+   ],
+   "correct": 1,
+   "explanation": "Compiled loops."
+  },
+  {
+   "type": "single",
+   "prompt": "Adding a (4, 3) array and a (3,) array:",
+   "options": [
+    "Raises an error",
+    "Broadcasts the (3,) array across the 4 rows",
+    "Requires a loop",
+    "Sums all elements"
+   ],
+   "correct": 1,
+   "explanation": "Aligns from the right."
+  },
+  {
+   "type": "single",
+   "prompt": "Subtracting nearly equal floating-point numbers can cause:",
+   "options": [
+    "Overflow",
+    "Catastrophic cancellation",
+    "Faster code",
+    "Exact results"
+   ],
+   "correct": 1,
+   "explanation": "Lost digits."
+  },
+  {
+   "type": "single",
+   "prompt": "To solve Ax = b, use:",
+   "options": [
+    "np.linalg.inv(A) @ b",
+    "np.linalg.solve(A, b)",
+    "A.T @ b",
+    "np.fft"
+   ],
+   "correct": 1,
+   "explanation": "LU factorisation."
+  },
+  {
+   "type": "single",
+   "prompt": "A condition number of 1e10 in double precision suggests about how many reliable digits?",
+   "options": [
+    "16",
+    "6",
+    "10",
+    "0"
+   ],
+   "correct": 1,
+   "explanation": "16 − 10."
+  },
+  {
+   "type": "single",
+   "prompt": "Monte Carlo error decreases with sample size N as:",
+   "options": [
+    "1/N",
+    "1/√N",
+    "1/N²",
+    "exp(−N)"
+   ],
+   "correct": 1,
+   "explanation": "Square-root law."
+  },
+  {
+   "type": "single",
+   "prompt": "Newton's method for root finding:",
+   "options": [
+    "Always converges",
+    "Converges fast near a root but can fail or find another root from a poor start",
+    "Needs no derivative information",
+    "Requires a bracket"
+   ],
+   "correct": 1,
+   "explanation": "Combine with brackets."
+  },
+  {
+   "type": "single",
+   "prompt": "The optimal step for a central finite difference in double precision is roughly:",
+   "options": [
+    "1e-15",
+    "1e-5",
+    "1",
+    "1e-1"
+   ],
+   "correct": 1,
+   "explanation": "Balance truncation and rounding."
+  },
+  {
+   "type": "single",
+   "prompt": "An ODE solver needs millions of tiny steps with RK45. The problem is probably:",
+   "options": [
+    "Stiff; use Radau, BDF or LSODA",
+    "Too simple",
+    "Linear",
+    "Periodic"
+   ],
+   "correct": 0,
+   "explanation": "Implicit methods."
+  },
+  {
+   "type": "single",
+   "prompt": "For interpolation that must not overshoot, use:",
+   "options": [
+    "A high-degree polynomial",
+    "PCHIP",
+    "FFT",
+    "Random sampling"
+   ],
+   "correct": 1,
+   "explanation": "Shape-preserving."
+  },
+  {
+   "type": "single",
+   "prompt": "A 70 Hz signal sampled at 100 Hz appears at:",
+   "options": [
+    "70 Hz",
+    "30 Hz",
+    "100 Hz",
+    "0 Hz"
+   ],
+   "correct": 1,
+   "explanation": "Aliasing around Nyquist (50 Hz)."
+  },
+  {
+   "type": "single",
+   "prompt": "After testing 50 hypotheses, you should:",
+   "options": [
+    "Report only those with p < 0.05",
+    "Correct for multiple comparisons",
+    "Ignore p-values",
+    "Test more until significant"
+   ],
+   "correct": 1,
+   "explanation": "Bonferroni or FDR."
+  },
+  {
+   "type": "single",
+   "prompt": "The biggest speed-ups usually come from:",
+   "options": [
+    "Micro-optimising lines",
+    "Better algorithms and data structures",
+    "Renaming variables",
+    "Using float16 everywhere"
+   ],
+   "correct": 1,
+   "explanation": "Complexity."
+  },
+  {
+   "type": "single",
+   "prompt": "An explicit heat-equation scheme with r = αΔt/Δx² = 0.6:",
+   "options": [
+    "Is stable",
+    "Is unstable; reduce Δt or use an implicit method",
+    "Is exact",
+    "Doesn't matter"
+   ],
+   "correct": 1,
+   "explanation": "Limit 0.5."
+  },
+  {
+   "type": "single",
+   "prompt": "A reproducible result records:",
+   "options": [
+    "Only the final number",
+    "Parameters, seeds, input checksums, code version and environment",
+    "Only the date",
+    "The plot colours"
+   ],
+   "correct": 1,
+   "explanation": "Provenance."
+  }
+ ]
+}

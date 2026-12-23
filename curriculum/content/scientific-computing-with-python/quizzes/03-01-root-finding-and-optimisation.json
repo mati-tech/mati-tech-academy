@@ -1,0 +1,7 @@
+{"title":"Check yourself: roots and optimisation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which root finder is guaranteed to converge given a sign-changing bracket?","options":["Newton","Brent's method / bisection","Gradient descent","Random search"],"correct":1,"explanation":"Bracketing."},
+{"type":"single","prompt":"What happened when Newton started at 2.5 for the floating sphere?","options":["Found the physical root","Converged to another root outside 0–2","Raised an error always","Returned NaN"],"correct":1,"explanation":"Start matters."},
+{"type":"single","prompt":"Giving BFGS the exact gradient mainly:","options":["Changes the answer","Reduces the number of function evaluations","Makes it global","Adds constraints"],"correct":1,"explanation":"No finite differences."},
+{"type":"single","prompt":"The optimal 1-litre can had:","options":["h = r","h = 2r","h = 15 cm exactly","r = 15 cm"],"correct":1,"explanation":"Height equals diameter."},
+{"type":"single","prompt":"To look for a global minimum among many local ones, use:","options":["One starting point","Multiple starts or global methods like differential_evolution","Smaller tolerance only","Bisection"],"correct":1,"explanation":"Explore."},
+{"type":"truefalse","prompt":"You should check result.success after calling minimize.","correct":true,"explanation":"It may fail silently."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: PDEs","pass_mark":70,"questions":[
+{"type":"single","prompt":"The explicit FTCS scheme for the heat equation is stable when:","options":["r = αΔt/Δx² ≤ 1/2","Δt is as large as possible","r ≥ 1","Always"],"correct":0,"explanation":"Stability limit."},
+{"type":"single","prompt":"What happened at dt = 2.2 s in the explicit example?","options":["Accurate result","The solution blew up (unstable)","No change","Negative time"],"correct":1,"explanation":"r = 0.55 > 0.5."},
+{"type":"single","prompt":"Crank–Nicolson is:","options":["Explicit and conditionally stable","Implicit and stable for any time step","A plotting method","A random method"],"correct":1,"explanation":"Unconditionally stable."},
+{"type":"single","prompt":"For N = 400 in 2D, a dense matrix would need about:","options":["200 GB","2 MB","20 KB","2 TB"],"correct":0,"explanation":"(N²)² × 8 bytes."},
+{"type":"single","prompt":"For millions of unknowns in a symmetric positive-definite system, use:","options":["Dense inverse","Conjugate gradient with a preconditioner","Bisection","FFT of the matrix"],"correct":1,"explanation":"Iterative solver."},
+{"type":"truefalse","prompt":"A convergence study halves the grid spacing and checks the solution changes as expected.","correct":true,"explanation":"Verify discretisation."}]}

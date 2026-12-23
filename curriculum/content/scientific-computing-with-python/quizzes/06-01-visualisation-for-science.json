@@ -1,0 +1,7 @@
+{"title":"Check yourself: visualisation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why did the log-scale panel help?","options":["It's prettier","Pure exponential decay is a straight line, so the bend reveals the background","It removes noise","It's required"],"correct":1,"explanation":"Scale choice is analysis."},
+{"type":"single","prompt":"Which colour map should be avoided for continuous data?","options":["viridis","cividis","jet (rainbow)","magma"],"correct":2,"explanation":"False boundaries, colour-blind problems."},
+{"type":"single","prompt":"Bar charts should usually:","options":["Start at zero","Start at the minimum value","Use 3D","Have dual axes"],"correct":0,"explanation":"Bar length encodes value."},
+{"type":"single","prompt":"Figures should be produced by:","options":["Hand-editing images","Scripts from data, so they can be regenerated","Screenshots","Copying from others"],"correct":1,"explanation":"Reproducible."},
+{"type":"single","prompt":"Error bars must be accompanied by:","options":["A statement of what they represent (SD, SE, CI)","Nothing","A 3D effect","A rainbow"],"correct":0,"explanation":"Otherwise ambiguous."},
+{"type":"truefalse","prompt":"For small samples, plotting individual data points is often better than bars of means.","correct":true,"explanation":"Show the data."}]}

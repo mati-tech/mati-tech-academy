@@ -1,0 +1,7 @@
+{"title":"Check yourself: reproducibility","pass_mark":70,"questions":[
+{"type":"single","prompt":"Floating-point results in tests should be compared with:","options":["==","A tolerance, e.g. pytest.approx or assert_allclose","Strings","Nothing"],"correct":1,"explanation":"Rounding."},
+{"type":"single","prompt":"A convergence-rate test for the trapezoidal rule checks that halving the step:","options":["Halves the error","Reduces the error about 4 times","Doubles the error","Doesn't change it"],"correct":1,"explanation":"Second order."},
+{"type":"single","prompt":"Which should be recorded with each result?","options":["Only the date","Parameters, seeds, input checksums, code version and package versions","Nothing","The author's mood"],"correct":1,"explanation":"Provenance."},
+{"type":"single","prompt":"If a test fails, the right response is usually to:","options":["Loosen the tolerance until it passes","Investigate whether the code or the expectation is wrong","Delete the test","Ignore it"],"correct":1,"explanation":"Tests are evidence."},
+{"type":"single","prompt":"Raw data should be:","options":["Edited in place","Kept read-only with processing done by code","Deleted after use","Stored in notebooks only"],"correct":1,"explanation":"Traceable."},
+{"type":"truefalse","prompt":"Archiving code and data with a DOI helps others reproduce published results.","correct":true,"explanation":"Permanent, citable versions."}]}

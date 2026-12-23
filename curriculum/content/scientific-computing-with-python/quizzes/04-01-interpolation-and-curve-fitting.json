@@ -1,0 +1,7 @@
+{"title":"Check yourself: fitting","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which interpolation avoids overshoot on step-like data?","options":["Degree-14 polynomial","PCHIP","Cubic spline","Random"],"correct":1,"explanation":"Shape-preserving."},
+{"type":"single","prompt":"Runge's phenomenon refers to:","options":["Spline smoothness","Large oscillations of high-degree polynomial interpolation","Fast convergence","Poisson noise"],"correct":1,"explanation":"Wiggly polynomials."},
+{"type":"single","prompt":"A reduced chi-squared near 1 means:","options":["The fit is consistent with the stated measurement errors","The model is wrong","Errors are zero","Overfitting certain"],"correct":0,"explanation":"Residuals match errors."},
+{"type":"single","prompt":"In the overfitting example, the degree-9 polynomial:","options":["Predicted x=15 best","Fitted training data best but predicted badly outside the data","Was linear","Had the worst training error"],"correct":1,"explanation":"Extrapolation fails."},
+{"type":"single","prompt":"curve_fit's absolute_sigma=True should be used when:","options":["sigma values are real standard deviations of the measurements","You have no errors","Always False","Data are integers"],"correct":0,"explanation":"Scales the covariance correctly."},
+{"type":"truefalse","prompt":"Fitted parameters should be reported with uncertainties.","correct":true,"explanation":"A value alone is incomplete."}]}

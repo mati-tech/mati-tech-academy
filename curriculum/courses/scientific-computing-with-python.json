@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "scientific-computing-with-python",
+ "title": "Scientific Computing with Python",
+ "division": "hpc-scientific-computing",
+ "level": "intermediate",
+ "summary": "Solve scientific and engineering problems with NumPy and SciPy: vectorised arrays, floating-point error, linear algebra, Monte Carlo, root finding, optimisation, integration, ODEs, curve fitting, Fourier analysis, statistics, sparse PDE solvers, performance, parallelism and reproducible workflows.",
+ "audience": "Students, engineers and researchers who can program in Python and want to compute reliably with numerical methods.",
+ "outcomes": [
+  "Write fast, vectorised NumPy code",
+  "Recognise and control floating-point and numerical errors",
+  "Apply linear algebra, optimisation, integration and ODE solvers from SciPy",
+  "Fit models to data and analyse signals and uncertainty",
+  "Profile, speed up and parallelise numerical code",
+  "Produce reproducible, tested scientific results and figures"
+ ],
+ "tools": [
+  "Python 3 with NumPy, SciPy and Matplotlib",
+  "Jupyter or VS Code",
+  "pytest",
+  "Git"
+ ],
+ "tags": [
+  "numpy",
+  "scipy",
+  "numerical methods",
+  "scientific computing",
+  "python",
+  "simulation"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python"
+ ],
+ "sources": [
+  {
+   "title": "NumPy documentation",
+   "url": "https://numpy.org/doc/stable/"
+  },
+  {
+   "title": "SciPy documentation",
+   "url": "https://docs.scipy.org/doc/scipy/"
+  },
+  {
+   "title": "Goldberg: What every computer scientist should know about floating-point arithmetic",
+   "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "The scientific Python stack",
+     "objectives": [
+      "Describe the roles of NumPy, SciPy and Matplotlib",
+      "Set up a reproducible environment",
+      "Structure a small computational project"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "NumPy arrays and vectorisation",
+     "objectives": [
+      "Create, index and reshape arrays",
+      "Use broadcasting and vectorised operations",
+      "Avoid slow Python loops"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Floating point and numerical error",
+     "objectives": [
+      "Explain floating-point representation",
+      "Recognise rounding, cancellation and overflow",
+      "Choose tolerances and stable formulas"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Linear algebra and randomness",
+   "lessons": [
+    {
+     "title": "Linear algebra in practice",
+     "objectives": [
+      "Solve linear systems correctly",
+      "Use conditioning to judge reliability",
+      "Fit linear least squares models"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Eigenvalues and decompositions",
+     "objectives": [
+      "Compute eigenvalues and SVD",
+      "Apply them to vibrations, PCA and low-rank approximation",
+      "Choose the right decomposition"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Random numbers and Monte Carlo",
+     "objectives": [
+      "Use NumPy random generators reproducibly",
+      "Estimate quantities with Monte Carlo",
+      "Quantify Monte Carlo error"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Calculus and equations",
+   "lessons": [
+    {
+     "title": "Root finding and optimisation",
+     "objectives": [
+      "Find roots with bracketing and Newton methods",
+      "Minimise functions with SciPy",
+      "Handle constraints and bad starting points"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Numerical integration and differentiation",
+     "objectives": [
+      "Integrate functions and sampled data",
+      "Differentiate numerically and control step-size error",
+      "Estimate integration error"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Ordinary differential equations",
+     "objectives": [
+      "Solve initial value problems with solve_ivp",
+      "Recognise stiff problems",
+      "Check solutions for accuracy and conservation"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Data, signals and statistics",
+   "lessons": [
+    {
+     "title": "Interpolation and curve fitting",
+     "objectives": [
+      "Interpolate data with splines",
+      "Fit nonlinear models with uncertainties",
+      "Avoid overfitting and extrapolation errors"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Fourier analysis and signal processing",
+     "objectives": [
+      "Compute and interpret the FFT",
+      "Filter signals",
+      "Avoid aliasing and leakage"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Statistics for scientific data",
+     "objectives": [
+      "Use probability distributions in SciPy",
+      "Run and interpret hypothesis tests",
+      "Report uncertainty with confidence intervals and bootstrapping"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Performance and scale",
+   "lessons": [
+    {
+     "title": "Profiling and speeding up code",
+     "objectives": [
+      "Measure where time goes",
+      "Speed up with vectorisation and better algorithms",
+      "Know when to use compiled tools"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Sparse matrices and partial differential equations",
+     "objectives": [
+      "Discretise a PDE with finite differences",
+      "Use sparse matrices and solvers",
+      "Check stability and convergence"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Parallel computing basics",
+     "objectives": [
+      "Run independent tasks in parallel",
+      "Understand speedup limits",
+      "Choose between processes, threads and clusters"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Communicating and reproducing results",
+   "lessons": [
+    {
+     "title": "Visualisation for science",
+     "objectives": [
+      "Make clear, honest scientific plots",
+      "Choose plot types and scales",
+      "Export publication-quality figures"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Reproducible and tested research code",
+     "objectives": [
+      "Test numerical code with tolerances",
+      "Record environments and random seeds",
+      "Organise data, code and results"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a computational study",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

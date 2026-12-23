@@ -1,0 +1,7 @@
+{"title":"Check yourself: Fourier analysis","pass_mark":70,"questions":[
+{"type":"single","prompt":"With 2 seconds of data, the FFT frequency resolution is:","options":["2 Hz","0.5 Hz","1000 Hz","fs/2"],"correct":1,"explanation":"1/duration."},
+{"type":"single","prompt":"Sampling at 100 Hz, a 70 Hz signal appears at:","options":["70 Hz","30 Hz","100 Hz","0 Hz"],"correct":1,"explanation":"Folds around 50 Hz."},
+{"type":"single","prompt":"Aliasing is prevented by:","options":["A window after the FFT","An anti-aliasing filter before sampling and a fast enough sampling rate","More plotting","Zero padding"],"correct":1,"explanation":"Can't fix afterwards."},
+{"type":"single","prompt":"A window function such as Hann reduces:","options":["Sampling rate","Spectral leakage","Aliasing","Phase"],"correct":1,"explanation":"Taper the ends."},
+{"type":"single","prompt":"filtfilt is preferred offline because it:","options":["Is causal","Gives zero phase shift","Uses less data","Removes aliasing"],"correct":1,"explanation":"Forward and backward."},
+{"type":"truefalse","prompt":"Welch's method averages spectra over segments to reduce noise in the estimate.","correct":true,"explanation":"Stable PSD."}]}

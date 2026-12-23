@@ -1,0 +1,7 @@
+{"title":"Check yourself: decompositions","pass_mark":70,"questions":[
+{"type":"single","prompt":"Natural frequencies of a mass-spring system come from:","options":["K v = ω² M v","A x = b","FFT of K","The trace of M"],"correct":0,"explanation":"Generalised eigenproblem."},
+{"type":"single","prompt":"A linear system dx/dt = Ax is stable when all eigenvalues of A:","options":["Are positive","Have negative real parts","Are integers","Are complex"],"correct":1,"explanation":"Decay."},
+{"type":"single","prompt":"For a symmetric matrix, prefer:","options":["eig","eigh","inv","svd only"],"correct":1,"explanation":"Faster, real results."},
+{"type":"single","prompt":"Why was the rank-3 approximation closer to the clean image than the noisy original?","options":["It added data","Truncating small singular values removed mostly noise","It's random","SVD is lossless"],"correct":1,"explanation":"Denoising."},
+{"type":"single","prompt":"PCA is computed from:","options":["The SVD of centred data","The LU of raw data","A sum","FFT"],"correct":0,"explanation":"Centre first."},
+{"type":"truefalse","prompt":"Eigenvectors are only defined up to a scalar multiple.","correct":true,"explanation":"Normalisation is a choice."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: integration and differentiation","pass_mark":70,"questions":[
+{"type":"single","prompt":"scipy.integrate.quad returns:","options":["Only the value","The value and an error estimate","A plot","The derivative"],"correct":1,"explanation":"Check the estimate."},
+{"type":"single","prompt":"Halving the step size reduces the trapezoidal rule error by about:","options":["2×","4×","16×","Nothing"],"correct":1,"explanation":"Error ∝ h²."},
+{"type":"single","prompt":"Why did the central difference get worse for h = 1e-13?","options":["Truncation error grows","Rounding error dominates when subtracting nearly equal values","sin is undefined","Overflow"],"correct":1,"explanation":"ε/h."},
+{"type":"single","prompt":"The best step for a central difference in double precision is around:","options":["1e-1","1e-5","1e-15","1"],"correct":1,"explanation":"About ε^(1/3)."},
+{"type":"single","prompt":"Before differentiating noisy measured data you should:","options":["Smooth it or fit a model","Use a smaller step","Square it","Integrate twice"],"correct":0,"explanation":"Differentiation amplifies noise."},
+{"type":"truefalse","prompt":"Halving the step reduced Simpson's rule error by about 16 times in the example.","correct":true,"explanation":"Error ∝ h⁴."}]}

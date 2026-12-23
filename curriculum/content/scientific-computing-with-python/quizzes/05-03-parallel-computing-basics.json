@@ -1,0 +1,7 @@
+{"title":"Check yourself: parallel computing","pass_mark":70,"questions":[
+{"type":"single","prompt":"CPU-bound pure Python tasks are best parallelised with:","options":["Threads","Processes","asyncio","One core"],"correct":1,"explanation":"The GIL limits threads."},
+{"type":"single","prompt":"With 5% serial work, the maximum speed-up is:","options":["5×","20×","100×","Unlimited"],"correct":1,"explanation":"1/s."},
+{"type":"single","prompt":"Why did each task get its own seed?","options":["Speed","So results are independent and reproducible","Required by NumPy","Memory"],"correct":1,"explanation":"Independent streams."},
+{"type":"single","prompt":"Oversubscription happens when:","options":["Tasks are big","More active threads than cores, e.g. processes each using multithreaded BLAS","Using one process","Seeds are different"],"correct":1,"explanation":"Set OMP_NUM_THREADS=1."},
+{"type":"single","prompt":"Tightly coupled simulations across many machines typically use:","options":["MPI","Threads in one process","Excel","Matplotlib"],"correct":0,"explanation":"Message passing."},
+{"type":"truefalse","prompt":"Very small tasks may run slower in parallel because of overhead.","correct":true,"explanation":"Make tasks big enough."}]}

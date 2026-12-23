@@ -1489,5 +1489,26 @@
   "school": "networking-telecommunications",
   "description": "Monitors, documents and operates network services with alerts, runbooks, load balancing, high availability and safe changes.",
   "evidence": "Runs monitored, documented services with runbooks and tested failover."
+ },
+ {
+  "slug": "numerical-python",
+  "name": "Numerical Python",
+  "school": "hpc-scientific-computing",
+  "description": "Writes fast, vectorised NumPy and SciPy code, handles floating-point error, and profiles and parallelises numerical programs.",
+  "evidence": "Implements and speeds up a numerical computation with measured results."
+ },
+ {
+  "slug": "numerical-methods",
+  "name": "Numerical methods",
+  "school": "hpc-scientific-computing",
+  "description": "Applies linear algebra, root finding, optimisation, integration, ODE and PDE solvers, Fourier analysis and Monte Carlo methods, checking accuracy and stability.",
+  "evidence": "Solves a scientific problem numerically with verified accuracy."
+ },
+ {
+  "slug": "reproducible-scientific-computing",
+  "name": "Reproducible scientific computing",
+  "school": "hpc-scientific-computing",
+  "description": "Fits models with uncertainties, analyses data statistically, makes honest figures, and produces tested, reproducible computational results.",
+  "evidence": "Publishes a reproducible computational study with tests and figures."
  }
 ]
