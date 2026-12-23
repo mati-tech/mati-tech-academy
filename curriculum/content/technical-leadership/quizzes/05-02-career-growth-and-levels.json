@@ -1,0 +1,7 @@
+{"title":"Check yourself: career growth","pass_mark":70,"questions":[
+{"type":"single","prompt":"As engineers grow in level, what usually increases?","options":["Hours worked","Scope and ambiguity of problems they own","Number of commits","Meetings attended only"],"correct":1,"explanation":"Scope."},
+{"type":"single","prompt":"A good development goal is:","options":["Be more senior","Lead the design and rollout of the notifications migration, including the RFC and cross-team coordination","Work harder","Learn everything"],"correct":1,"explanation":"Specific and observable."},
+{"type":"single","prompt":"Promotions should usually be based on:","options":["Tenure","Sustained evidence of working at the next level","Popularity","Threats to leave"],"correct":1,"explanation":"Evidence."},
+{"type":"single","prompt":"A brag document is:","options":["Boasting on social media","A personal record of achievements and their impact","A performance improvement plan","A resume template"],"correct":1,"explanation":"Evidence for reviews."},
+{"type":"single","prompt":"If someone isn't ready for promotion, you should:","options":["Wait for the committee to tell them","Tell them early what's missing and how to show it","Promote them anyway","Avoid the topic"],"correct":1,"explanation":"No surprises."},
+{"type":"truefalse","prompt":"Not everyone wants promotion, and that's a valid choice.","correct":true,"explanation":"Respect goals."}]}

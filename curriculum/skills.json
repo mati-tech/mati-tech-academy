@@ -1552,5 +1552,26 @@
   "school": "enterprise-architecture",
   "description": "Communicates designs with C4 diagrams, design documents and proposals, and runs lightweight architecture reviews aligned with enterprise roadmaps.",
   "evidence": "Presents and defends a solution design to technical and business stakeholders."
+ },
+ {
+  "slug": "technical-direction",
+  "name": "Technical direction",
+  "school": "professional-skills-ethics-leadership",
+  "description": "Sets technical vision and strategy, leads team decisions through RFCs and reviews, and improves quality and delivery using evidence such as DORA metrics.",
+  "evidence": "Writes a technical strategy and leads a team decision to an agreed outcome."
+ },
+ {
+  "slug": "team-leadership-mentoring",
+  "name": "Team leadership and mentoring",
+  "school": "professional-skills-ethics-leadership",
+  "description": "Mentors and coaches engineers, gives and receives feedback, runs one-to-ones, builds psychological safety and inclusion, and handles conflict.",
+  "evidence": "Runs a mentoring relationship and team practices with feedback from participants."
+ },
+ {
+  "slug": "engineering-delivery-leadership",
+  "name": "Engineering delivery leadership",
+  "school": "professional-skills-ethics-leadership",
+  "description": "Plans and forecasts with teams, leads incidents, works with product and stakeholders, hires fairly, grows careers and leads ethically and sustainably.",
+  "evidence": "Leads delivery of a project with forecasts, stakeholder updates and a retrospective."
  }
 ]

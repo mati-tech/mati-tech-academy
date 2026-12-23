@@ -1,0 +1,7 @@
+{"title":"Check yourself: leadership roles","pass_mark":70,"questions":[
+{"type":"single","prompt":"A tech lead's success is mainly measured by:","options":["Their personal commit count","The team's results and sustainable delivery","Number of meetings","Lines of code"],"correct":1,"explanation":"Outcomes, not output."},
+{"type":"single","prompt":"Which is a staff engineer archetype described by Will Larson?","options":["The solver","The salesperson","The auditor","The recruiter"],"correct":0,"explanation":"Tech lead, architect, solver, right hand."},
+{"type":"single","prompt":"Glue work refers to:","options":["Writing glue code only","Coordinating, unblocking and supporting work that helps teams succeed","Office supplies","Fixing builds only"],"correct":1,"explanation":"Often invisible but essential."},
+{"type":"single","prompt":"A sign that a lead is a bottleneck is:","options":["The team progresses well while they're away","Nothing moves without them","They delegate","They write documents"],"correct":1,"explanation":"Enable others."},
+{"type":"single","prompt":"The management track is:","options":["Always higher than the IC track","A different job, parallel to the IC track in good companies","Only for poor engineers","Mandatory after five years"],"correct":1,"explanation":"Parallel ladders."},
+{"type":"truefalse","prompt":"Moving between engineering and management roles over a career is normal.","correct":true,"explanation":"The pendulum."}]}

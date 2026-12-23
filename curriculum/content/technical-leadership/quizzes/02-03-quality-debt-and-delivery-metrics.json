@@ -1,0 +1,7 @@
+{"title":"Check yourself: delivery metrics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is one of the four DORA metrics?","options":["Lines of code","Lead time for changes","Number of meetings","Story points"],"correct":1,"explanation":"Delivery performance."},
+{"type":"single","prompt":"DORA research found that high performers are:","options":["Faster but less stable","Both faster and more stable","Slower but stable","Neither"],"correct":1,"explanation":"No trade-off."},
+{"type":"single","prompt":"In the example, what happened after moving to small, frequent changes?","options":["Lead time and failure rate rose","Lead time and restore time fell, and failure rate dropped","Nothing changed","Deploys stopped"],"correct":1,"explanation":"Small batches."},
+{"type":"single","prompt":"Goodhart's law warns that:","options":["Metrics are always accurate","A measure that becomes a target ceases to be a good measure","Teams should be ranked","More metrics are better"],"correct":1,"explanation":"Gaming."},
+{"type":"single","prompt":"Technical debt is most persuasive when described:","options":["Emotionally","In terms of its costs (time, incidents, slower features)","As code style","Not at all"],"correct":1,"explanation":"Evidence."},
+{"type":"truefalse","prompt":"DORA metrics are a good way to rank individual engineers.","correct":false,"explanation":"Team learning, not ranking."}]}

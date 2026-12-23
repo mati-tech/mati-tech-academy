@@ -301,6 +301,9 @@ def test_real_content_is_valid():
     solarch = contents["solutions-architecture"]
     assert len(solarch.lessons) == 18 and all(l.quiz for l in solarch.lessons) and solarch.capstone
     assert sum(1 for l in solarch.lessons if l.practice) == 6
+    techlead = contents["technical-leadership"]
+    assert len(techlead.lessons) == 18 and all(l.quiz for l in techlead.lessons) and techlead.capstone
+    assert sum(1 for l in techlead.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

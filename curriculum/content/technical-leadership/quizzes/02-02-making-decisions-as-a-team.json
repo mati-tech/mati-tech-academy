@@ -1,0 +1,7 @@
+{"title":"Check yourself: team decisions","pass_mark":70,"questions":[
+{"type":"single","prompt":"An RFC should be written:","options":["After the work is done","Before building a significant change","Never","Only for bugs"],"correct":1,"explanation":"Feedback before commitment."},
+{"type":"single","prompt":"For most significant technical decisions, a good method is:","options":["Voting on everything","The advice process: an owner decides after consulting","Whoever shouts loudest","Waiting for unanimity"],"correct":1,"explanation":"Clear owner, informed."},
+{"type":"single","prompt":"Consensus works best for:","options":["Urgent incidents","Team norms everyone must live with daily","Every library choice","Production outages"],"correct":1,"explanation":"Shared agreements."},
+{"type":"single","prompt":"In DACI, the 'A' is the:","options":["Approver","Author","Auditor","Architect"],"correct":0,"explanation":"Driver, Approver, Contributors, Informed."},
+{"type":"single","prompt":"A debate that has looped for weeks most likely lacks:","options":["More opinions","A clear owner, method and deadline","Slides","A vote of the whole company"],"correct":1,"explanation":"Decide how to decide."},
+{"type":"truefalse","prompt":"Non-goals in an RFC clarify what the proposal deliberately won't address.","correct":true,"explanation":"Scope."}]}

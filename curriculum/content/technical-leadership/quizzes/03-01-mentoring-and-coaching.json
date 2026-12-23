@@ -1,0 +1,7 @@
+{"title":"Check yourself: mentoring and coaching","pass_mark":70,"questions":[
+{"type":"single","prompt":"Coaching mainly involves:","options":["Giving answers","Asking questions that help someone find their own answers","Writing their code","Promotions"],"correct":1,"explanation":"Draw out thinking."},
+{"type":"single","prompt":"Sponsorship means:","options":["Paying for courses","Using your influence to create opportunities for someone","Reviewing code","Assigning bugs"],"correct":1,"explanation":"Advocacy."},
+{"type":"single","prompt":"The 'R' in GROW stands for:","options":["Results","Reality","Review","Risk"],"correct":1,"explanation":"Goal, Reality, Options, Will."},
+{"type":"single","prompt":"Delegation grows people best when you:","options":["Delegate only boring tasks","Delegate outcomes with an explicit autonomy level and support","Take the work back at the first problem","Give no context"],"correct":1,"explanation":"Clear autonomy."},
+{"type":"single","prompt":"Stretch assignments are:","options":["Work far beyond ability with no support","Work slightly beyond current ability, with support","Overtime","Punishments"],"correct":1,"explanation":"Fastest growth."},
+{"type":"truefalse","prompt":"Always giving the answer helps engineers build judgement quickly.","correct":false,"explanation":"It keeps them dependent."}]}

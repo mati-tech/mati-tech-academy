@@ -44,6 +44,7 @@ EXISTING = {
     "sci-py": "scientific-computing-with-python",
     "grc": "security-governance-risk-and-compliance",
     "solutions": "solutions-architecture",
+    "lead": "technical-leadership",
 }
 
 PLANNED = {

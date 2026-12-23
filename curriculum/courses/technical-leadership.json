@@ -1,0 +1,245 @@
+{
+ "schema": 1,
+ "slug": "technical-leadership",
+ "title": "Technical Leadership",
+ "division": "professional-skills-ethics-leadership",
+ "level": "intermediate",
+ "summary": "Grow from strong engineer to technical leader: tech lead and staff paths, influence without authority, technical vision, team decisions and RFCs, quality and DORA metrics, mentoring, feedback, psychological safety, forecasting, incidents, hiring, career growth, ethics and sustainable pace.",
+ "audience": "Experienced engineers who lead or are about to lead technical work, as tech leads, senior or staff engineers, or new engineering managers.",
+ "outcomes": [
+  "Explain technical leadership roles and lead through influence",
+  "Set technical direction and run good team decisions",
+  "Improve quality and delivery using evidence",
+  "Mentor, give feedback and build a healthy team",
+  "Plan, forecast and lead through incidents with stakeholders",
+  "Hire, grow engineers and lead ethically and sustainably"
+ ],
+ "tools": [
+  "A team you work with (or a study group)",
+  "A document editor for RFCs and plans",
+  "Python 3 or a spreadsheet for delivery metrics"
+ ],
+ "tags": [
+  "leadership",
+  "tech lead",
+  "staff engineer",
+  "mentoring",
+  "engineering management",
+  "teamwork"
+ ],
+ "duration_hours": [
+  25,
+  35
+ ],
+ "prerequisites": [],
+ "sources": [
+  {
+   "title": "Will Larson: Staff Engineer (staffeng.com)",
+   "url": "https://staffeng.com/"
+  },
+  {
+   "title": "DORA: State of DevOps research",
+   "url": "https://dora.dev/"
+  },
+  {
+   "title": "Google re:Work: Project Aristotle (team effectiveness)",
+   "url": "https://rework.withgoogle.com/en/guides/understanding-team-effectiveness"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Becoming a technical leader",
+   "lessons": [
+    {
+     "title": "What technical leadership is",
+     "objectives": [
+      "Compare tech lead, staff engineer and engineering manager roles",
+      "Describe what changes when you lead",
+      "Choose a path that fits you"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Leading without authority",
+     "objectives": [
+      "Build trust and credibility",
+      "Influence decisions across teams",
+      "Handle disagreement constructively"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Your first 90 days as a lead",
+     "objectives": [
+      "Learn the team, system and context",
+      "Find early wins",
+      "Set expectations with your manager and team"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Technical direction",
+   "lessons": [
+    {
+     "title": "Technical vision and strategy",
+     "objectives": [
+      "Write a technical vision",
+      "Turn vision into a strategy and roadmap",
+      "Align technical work with business goals"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Making decisions as a team",
+     "objectives": [
+      "Use RFCs and design reviews",
+      "Choose decision-making methods",
+      "Disagree and commit"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Quality, debt and delivery metrics",
+     "objectives": [
+      "Use DORA metrics",
+      "Balance features, quality and debt",
+      "Improve engineering practices with evidence"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Growing people",
+   "lessons": [
+    {
+     "title": "Mentoring and coaching",
+     "objectives": [
+      "Distinguish mentoring, coaching and sponsoring",
+      "Run effective mentoring sessions",
+      "Delegate to grow others"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Feedback and one-to-ones",
+     "objectives": [
+      "Give specific, actionable feedback",
+      "Receive feedback well",
+      "Run useful one-to-ones"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Building a healthy team",
+     "objectives": [
+      "Create psychological safety",
+      "Build inclusive team practices",
+      "Handle conflict and underperformance"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Leading delivery",
+   "lessons": [
+    {
+     "title": "Planning and forecasting with the team",
+     "objectives": [
+      "Break work into deliverable slices",
+      "Forecast with throughput data",
+      "Communicate uncertainty"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Leading through incidents",
+     "objectives": [
+      "Act as incident commander",
+      "Keep on-call sustainable",
+      "Run blameless reviews"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Working with product and stakeholders",
+     "objectives": [
+      "Partner with product managers",
+      "Negotiate scope and trade-offs",
+      "Report progress honestly"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Scaling impact",
+   "lessons": [
+    {
+     "title": "Hiring and interviewing",
+     "objectives": [
+      "Design a fair interview process",
+      "Assess skills with structured interviews",
+      "Reduce bias in hiring decisions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Career growth and levels",
+     "objectives": [
+      "Use career frameworks",
+      "Write development plans",
+      "Advocate for promotions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Communicating at scale",
+     "objectives": [
+      "Write clear technical documents",
+      "Present to different audiences",
+      "Use asynchronous communication well"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Responsibility and sustainability",
+   "lessons": [
+    {
+     "title": "Ethics in engineering leadership",
+     "objectives": [
+      "Recognise ethical risks in technology work",
+      "Raise concerns effectively",
+      "Build ethics into team decisions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Sustainable pace and wellbeing",
+     "objectives": [
+      "Recognise burnout risks",
+      "Protect focus and sustainable workload",
+      "Look after yourself as a leader"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan your leadership development",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

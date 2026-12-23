@@ -1,0 +1,7 @@
+{"title":"Check yourself: product partnership","pass_mark":70,"questions":[
+{"type":"single","prompt":"Product managers typically own:","options":["The 'how' of implementation","The 'why' and 'what': customer problems, outcomes and priorities","Server configuration","Code reviews"],"correct":1,"explanation":"Partnership roles."},
+{"type":"single","prompt":"When scope doesn't fit the time, a good response is:","options":["Just say no","Understand the real need and offer options with explicit trade-offs","Promise everything","Work silently overtime"],"correct":1,"explanation":"Principled negotiation."},
+{"type":"single","prompt":"Brooks's law warns that:","options":["Adding people to a late project often makes it later","More meetings help","Testing slows delivery","Small batches fail"],"correct":0,"explanation":"Onboarding and coordination costs."},
+{"type":"single","prompt":"'Watermelon reporting' means:","options":["Colourful dashboards","Status green on the outside, red inside","Reporting fruit sales","Weekly updates"],"correct":1,"explanation":"Hidden problems."},
+{"type":"single","prompt":"Why involve engineers in discovery?","options":["To slow it down","They often see cheaper or better solutions once they understand the problem","It's required","To write tickets"],"correct":1,"explanation":"Technology creates options."},
+{"type":"truefalse","prompt":"Status reports should focus on activity rather than outcomes and risks.","correct":false,"explanation":"Outcomes, risks, decisions."}]}

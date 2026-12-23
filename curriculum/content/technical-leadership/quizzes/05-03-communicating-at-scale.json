@@ -1,0 +1,7 @@
+{"title":"Check yourself: communication","pass_mark":70,"questions":[
+{"type":"single","prompt":"The Pyramid Principle says to:","options":["Build suspense","Lead with the conclusion or request, then support it","Write long introductions","Use only diagrams"],"correct":1,"explanation":"Point first."},
+{"type":"single","prompt":"Executives usually want first:","options":["Implementation details","The decision needed, impact and risks","Code snippets","History of the project"],"correct":1,"explanation":"Tailor depth."},
+{"type":"single","prompt":"For sharing information across time zones, prefer:","options":["Ad-hoc private messages","Written documents and open threads","Daily long meetings","Phone calls only"],"correct":1,"explanation":"Async."},
+{"type":"single","prompt":"Team decisions should be recorded:","options":["In private chats","In a shared, visible place such as ADRs or a decision log","Nowhere","Only in someone's memory"],"correct":1,"explanation":"Visibility."},
+{"type":"single","prompt":"A good presentation has:","options":["Many messages","One clear message stated at the start and end","Slides full of text","No preparation"],"correct":1,"explanation":"Focus."},
+{"type":"truefalse","prompt":"Simple sentence structure helps non-native readers and translation tools.","correct":true,"explanation":"Clarity for all."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: hiring","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which tends to predict job performance better?","options":["Unstructured chats","Structured interviews and work-sample tests","Brain teasers","Handwriting analysis"],"correct":1,"explanation":"Research on selection."},
+{"type":"single","prompt":"Interviewers should score candidates:","options":["After group discussion","Independently, with evidence, before discussion","Only verbally","By comparing to the last candidate"],"correct":1,"explanation":"Avoid anchoring."},
+{"type":"single","prompt":"What did the calibration data show about Boris?","options":["Harsh scoring","Almost everyone gets a 4, so his scores discriminate little","Perfect calibration","He missed interviews"],"correct":1,"explanation":"Low spread, high mean."},
+{"type":"single","prompt":"Instead of 'culture fit', consider:","options":["Hobbies","Culture add and evidence against competencies","Age","Accent"],"correct":1,"explanation":"Reduce bias."},
+{"type":"single","prompt":"A good coding interview task is:","options":["An unrelated algorithm puzzle","A realistic task similar to the job","A trivia quiz","A 20-hour unpaid project"],"correct":1,"explanation":"Work sample."},
+{"type":"truefalse","prompt":"Asking candidates about family plans is acceptable in interviews.","correct":false,"explanation":"Illegal and irrelevant."}]}

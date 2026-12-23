@@ -1,0 +1,186 @@
+{
+ "title": "Final quiz: technical leadership",
+ "pass_mark": 70,
+ "questions": [
+  {
+   "type": "single",
+   "prompt": "A tech lead's success is best measured by:",
+   "options": [
+    "Their personal commits",
+    "The team's outcomes and sustainable delivery",
+    "Hours worked",
+    "Number of meetings"
+   ],
+   "correct": 1,
+   "explanation": "Outcomes."
+  },
+  {
+   "type": "single",
+   "prompt": "Influence without authority rests mainly on:",
+   "options": [
+    "Titles",
+    "Credibility, relationships and understanding others' goals",
+    "Threats",
+    "Volume"
+   ],
+   "correct": 1,
+   "explanation": "Trust."
+  },
+  {
+   "type": "single",
+   "prompt": "In the first 30 days as a new lead you should mainly:",
+   "options": [
+    "Reorganise the team",
+    "Learn people, system and context",
+    "Rewrite the architecture",
+    "Change all processes"
+   ],
+   "correct": 1,
+   "explanation": "Listen first."
+  },
+  {
+   "type": "single",
+   "prompt": "Rumelt's good strategy starts with:",
+   "options": [
+    "A slogan",
+    "A diagnosis of the challenge",
+    "A budget",
+    "A tool choice"
+   ],
+   "correct": 1,
+   "explanation": "Kernel."
+  },
+  {
+   "type": "single",
+   "prompt": "A debate that never ends is usually missing:",
+   "options": [
+    "More opinions",
+    "An owner, a decision method and a deadline",
+    "A vote of everyone",
+    "Slides"
+   ],
+   "correct": 1,
+   "explanation": "Decide how to decide."
+  },
+  {
+   "type": "single",
+   "prompt": "DORA research found that high-performing teams:",
+   "options": [
+    "Trade stability for speed",
+    "Are both faster and more stable",
+    "Deploy rarely",
+    "Have no incidents"
+   ],
+   "correct": 1,
+   "explanation": "No trade-off."
+  },
+  {
+   "type": "single",
+   "prompt": "Coaching differs from mentoring because it:",
+   "options": [
+    "Gives answers",
+    "Asks questions to help people find their own answers",
+    "Is only for managers",
+    "Is paid"
+   ],
+   "correct": 1,
+   "explanation": "Draw out thinking."
+  },
+  {
+   "type": "single",
+   "prompt": "Effective feedback follows:",
+   "options": [
+    "Praise sandwich",
+    "Situation, Behaviour, Impact",
+    "Vague impressions",
+    "Annual reviews only"
+   ],
+   "correct": 1,
+   "explanation": "SBI."
+  },
+  {
+   "type": "single",
+   "prompt": "The strongest predictor of team effectiveness in Project Aristotle was:",
+   "options": [
+    "Talent",
+    "Psychological safety",
+    "Office perks",
+    "Team size"
+   ],
+   "correct": 1,
+   "explanation": "How the team works."
+  },
+  {
+   "type": "single",
+   "prompt": "The best answer to 'when will it be done?' is:",
+   "options": [
+    "One date",
+    "A range with confidence levels from throughput data",
+    "Never",
+    "The earliest date possible"
+   ],
+   "correct": 1,
+   "explanation": "Forecast."
+  },
+  {
+   "type": "single",
+   "prompt": "During an incident, the incident commander should mainly:",
+   "options": [
+    "Debug personally",
+    "Coordinate roles, priorities, decisions and communication",
+    "Write the postmortem",
+    "Blame the deployer"
+   ],
+   "correct": 1,
+   "explanation": "Coordinate."
+  },
+  {
+   "type": "single",
+   "prompt": "'Watermelon reporting' means:",
+   "options": [
+    "Accurate reporting",
+    "Status that looks green but hides red problems",
+    "Colourful charts",
+    "Weekly updates"
+   ],
+   "correct": 1,
+   "explanation": "Hidden risk."
+  },
+  {
+   "type": "single",
+   "prompt": "Structured interviews improve hiring because they:",
+   "options": [
+    "Are shorter",
+    "Use the same questions and rubrics for everyone, reducing bias",
+    "Avoid technical skills",
+    "Replace references"
+   ],
+   "correct": 1,
+   "explanation": "Consistency."
+  },
+  {
+   "type": "single",
+   "prompt": "Promotions should be based on:",
+   "options": [
+    "Tenure",
+    "Sustained evidence of working at the next level",
+    "Popularity",
+    "Threats to leave"
+   ],
+   "correct": 1,
+   "explanation": "Evidence."
+  },
+  {
+   "type": "single",
+   "prompt": "Repeated weekend work before releases is:",
+   "options": [
+    "A sign of a great team",
+    "A signal to fix planning and process and restore a sustainable pace",
+    "Required",
+    "Irrelevant"
+   ],
+   "correct": 1,
+   "explanation": "Sustainable pace."
+  }
+ ]
+}

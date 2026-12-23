@@ -1,0 +1,7 @@
+{"title":"Check yourself: vision and strategy","pass_mark":70,"questions":[
+{"type":"single","prompt":"Rumelt's strategy kernel consists of:","options":["Goals, values, mission","Diagnosis, guiding policy and coherent actions","Budget, staff, tools","Vision only"],"correct":1,"explanation":"Kernel."},
+{"type":"single","prompt":"A strategy that excludes nothing is:","options":["Ideal","Not really a strategy","Required","Agile"],"correct":1,"explanation":"Strategy means choices."},
+{"type":"single","prompt":"A technical vision should be:","options":["Vague","Concrete enough that people can imagine working in it","A list of tools","Secret"],"correct":1,"explanation":"Imaginable future."},
+{"type":"single","prompt":"To win prioritisation, technical strategy should be expressed in terms of:","options":["Framework names","Business outcomes, risk and cost","Code style","Personal preference"],"correct":1,"explanation":"Business language."},
+{"type":"single","prompt":"The best way to develop a strategy is to:","options":["Write it alone and announce it","Gather input, draft, share as an RFC and iterate","Copy another company's","Ask only executives"],"correct":1,"explanation":"Collaborative."},
+{"type":"truefalse","prompt":"Strategies should be revisited every 6–12 months.","correct":true,"explanation":"Hypotheses."}]}

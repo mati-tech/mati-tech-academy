@@ -1,0 +1,7 @@
+{"title":"Check yourself: feedback","pass_mark":70,"questions":[
+{"type":"single","prompt":"SBI stands for:","options":["Situation, Behaviour, Impact","Strength, Benefit, Idea","Summary, Background, Issue","Start, Build, Improve"],"correct":0,"explanation":"Feedback model."},
+{"type":"single","prompt":"Which is specific feedback?","options":["Be more proactive","In yesterday's review you interrupted Anna three times, so we missed her concern","You're great","Try harder"],"correct":1,"explanation":"Observable behaviour."},
+{"type":"single","prompt":"Critical feedback should usually be given:","options":["In public","In private, soon after the event","Only at annual reviews","Never"],"correct":1,"explanation":"Timely and private."},
+{"type":"single","prompt":"Whose agenda comes first in a one-to-one?","options":["The lead's","The team member's","HR's","The product manager's"],"correct":1,"explanation":"It's their meeting."},
+{"type":"single","prompt":"When receiving feedback you should:","options":["Defend yourself immediately","Listen, ask for examples, reflect and follow up","Change the subject","Ignore it"],"correct":1,"explanation":"Model openness."},
+{"type":"truefalse","prompt":"The feedback sandwich (praise, criticism, praise) makes the message clearer.","correct":false,"explanation":"It hides the message."}]}

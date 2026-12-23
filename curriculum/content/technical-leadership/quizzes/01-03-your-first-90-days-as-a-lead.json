@@ -1,0 +1,7 @@
+{"title":"Check yourself: first 90 days","pass_mark":70,"questions":[
+{"type":"single","prompt":"The main focus of the first 30 days should be:","options":["Rewriting the architecture","Learning people, system and context","Firing people","Changing all processes"],"correct":1,"explanation":"Listen and learn."},
+{"type":"single","prompt":"Good early wins are:","options":["Big rewrites","Visible improvements to problems the team cares about","Personal side projects","New tools nobody asked for"],"correct":1,"explanation":"Build trust."},
+{"type":"single","prompt":"Doing some real engineering work early helps because it:","options":["Avoids people","Builds understanding and credibility","Is required by HR","Replaces one-to-ones"],"correct":1,"explanation":"Stay grounded."},
+{"type":"single","prompt":"When promoted within your own team, you should:","options":["Pretend nothing changed","Be explicit about the role change and avoid favouritism","Take all interesting work","Fix every complaint on day one"],"correct":1,"explanation":"Relationships change."},
+{"type":"single","prompt":"With your manager you should agree on:","options":["Nothing","Accountabilities, decision rights and how success will be measured","Only holidays","Salary only"],"correct":1,"explanation":"Clear expectations."},
+{"type":"truefalse","prompt":"Saying 'I'm still learning this' can build trust as a new lead.","correct":true,"explanation":"Honesty."}]}

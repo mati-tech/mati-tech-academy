@@ -1,0 +1,7 @@
+{"title":"Check yourself: incidents","pass_mark":70,"questions":[
+{"type":"single","prompt":"The incident commander's main job is to:","options":["Debug the code personally","Coordinate roles, priorities, decisions and communication","Write the postmortem alone","Call the CEO first"],"correct":1,"explanation":"Coordinate."},
+{"type":"single","prompt":"During an incident, the first priority is usually:","options":["Finding the root cause","Mitigating impact (rollback, failover, disabling a feature)","Writing documentation","Assigning blame"],"correct":1,"explanation":"Mitigate first."},
+{"type":"single","prompt":"In the on-call data, about how many pages needed no action?","options":["None","More than half","10%","All"],"correct":1,"explanation":"About 57% were noise."},
+{"type":"single","prompt":"A blameless review asks:","options":["Who did it?","How did our system allow this, and what will we change?","Who should be fired?","Nothing"],"correct":1,"explanation":"System focus."},
+{"type":"single","prompt":"Who should answer executives' questions during an incident?","options":["The responder debugging","The communications lead","Nobody","The newest engineer"],"correct":1,"explanation":"Protect responders."},
+{"type":"truefalse","prompt":"Noisy, non-actionable pages are an unavoidable part of on-call.","correct":false,"explanation":"Remove noise."}]}

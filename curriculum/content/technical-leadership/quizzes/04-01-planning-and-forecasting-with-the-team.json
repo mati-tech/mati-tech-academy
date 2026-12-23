@@ -1,0 +1,7 @@
+{"title":"Check yourself: planning and forecasting","pass_mark":70,"questions":[
+{"type":"single","prompt":"A vertical slice is:","options":["All database work first","A thin, usable end-to-end piece of functionality","A team split","A test type"],"correct":1,"explanation":"Delivers value."},
+{"type":"single","prompt":"Throughput-based forecasting uses:","options":["Gut feeling","The team's historical count of finished items per period","Story points only","Manager's wishes"],"correct":1,"explanation":"Data."},
+{"type":"single","prompt":"The best way to answer 'when will it be done?' is:","options":["A single confident date","A range with confidence levels and assumptions","Refusing to answer","The earliest possible date"],"correct":1,"explanation":"Honest uncertainty."},
+{"type":"single","prompt":"For a fixed date, a good approach is:","options":["Promise all scope","Fix time, order scope by value, and forecast how much fits","Work weekends","Hide the backlog"],"correct":1,"explanation":"Flexible scope."},
+{"type":"single","prompt":"Why should forecasts be recalculated weekly?","options":["For fun","New throughput data and scope changes update the picture","It's required by law","They never change"],"correct":1,"explanation":"Living forecast."},
+{"type":"truefalse","prompt":"Sharing bad news early turns it into a planning input rather than a crisis.","correct":true,"explanation":"Early warning."}]}

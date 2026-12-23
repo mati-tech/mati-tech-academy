@@ -1,0 +1,7 @@
+{"title":"Check yourself: healthy teams","pass_mark":70,"questions":[
+{"type":"single","prompt":"Project Aristotle found the most important factor in team effectiveness was:","options":["Average IQ","Psychological safety","Office location","Team size"],"correct":1,"explanation":"How the team works."},
+{"type":"single","prompt":"Psychological safety means:","options":["Avoiding all disagreement","People can speak up with ideas, questions or mistakes without fear","Low standards","Comfort"],"correct":1,"explanation":"Candour possible."},
+{"type":"single","prompt":"Which practice helps quieter people contribute to design reviews?","options":["Longer meetings","Written comments before the meeting and round-robins","Letting seniors speak first","Skipping agendas"],"correct":1,"explanation":"Inclusive practice."},
+{"type":"single","prompt":"Before addressing underperformance, first check:","options":["Their salary","That expectations were clear and they had what they needed","Their social media","Nothing"],"correct":1,"explanation":"Fairness."},
+{"type":"single","prompt":"Harassment or misconduct should be:","options":["Handled informally by the tech lead","Escalated through formal channels","Ignored","Joked about"],"correct":1,"explanation":"Never informally."},
+{"type":"truefalse","prompt":"A psychologically safe team never has conflict.","correct":false,"explanation":"Healthy conflict about ideas."}]}

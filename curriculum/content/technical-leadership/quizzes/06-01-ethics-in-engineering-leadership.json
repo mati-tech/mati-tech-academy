@@ -1,0 +1,7 @@
+{"title":"Check yourself: ethics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Professional codes like the ACM's put first:","options":["Profit","The public good and avoiding harm","Speed","The manager's wishes"],"correct":1,"explanation":"Public good."},
+{"type":"single","prompt":"Making cancellation deliberately hard is an example of:","options":["Good UX","A dark pattern","Accessibility","Security"],"correct":1,"explanation":"Tricks users."},
+{"type":"single","prompt":"When raising an ethical concern, you should:","options":["Mention it once verbally","Clarify facts, raise it early in writing and offer alternatives","Quit immediately","Post on social media first"],"correct":1,"explanation":"Effective concern."},
+{"type":"single","prompt":"A practical way to build ethics into design reviews is to ask:","options":["Who could be harmed and how?","How fast can we ship?","What's the font?","Who wrote it?"],"correct":0,"explanation":"Consequence scanning."},
+{"type":"single","prompt":"Data minimisation helps ethically because it:","options":["Increases storage","Reduces privacy harm if data leaks or is misused","Slows systems","Is illegal"],"correct":1,"explanation":"Less to misuse."},
+{"type":"truefalse","prompt":"Ethics is only the legal department's responsibility.","correct":false,"explanation":"Engineers shape what's built."}]}

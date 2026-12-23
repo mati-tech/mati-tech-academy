@@ -1,0 +1,7 @@
+{"title":"Check yourself: influence","pass_mark":70,"questions":[
+{"type":"single","prompt":"Influence without authority rests mostly on:","options":["Job titles","Trust, credibility and understanding others' goals","Threats","Being loudest"],"correct":1,"explanation":"Foundations of influence."},
+{"type":"single","prompt":"Steelmanning means:","options":["Attacking a weak version of a view","Stating the opposing view in its strongest form","Avoiding discussion","Voting"],"correct":1,"explanation":"Fair understanding."},
+{"type":"single","prompt":"A good way to settle a technical disagreement when evidence is lacking is:","options":["Seniority wins","A time-boxed experiment or pilot","Ignoring it","Escalating immediately"],"correct":1,"explanation":"Data over opinion."},
+{"type":"single","prompt":"'Disagree and commit' means:","options":["Keep reopening the decision","Voice concerns, then fully support the decision once made","Refuse to participate","Commit only if you agree"],"correct":1,"explanation":"Unity after debate."},
+{"type":"single","prompt":"Which lowers the cost of adopting a change for other teams?","options":["An announcement","Migration guides, automation and office hours","A deadline alone","Blame"],"correct":1,"explanation":"Make it easy."},
+{"type":"truefalse","prompt":"Escalating early is usually the fastest way to build cross-team support.","correct":false,"explanation":"Escalate rarely."}]}
