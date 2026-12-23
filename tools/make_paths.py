@@ -36,6 +36,7 @@ EXISTING = {
     "arch": "software-architecture",
     "storage": "storage-backup-and-data-centres",
     "react": "building-apps-with-react",
+    "pandas": "data-analysis-with-pandas",
 }
 
 PLANNED = {

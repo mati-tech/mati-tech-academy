@@ -1,0 +1,7 @@
+{"title":"Check yourself: visualisation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which chart shows a variable's distribution?","options":["Line","Histogram","Pie","Bar of totals"],"correct":1,"explanation":"Or a box plot."},
+{"type":"single","prompt":"Comparing revenue across cities is best shown with:","options":["A sorted bar chart","A pie with 12 slices","A 3D chart","A scatter plot"],"correct":0,"explanation":"Easy comparison."},
+{"type":"single","prompt":"Why add a 7-day moving average to daily orders?","options":["Decoration","To show the trend through weekly noise","To hide data","Required by pandas"],"correct":1,"explanation":"Smoothing."},
+{"type":"single","prompt":"Which format stays sharp at any size in documents?","options":["JPEG","SVG/PDF","Low-res PNG","GIF"],"correct":1,"explanation":"Vector graphics."},
+{"type":"single","prompt":"Bar charts should usually:","options":["Start at zero","Start at the minimum value","Use 3D","Avoid labels"],"correct":0,"explanation":"Avoid exaggeration."},
+{"type":"truefalse","prompt":"matplotlib.use('Agg') lets you render charts to files without a display.","correct":true,"explanation":"Servers and CI."}]}

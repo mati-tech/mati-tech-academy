@@ -1,0 +1,7 @@
+{"title":"Check yourself: validating data","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why name each validation rule and count violations?","options":["Decoration","To see which problems occur and track changes over time","Speed","It's required by pandas"],"correct":1,"explanation":"Actionable reports."},
+{"type":"single","prompt":"Which order failed two rules in the example?","options":["Order 1","Order 4 (negative qty and bad email)","Order 2","Order 8"],"correct":1,"explanation":"Multiple violations."},
+{"type":"single","prompt":"What should you usually do with an outlier first?","options":["Delete it","Investigate whether it's an error or a real rare event","Replace it with the mean","Ignore it"],"correct":1,"explanation":"Detect, then decide."},
+{"type":"single","prompt":"Which spread measure is robust to extreme values?","options":["Standard deviation","MAD (median absolute deviation)","Range","Mean"],"correct":1,"explanation":"Medians resist outliers."},
+{"type":"single","prompt":"A supplier suddenly sends prices in thousands. Which helps catch it?","options":["Nothing","Range checks run on every data refresh","Sorting","Renaming columns"],"correct":1,"explanation":"Automated validation."},
+{"type":"truefalse","prompt":"Exclusions and cleaning steps should be documented with counts.","correct":true,"explanation":"Reproducibility and trust."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: descriptive analysis","pass_mark":70,"questions":[
+{"type":"single","prompt":"For skewed basket values, which summary is more robust?","options":["Mean","Median","Maximum","Sum"],"correct":1,"explanation":"Less affected by large values."},
+{"type":"single","prompt":"Ice cream sales and heating calls are correlated because:","options":["One causes the other","Temperature drives both (a confounder)","Random chance","Bad data"],"correct":1,"explanation":"Correlation isn't causation."},
+{"type":"single","prompt":"What was Pearson's correlation between x and x² on a symmetric range?","options":["About 1","About 0","About −1","0.5"],"correct":1,"explanation":"Non-linear relationship."},
+{"type":"single","prompt":"A trend reversing when data is split into subgroups is:","options":["Regression","Simpson's paradox","Seasonality","Imputation"],"correct":1,"explanation":"Compare within groups."},
+{"type":"single","prompt":"Before claiming a group difference, check:","options":["Only the means","Group sizes, distributions and composition","The colour of the chart","Nothing"],"correct":1,"explanation":"Avoid misleading claims."},
+{"type":"truefalse","prompt":"Spearman correlation is more robust to outliers than Pearson.","correct":true,"explanation":"Rank-based."}]}

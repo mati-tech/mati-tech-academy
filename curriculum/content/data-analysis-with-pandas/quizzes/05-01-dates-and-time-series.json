@@ -1,0 +1,7 @@
+{"title":"Check yourself: time series","pass_mark":70,"questions":[
+{"type":"single","prompt":"An order at 21:30 UTC on 21 December is on which day in Moscow?","options":["20 December","21 December","22 December","It depends on the year"],"correct":2,"explanation":"UTC+3."},
+{"type":"single","prompt":"resample('W-SUN').sum() gives:","options":["Daily totals","Weekly totals for weeks ending Sunday","Monthly means","Rolling averages"],"correct":1,"explanation":"Calendar weeks."},
+{"type":"single","prompt":"Why compare daily averages for December in the example?","options":["December is long","December was partial (20 days)","Totals are wrong","pandas requires it"],"correct":1,"explanation":"Like with like."},
+{"type":"single","prompt":"A 7-day rolling mean mainly removes:","options":["The trend","The weekly pattern and noise","All data","Time zones"],"correct":1,"explanation":"Smoothing."},
+{"type":"single","prompt":"Which compares each day with the same day a week earlier?","options":["shift(7) or pct_change(7)","rolling(7)","resample('W')","cumsum()"],"correct":0,"explanation":"Lagged comparison."},
+{"type":"truefalse","prompt":"Storing timestamps in UTC and converting for display is good practice.","correct":true,"explanation":"Avoids zone mix-ups."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: reshaping","pass_mark":70,"questions":[
+{"type":"single","prompt":"Columns Jan, Feb, Mar with revenue values are:","options":["Tidy long data","Wide data","A MultiIndex","Invalid"],"correct":1,"explanation":"One column per month."},
+{"type":"single","prompt":"Which turns wide into long?","options":["pivot","melt","merge","crosstab"],"correct":1,"explanation":"Unpivot."},
+{"type":"single","prompt":"pivot raises 'duplicate entries'. Use:","options":["melt","pivot_table with an aggregation","concat","sort_values"],"correct":1,"explanation":"Aggregates duplicates."},
+{"type":"single","prompt":"Moscow's growth from September to November was about:","options":["10.9%","26.8%","4.2%","50%"],"correct":1,"explanation":"520 / 410 − 1."},
+{"type":"single","prompt":"crosstab(..., normalize='index') shows:","options":["Totals","Shares within each row","Means","Ranks"],"correct":1,"explanation":"Row proportions."},
+{"type":"truefalse","prompt":"margins=True in pivot_table adds totals.","correct":true,"explanation":"Row and column totals."}]}

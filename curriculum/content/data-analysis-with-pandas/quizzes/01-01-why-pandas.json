@@ -1,0 +1,7 @@
+{"title":"Check yourself: why pandas","pass_mark":70,"questions":[
+{"type":"single","prompt":"A pandas DataFrame is:","options":["A chart","A labelled two-dimensional table","A database server","A Python list"],"correct":1,"explanation":"Rows and columns."},
+{"type":"single","prompt":"Which city had the highest revenue in the example?","options":["Kazan","Moscow","Novosibirsk","All equal"],"correct":0,"explanation":"Kazan: 15,990 + 3,870."},
+{"type":"single","prompt":"Why prefer vectorised column operations over row loops?","options":["They're harder to read","They're much faster and simpler","Loops are forbidden","They use less disk"],"correct":1,"explanation":"Operate on whole columns."},
+{"type":"single","prompt":"What advantage does pandas have over manual spreadsheet steps?","options":["Prettier colours","Every step is code you can rerun","No need for data","It's a database"],"correct":1,"explanation":"Reproducibility."},
+{"type":"single","prompt":"Which expression counts orders per city?","options":["orders['city'].value_counts()","orders.sum()","orders.city()","len(orders)"],"correct":0,"explanation":"Counts each value."},
+{"type":"truefalse","prompt":"In pandas 3, copy-on-write is always on.","correct":true,"explanation":"Lesson 2.1 explains why it matters."}]}

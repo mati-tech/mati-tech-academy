@@ -1,0 +1,7 @@
+{"title":"Check yourself: reading and writing data","pass_mark":70,"questions":[
+{"type":"single","prompt":"The semicolon CSV read with default options gave:","options":["Perfect columns","Wrong columns, split at the comma in a header instead of at semicolons","An empty frame","Correct dates"],"correct":1,"explanation":"Set sep=';'."},
+{"type":"single","prompt":"Which options handle '125 400,50'?","options":["sep and header","decimal=',' and thousands=' '","encoding only","parse_dates"],"correct":1,"explanation":"Russian number format."},
+{"type":"single","prompt":"How do you read all sheets of an Excel file?","options":["sheet_name=0","sheet_name=None (dict of DataFrames)","usecols='all'","read_csv"],"correct":1,"explanation":"Returns all sheets."},
+{"type":"single","prompt":"Why use params= with read_sql?","options":["Speed only","Correct quoting and protection against SQL injection","It's required for SQLite","To write tables"],"correct":1,"explanation":"Never format values into SQL."},
+{"type":"single","prompt":"Why prefer Parquet for intermediate files?","options":["Human-readable","Compressed, fast and preserves dtypes","Works in Notepad","Smaller code"],"correct":1,"explanation":"Columnar format."},
+{"type":"truefalse","prompt":"Postal codes like 050012 should be read with dtype str.","correct":true,"explanation":"Keep leading zeros."}]}

@@ -1,0 +1,16 @@
+{"title":"Final quiz: Data Analysis with pandas","pass_mark":70,"questions":[
+{"type":"single","prompt":"Arithmetic between two Series aligns on:","options":["Position","Index labels","Column names only","Values"],"correct":1,"explanation":"Unmatched labels give NaN."},
+{"type":"single","prompt":"Reading a semicolon CSV with decimal commas needs:","options":["sep=';' and decimal=','","encoding only","header=None","index_col=0"],"correct":0,"explanation":"Locale formats."},
+{"type":"single","prompt":"loc selects by:","options":["Position","Label","Random","dtype"],"correct":1,"explanation":"iloc is positional."},
+{"type":"single","prompt":"In pandas 3, the safe way to update filtered rows is:","options":["df[mask]['col'] = v","df.loc[mask, 'col'] = v","df.col[mask] = v","A loop"],"correct":1,"explanation":"One loc call."},
+{"type":"single","prompt":"Which is fastest for computing a new numeric column?","options":["apply(axis=1)","iterrows","Vectorised column arithmetic","A for loop"],"correct":2,"explanation":"Hundreds of times faster."},
+{"type":"single","prompt":"Filling missing income with 0 usually:","options":["Is correct","Biases averages downward","Has no effect","Is required"],"correct":1,"explanation":"0 is a real value."},
+{"type":"single","prompt":"errors='coerce' in to_numeric should be followed by:","options":["Nothing","Reviewing values that became missing","Deleting the column","Plotting"],"correct":1,"explanation":"Don't hide problems."},
+{"type":"single","prompt":"Outliers should first be:","options":["Deleted","Investigated","Replaced with the mean","Ignored"],"correct":1,"explanation":"Error or real event?"},
+{"type":"single","prompt":"transform in groupby returns:","options":["One row per group","A result aligned with each original row","A chart","A MultiIndex only"],"correct":1,"explanation":"Shares, differences."},
+{"type":"single","prompt":"A merge produced more rows than the left table. Likely cause:","options":["Duplicate keys on the right","Too few rows","Wrong encoding","Missing index"],"correct":0,"explanation":"Use validate=."},
+{"type":"single","prompt":"melt converts:","options":["Long to wide","Wide to long","Text to dates","CSV to Parquet"],"correct":1,"explanation":"Unpivot."},
+{"type":"single","prompt":"Before grouping UTC timestamps by day for a Moscow business:","options":["Do nothing","Convert to Europe/Moscow","Drop the time","Use strings"],"correct":1,"explanation":"Days depend on zone."},
+{"type":"single","prompt":"For skewed basket sizes, report:","options":["Only the mean","Median and percentiles alongside the mean","Only the maximum","Only the sum"],"correct":1,"explanation":"Robust summaries."},
+{"type":"single","prompt":"Repeated city names use least memory as:","options":["object","category","float64","int64"],"correct":1,"explanation":"Stored as codes."},
+{"type":"single","prompt":"A reproducible project keeps raw data:","options":["Edited by hand","Read-only, with all changes in code","In email","Only in notebooks"],"correct":1,"explanation":"Traceable."}]}

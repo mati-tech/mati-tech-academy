@@ -277,6 +277,9 @@ def test_real_content_is_valid():
     reactapps = contents["building-apps-with-react"]
     assert len(reactapps.lessons) == 18 and all(l.quiz for l in reactapps.lessons) and reactapps.capstone
     assert sum(1 for l in reactapps.lessons if l.practice) == 6
+    pandasda = contents["data-analysis-with-pandas"]
+    assert len(pandasda.lessons) == 18 and all(l.quiz for l in pandasda.lessons) and pandasda.capstone
+    assert sum(1 for l in pandasda.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

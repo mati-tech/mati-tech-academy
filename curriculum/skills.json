@@ -1391,5 +1391,26 @@
   "school": "web-engineering",
   "description": "Tests, optimises, makes accessible, builds and deploys React applications, choosing rendering strategies and frameworks.",
   "evidence": "Ships a tested, accessible, deployed React application."
+ },
+ {
+  "slug": "pandas-data-wrangling",
+  "name": "Data wrangling with pandas",
+  "school": "data-science-analytics",
+  "description": "Loads, selects, transforms, groups, joins and reshapes data with pandas DataFrames, efficiently and correctly.",
+  "evidence": "Builds a pandas pipeline turning raw files into analysis-ready tables."
+ },
+ {
+  "slug": "data-cleaning-validation",
+  "name": "Data cleaning and validation",
+  "school": "data-science-analytics",
+  "description": "Handles missing, duplicate, inconsistent and invalid data, documents cleaning steps and validates results.",
+  "evidence": "Cleans a messy real dataset with documented, tested rules."
+ },
+ {
+  "slug": "exploratory-data-analysis",
+  "name": "Exploratory data analysis",
+  "school": "data-science-analytics",
+  "description": "Explores data with summaries, group comparisons, time series and charts, and reports findings reproducibly.",
+  "evidence": "Produces a reproducible analysis report answering business questions."
  }
 ]

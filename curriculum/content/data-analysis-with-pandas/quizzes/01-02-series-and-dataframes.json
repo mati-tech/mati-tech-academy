@@ -1,0 +1,7 @@
+{"title":"Check yourself: Series and DataFrames","pass_mark":70,"questions":[
+{"type":"single","prompt":"forecast - temps produced NaN for Sochi because:","options":["Sochi is warm","Sochi appeared in only one Series, so alignment had no match","Division by zero","A dtype error"],"correct":1,"explanation":"Label alignment."},
+{"type":"single","prompt":"Which method shows dtypes and non-null counts?","options":["head()","info()","sum()","plot()"],"correct":1,"explanation":"Quick structure check."},
+{"type":"single","prompt":"What was the score column's dtype?","options":["int64","float64","str","bool"],"correct":1,"explanation":"Missing value forces float."},
+{"type":"single","prompt":"Numbers read as text cause:","options":["Faster sums","String concatenation instead of addition","Nothing","Automatic conversion always"],"correct":1,"explanation":"Check dtypes."},
+{"type":"single","prompt":"df.shape returns:","options":["Column names","(rows, columns)","The memory size","The index"],"correct":1,"explanation":"Dimensions."},
+{"type":"truefalse","prompt":"The category dtype can save memory for repeated labels.","correct":true,"explanation":"Stores codes."}]}

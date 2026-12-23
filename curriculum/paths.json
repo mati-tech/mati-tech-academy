@@ -1625,9 +1625,7 @@
      "course": "statistics-for-data-analysis"
     },
     {
-     "title": "Data analysis with pandas",
-     "division": "data-science-analytics",
-     "note": "Coming soon."
+     "course": "data-analysis-with-pandas"
     },
     {
      "course": "data-visualisation-and-dashboards"
@@ -1713,9 +1711,7 @@
      "course": "statistics-for-data-analysis"
     },
     {
-     "title": "Data analysis with pandas",
-     "division": "data-science-analytics",
-     "note": "Coming soon."
+     "course": "data-analysis-with-pandas"
     },
     {
      "course": "mathematics-for-machine-learning"

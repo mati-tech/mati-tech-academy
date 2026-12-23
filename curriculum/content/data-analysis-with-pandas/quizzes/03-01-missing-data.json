@@ -1,0 +1,7 @@
+{"title":"Check yourself: missing data","pass_mark":70,"questions":[
+{"type":"single","prompt":"How do you make pandas treat 'n/a' and '-' as missing when reading?","options":["dtype","na_values=['n/a', '-']","sep","dropna()"],"correct":1,"explanation":"Declare placeholders."},
+{"type":"single","prompt":"Filling missing income with 0 made the mean:","options":["Higher","Lower (biased)","Unchanged","Missing"],"correct":1,"explanation":"0 is a real value."},
+{"type":"single","prompt":"High earners refusing to report income is:","options":["MCAR","MAR","MNAR","Not missing"],"correct":2,"explanation":"Depends on the value itself."},
+{"type":"single","prompt":"How many rows did dropna() keep in the example?","options":["6","4","2","0"],"correct":2,"explanation":"Most rows had some gap."},
+{"type":"single","prompt":"A missing last_order date might mean:","options":["Always an error","The customer never ordered (information)","Zero income","A duplicate"],"correct":1,"explanation":"Ask data owners."},
+{"type":"truefalse","prompt":"pandas mean() skips missing values by default.","correct":true,"explanation":"skipna=True."}]}

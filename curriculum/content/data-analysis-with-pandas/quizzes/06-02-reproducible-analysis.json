@@ -1,0 +1,7 @@
+{"title":"Check yourself: reproducible analysis","pass_mark":70,"questions":[
+{"type":"single","prompt":"Raw data files should be:","options":["Edited by hand to fix errors","Read-only; fixes happen in code","Deleted after loading","Stored only in notebooks"],"correct":1,"explanation":"Traceable cleaning."},
+{"type":"single","prompt":"df.pipe(clean).pipe(add_revenue) is useful because:","options":["It's faster","Each step is a testable function and the pipeline reads like a recipe","It's required","It encrypts data"],"correct":1,"explanation":"Readable, testable."},
+{"type":"single","prompt":"In the example, what revenue did Moscow have in December 2026?","options":["1300","3870","980","15990"],"correct":1,"explanation":"3 × 1290."},
+{"type":"single","prompt":"Which is an invariant test?","options":["Monthly totals equal row totals","The chart is blue","The notebook has 10 cells","The file is named sales.csv"],"correct":0,"explanation":"Aggregation preserves totals."},
+{"type":"single","prompt":"A good report starts with:","options":["The code","The answer to the question, then evidence","All raw data","Library versions"],"correct":1,"explanation":"Conclusion first."},
+{"type":"truefalse","prompt":"'Restart and run all' should work for every notebook in the project.","correct":true,"explanation":"No hidden state."}]}

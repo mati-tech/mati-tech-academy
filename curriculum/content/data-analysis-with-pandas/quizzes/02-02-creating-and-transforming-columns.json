@@ -1,0 +1,7 @@
+{"title":"Check yourself: transforming columns","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is fastest for revenue = price × qty?","options":["df.apply(..., axis=1)","A for loop over rows","df['price'] * df['qty']","iterrows"],"correct":2,"explanation":"Vectorised."},
+{"type":"single","prompt":"How do you lower-case a text column?","options":["df['email'].lower()","df['email'].str.lower()","lower(df['email'])","df.lower('email')"],"correct":1,"explanation":".str accessor."},
+{"type":"single","prompt":"map with a dictionary turns unmapped values into:","options":["Errors","Missing values","Zeros","The original values"],"correct":1,"explanation":"Check for unexpected codes."},
+{"type":"single","prompt":"How many distinct customers were in the items table after normalising emails?","options":["5","4","3","2"],"correct":1,"explanation":"anna.p@mail.ru appeared twice."},
+{"type":"single","prompt":"pd.cut is used to:","options":["Delete rows","Turn numbers into labelled bins","Split strings","Join tables"],"correct":1,"explanation":"Bands like budget/mid/premium."},
+{"type":"truefalse","prompt":"An ordered category lets 'low' < 'medium' < 'high' sort by meaning.","correct":true,"explanation":"Not alphabetically."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance","pass_mark":70,"questions":[
+{"type":"single","prompt":"Repeated text labels like city names should use:","options":["object","category","float64","int64"],"correct":1,"explanation":"Less memory, faster grouping."},
+{"type":"single","prompt":"Which reads only needed columns from a CSV?","options":["nrows","usecols","index_col","header"],"correct":1,"explanation":"Read less."},
+{"type":"single","prompt":"A file too big for memory can be processed with:","options":["Bigger fonts","read_csv(..., chunksize=...)","iterrows","pivot"],"correct":1,"explanation":"Chunks."},
+{"type":"single","prompt":"Why avoid float32 for money totals?","options":["It's slower","Limited precision (about 7 digits) breaks exact sums","It's not supported","It uses more memory"],"correct":1,"explanation":"Use float64 or integer kopecks."},
+{"type":"single","prompt":"SQL over Parquet files on a laptop, very fast:","options":["Excel","DuckDB","matplotlib","openpyxl"],"correct":1,"explanation":"In-process analytics."},
+{"type":"truefalse","prompt":"Growing a DataFrame row by row in a loop is efficient.","correct":false,"explanation":"Build once from a list."}]}

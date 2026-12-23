@@ -1,0 +1,7 @@
+{"title":"Check yourself: selecting and filtering","pass_mark":70,"questions":[
+{"type":"single","prompt":"loc selects by:","options":["Position","Label","Random","dtype"],"correct":1,"explanation":"iloc uses positions."},
+{"type":"single","prompt":"orders.loc[1002:1004] includes order 1004?","options":["Yes, loc slices include the end","No","Only with iloc","Only if sorted"],"correct":0,"explanation":"Label slices are inclusive."},
+{"type":"single","prompt":"How do you combine two conditions element-wise?","options":["and","&& ","& with parentheses","+"],"correct":2,"explanation":"(a) & (b)."},
+{"type":"single","prompt":"In pandas 3, df[mask]['col'] = value:","options":["Updates df","Has no effect on df","Raises SyntaxError","Deletes rows"],"correct":1,"explanation":"Use df.loc[mask, 'col'] = value."},
+{"type":"single","prompt":"In query(), @min_rev refers to:","options":["A column","A Python variable","A regex","An index"],"correct":1,"explanation":"Local variables."},
+{"type":"truefalse","prompt":"isin(['Kazan', 'Novosibirsk']) keeps rows whose value is in the list.","correct":true,"explanation":"Membership test."}]}

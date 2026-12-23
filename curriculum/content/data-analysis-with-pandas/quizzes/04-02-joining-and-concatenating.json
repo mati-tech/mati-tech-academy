@@ -1,0 +1,7 @@
+{"title":"Check yourself: joining","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which join keeps all orders even without a matching customer?","options":["inner","left (orders on the left)","right","cross"],"correct":1,"explanation":"Unmatched become NaN."},
+{"type":"single","prompt":"In the example, what did the inner join lose?","options":["Nothing","Order 5 (customer 14 unknown)","Customer Leila only","All orders"],"correct":1,"explanation":"Unmatched keys drop."},
+{"type":"single","prompt":"Duplicate SKUs in the price table caused:","options":["Fewer rows","More rows and inflated revenue","An automatic fix","Missing values only"],"correct":1,"explanation":"Row multiplication."},
+{"type":"single","prompt":"Which argument raises an error when a join isn't many-to-one?","options":["indicator","validate='many_to_one'","how","suffixes"],"correct":1,"explanation":"Catches duplicates."},
+{"type":"single","prompt":"To combine monthly files with the same columns:","options":["merge","pd.concat","pivot","melt"],"correct":1,"explanation":"Stacking."},
+{"type":"truefalse","prompt":"An int key column won't match a string key column with the same digits.","correct":true,"explanation":"Align dtypes first."}]}

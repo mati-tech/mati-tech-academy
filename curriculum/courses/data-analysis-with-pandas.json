@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "slug": "data-analysis-with-pandas",
+ "title": "Data Analysis with pandas",
+ "division": "data-science-analytics",
+ "level": "beginner",
+ "summary": "Analyse real data with Python and pandas: Series and DataFrames, reading CSV, Excel, SQL and JSON, selecting and filtering, cleaning messy data, transforming, grouping and aggregating, joining, reshaping, time series, charts, performance, and a reproducible analysis workflow.",
+ "audience": "Learners who can write basic Python and want to clean, analyse and report on data in business, science or engineering.",
+ "outcomes": [
+  "Load data from files, databases and APIs into DataFrames",
+  "Select, filter and transform data correctly",
+  "Clean missing, duplicate and inconsistent data",
+  "Group, aggregate, join and reshape datasets",
+  "Analyse time series and visualise results",
+  "Build reproducible, efficient analyses and reports"
+ ],
+ "tools": [
+  "Python 3.12+",
+  "pandas 3",
+  "NumPy",
+  "Jupyter or VS Code notebooks",
+  "matplotlib",
+  "SQLite or PostgreSQL"
+ ],
+ "tags": [
+  "pandas",
+  "python",
+  "data analysis",
+  "data cleaning",
+  "dataframes",
+  "jupyter"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python"
+ ],
+ "sources": [
+  {
+   "title": "pandas documentation",
+   "url": "https://pandas.pydata.org/docs/"
+  },
+  {
+   "title": "pandas user guide",
+   "url": "https://pandas.pydata.org/docs/user_guide/index.html"
+  },
+  {
+   "title": "Wes McKinney: Python for Data Analysis, 3rd edition (open access)",
+   "url": "https://wesmckinney.com/book/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Getting started",
+   "lessons": [
+    {
+     "title": "Why pandas",
+     "objectives": [
+      "Explain what pandas is for",
+      "Set up a notebook environment",
+      "Run a first analysis"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Series and DataFrames",
+     "objectives": [
+      "Create Series and DataFrames",
+      "Understand index, columns and dtypes",
+      "Inspect data quickly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Reading and writing data",
+     "objectives": [
+      "Read CSV, Excel, JSON and Parquet",
+      "Query SQL databases into DataFrames",
+      "Write results to files"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Selecting and transforming",
+   "lessons": [
+    {
+     "title": "Selecting and filtering",
+     "objectives": [
+      "Select columns and rows with loc and iloc",
+      "Filter with boolean conditions and query",
+      "Avoid chained assignment problems"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Creating and transforming columns",
+     "objectives": [
+      "Compute new columns with vectorised operations",
+      "Use string and category methods",
+      "Apply functions and map values"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Sorting and ranking",
+     "objectives": [
+      "Sort by one or more columns",
+      "Rank and find top values",
+      "Work with the index"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Cleaning data",
+   "lessons": [
+    {
+     "title": "Missing data",
+     "objectives": [
+      "Find and count missing values",
+      "Drop or fill missing values sensibly",
+      "Understand pandas missing value types"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Duplicates and inconsistent values",
+     "objectives": [
+      "Find and remove duplicates",
+      "Standardise text and categories",
+      "Fix types and parse numbers"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Validating data",
+     "objectives": [
+      "Check ranges and rules",
+      "Detect outliers",
+      "Document cleaning steps"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Aggregating and combining",
+   "lessons": [
+    {
+     "title": "Grouping and aggregation",
+     "objectives": [
+      "Group by one or more keys",
+      "Aggregate with several functions",
+      "Use transform and filter on groups"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Joining and concatenating",
+     "objectives": [
+      "Merge DataFrames with different join types",
+      "Validate joins",
+      "Concatenate datasets"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Reshaping data",
+     "objectives": [
+      "Pivot and pivot tables",
+      "Melt wide data to long",
+      "Use crosstab"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Time series and visualisation",
+   "lessons": [
+    {
+     "title": "Dates and time series",
+     "objectives": [
+      "Parse dates and times",
+      "Resample and roll windows",
+      "Handle time zones"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Visualising with pandas and matplotlib",
+     "objectives": [
+      "Plot directly from DataFrames",
+      "Choose suitable charts",
+      "Save publication-ready figures"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Descriptive analysis",
+     "objectives": [
+      "Summarise distributions",
+      "Compare groups",
+      "Compute correlations carefully"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Professional practice",
+   "lessons": [
+    {
+     "title": "Performance and large data",
+     "objectives": [
+      "Use efficient dtypes",
+      "Avoid slow loops",
+      "Know when to use Polars, DuckDB or chunks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Reproducible analysis",
+     "objectives": [
+      "Structure notebooks and scripts",
+      "Test data pipelines",
+      "Report findings clearly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a complete analysis",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

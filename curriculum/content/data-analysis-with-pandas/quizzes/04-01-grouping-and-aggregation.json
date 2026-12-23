@@ -1,0 +1,7 @@
+{"title":"Check yourself: grouping","pass_mark":70,"questions":[
+{"type":"single","prompt":"groupby implements:","options":["Sorting","Split-apply-combine","Joining","Plotting"],"correct":1,"explanation":"Split, compute, combine."},
+{"type":"single","prompt":"Which returns a value for every original row?","options":["agg","transform","size","filter"],"correct":1,"explanation":"Aligned with rows."},
+{"type":"single","prompt":"Why is a mean of city means risky?","options":["It's slow","Groups of different sizes get equal weight","It's always zero","pandas forbids it"],"correct":1,"explanation":"Compute from totals."},
+{"type":"single","prompt":"Grouping by two keys produces:","options":["A list","A MultiIndex","Two DataFrames","An error"],"correct":1,"explanation":"Use reset_index()."},
+{"type":"single","prompt":"groupby(...).filter(lambda g: ...) keeps:","options":["Rows matching a row condition","Whole groups meeting a condition","Only the first row","Columns"],"correct":1,"explanation":"Group-level filtering."},
+{"type":"truefalse","prompt":"size() counts rows including missing values; count() counts non-missing values.","correct":true,"explanation":"Different meanings."}]}
