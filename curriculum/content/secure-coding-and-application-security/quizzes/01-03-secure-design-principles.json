@@ -1,0 +1,7 @@
+{"title":"Check yourself: secure design","pass_mark":70,"questions":[
+{"type":"single","prompt":"Giving the app's database user only the permissions it needs is:","options":["Defence in depth","Least privilege","Obscurity","Complete mediation"],"correct":1,"explanation":"Minimal permissions."},
+{"type":"single","prompt":"If the authorisation service fails, secure code should:","options":["Allow access","Deny access and alert","Retry forever","Log out everyone"],"correct":1,"explanation":"Fail securely."},
+{"type":"single","prompt":"Checking ownership on every API request, not just once, is:","options":["Complete mediation","Separation of duties","Secure defaults","Obscurity"],"correct":0,"explanation":"Every access."},
+{"type":"single","prompt":"Relying on a hidden URL for an admin page is:","options":["Good practice","Security through obscurity","Zero trust","Least privilege"],"correct":1,"explanation":"Not access control."},
+{"type":"single","prompt":"Removing unused endpoints and sample apps:","options":["Increases attack surface","Minimises attack surface","Breaks security","Is obscurity"],"correct":1,"explanation":"Less to attack."},
+{"type":"truefalse","prompt":"Zero trust means internal requests are trusted because they come from inside the network.","correct":false,"explanation":"The opposite."}]}

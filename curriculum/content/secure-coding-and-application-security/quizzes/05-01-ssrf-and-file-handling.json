@@ -1,0 +1,7 @@
+{"title":"Check yourself: SSRF and files","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why is 169.254.169.254 a common SSRF target?","options":["It's a DNS server","It's the cloud metadata service with credentials","It's a CDN","It's public"],"correct":1,"explanation":"Temporary cloud keys."},
+{"type":"single","prompt":"Why resolve the hostname and check the IP instead of the URL string?","options":["Speed","Alternative notations and DNS can hide internal addresses","It's required by HTTP","No reason"],"correct":1,"explanation":"e.g. decimal 2130706433."},
+{"type":"single","prompt":"How do you prevent DNS rebinding?","options":["Resolve twice","Connect to the IP you validated","Use HTTP","Disable DNS"],"correct":1,"explanation":"Check and use the same address."},
+{"type":"single","prompt":"The safest download design uses:","options":["User-supplied file names","Database IDs mapped to server-generated names","Absolute paths from the client","Extensions only"],"correct":1,"explanation":"No user paths."},
+{"type":"single","prompt":"How should an upload's type be validated?","options":["By extension","By Content-Type header","By content (magic bytes, decoding)","Not at all"],"correct":2,"explanation":"Headers are attacker-controlled."},
+{"type":"truefalse","prompt":"Path.resolve() plus a containment check handles '../' and symlinks.","correct":true,"explanation":"Check the final path."}]}

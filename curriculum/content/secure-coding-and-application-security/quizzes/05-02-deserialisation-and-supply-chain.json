@@ -1,0 +1,7 @@
+{"title":"Check yourself: deserialisation and supply chain","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why is pickle.loads on untrusted data dangerous?","options":["It's slow","It can execute code while rebuilding objects","It loses data","It's deprecated"],"correct":1,"explanation":"__reduce__ runs callables."},
+{"type":"single","prompt":"A safe alternative for untrusted data is:","options":["pickle","JSON with schema validation","Java serialisation","BinaryFormatter"],"correct":1,"explanation":"Data-only formats."},
+{"type":"single","prompt":"What is an SBOM?","options":["A firewall","A list of software components in a product","A malware type","A password policy"],"correct":1,"explanation":"Bill of materials."},
+{"type":"single","prompt":"A public package with your internal package's name being installed is:","options":["Typosquatting","Dependency confusion","XSS","CSRF"],"correct":1,"explanation":"Configure registries."},
+{"type":"single","prompt":"How should GitHub Actions be referenced to resist tampering?","options":["@main","Pinned to a commit SHA","@latest","Copied by hand"],"correct":1,"explanation":"Immutable reference."},
+{"type":"truefalse","prompt":"Every scanner finding should be treated as critical regardless of reachability.","correct":false,"explanation":"Prioritise by real risk."}]}

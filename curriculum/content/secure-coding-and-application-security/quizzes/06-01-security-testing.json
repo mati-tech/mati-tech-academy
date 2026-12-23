@@ -1,0 +1,7 @@
+{"title":"Check yourself: security testing","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which technique analyses source code without running it?","options":["DAST","SAST","Penetration testing","Fuzzing"],"correct":1,"explanation":"Static analysis."},
+{"type":"single","prompt":"Known CVEs in libraries are found by:","options":["SAST","SCA / dependency scanning","CSP","Code formatting"],"correct":1,"explanation":"Software composition analysis."},
+{"type":"single","prompt":"Which flaws do automated scanners find worst?","options":["Missing headers","Business logic and access-control flaws","Outdated libraries","Hard-coded secrets"],"correct":1,"explanation":"Need manual tests and review."},
+{"type":"single","prompt":"Taint tracking follows:","options":["CPU usage","Untrusted data from sources to dangerous sinks","Git history","Network packets"],"correct":1,"explanation":"Source-to-sink analysis."},
+{"type":"single","prompt":"After fixing a vulnerability you should:","options":["Nothing","Add a regression test","Delete the logs","Disable the scanner"],"correct":1,"explanation":"Keep it fixed."},
+{"type":"truefalse","prompt":"A scan with no findings proves the application is secure.","correct":false,"explanation":"Tools have blind spots."}]}

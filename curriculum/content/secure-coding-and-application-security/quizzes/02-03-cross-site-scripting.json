@@ -1,0 +1,7 @@
+{"title":"Check yourself: XSS","pass_mark":70,"questions":[
+{"type":"single","prompt":"A malicious comment saved and shown to every viewer is:","options":["Reflected XSS","Stored XSS","CSRF","SQL injection"],"correct":1,"explanation":"Persisted payload."},
+{"type":"single","prompt":"Which DOM API is dangerous with untrusted data?","options":["textContent","innerHTML","setAttribute on data-*","createTextNode"],"correct":1,"explanation":"Parses HTML."},
+{"type":"single","prompt":"Why isn't HTML escaping enough for href attributes?","options":["It is enough","javascript: URLs are valid text that executes on click","Browsers ignore href","Escaping breaks links"],"correct":1,"explanation":"Check the scheme."},
+{"type":"single","prompt":"A nonce-based CSP allows inline scripts that:","options":["Are short","Carry the per-response random nonce","Come from users","Use eval"],"correct":1,"explanation":"Injected scripts lack it."},
+{"type":"single","prompt":"For user-submitted rich HTML you should:","options":["Trust it","Sanitise with an allow-list library","Remove <script> tags only","Use innerHTML"],"correct":1,"explanation":"DOMPurify, nh3."},
+{"type":"truefalse","prompt":"HttpOnly cookies can't be read by JavaScript.","correct":true,"explanation":"Limits theft via XSS."}]}

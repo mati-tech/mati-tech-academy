@@ -1,0 +1,16 @@
+{"title":"Final quiz: Secure Coding and Application Security","pass_mark":70,"questions":[
+{"type":"single","prompt":"Number one in the OWASP Top 10 (2021) is:","options":["Injection","Broken access control","SSRF","XSS"],"correct":1,"explanation":"A01."},
+{"type":"single","prompt":"In STRIDE, 'T' stands for:","options":["Tracking","Tampering","Timing","Tokens"],"correct":1,"explanation":"Integrity violation."},
+{"type":"single","prompt":"If the authorisation service fails, the app should:","options":["Allow","Deny (fail securely)","Ignore","Retry forever"],"correct":1,"explanation":"Fail closed."},
+{"type":"single","prompt":"The reliable fix for SQL injection is:","options":["Escaping quotes","Parameterised queries","A WAF only","Longer passwords"],"correct":1,"explanation":"Data separate from code."},
+{"type":"single","prompt":"Which DOM API is safe for inserting user text?","options":["innerHTML","textContent","document.write","eval"],"correct":1,"explanation":"No HTML parsing."},
+{"type":"single","prompt":"Which suits password storage?","options":["SHA-256","AES","Argon2id","Base64"],"correct":2,"explanation":"Slow, salted."},
+{"type":"single","prompt":"Which MFA is phishing-resistant?","options":["SMS","TOTP","Passkeys (WebAuthn)","Email"],"correct":2,"explanation":"Origin-bound."},
+{"type":"single","prompt":"A JWT with alg 'none' should be:","options":["Accepted","Rejected: the server fixes allowed algorithms","Accepted for admins","Decoded only"],"correct":1,"explanation":"Never trust the header."},
+{"type":"single","prompt":"Any user reading /orders/1043 that isn't theirs is:","options":["CSRF","IDOR","XSS","SSRF"],"correct":1,"explanation":"Object-level check missing."},
+{"type":"single","prompt":"Which mode should never be used?","options":["AES-GCM","ChaCha20-Poly1305","AES-ECB","AES-GCM-SIV"],"correct":2,"explanation":"Leaks patterns."},
+{"type":"single","prompt":"A leaked secret should first be:","options":["Deleted from Git history only","Revoked or rotated","Ignored","Renamed"],"correct":1,"explanation":"Assume copied."},
+{"type":"single","prompt":"SSRF defences include:","options":["Following all redirects","Resolving and rejecting non-public IPs, connecting to the checked IP","Allowing file://","Trusting URL strings"],"correct":1,"explanation":"Check real addresses."},
+{"type":"single","prompt":"pickle.loads on untrusted data is dangerous because:","options":["It's slow","It can execute code","It's lossy","It needs a key"],"correct":1,"explanation":"Unsafe deserialisation."},
+{"type":"single","prompt":"CORS reflecting any origin with credentials allows:","options":["Nothing","Any site to read users' API data","Only GET requests","Better caching"],"correct":1,"explanation":"Use exact allow-lists."},
+{"type":"single","prompt":"Best vulnerability prioritisation uses:","options":["CVSS only","Severity plus exploitation (KEV/EPSS), exposure and asset value","Order found","Random"],"correct":1,"explanation":"Risk-based."}]}

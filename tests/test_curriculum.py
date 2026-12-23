@@ -265,6 +265,9 @@ def test_real_content_is_valid():
     revfund = contents["reverse-engineering-fundamentals"]
     assert len(revfund.lessons) == 18 and all(l.quiz for l in revfund.lessons) and revfund.capstone
     assert sum(1 for l in revfund.lessons if l.practice) == 6
+    appsec = contents["secure-coding-and-application-security"]
+    assert len(appsec.lessons) == 18 and all(l.quiz for l in appsec.lessons) and appsec.capstone
+    assert sum(1 for l in appsec.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

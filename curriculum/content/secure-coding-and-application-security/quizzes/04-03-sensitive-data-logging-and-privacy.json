@@ -1,0 +1,7 @@
+{"title":"Check yourself: data and logging","pass_mark":70,"questions":[
+{"type":"single","prompt":"Should failed login passwords be logged?","options":["Yes, for debugging","No, they may be real passwords or typos of them","Only hashed with MD5","Only for admins"],"correct":1,"explanation":"Never log passwords."},
+{"type":"single","prompt":"Which event should be logged?","options":["Authorisation failures and admin actions","Full card numbers","Session tokens","Users' passwords"],"correct":0,"explanation":"Security-relevant events."},
+{"type":"single","prompt":"Why escape newlines in logged values?","options":["Formatting","To prevent forged log entries (log injection)","Compression","GDPR"],"correct":1,"explanation":"Fake lines otherwise."},
+{"type":"single","prompt":"Data minimisation means:","options":["Compressing data","Collecting and keeping only what's needed","Deleting logs","Encrypting everything"],"correct":1,"explanation":"Data you don't have can't leak."},
+{"type":"single","prompt":"Using production personal data in test environments:","options":["Is fine","Should be avoided or anonymised","Is required","Improves privacy"],"correct":1,"explanation":"Test systems are less protected."},
+{"type":"truefalse","prompt":"Logs themselves are sensitive and need access control and retention.","correct":true,"explanation":"Protect logs."}]}

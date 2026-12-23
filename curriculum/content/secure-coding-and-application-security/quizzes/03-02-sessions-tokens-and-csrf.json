@@ -1,0 +1,7 @@
+{"title":"Check yourself: sessions and CSRF","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why regenerate the session ID at login?","options":["Performance","To prevent session fixation","To log users out","For SEO"],"correct":1,"explanation":"Attacker-known IDs become useless."},
+{"type":"single","prompt":"Which cookie attribute stops JavaScript from reading it?","options":["Secure","HttpOnly","SameSite","Path"],"correct":1,"explanation":"Limits XSS theft."},
+{"type":"single","prompt":"Why did the 'alg=none' token fail?","options":["It was expired","The server only accepts its fixed algorithm","Wrong audience","It was too long"],"correct":1,"explanation":"Never trust the header's alg."},
+{"type":"single","prompt":"Is a JWT payload confidential?","options":["Yes, always encrypted","No, it's only base64url-encoded and signed","Only with HS256","Only in cookies"],"correct":1,"explanation":"Don't put secrets in it."},
+{"type":"single","prompt":"Which requests need CSRF protection?","options":["State-changing requests authenticated by cookies","Static images","Bearer-token-only API calls","None"],"correct":0,"explanation":"Browsers attach cookies automatically."},
+{"type":"truefalse","prompt":"Changing data with GET requests is acceptable if the user is logged in.","correct":false,"explanation":"Use POST/PUT/DELETE with CSRF protection."}]}

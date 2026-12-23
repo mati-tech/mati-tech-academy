@@ -1,0 +1,7 @@
+{"title":"Check yourself: misconfiguration","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why is debug mode dangerous in production?","options":["It's slow","Debug consoles and traces leak details and can allow code execution","It disables logging","It breaks CSS"],"correct":1,"explanation":"Turn it off."},
+{"type":"single","prompt":"Which header prevents framing (clickjacking)?","options":["X-Content-Type-Options","CSP frame-ancestors (or X-Frame-Options)","Referrer-Policy","Server"],"correct":1,"explanation":"Forbid framing."},
+{"type":"single","prompt":"What should users see on a server error?","options":["The stack trace","A generic message with a reference ID","The SQL query","Nothing at all"],"correct":1,"explanation":"Details only in logs."},
+{"type":"single","prompt":"Reflecting any Origin with Allow-Credentials: true allows:","options":["Nothing","Any website to read logged-in users' API responses","Faster CORS","Only same-origin requests"],"correct":1,"explanation":"Use exact allow-lists."},
+{"type":"single","prompt":"How many issues did the 'before' headers have?","options":["2","4","7","0"],"correct":2,"explanation":"Five missing or weak headers and two version banners (the wildcard CORS had no credentials)."},
+{"type":"truefalse","prompt":"CORS is a protection against CSRF.","correct":false,"explanation":"It controls reading responses, not sending requests."}]}

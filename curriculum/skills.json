@@ -1314,5 +1314,19 @@
   "school": "cybersecurity",
   "description": "Safely triages suspicious files, extracts indicators, recognises obfuscation and anti-analysis, and writes detection rules.",
   "evidence": "Produces a triage report with IOCs and a tested YARA rule."
+ },
+ {
+  "slug": "secure-coding-practices",
+  "name": "Secure coding practices",
+  "school": "cybersecurity",
+  "description": "Writes code that prevents injection, XSS, broken authentication and access control, unsafe crypto, SSRF, path traversal and deserialisation flaws.",
+  "evidence": "Fixes the vulnerabilities in a deliberately insecure application with tests."
+ },
+ {
+  "slug": "secure-sdlc-devsecops",
+  "name": "Secure SDLC and DevSecOps",
+  "school": "cybersecurity",
+  "description": "Integrates threat modelling, security requirements, SAST, DAST, dependency and secret scanning, and vulnerability management into delivery.",
+  "evidence": "Adds a security pipeline and threat model to a real project."
  }
 ]

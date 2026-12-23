@@ -32,6 +32,7 @@ EXISTING = {
     "game": "game-development-with-a-game-engine",
     "oop": "object-oriented-design",
     "reverse": "reverse-engineering-fundamentals",
+    "appsec": "secure-coding-and-application-security",
 }
 
 PLANNED = {

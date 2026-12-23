@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "slug": "secure-coding-and-application-security",
+ "title": "Secure Coding and Application Security",
+ "division": "cybersecurity",
+ "level": "intermediate",
+ "summary": "Build software that resists attack: threat modelling, secure design, validation and encoding, injection and XSS, authentication, sessions and access control, cryptography and secrets, SSRF, deserialisation and supply-chain risks, misconfiguration, security testing and DevSecOps.",
+ "audience": "Developers who build web applications or APIs and want to prevent vulnerabilities instead of fixing them after an incident.",
+ "outcomes": [
+  "Threat-model an application and prioritise risks",
+  "Prevent injection, XSS and other input-handling flaws",
+  "Implement secure authentication, sessions and access control",
+  "Use cryptography and secrets correctly",
+  "Reduce dependency and supply-chain risks",
+  "Integrate security testing into the development lifecycle"
+ ],
+ "tools": [
+  "Python 3 with sqlite3, hashlib and hmac (examples)",
+  "OWASP ZAP",
+  "Semgrep or Bandit",
+  "pip-audit, npm audit or OSV-Scanner",
+  "Browser developer tools"
+ ],
+ "tags": [
+  "application security",
+  "secure coding",
+  "owasp top 10",
+  "threat modelling",
+  "devsecops",
+  "web security"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "introduction-to-cybersecurity",
+  "programming-fundamentals-python"
+ ],
+ "sources": [
+  {
+   "title": "OWASP Top 10",
+   "url": "https://owasp.org/www-project-top-ten/"
+  },
+  {
+   "title": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/"
+  },
+  {
+   "title": "OWASP Application Security Verification Standard (ASVS)",
+   "url": "https://owasp.org/www-project-application-security-verification-standard/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "Why application security matters",
+     "objectives": [
+      "Explain how application flaws lead to breaches",
+      "Describe the OWASP Top 10",
+      "Use OWASP ASVS as a requirements checklist"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Threat modelling",
+     "objectives": [
+      "Draw data-flow diagrams with trust boundaries",
+      "Apply STRIDE to find threats",
+      "Prioritise and track mitigations"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Secure design principles",
+     "objectives": [
+      "Apply least privilege and defence in depth",
+      "Choose secure defaults and fail securely",
+      "Minimise attack surface"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Input and injection",
+   "lessons": [
+    {
+     "title": "Input validation and output encoding",
+     "objectives": [
+      "Validate input with allow-lists",
+      "Encode output for its context",
+      "Canonicalise before checking"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Injection",
+     "objectives": [
+      "Prevent SQL injection with parameterised queries",
+      "Prevent OS command injection",
+      "Recognise other injection types"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Cross-site scripting",
+     "objectives": [
+      "Explain stored, reflected and DOM XSS",
+      "Prevent XSS with encoding and safe APIs",
+      "Add Content Security Policy"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Authentication and access",
+   "lessons": [
+    {
+     "title": "Authentication and passwords",
+     "objectives": [
+      "Store passwords with modern hashing",
+      "Defend against credential attacks",
+      "Add multi-factor authentication"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Sessions, tokens and CSRF",
+     "objectives": [
+      "Manage sessions and cookies securely",
+      "Validate JWTs correctly",
+      "Prevent cross-site request forgery"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Access control",
+     "objectives": [
+      "Enforce authorisation on the server",
+      "Prevent IDOR and privilege escalation",
+      "Design role and attribute checks"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Data protection",
+   "lessons": [
+    {
+     "title": "Cryptography for developers",
+     "objectives": [
+      "Choose standard algorithms and libraries",
+      "Use authenticated encryption correctly",
+      "Avoid common crypto mistakes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Secrets management",
+     "objectives": [
+      "Keep secrets out of code and repositories",
+      "Use secret stores and rotation",
+      "Detect leaked secrets"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Sensitive data, logging and privacy",
+     "objectives": [
+      "Classify and minimise sensitive data",
+      "Log securely without leaking data",
+      "Meet privacy requirements"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Common flaws",
+   "lessons": [
+    {
+     "title": "SSRF and file handling",
+     "objectives": [
+      "Prevent server-side request forgery",
+      "Prevent path traversal",
+      "Handle file uploads safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Deserialisation and supply chain",
+     "objectives": [
+      "Avoid unsafe deserialisation",
+      "Manage dependency vulnerabilities",
+      "Protect the software supply chain"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Misconfiguration and error handling",
+     "objectives": [
+      "Harden frameworks and headers",
+      "Handle errors without leaking details",
+      "Configure CORS correctly"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Secure development lifecycle",
+   "lessons": [
+    {
+     "title": "Security testing",
+     "objectives": [
+      "Use SAST, DAST and dependency scanning",
+      "Review code for security",
+      "Write security unit tests"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "DevSecOps and vulnerability management",
+     "objectives": [
+      "Integrate security into CI/CD",
+      "Triage and fix vulnerabilities by risk",
+      "Run a security champions programme"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Review an application's security end to end",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

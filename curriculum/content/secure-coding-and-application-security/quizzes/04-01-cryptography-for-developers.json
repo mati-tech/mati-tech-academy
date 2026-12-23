@@ -1,0 +1,7 @@
+{"title":"Check yourself: cryptography","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is suitable for encrypting data at rest?","options":["AES-ECB","AES-GCM","MD5","Base64"],"correct":1,"explanation":"Authenticated encryption."},
+{"type":"single","prompt":"What happened when one ciphertext byte was changed?","options":["Decryption gave slightly wrong text","Decryption was rejected (authentication failed)","Nothing","The key changed"],"correct":1,"explanation":"AEAD detects tampering."},
+{"type":"single","prompt":"What must never repeat with the same AES-GCM key?","options":["The plaintext","The nonce","The tag length","The algorithm"],"correct":1,"explanation":"Nonce reuse is catastrophic."},
+{"type":"single","prompt":"Which generator is right for session tokens in Python?","options":["random.random()","secrets.token_urlsafe()","time.time()","hash()"],"correct":1,"explanation":"Cryptographic RNG."},
+{"type":"single","prompt":"Envelope encryption means:","options":["Encrypting email","Encrypting data with a data key, which a master key in a KMS encrypts","Double base64","Using two passwords"],"correct":1,"explanation":"Easier rotation."},
+{"type":"truefalse","prompt":"Disabling TLS certificate verification is acceptable for internal services.","correct":false,"explanation":"It allows interception."}]}

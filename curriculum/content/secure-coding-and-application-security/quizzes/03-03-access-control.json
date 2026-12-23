@@ -1,0 +1,7 @@
+{"title":"Check yourself: access control","pass_mark":70,"questions":[
+{"type":"single","prompt":"Any logged-in user can read /api/invoices/1043. This is:","options":["XSS","IDOR / broken object-level authorisation","CSRF","SSRF"],"correct":1,"explanation":"No ownership check."},
+{"type":"single","prompt":"Hiding the admin menu without server checks leads to:","options":["Security","Vertical privilege escalation","Faster pages","Nothing"],"correct":1,"explanation":"Attackers call the API directly."},
+{"type":"single","prompt":"Sending {\"role\": \"admin\"} in a profile update and having it saved is:","options":["Mass assignment","Encryption","Rate limiting","CORS"],"correct":0,"explanation":"Allow-list fields."},
+{"type":"single","prompt":"Are random UUIDs a replacement for access checks?","options":["Yes","No, they make guessing harder but aren't authorisation","Only for admins","Only in APIs"],"correct":1,"explanation":"Still check ownership."},
+{"type":"single","prompt":"'Teachers may edit grades for courses they teach before the term closes' fits best:","options":["RBAC only","ABAC","No access control","Obscurity"],"correct":1,"explanation":"Attributes and context."},
+{"type":"truefalse","prompt":"Access control should deny by default.","correct":true,"explanation":"Fail closed."}]}

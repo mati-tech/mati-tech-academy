@@ -2223,9 +2223,7 @@
      "course": "cloud-security"
     },
     {
-     "title": "Secure coding and application security",
-     "division": "cybersecurity",
-     "note": "Coming soon.",
+     "course": "secure-coding-and-application-security",
      "optional": true
     }
    ]
@@ -2273,9 +2271,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Secure coding and application security",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "secure-coding-and-application-security"
     },
     {
      "title": "Ethical hacking in authorised labs",
@@ -2328,9 +2324,7 @@
      "course": "network-security-and-monitoring"
     },
     {
-     "title": "Secure coding and application security",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "secure-coding-and-application-security"
     },
     {
      "title": "Ethical hacking in authorised labs",

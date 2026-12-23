@@ -1,0 +1,7 @@
+{"title":"Check yourself: threat modelling","pass_mark":70,"questions":[
+{"type":"single","prompt":"Where do threats concentrate in a data-flow diagram?","options":["Inside databases","At trust boundaries","In comments","Nowhere"],"correct":1,"explanation":"Data changes trust levels."},
+{"type":"single","prompt":"A doctor denying they changed a medical note is a:","options":["Spoofing threat","Repudiation threat","DoS threat","Tampering threat"],"correct":1,"explanation":"Mitigate with audit logs."},
+{"type":"single","prompt":"Information disclosure violates:","options":["Availability","Confidentiality","Integrity","Authentication"],"correct":1,"explanation":"STRIDE mapping."},
+{"type":"single","prompt":"What should happen to identified threats?","options":["Nothing","Rated, and mitigated, accepted, transferred or avoided, tracked as tickets","Kept secret","Only reported to auditors"],"correct":1,"explanation":"Owners and backlog."},
+{"type":"single","prompt":"Which question is NOT one of the manifesto's four?","options":["What are we working on?","What can go wrong?","Which programming language is fastest?","Did we do a good enough job?"],"correct":2,"explanation":"The four questions."},
+{"type":"truefalse","prompt":"A threat model should be updated when the design changes.","correct":true,"explanation":"Living document."}]}

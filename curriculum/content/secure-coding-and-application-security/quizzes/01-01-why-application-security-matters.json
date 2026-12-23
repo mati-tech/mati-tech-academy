@@ -1,0 +1,7 @@
+{"title":"Check yourself: why AppSec matters","pass_mark":70,"questions":[
+{"type":"single","prompt":"Changing an order ID in a URL to see another user's order is:","options":["Injection","Broken access control","Misconfiguration","SSRF"],"correct":1,"explanation":"A01."},
+{"type":"single","prompt":"What is OWASP ASVS?","options":["A firewall","A standard of testable security requirements","An antivirus","A programming language"],"correct":1,"explanation":"Verification levels 1–3."},
+{"type":"single","prompt":"Which ASVS level suits most business apps with sensitive data?","options":["Level 1","Level 2","Level 3","None"],"correct":1,"explanation":"Level 3 for critical apps."},
+{"type":"single","prompt":"When is fixing a security flaw cheapest?","options":["After a breach","During design and coding","Never","During the annual audit"],"correct":1,"explanation":"Shift left."},
+{"type":"single","prompt":"A server fetching attacker-chosen internal URLs is:","options":["XSS","SSRF","CSRF","IDOR"],"correct":1,"explanation":"A10."},
+{"type":"truefalse","prompt":"The OWASP Top 10 is a complete security checklist.","correct":false,"explanation":"It's an awareness document; use ASVS."}]}
