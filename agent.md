@@ -17,15 +17,15 @@ Last updated: 2026-12-16, by Claude (Anthropic), working for the owner, Mati.
 ## 1. Progress
 
 ```text
-Overall               [███████▎░░░░░░░░░░░░]  37 %  done · 63 % left
+Overall               [████████▎░░░░░░░░░░░]  41 %  done · 59 % left
 Platform (phases 0–10) [███████▎░░░░░░░░░░░░]  36 %  done · 64 % left
-Course catalogue      [███████▍░░░░░░░░░░░░]  37 %  done · 63 % left   (42 of 113 courses built)
+Course catalogue      [█████████▎░░░░░░░░░░]  46 %  done · 54 % left   (52 of 113 courses built)
 ```
 
 How the numbers are calculated (recalculate them whenever you change something):
 
 - **Platform** has 12 phases, each worth an equal share (section 3). Finished phases count 1. A partly finished phase counts its estimated fraction: Phase 3 counts 0.3. That gives (4 + 0.3) / 12 = 36 %.
-- **Course catalogue**: courses with full content in `curriculum/content/` divided by all courses the 77 learning paths need. That's 42 built plus 71 planned, so 42 / 113 = 37 %. `python tools/courses_to_build.py` prints both numbers.
+- **Course catalogue**: courses with full content in `curriculum/content/` divided by all courses the 77 learning paths need. That's 52 built plus 61 planned, so 52 / 113 = 46 %. `python tools/courses_to_build.py` prints both numbers.
 - **Overall** is the average of the two, at 50 % each.
 - **Bars**: 20 characters, each worth 5 %. Use █ for every full 5 %, one partial block (▏▎▍▌▋▊▉) for the remainder, and ░ for the rest.
 
@@ -125,9 +125,9 @@ Status key: ✅ done · 🟡 partly done · ⬜ not started. The plan comes from
 - [ ] Legal decision on where Russian students' personal data is stored (152-ФЗ; the data is currently in Frankfurt)
 - [ ] Backups and monitoring routine
 
-### Content track (runs alongside all phases): build every course 🟡 42 / 113
-- [x] 42 courses written in full (35 published; the 7 added on 2026-12-20 and 2026-12-22 wait for Mati to publish them). List in section 6
-- [ ] 71 planned courses still to write. `docs/COURSES_TO_BUILD.md` is the ordered list (regenerate it with the tools in section 4).
+### Content track (runs alongside all phases): build every course 🟡 52 / 113
+- [x] 52 courses written in full (35 published; the 17 added on 2026-12-20, 2026-12-22 and 2026-12-23 wait for Mati to publish them). List in section 6
+- [ ] 61 planned courses still to write. `docs/COURSES_TO_BUILD.md` is the ordered list (regenerate it with the tools in section 4).
 
 ## 4. How the repository is organised
 
@@ -174,7 +174,7 @@ agent.md                       this file
   Render deploys automatically only when CI is green. If CI fails, fix it straight away.
 - Database changes: add a new file in `app/migrations/` and append it to `MIGRATIONS` in `app/db.py`. Only add tables and columns.
 
-### Building a course (the routine used for all 42 so far)
+### Building a course (the routine used for all 52 so far)
 1. Pick the next course from the top of `docs/COURSES_TO_BUILD.md`. Mati usually asks for two at a time.
 2. Write the outline in `curriculum/courses/<slug>.json`. Fields: `schema` 1, slug, title, division, level, **summary of at most 300 characters**, audience, outcomes, tools, tags, `duration_hours` as `[min, max]`, prerequisites (existing course slugs), sources, and 6 modules of 3 lessons each `{title, objectives, minutes}`. Then `status: "outline"` and `language: "en"`. Copy an existing outline as a template.
 3. Add new skills to `curriculum/skills.json`: append, never reorder, `indent=1`, `ensure_ascii=False`, and a trailing newline. Then write `content/<slug>/skills.json`.
@@ -189,6 +189,8 @@ agent.md                       this file
    - `python tools/fill_outputs/c.py <lesson.md>`
    - `python tools/fill_outputs/files_and_shell.py <lesson.md>`
    - `python tools/fill_outputs/cpp.py <lesson.md>` (```cpp blocks, g++ -std=c++23 -Wall -Wextra; fails on any warning)
+   - `python tools/fill_outputs/postgres.py <lesson.md>` (```sql blocks in a scratch database `lesson_scratch`, recreated per file; each block is a separate psql session; errors and NOTICEs are captured). Needs a local PostgreSQL: the sandbox has PostgreSQL 16 binaries; run `initdb`/`pg_ctl` as a non-root user (for example a `pgrun` user, socket dir under its home, port 5433, trust auth, `shared_preload_libraries='pg_stat_statements'`) and set `PGHOST`, `PGPORT`, `PGUSER` before calling the filler.
+   - `files_and_shell.py` also runs analysis tools (gcc, objdump, readelf, gdb in batch mode, strace): the Reverse Engineering course uses it with `@@RUN:<command>@@` blocks. A failing command aborts the filler, so end commands that are expected to fail with `; true`.
 
    Run the Python filler from a scratch directory (for example `cd /tmp && python /path/to/tools/fill_outputs/python.py /abs/path/lesson.md`) so charts saved by examples don't land in the repo.
 
@@ -210,7 +212,7 @@ agent.md                       this file
 
 ## 6. What exists today
 
-### Courses built (42; 35 published)
+### Courses built (52; 35 published)
 
 | Area | Courses |
 | --- | --- |
@@ -218,13 +220,14 @@ agent.md                       this file
 | Professional skills, testing | Communication and Teamwork for Engineers; Software Testing Fundamentals |
 | Programming | C Programming; C++ Programming*; JavaScript in Depth; C# Programming; Shell Scripting and Automation; Web APIs with Python and FastAPI |
 | Maths and AI | Linear Algebra for Computing; Mathematics for Machine Learning; Machine Learning Foundations; Deep Learning; AI Video Creation; Building Applications with LLMs* |
-| Data, management, research | Data Visualisation and Dashboards*; Agile and Scrum in Practice*; Research Methods and Scientific Writing* |
+| Data, management, research | Data Visualisation and Dashboards*; Statistics for Data Analysis*; Agile and Scrum in Practice*; IT Project Management*; Research Methods and Scientific Writing* |
+| Software engineering | Object-Oriented Design*; Software Architecture*; Game Development with a Game Engine*; Advanced Database Design and Performance* |
 | Hardware, embedded | Computer Architecture and Assembly; Embedded Systems Programming; PC Hardware and Troubleshooting; Digital Electronics* |
-| Networking, security | Network Security and Monitoring; Routing and Switching; Cloud Security; Identity and Access Management* |
+| Networking, security | Network Security and Monitoring; Routing and Switching; Cloud Security; Identity and Access Management*; Security Operations and Incident Response*; Reverse Engineering Fundamentals*; Secure Coding and Application Security* |
 | Cloud, DevOps | Cloud Fundamentals; Cloud Architecture and Design; Containers with Docker; Kubernetes Fundamentals; Infrastructure as Code; CI/CD Pipelines; Monitoring and Observability; System Design |
-| IT administration | Windows and Active Directory Administration |
+| IT administration | Windows and Active Directory Administration; Storage, Backup and Data Centres* |
 
-\* Built on 2026-12-20 or 2026-12-22, not yet published in the app.
+\* Built on 2026-12-20, 2026-12-22 or 2026-12-23, not yet published in the app.
 
 Most have 18 lessons, 18 quizzes, 6 practice tasks and a capstone. A few early courses differ: Computer Fundamentals has 15 lessons, Git 13, Communication 16 and Linux 16.
 
@@ -233,17 +236,19 @@ Authoring with 11 block types; quizzes; homework with grading; gradebook; announ
 
 ## 7. Next tasks (in order)
 
-0. **Ask Mati to publish** the 7 courses built on 2026-12-20 and 2026-12-22 (Teach → Publish course), then confirm on Neon that 42 are published.
-1. **Courses** (top of `docs/COURSES_TO_BUILD.md`), two at a time:
-   - Security operations and incident response
-   - Statistics for data analysis
-   - IT project management
-   - Advanced database design and performance
+0. **Render is suspended** ("Free Tier Usage Exceeded" since 2026-12-17; 9 free services share the account's free hours). Nothing deploys until Mati frees hours, moves the service or upgrades. Then the import creates the new courses as outlines.
+1. **Ask Mati to publish** the 17 courses built on 2026-12-20, 2026-12-22 and 2026-12-23 (Teach → Publish course), then confirm on Neon that 52 are published.
+2. **Speed**: fix the N+1 query patterns (`/api/catalog` about 148 queries, `/api/skills` about 168, a course page about 35, and the startup import about 1,650 queries even when nothing changed). Batch the queries and skip unchanged courses using a content hash. Also keep Render and Neon in the same region (Frankfurt).
+3. **Courses** (top of `docs/COURSES_TO_BUILD.md`), two at a time:
+   - Building apps with React
+   - Data analysis with pandas
+   - Help desk practice and ITSM
+   - Managing devices and endpoints
    - then the other courses needed by 2 paths
-2. **Phase 3**: in-app review workflow and content versioning, then new block types (math, table, code exercise and poll first).
-3. **Verify the C# course examples** with a real .NET SDK (`dotnet run`). They were written without a compiler and checked by hand only.
-4. Decide with Mati: a separate "Digital Media & Content Creation" school? (AI Video Creation is filed under Artificial Intelligence for now.)
-5. Phase 10 items when real students arrive: paid Render plan, custom domain, object storage, the 152-ФЗ decision.
+4. **Phase 3**: in-app review workflow and content versioning, then new block types (math, table, code exercise and poll first).
+5. **Verify the C# course examples** with a real .NET SDK (`dotnet run`). They were written without a compiler and checked by hand only.
+6. Decide with Mati: a separate "Digital Media & Content Creation" school? (AI Video Creation is filed under Artificial Intelligence for now.)
+7. Phase 10 items when real students arrive: paid Render plan, custom domain, object storage, the 152-ФЗ decision.
 
 ## 8. Known issues and gotchas
 
@@ -257,6 +262,11 @@ Authoring with 11 block types; quizzes; homework with grading; gradebook; announ
   - Data Visualisation and Dashboards: Plotly and Streamlit aren't installed, so those examples weren't run (matplotlib, seaborn and pandas ones were).
   - Digital Electronics: no Verilog simulator here, so the Verilog examples in 6.2 weren't simulated; they were checked by hand against the Python models. Run them in Icarus Verilog or EDA Playground.
   - Kubernetes, Infrastructure as Code and Windows/AD: kubectl, terraform, ansible and pwsh weren't available, so those examples follow official docs.
+- Game Development with a Game Engine: no Godot here, so GDScript examples weren't run (they follow the Godot 4 docs); the Python maths examples ran.
+  - Reverse Engineering Fundamentals: Ghidra, ltrace, YARA and Frida aren't installed; gcc, objdump, readelf, GDB, strace and AddressSanitizer outputs are real. The YARA rule was checked with a small Python stand-in, not YARA itself.
+  - Secure Coding and Application Security: Semgrep, ZAP and Gitleaks weren't run; the Python examples (sqlite3 injection, JWT checks, AES-GCM with `cryptography`, scrypt, SSRF and path checks) ran.
+  - Storage, Backup and Data Centres: no root, so mdadm, LVM, ZFS, fio, smartctl and restic weren't run; tar incremental backups, restore tests, hard-link snapshots and the Python calculations ran.
+- The Render service is suspended for exceeding free-tier hours (since 2026-12-17). See section 7.
 - `tests/test_curriculum.py` asserts the exact number of paths (77). Update it when you add or remove a path.
 
 ## 9. Work log
@@ -272,10 +282,21 @@ Newest first. Every agent adds an entry for every task.
 - Next:
 ```
 
-### 2026-12-23: Claude: 10-course batch (in progress)
-- Mati asked for 10 more courses: SOC/IR, Statistics, IT PM, Advanced DB, Game dev, OOD, Reverse engineering, AppSec, Software architecture, Storage/backup.
-- Done so far: `security-operations-and-incident-response` (key `soc`, da98c0d), `statistics-for-data-analysis` (`stats`, 2501601), `it-project-management` (`pm`, c52df4b), `advanced-database-design-and-performance` (`db-perf`, 87cdaf0; SQL run on a local PostgreSQL 16 with the new `tools/fill_outputs/postgres.py`), `game-development-with-a-game-engine` (`game`; GDScript not run, no Godot here; Python maths examples ran).
-- Next agent: continue the list from `docs/COURSES_TO_BUILD.md` if this entry wasn't replaced by a final one.
+### 2026-12-23: Claude: 10 more courses
+- What I did: Mati asked for 10 more courses. Built, each with 18 lessons, 18 quizzes, 6 practice tasks, a capstone and 3 skills (one existing skill reused in AppSec):
+  - Security Operations and Incident Response (`security-operations-and-incident-response`, key `soc`, da98c0d)
+  - Statistics for Data Analysis (`statistics-for-data-analysis`, `stats`, 2501601)
+  - IT Project Management (`it-project-management`, `pm`, c52df4b)
+  - Advanced Database Design and Performance (`advanced-database-design-and-performance`, `db-perf`, 87cdaf0), with the new `tools/fill_outputs/postgres.py`; all SQL outputs are real PostgreSQL 16 output
+  - Game Development with a Game Engine (`game-development-with-a-game-engine`, `game`, 0a95bcb)
+  - Object-Oriented Design (`object-oriented-design`, `oop`, 3be7d2d)
+  - Reverse Engineering Fundamentals (`reverse-engineering-fundamentals`, `reverse`, 854afe2)
+  - Secure Coding and Application Security (`secure-coding-and-application-security`, `appsec`, d2a7365)
+  - Software Architecture (`software-architecture`, `arch`, c4e144a)
+  - Storage, Backup and Data Centres (`storage-backup-and-data-centres`, `storage`, 74af64e)
+- Checked: validator and 22 tests after every course; CI green for the first six commits (check the last four runs). Every Python, SQL, C and shell example ran here with real output; numbers in the text were corrected to match the output.
+- Not verified or left open: GDScript, Ghidra, YARA, Semgrep/ZAP, mdadm/ZFS/fio/restic weren't run (section 8). The 10 courses are imported as outlines only after Render deploys again (it's suspended) and then need publishing by Mati.
+- Next: Building apps with React, Data analysis with pandas, Help desk practice and ITSM, Managing devices and endpoints; the N+1 query fix.
 
 ### 2026-12-22: Claude: second admin account
 - What I did: at Mati's request, promoted an existing user account to the `admin` role and set its password directly in Neon (hashed with `app.security.hash_password`). The email and password are deliberately not recorded in this public file; ask Mati.
