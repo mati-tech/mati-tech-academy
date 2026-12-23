@@ -1,0 +1,7 @@
+{"title":"Check yourself: monitoring","pass_mark":70,"questions":[
+{"type":"single","prompt":"The four golden signals are:","options":["Latency, traffic, errors, saturation","CPU, RAM, disk, fan","DNS, DHCP, NTP, SMTP","Red, amber, green, blue"],"correct":0,"explanation":"Google SRE."},
+{"type":"single","prompt":"Why add a content check to an HTTP probe?","options":["For speed","Broken apps can return 200 with an error page","It's required","To save logs"],"correct":1,"explanation":"Verify real function."},
+{"type":"single","prompt":"How did the probe classify /slow?","options":["OK","WARN","FAIL: timeout","FAIL: HTTP 503"],"correct":2,"explanation":"Exceeded the 1 s timeout."},
+{"type":"single","prompt":"99.9% availability allows roughly how much downtime per month?","options":["4 minutes","43 minutes","7 hours","3 days"],"correct":1,"explanation":"30-day month."},
+{"type":"single","prompt":"To avoid paging for one lost packet, alerts should:","options":["Fire on every failure","Require several consecutive failures, ideally from multiple locations","Be disabled","Go to everyone"],"correct":1,"explanation":"Persistence."},
+{"type":"truefalse","prompt":"Every alert should be actionable and link to a runbook.","correct":true,"explanation":"Otherwise it's noise."}]}

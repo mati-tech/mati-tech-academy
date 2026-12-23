@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance","pass_mark":70,"questions":[
+{"type":"single","prompt":"Light in fibre travels roughly:","options":["200 km per millisecond","2 km per millisecond","20,000 km per millisecond","200 m per second"],"correct":0,"explanation":"Sets a latency floor."},
+{"type":"single","prompt":"With a 64 KB window and 120 ms RTT, one TCP flow can reach at most about:","options":["1 Gbit/s","4.4 Mbit/s","100 Mbit/s","Unlimited"],"correct":1,"explanation":"Window / RTT."},
+{"type":"single","prompt":"Small pages work but large downloads hang, and ICMP is blocked. Likely:","options":["PMTUD black hole","DNS cache","DHCP exhaustion","Kerberos skew"],"correct":0,"explanation":"Fragmentation needed messages lost."},
+{"type":"single","prompt":"Loss shown by mtr at a middle hop but not at the destination usually means:","options":["Real loss on the path","ICMP rate limiting on that router","A broken server","DNS problems"],"correct":1,"explanation":"Not affecting forwarded traffic."},
+{"type":"single","prompt":"Which tool measures throughput between two hosts?","options":["iperf3","dig","nslookup","whoami"],"correct":0,"explanation":"Run client and server."},
+{"type":"truefalse","prompt":"Buying more bandwidth doesn't fix throughput limited by latency and packet loss.","correct":true,"explanation":"Fix loss, windows, streams."}]}

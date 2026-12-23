@@ -289,6 +289,9 @@ def test_real_content_is_valid():
     endpointmgmt = contents["managing-devices-and-endpoints"]
     assert len(endpointmgmt.lessons) == 18 and all(l.quiz for l in endpointmgmt.lessons) and endpointmgmt.capstone
     assert sum(1 for l in endpointmgmt.lessons if l.practice) == 6
+    netsvc = contents["network-services-and-troubleshooting"]
+    assert len(netsvc.lessons) == 18 and all(l.quiz for l in netsvc.lessons) and netsvc.capstone
+    assert sum(1 for l in netsvc.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

@@ -1,0 +1,7 @@
+{"title":"Check yourself: time","pass_mark":70,"questions":[
+{"type":"single","prompt":"Kerberos authentication fails by default when clock skew exceeds:","options":["5 seconds","5 minutes","1 hour","1 day"],"correct":1,"explanation":"Default tolerance."},
+{"type":"single","prompt":"NTP offset is calculated as:","options":["t4 − t1","((t2 − t1) + (t3 − t4)) / 2","t3 − t2","t1 + t4"],"correct":1,"explanation":"Four timestamps."},
+{"type":"single","prompt":"In the demo, what caused the 22.5 ms error?","options":["Server load","An asymmetric network path","Wrong time zone","DNS"],"correct":1,"explanation":"Half the asymmetry."},
+{"type":"single","prompt":"In an AD domain, the top internal time source is:","options":["Any workstation","The PDC emulator","The DHCP server","The printer"],"correct":1,"explanation":"Domain hierarchy."},
+{"type":"single","prompt":"NTP clients normally correct small errors by:","options":["Stepping backwards","Slewing the clock gradually","Rebooting","Changing the time zone"],"correct":1,"explanation":"Time never goes backwards."},
+{"type":"truefalse","prompt":"A wrong time zone is a different problem from a wrong clock.","correct":true,"explanation":"UTC may be correct."}]}

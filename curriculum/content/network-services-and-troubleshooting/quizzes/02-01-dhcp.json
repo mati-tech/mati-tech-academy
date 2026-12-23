@@ -1,0 +1,7 @@
+{"title":"Check yourself: DHCP","pass_mark":70,"questions":[
+{"type":"single","prompt":"The DHCP exchange order is:","options":["Offer, Discover, Ack, Request","Discover, Offer, Request, Acknowledge","Request, Ack only","Ping, ARP"],"correct":1,"explanation":"DORA."},
+{"type":"single","prompt":"A client with 169.254.x.x most likely:","options":["Has a reservation","Got no DHCP answer","Uses IPv6","Is a server"],"correct":1,"explanation":"APIPA."},
+{"type":"single","prompt":"Devices on a new VLAN get no addresses. A common cause is:","options":["Too much RAM","A missing DHCP relay on that VLAN","Wrong wallpaper","Long leases"],"correct":1,"explanation":"Broadcasts don't cross routers."},
+{"type":"single","prompt":"In the model, which lease lengths avoided exhaustion risk?","options":["24 h only","2 h and 1 h","All of them","None"],"correct":1,"explanation":"Short leases for guest Wi-Fi."},
+{"type":"single","prompt":"Which switch feature blocks rogue DHCP servers?","options":["DHCP snooping","Spanning tree","PoE","LACP"],"correct":0,"explanation":"Trusted ports only."},
+{"type":"truefalse","prompt":"Clients try to renew their lease at about 50% of the lease time.","correct":true,"explanation":"T1."}]}

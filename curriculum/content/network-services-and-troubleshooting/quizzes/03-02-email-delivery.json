@@ -1,0 +1,7 @@
+{"title":"Check yourself: email","pass_mark":70,"questions":[
+{"type":"single","prompt":"Server-to-server SMTP uses port:","options":["25","110","143","3389"],"correct":0,"explanation":"587/465 are for submission."},
+{"type":"single","prompt":"DMARC passes when:","options":["SPF or DKIM passes in alignment with the From: domain","Any SPF passes","The message is short","The MX exists"],"correct":0,"explanation":"Alignment."},
+{"type":"single","prompt":"Why did the 'own signature' newsletter fail DMARC?","options":["SPF failed","SPF and DKIM passed only for the platform's domain, not example.ru","No MX","DNS timeout"],"correct":1,"explanation":"Not aligned."},
+{"type":"single","prompt":"A 4xx SMTP response means:","options":["Permanent failure","Temporary failure; the sender retries","Success","Spam"],"correct":1,"explanation":"Deferred."},
+{"type":"single","prompt":"A safe DMARC rollout starts with:","options":["p=reject","p=none and reading reports","No record","Deleting SPF"],"correct":1,"explanation":"Monitor first."},
+{"type":"truefalse","prompt":"A domain should have only one SPF record.","correct":true,"explanation":"Merge multiple."}]}

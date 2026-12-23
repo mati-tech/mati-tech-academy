@@ -1,0 +1,7 @@
+{"title":"Check yourself: logs","pass_mark":70,"questions":[
+{"type":"single","prompt":"Syslog severity 3 is:","options":["Debug","Error","Info","Emergency"],"correct":1,"explanation":"0 emerg ... 3 err."},
+{"type":"single","prompt":"In the example, all 502 errors came from:","options":["10.20.10.11","10.20.10.12","203.0.113.200","Clients"],"correct":1,"explanation":"Broken back end."},
+{"type":"single","prompt":"The annual report request returned 504 because:","options":["The back end didn't answer within the 60 s read timeout","DNS failed","Certificate expired","It was a scanner"],"correct":0,"explanation":"Slow request."},
+{"type":"single","prompt":"Which command shows the last 10 minutes of nginx service logs on systemd?","options":["journalctl -u nginx --since \"10 min ago\"","dig nginx","ping nginx","ss -tlnp"],"correct":0,"explanation":"journald."},
+{"type":"single","prompt":"Why centralise logs?","options":["To delete them faster","So they survive server failure or compromise and can be correlated","For fun","It's slower"],"correct":1,"explanation":"Availability and correlation."},
+{"type":"truefalse","prompt":"Synchronised time across systems is essential for building incident timelines from logs.","correct":true,"explanation":"Correlation by time."}]}

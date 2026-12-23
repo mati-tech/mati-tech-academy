@@ -1,0 +1,7 @@
+{"title":"Check yourself: DNS","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which server holds the official records for a zone?","options":["Stub resolver","Authoritative server","DHCP server","Proxy"],"correct":1,"explanation":"Authoritative."},
+{"type":"single","prompt":"After changing a record, some users still get the old IP because:","options":["DNS is broken","Caches keep the old record until its TTL expires","The serial is too high","MX priority"],"correct":1,"explanation":"Caching."},
+{"type":"single","prompt":"SERVFAIL usually means:","options":["The name doesn't exist","The resolver couldn't get an answer (for example DNSSEC failure or unreachable servers)","Success","Refused by policy"],"correct":1,"explanation":"Resolver failure."},
+{"type":"single","prompt":"In the wire demo, the answer reused the question's name with:","options":["A compression pointer (c0 0c)","A second full copy","A CNAME","Base64"],"correct":0,"explanation":"Name compression."},
+{"type":"single","prompt":"If secondaries don't pick up a zone change, check:","options":["The SOA serial was increased","The MX record","DHCP","The TTL of MX"],"correct":0,"explanation":"Serial drives transfers."},
+{"type":"truefalse","prompt":"You should lower TTLs before a planned migration.","correct":true,"explanation":"Faster switch-over."}]}

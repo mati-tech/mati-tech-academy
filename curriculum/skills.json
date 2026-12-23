@@ -1475,5 +1475,19 @@
   "school": "it-support-it-administration",
   "description": "Hardens endpoints, manages encryption, local admin rights and EDR, enforces compliance with conditional access, and retires devices securely.",
   "evidence": "Implements baselines, compliance policies and secure retirement for a fleet."
+ },
+ {
+  "slug": "core-network-services",
+  "name": "Core network services",
+  "school": "networking-telecommunications",
+  "description": "Configures and maintains DHCP, DNS, NTP, web, email, file sharing, SSH and VPN services securely.",
+  "evidence": "Builds a working set of network services in a lab and fixes faults in them."
+ },
+ {
+  "slug": "network-service-operations",
+  "name": "Network service operations",
+  "school": "networking-telecommunications",
+  "description": "Monitors, documents and operates network services with alerts, runbooks, load balancing, high availability and safe changes.",
+  "evidence": "Runs monitored, documented services with runbooks and tested failover."
  }
 ]

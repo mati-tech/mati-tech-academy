@@ -1,0 +1,7 @@
+{"title":"Check yourself: load balancing","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which algorithm handled the slow server better in the simulation?","options":["Round robin","Least connections","Both equally","Neither"],"correct":1,"explanation":"Routes around busy servers."},
+{"type":"single","prompt":"Why judge services by percentiles?","options":["They're smaller","Averages hide the slow requests users notice","They're required by HTTP","For colours"],"correct":1,"explanation":"Tail latency."},
+{"type":"single","prompt":"A layer 7 load balancer can:","options":["Only forward TCP","Route by host or path and terminate TLS","Assign IP addresses","Replace DNS"],"correct":1,"explanation":"HTTP-aware."},
+{"type":"single","prompt":"VRRP provides:","options":["A floating virtual IP between devices","Email security","Time sync","File sharing"],"correct":0,"explanation":"Failover."},
+{"type":"single","prompt":"Health checks are green but users see errors. Likely:","options":["The check tests too little","DNS TTL","The users","Time zone"],"correct":0,"explanation":"Shallow checks."},
+{"type":"truefalse","prompt":"Failover should be tested regularly.","correct":true,"explanation":"Untested failover often fails."}]}

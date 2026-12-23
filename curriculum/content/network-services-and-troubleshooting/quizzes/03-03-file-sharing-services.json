@@ -1,0 +1,7 @@
+{"title":"Check yourself: file sharing","pass_mark":70,"questions":[
+{"type":"single","prompt":"Effective network access to a Windows share is:","options":["The sum of share and NTFS permissions","The more restrictive of share and NTFS permissions","Only NTFS","Only share"],"correct":1,"explanation":"Both are checked."},
+{"type":"single","prompt":"Why did Ivan get only Modify despite NTFS Full Control?","options":["Deny entry","The share permission capped him at Modify","He's not in a group","SMBv1"],"correct":1,"explanation":"More restrictive wins."},
+{"type":"single","prompt":"Why did Pavel only get Read?","options":["A Deny for contractors removed Modify","Share was Read only","He's in marketing","NFS"],"correct":0,"explanation":"Deny wins."},
+{"type":"single","prompt":"A user just added to a group still gets access denied. First check:","options":["Reinstall Windows","Whether they logged off and on so the ticket includes the new group","Replace the server","Disable NTFS"],"correct":1,"explanation":"Group membership in the token."},
+{"type":"single","prompt":"Which SMB version should be disabled?","options":["SMBv1","SMB 3.1.1","SMB 3.0","All"],"correct":0,"explanation":"WannaCry and others."},
+{"type":"truefalse","prompt":"root_squash prevents a client's root user from acting as root on an NFS export.","correct":true,"explanation":"Maps to anonymous."}]}

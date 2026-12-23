@@ -40,6 +40,7 @@ EXISTING = {
     "helpdesk": "help-desk-practice-and-itsm",
     "iot": "iot-systems-and-edge-computing",
     "endpoint": "managing-devices-and-endpoints",
+    "net-services": "network-services-and-troubleshooting",
 }
 
 PLANNED = {

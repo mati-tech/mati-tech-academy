@@ -355,9 +355,7 @@
      "course": "routing-and-switching"
     },
     {
-     "title": "Network services and troubleshooting",
-     "division": "networking-telecommunications",
-     "note": "Coming soon."
+     "course": "network-services-and-troubleshooting"
     },
     {
      "course": "introduction-to-cybersecurity"
@@ -406,9 +404,7 @@
      "course": "routing-and-switching"
     },
     {
-     "title": "Network services and troubleshooting",
-     "division": "networking-telecommunications",
-     "note": "Coming soon."
+     "course": "network-services-and-troubleshooting"
     },
     {
      "title": "Network automation with Python",

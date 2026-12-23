@@ -1,0 +1,7 @@
+{"title":"Check yourself: SSH","pass_mark":70,"questions":[
+{"type":"single","prompt":"The recommended SSH key type today is:","options":["DSA 1024","Ed25519","No key","RC4"],"correct":1,"explanation":"Modern and short."},
+{"type":"single","prompt":"A 'host key changed' warning may mean:","options":["Nothing","A rebuilt server or a man-in-the-middle attack; verify before accepting","Your password expired","DNS works"],"correct":1,"explanation":"Verify."},
+{"type":"single","prompt":"ProxyJump is used to:","options":["Speed up DNS","Reach internal servers through a bastion host","Disable keys","Copy files"],"correct":1,"explanation":"Jump host."},
+{"type":"single","prompt":"Which sshd setting stops password guessing?","options":["PasswordAuthentication no","X11Forwarding yes","UseDNS yes","Port 22"],"correct":0,"explanation":"Keys only."},
+{"type":"single","prompt":"'Permission denied (publickey)' can be caused by:","options":["~/.ssh or authorized_keys permissions too open","A fast network","An NTP server","A large monitor"],"correct":0,"explanation":"sshd refuses unsafe permissions."},
+{"type":"truefalse","prompt":"You should keep your current SSH session open while testing a new sshd configuration.","correct":true,"explanation":"Avoid lockout."}]}

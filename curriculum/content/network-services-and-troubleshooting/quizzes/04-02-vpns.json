@@ -1,0 +1,7 @@
+{"title":"Check yourself: VPNs","pass_mark":70,"questions":[
+{"type":"single","prompt":"In WireGuard, AllowedIPs acts as:","options":["A password","Both a routing table and an access list for the peer","A DNS server","A certificate"],"correct":1,"explanation":"Routing and filtering."},
+{"type":"single","prompt":"Small requests work through a tunnel but large transfers hang. Suspect:","options":["DNS","MTU/MSS problems","Time zone","Expired passwords"],"correct":1,"explanation":"Large packets dropped."},
+{"type":"single","prompt":"What inner MTU did WireGuard over IPv4 leave on a 1500-byte link?","options":["1500","1440","1360","1200"],"correct":1,"explanation":"60 bytes overhead."},
+{"type":"single","prompt":"IPsec NAT traversal uses UDP port:","options":["4500","53","123","25"],"correct":0,"explanation":"With 500 for IKE."},
+{"type":"single","prompt":"Two sites both using 192.168.1.0/24 cause:","options":["Faster routing","Overlapping address problems","Better security","Nothing"],"correct":1,"explanation":"Routing ambiguity."},
+{"type":"truefalse","prompt":"Internet-facing VPN appliances have been a common entry point for breaches when unpatched.","correct":true,"explanation":"Patch quickly."}]}

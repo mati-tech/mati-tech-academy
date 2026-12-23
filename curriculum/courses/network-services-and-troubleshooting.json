@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "slug": "network-services-and-troubleshooting",
+ "title": "Network Services and Troubleshooting",
+ "division": "networking-telecommunications",
+ "level": "intermediate",
+ "summary": "Run and fix the services networks depend on: a layered troubleshooting method, packet capture, DHCP, DNS, NTP, web servers and reverse proxies, email with SPF, DKIM and DMARC, file sharing, SSH, VPNs, load balancing, monitoring, logs and performance problems.",
+ "audience": "IT support staff and junior administrators who know networking and Linux basics and want to run and troubleshoot real network services.",
+ "outcomes": [
+  "Troubleshoot network problems methodically from layer 1 to the application",
+  "Capture and read packets to find root causes",
+  "Configure and fix DHCP, DNS and time services",
+  "Run web, email, file and remote access services securely",
+  "Monitor services and use logs to find problems",
+  "Diagnose performance problems such as latency, loss and MTU issues"
+ ],
+ "tools": [
+  "Linux virtual machines (Ubuntu or Debian)",
+  "Wireshark and tcpdump",
+  "dig, ss, ip, curl, openssl",
+  "nginx, BIND or Unbound, dnsmasq, chrony",
+  "Python 3"
+ ],
+ "tags": [
+  "networking",
+  "dns",
+  "dhcp",
+  "troubleshooting",
+  "linux",
+  "it administration"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [
+  "networking-fundamentals",
+  "linux-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "RFC 1034 and 1035: Domain Name System",
+   "url": "https://www.rfc-editor.org/rfc/rfc1035"
+  },
+  {
+   "title": "Wireshark User's Guide",
+   "url": "https://www.wireshark.org/docs/wsug_html_chunked/"
+  },
+  {
+   "title": "nginx documentation",
+   "url": "https://nginx.org/en/docs/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Troubleshooting foundations",
+   "lessons": [
+    {
+     "title": "How network services fit together",
+     "objectives": [
+      "Trace what happens when a user opens a website",
+      "Map services to layers and ports",
+      "Identify dependencies between services"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "A troubleshooting method and toolkit",
+     "objectives": [
+      "Apply a layered troubleshooting method",
+      "Use ping, traceroute, ss, ip and curl",
+      "Isolate whether a problem is network, service or client"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Packet capture and analysis",
+     "objectives": [
+      "Capture traffic with tcpdump and Wireshark",
+      "Read TCP handshakes, resets and retransmissions",
+      "Use filters to find the packets that matter"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Core infrastructure services",
+   "lessons": [
+    {
+     "title": "DHCP",
+     "objectives": [
+      "Explain the DHCP exchange and leases",
+      "Configure scopes, reservations and relays",
+      "Troubleshoot address assignment problems"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "DNS in depth",
+     "objectives": [
+      "Explain resolution, caching and TTLs",
+      "Configure zones and records",
+      "Troubleshoot DNS with dig"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Time synchronisation",
+     "objectives": [
+      "Explain why time matters for services",
+      "Configure NTP with chrony",
+      "Troubleshoot clock problems"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Application services",
+   "lessons": [
+    {
+     "title": "Web servers and reverse proxies",
+     "objectives": [
+      "Configure nginx as a web server and reverse proxy",
+      "Set up TLS certificates",
+      "Troubleshoot HTTP errors"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Email delivery",
+     "objectives": [
+      "Explain SMTP and mail flow",
+      "Configure SPF, DKIM and DMARC",
+      "Troubleshoot delivery problems"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "File sharing services",
+     "objectives": [
+      "Configure SMB and NFS shares",
+      "Manage permissions",
+      "Troubleshoot access and performance"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Remote access and resilience",
+   "lessons": [
+    {
+     "title": "SSH and remote administration",
+     "objectives": [
+      "Use key-based SSH securely",
+      "Use tunnels and jump hosts",
+      "Harden SSH servers"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "VPNs",
+     "objectives": [
+      "Compare IPsec, WireGuard and TLS VPNs",
+      "Configure a site-to-site and remote-access VPN",
+      "Troubleshoot VPN connectivity"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Load balancing and high availability",
+     "objectives": [
+      "Explain load balancing methods and health checks",
+      "Design for failover",
+      "Troubleshoot balanced services"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Monitoring and performance",
+   "lessons": [
+    {
+     "title": "Monitoring network services",
+     "objectives": [
+      "Monitor availability and performance",
+      "Use SNMP, Prometheus and synthetic checks",
+      "Design useful alerts"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Logs and log analysis",
+     "objectives": [
+      "Use syslog and journald",
+      "Centralise logs",
+      "Find problems in logs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Performance problems",
+     "objectives": [
+      "Diagnose latency, loss and jitter",
+      "Find MTU and fragmentation problems",
+      "Understand TCP throughput limits"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Practice and operations",
+   "lessons": [
+    {
+     "title": "Troubleshooting case studies",
+     "objectives": [
+      "Work through realistic multi-layer incidents",
+      "Form and test hypotheses",
+      "Write clear incident notes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Documenting and running services",
+     "objectives": [
+      "Document services, dependencies and runbooks",
+      "Plan changes safely",
+      "Secure network services"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Troubleshoot an end-to-end scenario",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

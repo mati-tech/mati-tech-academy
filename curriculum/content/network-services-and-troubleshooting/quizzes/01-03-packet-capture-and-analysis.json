@@ -1,0 +1,7 @@
+{"title":"Check yourself: packet capture","pass_mark":70,"questions":[
+{"type":"single","prompt":"Repeated SYNs with no reply suggest:","options":["The service refused","Packets dropped on the way or replies can't return","A normal close","High CPU"],"correct":1,"explanation":"Firewall or routing."},
+{"type":"single","prompt":"A SYN answered immediately by RST means:","options":["Packet loss","Nothing is listening or the connection was rejected","The handshake succeeded","A retransmission"],"correct":1,"explanation":"Refused."},
+{"type":"single","prompt":"In the capture, how did the client signal the lost segment?","options":["With a FIN","With duplicate ACKs","With a RST","It didn't"],"correct":1,"explanation":"ack=2301 twice."},
+{"type":"single","prompt":"Which Wireshark display filter shows TCP resets?","options":["tcp.flags.reset == 1","port 443","host 10.0.0.1","dns"],"correct":0,"explanation":"Display filter syntax."},
+{"type":"single","prompt":"Why use -nn with tcpdump?","options":["To capture more","To avoid name lookups and show numeric addresses and ports","To encrypt the capture","To filter DNS"],"correct":1,"explanation":"Faster, no extra DNS."},
+{"type":"truefalse","prompt":"Packet captures may contain sensitive data and need permission and secure handling.","correct":true,"explanation":"Privacy."}]}

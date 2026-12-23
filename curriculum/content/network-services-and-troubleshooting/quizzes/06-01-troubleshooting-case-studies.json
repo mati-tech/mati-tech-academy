@@ -1,0 +1,7 @@
+{"title":"Check yourself: case studies","pass_mark":70,"questions":[
+{"type":"single","prompt":"In case 1, what broke Outlook sign-in?","options":["DNS","Clock drift beyond Kerberos tolerance","A full mailbox","SMBv1"],"correct":1,"explanation":"Bad NTP option on VPN."},
+{"type":"single","prompt":"In case 2, the branch got an old address because:","options":["Its secondary zone stopped transferring","The user typed it wrong","DHCP","MTU"],"correct":0,"explanation":"Old serial."},
+{"type":"single","prompt":"Problems at the same time every afternoon suggest:","options":["Random hardware failure","Scheduled jobs or usage peaks","DNS caching","Expired certificates"],"correct":1,"explanation":"Look at utilisation and schedules."},
+{"type":"single","prompt":"In case 4, intermittent 502s were caused by:","options":["Mismatched keep-alive timeouts between proxy and app","Expired domain","Wrong VLAN","Time zone"],"correct":0,"explanation":"Race on connection reuse."},
+{"type":"single","prompt":"A blameless postmortem focuses on:","options":["Who to punish","Systems, processes and action items","Hiding the incident","Only the timeline"],"correct":1,"explanation":"Learning."},
+{"type":"truefalse","prompt":"'What changed?' is often the fastest question in an incident.","correct":true,"explanation":"Changes cause many incidents."}]}

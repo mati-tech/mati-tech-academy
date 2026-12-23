@@ -1,0 +1,7 @@
+{"title":"Check yourself: services together","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which service usually gives a laptop its IP address and DNS servers?","options":["DHCP","NTP","SMTP","SSH"],"correct":0,"explanation":"Address assignment."},
+{"type":"single","prompt":"Why can a wrong clock break HTTPS?","options":["It slows Wi-Fi","Certificate validity is checked against the current time","DNS needs time","It doesn't"],"correct":1,"explanation":"Validity periods."},
+{"type":"single","prompt":"Kerberos sign-in typically fails when clock skew exceeds:","options":["5 seconds","5 minutes","1 day","Never"],"correct":1,"explanation":"Default tolerance."},
+{"type":"single","prompt":"HTTP/3 runs over:","options":["TCP 80","QUIC over UDP 443","UDP 53","TCP 25"],"correct":1,"explanation":"QUIC."},
+{"type":"single","prompt":"Only one office has a problem while others are fine. Suspect first:","options":["The application code","Something specific to that office: DHCP, DNS, link or firewall","The whole internet","The users"],"correct":1,"explanation":"Find the difference."},
+{"type":"truefalse","prompt":"A dependency map helps tell root causes from symptoms.","correct":true,"explanation":"Cascades."}]}

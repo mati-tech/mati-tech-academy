@@ -1,0 +1,7 @@
+{"title":"Check yourself: method and tools","pass_mark":70,"questions":[
+{"type":"single","prompt":"A failed ping proves:","options":["The host is down","Nothing certain, ICMP may be blocked","The DNS is broken","The port is closed"],"correct":1,"explanation":"Test the real port."},
+{"type":"single","prompt":"'Connection refused' usually means:","options":["DNS failure","The host answered but nothing listens on the port (or it actively rejects)","A silent firewall drop","Expired certificate"],"correct":1,"explanation":"Layer 4 reject."},
+{"type":"single","prompt":"curl exit code 6 in the demo meant:","options":["Could not resolve host","HTTP 404","Timeout","Refused"],"correct":0,"explanation":"DNS."},
+{"type":"single","prompt":"An HTTP 404 response shows that:","options":["The network path and service work; the application reports a missing resource","DNS is broken","The firewall blocks","The cable is unplugged"],"correct":0,"explanation":"Application layer."},
+{"type":"single","prompt":"Which command lists listening ports on a Linux server?","options":["ss -tlnp","dig","traceroute","ping"],"correct":0,"explanation":"Sockets."},
+{"type":"truefalse","prompt":"A long delay before the first byte, after a fast connect, points to a slow server or application.","correct":true,"explanation":"Timing breakdown."}]}

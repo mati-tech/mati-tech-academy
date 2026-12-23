@@ -1,0 +1,186 @@
+{
+ "title": "Final quiz: network services and troubleshooting",
+ "pass_mark": 70,
+ "questions": [
+  {
+   "type": "single",
+   "prompt": "Which service typically provides the client's IP address, gateway and DNS servers?",
+   "options": [
+    "DHCP",
+    "NTP",
+    "SMTP",
+    "LDAP"
+   ],
+   "correct": 0,
+   "explanation": "DHCP options."
+  },
+  {
+   "type": "single",
+   "prompt": "curl reports 'Could not resolve host'. Which layer do you investigate?",
+   "options": [
+    "DNS",
+    "TLS",
+    "HTTP",
+    "Physical cable only"
+   ],
+   "correct": 0,
+   "explanation": "Name resolution."
+  },
+  {
+   "type": "single",
+   "prompt": "A TCP connection attempt times out (no reply at all). Most likely:",
+   "options": [
+    "Nothing listening",
+    "Packets silently dropped by a firewall or routing problem",
+    "An HTTP 404",
+    "A DNS NXDOMAIN"
+   ],
+   "correct": 1,
+   "explanation": "Refused vs timeout."
+  },
+  {
+   "type": "single",
+   "prompt": "In a capture, duplicate ACKs followed by a retransmitted segment indicate:",
+   "options": [
+    "A normal close",
+    "Packet loss recovered by retransmission",
+    "DNS failure",
+    "A TLS error"
+   ],
+   "correct": 1,
+   "explanation": "Loss."
+  },
+  {
+   "type": "single",
+   "prompt": "Devices on a new VLAN get 169.254.x.x addresses. First check:",
+   "options": [
+    "The DHCP relay on that VLAN and the scope",
+    "The time zone",
+    "SPF records",
+    "The web server"
+   ],
+   "correct": 0,
+   "explanation": "No DHCP answer."
+  },
+  {
+   "type": "single",
+   "prompt": "Some users still reach the old server an hour after a DNS change. Why?",
+   "options": [
+    "Cached records until the TTL expires",
+    "DHCP leases",
+    "MTU",
+    "SMB signing"
+   ],
+   "correct": 0,
+   "explanation": "Caching."
+  },
+  {
+   "type": "single",
+   "prompt": "Kerberos sign-ins fail in one branch with a time error. Check:",
+   "options": [
+    "NTP sources and clock offset",
+    "SMTP queues",
+    "Disk space",
+    "HTTP status codes"
+   ],
+   "correct": 0,
+   "explanation": "Skew > 5 min."
+  },
+  {
+   "type": "single",
+   "prompt": "nginx returns 502 for requests to one back end. This means:",
+   "options": [
+    "The proxy couldn't get a valid response from that upstream",
+    "The client's certificate expired",
+    "DNS failed for the user",
+    "The user has no permission"
+   ],
+   "correct": 0,
+   "explanation": "Upstream problem."
+  },
+  {
+   "type": "single",
+   "prompt": "DMARC passes only if:",
+   "options": [
+    "SPF or DKIM passes in alignment with the From: domain",
+    "Any DKIM signature exists",
+    "The message is encrypted",
+    "The MX record exists"
+   ],
+   "correct": 0,
+   "explanation": "Alignment."
+  },
+  {
+   "type": "single",
+   "prompt": "Effective network access to a Windows share is:",
+   "options": [
+    "The more restrictive of share and NTFS permissions",
+    "Share permissions only",
+    "The sum of both",
+    "Always full for admins"
+   ],
+   "correct": 0,
+   "explanation": "Both checked."
+  },
+  {
+   "type": "single",
+   "prompt": "Which SSH configuration best stops password-guessing attacks?",
+   "options": [
+    "PasswordAuthentication no, with key-based login",
+    "Changing the banner",
+    "Allowing root login",
+    "Enabling X11 forwarding"
+   ],
+   "correct": 0,
+   "explanation": "Keys only."
+  },
+  {
+   "type": "single",
+   "prompt": "Ping works through a new VPN, but large downloads hang. Fix with:",
+   "options": [
+    "MSS clamping / correct tunnel MTU and allowing ICMP fragmentation-needed",
+    "A new DNS server",
+    "Longer DHCP leases",
+    "Disabling TLS"
+   ],
+   "correct": 0,
+   "explanation": "PMTUD black hole."
+  },
+  {
+   "type": "single",
+   "prompt": "Health checks are green but users get errors from one back end. The likely problem:",
+   "options": [
+    "The health check is too shallow",
+    "DNS TTL too long",
+    "NTP drift",
+    "SMB version"
+   ],
+   "correct": 0,
+   "explanation": "Test real functionality."
+  },
+  {
+   "type": "single",
+   "prompt": "A single TCP transfer over 120 ms RTT is slow despite a 1 Gbit/s link. A likely limit is:",
+   "options": [
+    "Window size and packet loss",
+    "The disk colour",
+    "DHCP",
+    "SPF"
+   ],
+   "correct": 0,
+   "explanation": "BDP and Mathis."
+  },
+  {
+   "type": "single",
+   "prompt": "The most useful first question in many incidents is:",
+   "options": [
+    "What changed?",
+    "Who is to blame?",
+    "Should we reboot everything?",
+    "Is it Friday?"
+   ],
+   "correct": 0,
+   "explanation": "Changes cause many incidents."
+  }
+ ]
+}
