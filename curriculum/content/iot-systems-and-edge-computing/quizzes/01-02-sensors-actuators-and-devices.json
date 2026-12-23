@@ -1,0 +1,7 @@
+{"title":"Check yourself: sensors and devices","pass_mark":70,"questions":[
+{"type":"single","prompt":"A display showing 0.01 °C steps describes:","options":["Accuracy","Resolution","Drift","Range"],"correct":1,"explanation":"Smallest step, not truth."},
+{"type":"single","prompt":"Which is best for a battery sensor node?","options":["A Linux SBC","A low-power microcontroller","A desktop PC","A GPU"],"correct":1,"explanation":"µA sleep current."},
+{"type":"single","prompt":"To capture a 1 kHz vibration you must sample faster than:","options":["500 Hz","1 kHz","2 kHz","10 Hz"],"correct":2,"explanation":"Nyquist."},
+{"type":"single","prompt":"In the example, which summary rejected the 48.7 °C glitch?","options":["Mean","Median","Maximum","Sum"],"correct":1,"explanation":"Robust to spikes."},
+{"type":"single","prompt":"Calibration corrects:","options":["Radio range","Offset and gain against a reference","Battery life","Firmware bugs"],"correct":1,"explanation":"Measurement errors."},
+{"type":"truefalse","prompt":"Actuators should have a defined safe state on power or connection loss.","correct":true,"explanation":"Safety."}]}

@@ -2713,9 +2713,7 @@
      "course": "embedded-systems-programming"
     },
     {
-     "title": "IoT systems and edge computing",
-     "division": "iot-edge-computing",
-     "note": "Coming soon."
+     "course": "iot-systems-and-edge-computing"
     },
     {
      "course": "cloud-fundamentals",
@@ -3226,9 +3224,7 @@
      "optional": true
     },
     {
-     "title": "IoT systems and edge computing",
-     "division": "iot-edge-computing",
-     "note": "Coming soon."
+     "course": "iot-systems-and-edge-computing"
     },
     {
      "title": "Industrial control systems and OT security",

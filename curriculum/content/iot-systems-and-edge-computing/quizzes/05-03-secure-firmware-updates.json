@@ -1,0 +1,7 @@
+{"title":"Check yourself: firmware updates","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why isn't a checksum alone enough to protect updates?","options":["It's too slow","Attackers can recompute it for modified firmware","It's too long","It breaks MQTT"],"correct":1,"explanation":"Need a signature."},
+{"type":"single","prompt":"What did the device do with the edited manifest (version 999)?","options":["Installed it","Rejected it: bad signature","Rolled back","Rebooted"],"correct":1,"explanation":"Manifest is signed."},
+{"type":"single","prompt":"Anti-rollback prevents:","options":["New features","Installing older, vulnerable firmware","Power loss","Encryption"],"correct":1,"explanation":"Monotonic version."},
+{"type":"single","prompt":"A/B partitions help because:","options":["They double speed","A failed update can revert to the previous working image","They store videos","They remove signing"],"correct":1,"explanation":"Safe to fail."},
+{"type":"single","prompt":"The safest rollout pattern is:","options":["100% at once","Canary then staged percentages with health checks","Only on Fridays","Never update"],"correct":1,"explanation":"Limit blast radius."},
+{"type":"truefalse","prompt":"Firmware signing keys should be protected in HSMs.","correct":true,"explanation":"Fleet-wide impact if stolen."}]}

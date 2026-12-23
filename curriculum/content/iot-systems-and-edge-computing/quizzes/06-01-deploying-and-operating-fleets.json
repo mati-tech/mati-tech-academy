@@ -1,0 +1,7 @@
+{"title":"Check yourself: fleet operations","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why run a pilot before scaling?","options":["Marketing","To measure real battery life, completeness and failures","It's required by MQTT","To skip installation"],"correct":1,"explanation":"Evidence before scale."},
+{"type":"single","prompt":"Many devices with high reset counts on the same firmware suggest:","options":["Bad weather","A firmware bug","Good health","Strong signal"],"correct":1,"explanation":"Crash loop."},
+{"type":"single","prompt":"A completeness drop at one site only most likely points to:","options":["All devices failing individually","Shared infrastructure like a gateway","The cloud worldwide","Daylight saving"],"correct":1,"explanation":"Site-wide cause."},
+{"type":"single","prompt":"What should installers record?","options":["Nothing","Device ID, location, mounting and photo","Only the date","Their password"],"correct":1,"explanation":"Find devices later."},
+{"type":"single","prompt":"Alerting should focus on:","options":["Every single device event","Fleet-level symptoms","Nothing","Only battery"],"correct":1,"explanation":"Avoid alert storms."},
+{"type":"truefalse","prompt":"Device health (battery, signal, resets) should be monitored, not just sensor data.","correct":true,"explanation":"Treat devices like servers."}]}

@@ -1,0 +1,186 @@
+{
+ "title": "Final quiz: IoT systems and edge computing",
+ "pass_mark": 70,
+ "questions": [
+  {
+   "type": "single",
+   "prompt": "A battery sensor's average current is dominated by sleep current. What does this mean for design?",
+   "options": [
+    "Sleep current doesn't matter",
+    "Low sleep current is critical for battery life",
+    "Use Wi-Fi always",
+    "Transmit more often"
+   ],
+   "correct": 1,
+   "explanation": "Sleep dominates the average."
+  },
+  {
+   "type": "single",
+   "prompt": "Which connectivity suits many battery sensors in a building with a smart-home ecosystem?",
+   "options": [
+    "5G",
+    "Thread mesh (Matter)",
+    "Ethernet",
+    "Satellite"
+   ],
+   "correct": 1,
+   "explanation": "Low-power IPv6 mesh."
+  },
+  {
+   "type": "single",
+   "prompt": "In LoRaWAN, moving from SF7 to SF12:",
+   "options": [
+    "Shortens airtime",
+    "Increases range but multiplies airtime",
+    "Changes nothing",
+    "Encrypts data"
+   ],
+   "correct": 1,
+   "explanation": "Range vs airtime."
+  },
+  {
+   "type": "single",
+   "prompt": "The MQTT filter 'site/+/gh1/#' matches:",
+   "options": [
+    "site/kazan/gh1/sensor/temp",
+    "site/kazan/gh2/status",
+    "farm/kazan/gh1",
+    "site/gh1"
+   ],
+   "correct": 0,
+   "explanation": "+ is one level, # the rest."
+  },
+  {
+   "type": "single",
+   "prompt": "A device publishes 'offline' via the broker when it disconnects unexpectedly. This uses:",
+   "options": [
+    "Retained messages only",
+    "Last Will and Testament",
+    "QoS 2",
+    "Shared subscriptions"
+   ],
+   "correct": 1,
+   "explanation": "Broker-sent will."
+  },
+  {
+   "type": "single",
+   "prompt": "A safety trip within 1 second should be implemented:",
+   "options": [
+    "In the cloud",
+    "In the local controller",
+    "In a dashboard",
+    "In ERP"
+   ],
+   "correct": 1,
+   "explanation": "Latency and offline."
+  },
+  {
+   "type": "single",
+   "prompt": "Why keep a heartbeat with report-on-change?",
+   "options": [
+    "To use bandwidth",
+    "So silence from a dead device isn't mistaken for a stable value",
+    "Required by LoRa",
+    "For encryption"
+   ],
+   "correct": 1,
+   "explanation": "Distinguish dead from stable."
+  },
+  {
+   "type": "single",
+   "prompt": "int8 quantisation of a model typically:",
+   "options": [
+    "Increases size 4×",
+    "Reduces size about 4× with small accuracy loss",
+    "Removes the need for testing",
+    "Requires the cloud"
+   ],
+   "correct": 1,
+   "explanation": "TinyML optimisation."
+  },
+  {
+   "type": "single",
+   "prompt": "A device shadow lets you:",
+   "options": [
+    "Encrypt firmware",
+    "Configure devices that are asleep or offline",
+    "Replace sensors",
+    "Train models"
+   ],
+   "correct": 1,
+   "explanation": "Desired state waits."
+  },
+  {
+   "type": "single",
+   "prompt": "After resampling, an outage should appear as:",
+   "options": [
+    "Interpolated values without marking",
+    "Windows with zero count",
+    "Zeros",
+    "Duplicate readings"
+   ],
+   "correct": 1,
+   "explanation": "Show gaps honestly."
+  },
+  {
+   "type": "single",
+   "prompt": "The first provision of ETSI EN 303 645 is:",
+   "options": [
+    "Use TLS 1.0",
+    "No universal default passwords",
+    "Use Zigbee",
+    "Store data in the cloud"
+   ],
+   "correct": 1,
+   "explanation": "Basis of PSTI and others."
+  },
+  {
+   "type": "single",
+   "prompt": "The best device identity is:",
+   "options": [
+    "A shared key",
+    "A per-device certificate with key in a secure element",
+    "A serial number",
+    "A MAC address"
+   ],
+   "correct": 1,
+   "explanation": "Non-extractable unique identity."
+  },
+  {
+   "type": "single",
+   "prompt": "Which combination makes firmware updates safe?",
+   "options": [
+    "Checksums and 100% rollout",
+    "Signed manifests, anti-rollback, A/B slots and staged rollouts",
+    "HTTP downloads",
+    "Manual USB updates only"
+   ],
+   "correct": 1,
+   "explanation": "Authentic and safe to fail."
+  },
+  {
+   "type": "single",
+   "prompt": "Many devices at one site go offline at the same time. First suspect:",
+   "options": [
+    "Each device's battery",
+    "Shared infrastructure like the gateway or backhaul",
+    "The cloud provider worldwide",
+    "Daylight saving"
+   ],
+   "correct": 1,
+   "explanation": "Site-wide cause."
+  },
+  {
+   "type": "single",
+   "prompt": "Connecting cloud analytics to a plant safely means:",
+   "options": [
+    "Exposing PLCs to the internet",
+    "Outbound-only flows through an industrial DMZ, read-only by default",
+    "Writing setpoints from the cloud freely",
+    "Disabling OT monitoring"
+   ],
+   "correct": 1,
+   "explanation": "Purdue model and IEC 62443."
+  }
+ ]
+}

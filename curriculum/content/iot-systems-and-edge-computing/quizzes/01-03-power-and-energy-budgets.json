@@ -1,0 +1,7 @@
+{"title":"Check yourself: power budgets","pass_mark":70,"questions":[
+{"type":"single","prompt":"Battery life is roughly:","options":["Capacity × current","Usable capacity ÷ average current","Voltage × time","Peak current ÷ capacity"],"correct":1,"explanation":"Average current matters."},
+{"type":"single","prompt":"In the example, increasing sleep current to 0.2 mA:","options":["Barely mattered","Cut battery life several times over","Doubled life","Had no effect"],"correct":1,"explanation":"Sleep dominates time."},
+{"type":"single","prompt":"Why is Wi-Fi often costly for battery nodes?","options":["It's slow","Connecting and TLS handshakes take seconds at high current","It has no sleep mode","It's illegal"],"correct":1,"explanation":"Connection overhead."},
+{"type":"single","prompt":"Solar-powered nodes should be sized for:","options":["Summer","Winter and several cloudy days","Spring only","Lab conditions"],"correct":1,"explanation":"Worst season."},
+{"type":"single","prompt":"Which tool measures a board's real current profile?","options":["Multimeter only","A power profiler such as PPK2 or Joulescope","A thermometer","An oscilloscope probe on Wi-Fi"],"correct":1,"explanation":"Measure, don't guess."},
+{"type":"truefalse","prompt":"Reporting less often is one of the most effective ways to save energy.","correct":true,"explanation":"Fewer radio wake-ups."}]}

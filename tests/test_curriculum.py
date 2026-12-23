@@ -283,6 +283,9 @@ def test_real_content_is_valid():
     helpdesk = contents["help-desk-practice-and-itsm"]
     assert len(helpdesk.lessons) == 18 and all(l.quiz for l in helpdesk.lessons) and helpdesk.capstone
     assert sum(1 for l in helpdesk.lessons if l.practice) == 6
+    iotedge = contents["iot-systems-and-edge-computing"]
+    assert len(iotedge.lessons) == 18 and all(l.quiz for l in iotedge.lessons) and iotedge.capstone
+    assert sum(1 for l in iotedge.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

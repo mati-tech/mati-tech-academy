@@ -1,0 +1,7 @@
+{"title":"Check yourself: messaging protocols","pass_mark":70,"questions":[
+{"type":"single","prompt":"In MQTT, '+' in a topic filter matches:","options":["Any number of levels","Exactly one level","Only numbers","Nothing"],"correct":1,"explanation":"# matches many levels."},
+{"type":"single","prompt":"Did the filter '#' match '$SYS/broker/clients/connected'?","options":["Yes","No, $ topics aren't matched by first-level wildcards","Only with QoS 2","Only if retained"],"correct":1,"explanation":"Reserved topics."},
+{"type":"single","prompt":"Which QoS may deliver duplicates?","options":["QoS 0","QoS 1","QoS 2","None"],"correct":1,"explanation":"At least once."},
+{"type":"single","prompt":"A message the broker keeps and gives to new subscribers is:","options":["A will","A retained message","A session","A shared subscription"],"correct":1,"explanation":"Current state."},
+{"type":"single","prompt":"How much smaller was the packed payload than JSON?","options":["The same","About 5× smaller","10% smaller","Larger"],"correct":1,"explanation":"12 vs ~66 bytes."},
+{"type":"truefalse","prompt":"CoAP typically runs over UDP.","correct":true,"explanation":"With DTLS for security."}]}

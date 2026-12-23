@@ -1,0 +1,7 @@
+{"title":"Check yourself: edge processing","pass_mark":70,"questions":[
+{"type":"single","prompt":"A deadband sends data:","options":["Every second","Only when the value changes significantly","Never","Only at night"],"correct":1,"explanation":"Report on change."},
+{"type":"single","prompt":"Why add heartbeats to report-on-change devices?","options":["Decoration","So a dead device isn't mistaken for a stable value","To use more data","Required by Wi-Fi"],"correct":1,"explanation":"Silence must mean something."},
+{"type":"single","prompt":"Why send min and max with averages?","options":["They're free","Averages hide peaks like the door-open event","For colours","Required by MQTT"],"correct":1,"explanation":"Keep the shape."},
+{"type":"single","prompt":"Why not update the baseline with anomalous readings?","options":["Speed","Otherwise the baseline absorbs the anomaly and stops alarming","Memory","It's illegal"],"correct":1,"explanation":"Robust baselines."},
+{"type":"single","prompt":"Hysteresis prevents:","options":["Battery drain","Alarm flapping around a threshold","Packet loss","Calibration errors"],"correct":1,"explanation":"Different enter/exit thresholds."},
+{"type":"truefalse","prompt":"For high-rate vibration, sending features instead of raw waveforms saves bandwidth.","correct":true,"explanation":"RMS, peaks, bands."}]}

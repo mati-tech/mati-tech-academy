@@ -1,0 +1,7 @@
+{"title":"Check yourself: short-range wireless","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is best for a battery sensor sending data to a phone app?","options":["Wi-Fi","BLE","Ethernet","5G"],"correct":1,"explanation":"Low power, phones support it."},
+{"type":"single","prompt":"Thread is:","options":["A cellular standard","An IPv6 mesh over 802.15.4","A Wi-Fi version","A cable type"],"correct":1,"explanation":"Low-power mesh."},
+{"type":"single","prompt":"In a mesh network, which devices usually act as routers?","options":["Battery devices","Mains-powered devices","Phones only","None"],"correct":1,"explanation":"Batteries sleep."},
+{"type":"single","prompt":"Matter runs over:","options":["Only Zigbee","Wi-Fi, Thread and Ethernet","LoRaWAN","NFC"],"correct":1,"explanation":"IP-based transports."},
+{"type":"single","prompt":"Which technology gives centimetre-level indoor positioning?","options":["Zigbee","UWB","NFC","Wi-Fi 4"],"correct":1,"explanation":"Ultra-wideband."},
+{"type":"truefalse","prompt":"Radio range should be tested in the real building, not just in the lab.","correct":true,"explanation":"Walls and metal matter."}]}

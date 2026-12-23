@@ -1,0 +1,7 @@
+{"title":"Check yourself: industrial IoT","pass_mark":70,"questions":[
+{"type":"single","prompt":"In OT, the top priorities are usually:","options":["Confidentiality first","Safety and availability","Marketing","Speed of patching"],"correct":1,"explanation":"Different from IT."},
+{"type":"single","prompt":"Modbus provides:","options":["Strong encryption","No authentication or encryption","Certificates","Information models"],"correct":1,"explanation":"Old and simple."},
+{"type":"single","prompt":"What caused the nonsense voltage value in the example?","options":["A broken meter","Swapped word order","Wrong unit","Network loss"],"correct":1,"explanation":"Byte/word order matters."},
+{"type":"single","prompt":"Cloud analytics should connect to plant data through:","options":["Direct internet access to PLCs","The industrial DMZ with outbound-only flows","Telnet","USB sticks only"],"correct":1,"explanation":"Purdue model."},
+{"type":"single","prompt":"Which standard family defines zones and conduits?","options":["IEC 62443","ISO 27701","PCI DSS","GDPR"],"correct":0,"explanation":"Industrial security."},
+{"type":"truefalse","prompt":"OPC UA has built-in security features such as certificates and encryption.","correct":true,"explanation":"Unlike Modbus."}]}

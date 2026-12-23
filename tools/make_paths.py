@@ -38,6 +38,7 @@ EXISTING = {
     "react": "building-apps-with-react",
     "pandas": "data-analysis-with-pandas",
     "helpdesk": "help-desk-practice-and-itsm",
+    "iot": "iot-systems-and-edge-computing",
 }
 
 PLANNED = {

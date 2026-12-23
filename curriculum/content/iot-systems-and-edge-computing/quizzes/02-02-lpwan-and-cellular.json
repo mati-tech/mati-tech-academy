@@ -1,0 +1,7 @@
+{"title":"Check yourself: LPWAN","pass_mark":70,"questions":[
+{"type":"single","prompt":"LoRaWAN uses:","options":["Licensed operator spectrum","Unlicensed sub-GHz bands","5 GHz Wi-Fi","Fibre"],"correct":1,"explanation":"868/915 MHz."},
+{"type":"single","prompt":"A higher spreading factor gives:","options":["Shorter range and shorter airtime","Longer range but much longer airtime","No change","Higher data rate"],"correct":1,"explanation":"Range vs airtime."},
+{"type":"single","prompt":"About how long was a 12-byte payload on air at SF12?","options":["6 ms","60 ms","Over 1.4 seconds","10 seconds"],"correct":2,"explanation":"Exponential growth."},
+{"type":"single","prompt":"Which suits moving trackers best?","options":["NB-IoT without handover","LTE-M","Zigbee","NFC"],"correct":1,"explanation":"Mobility support."},
+{"type":"single","prompt":"LoRaWAN Class A devices:","options":["Listen all the time","Open short receive windows only after sending","Need mains power","Can't receive"],"correct":1,"explanation":"Lowest power."},
+{"type":"truefalse","prompt":"Network shutdowns (like 2G/3G sunsets) are a risk for long-lived devices.","correct":true,"explanation":"Plan for lifetime."}]}

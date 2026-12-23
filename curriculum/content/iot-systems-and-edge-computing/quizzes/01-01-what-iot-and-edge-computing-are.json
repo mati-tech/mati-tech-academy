@@ -1,0 +1,7 @@
+{"title":"Check yourself: IoT and edge","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is a main reason to process data at the edge?","options":["To use more bandwidth","Low latency and less data to send","Cloud is always faster","To avoid security"],"correct":1,"explanation":"Latency, bandwidth, resilience, privacy."},
+{"type":"single","prompt":"In an IoT system, commands such as 'open valve' flow:","options":["Up from devices","Down to devices","Only between clouds","Nowhere"],"correct":1,"explanation":"Telemetry up, commands down."},
+{"type":"single","prompt":"Smart water meters typically need:","options":["Mains power","10+ year battery life and deep indoor coverage","4K video","Wi-Fi only"],"correct":1,"explanation":"Utility constraints."},
+{"type":"single","prompt":"Which layer typically holds the device registry and OTA updates?","options":["Device","Network","Platform / cloud","Sensor"],"correct":2,"explanation":"Device management."},
+{"type":"single","prompt":"A common mistake is:","options":["Planning updates","Sending all raw data to the cloud by default","Using unique identities","Considering lifetime"],"correct":1,"explanation":"Costly and slow."},
+{"type":"truefalse","prompt":"Security and device management cut across all IoT layers.","correct":true,"explanation":"Not a single layer."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: platforms","pass_mark":70,"questions":[
+{"type":"single","prompt":"A device shadow stores:","options":["Only firmware","Desired and reported state","Passwords","Videos"],"correct":1,"explanation":"Synchronised on reconnect."},
+{"type":"single","prompt":"In the example, what remained pending after config sync?","options":["Nothing","The firmware version","The LED","Battery"],"correct":1,"explanation":"Firmware goes through OTA."},
+{"type":"single","prompt":"Why is the shadow pattern useful?","options":["It saves screen space","It lets you configure sleeping or offline devices","It replaces encryption","It's required by Wi-Fi"],"correct":1,"explanation":"Changes wait until wake-up."},
+{"type":"single","prompt":"Which provisioning practice is forbidden by several laws?","options":["Unique certificates","The same default password in every device","Claim codes","Secure elements"],"correct":1,"explanation":"PSTI, CRA."},
+{"type":"single","prompt":"What should decommissioning include?","options":["Nothing","Revoking credentials and wiping data","Painting the device","A firmware downgrade"],"correct":1,"explanation":"Avoid forgotten devices."},
+{"type":"truefalse","prompt":"Google's retirement of Cloud IoT Core shows why portability matters.","correct":true,"explanation":"Avoid lock-in."}]}

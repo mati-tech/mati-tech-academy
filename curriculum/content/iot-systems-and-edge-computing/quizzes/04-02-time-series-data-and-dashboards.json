@@ -1,0 +1,7 @@
+{"title":"Check yourself: time series","pass_mark":70,"questions":[
+{"type":"single","prompt":"Timestamps should be stored in:","options":["Local time with DST","UTC, timezone-aware","Text without zone","Unix minutes only in local time"],"correct":1,"explanation":"Convert for display."},
+{"type":"single","prompt":"How was the 85 °C glitch handled in the example?","options":["Averaged in","Removed by a plausibility rule","Interpolated","Kept as an alarm"],"correct":1,"explanation":"Filter, don't smooth."},
+{"type":"single","prompt":"How did the outage appear after resampling?","options":["As interpolated values","As windows with count 0","As zeros","It disappeared"],"correct":1,"explanation":"Honest gaps."},
+{"type":"single","prompt":"Continuous aggregates are used to:","options":["Encrypt data","Keep lower-resolution summaries for long periods","Delete metadata","Send commands"],"correct":1,"explanation":"Downsampling."},
+{"type":"single","prompt":"Late and duplicate messages are best handled with:","options":["Ignoring them","Upserts keyed on device and time","Restarting devices","Local time"],"correct":1,"explanation":"Idempotent writes."},
+{"type":"truefalse","prompt":"Dashboards should show data quality such as stale data and gaps.","correct":true,"explanation":"Flat lines can mean dead sensors."}]}

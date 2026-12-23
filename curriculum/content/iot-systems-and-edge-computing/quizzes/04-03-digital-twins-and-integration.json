@@ -1,0 +1,7 @@
+{"title":"Check yourself: twins and integration","pass_mark":70,"questions":[
+{"type":"single","prompt":"A digital twin should primarily model:","options":["Only sensors","Real assets and their relationships","3D graphics only","Passwords"],"correct":1,"explanation":"Sensors change; assets persist."},
+{"type":"single","prompt":"A twin forecasting remaining useful life is at which level?","options":["Descriptive","Predictive","None","Physical"],"correct":1,"explanation":"Forecasting."},
+{"type":"single","prompt":"Why did the work-order event include an idempotency key?","options":["Encryption","So retries or re-sent alarms don't create duplicate work orders","For sorting","Required by JSON"],"correct":1,"explanation":"Both events had the same key."},
+{"type":"single","prompt":"Which system usually manages maintenance work orders?","options":["CMMS","DNS","BLE","CDN"],"correct":0,"explanation":"Maintenance management."},
+{"type":"single","prompt":"Mapping device IDs to ERP equipment numbers is an issue of:","options":["Identity mapping","Power","Radio","Quantisation"],"correct":0,"explanation":"Single source of truth."},
+{"type":"truefalse","prompt":"IoT value often comes from actions in business systems, not dashboards alone.","correct":true,"explanation":"Integration matters."}]}

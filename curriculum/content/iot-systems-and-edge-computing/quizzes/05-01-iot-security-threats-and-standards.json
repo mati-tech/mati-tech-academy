@@ -1,0 +1,7 @@
+{"title":"Check yourself: IoT threats","pass_mark":70,"questions":[
+{"type":"single","prompt":"The Mirai botnet mainly spread by:","options":["Zero-day exploits in TLS","Default usernames and passwords","Physical theft","Phishing emails"],"correct":1,"explanation":"About 60 default pairs."},
+{"type":"single","prompt":"The first provision of ETSI EN 303 645 is:","options":["Use Wi-Fi 6","No universal default passwords","Use MQTT","Install antivirus"],"correct":1,"explanation":"Basis of laws."},
+{"type":"single","prompt":"Which law requires published support periods for consumer devices in the UK?","options":["GDPR","PSTI Act","HIPAA","SOX"],"correct":1,"explanation":"In force 2024."},
+{"type":"single","prompt":"Which standard family covers industrial automation security?","options":["IEC 62443","ISO 9001","PCI DSS","HL7"],"correct":0,"explanation":"Industrial."},
+{"type":"single","prompt":"Why is a flat network dangerous with IoT?","options":["It's slower","A compromised device can reach other systems","It costs more","It breaks MQTT"],"correct":1,"explanation":"Lateral movement."},
+{"type":"truefalse","prompt":"Many IoT breaches happen through cloud APIs and mobile apps, not just the device.","correct":true,"explanation":"Threat model everything."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: edge vs cloud","pass_mark":70,"questions":[
+{"type":"single","prompt":"A safety shutdown within milliseconds should run:","options":["In the cloud","Locally on the device or controller","In a monthly report","On a phone"],"correct":1,"explanation":"Latency and offline."},
+{"type":"single","prompt":"Training ML models on fleet-wide history is best done:","options":["On each sensor","In the cloud","On a gateway only","Nowhere"],"correct":1,"explanation":"Compute and data."},
+{"type":"single","prompt":"In the store-and-forward demo, how many readings were lost?","options":["0","3","5","7"],"correct":1,"explanation":"The oldest three were dropped when the 5-item buffer filled."},
+{"type":"single","prompt":"Why use durable storage for gateway buffers?","options":["Speed","So reboots don't lose unsent data","Required by MQTT","To save power"],"correct":1,"explanation":"Survive restarts."},
+{"type":"single","prompt":"Timestamps should be assigned:","options":["When data arrives in the cloud","At measurement time","Never","By the dashboard"],"correct":1,"explanation":"Accurate time series."},
+{"type":"truefalse","prompt":"Edge gateways themselves need updates and monitoring.","correct":true,"explanation":"Manage the edge."}]}

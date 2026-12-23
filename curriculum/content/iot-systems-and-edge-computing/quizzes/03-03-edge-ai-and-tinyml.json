@@ -1,0 +1,7 @@
+{"title":"Check yourself: edge AI","pass_mark":70,"questions":[
+{"type":"single","prompt":"TinyML means:","options":["Training huge models","Running ML on microcontrollers","Using small screens","Cloud ML"],"correct":1,"explanation":"Kilobytes of memory."},
+{"type":"single","prompt":"int8 quantisation reduces weight size from float32 by about:","options":["2×","4×","10×","No change"],"correct":1,"explanation":"32 → 8 bits."},
+{"type":"single","prompt":"In the example, int8 accuracy compared with float32 was:","options":["Much worse","About the same","Higher by 20%","Zero"],"correct":1,"explanation":"Little loss."},
+{"type":"single","prompt":"Why collect training data on the real device?","options":["It's cheaper","Placement, noise and environment affect the signals","Lab data is illegal","For speed"],"correct":1,"explanation":"Field accuracy."},
+{"type":"single","prompt":"A privacy benefit of edge AI is:","options":["More data sent","Raw audio or video can stay on the device","No encryption needed","Faster Wi-Fi"],"correct":1,"explanation":"Send only results."},
+{"type":"truefalse","prompt":"Safety-critical decisions should combine ML with simple sanity rules.","correct":true,"explanation":"Don't rely on ML alone."}]}

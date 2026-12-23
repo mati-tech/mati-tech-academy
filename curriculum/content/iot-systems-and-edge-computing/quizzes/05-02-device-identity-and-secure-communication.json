@@ -1,0 +1,7 @@
+{"title":"Check yourself: device identity","pass_mark":70,"questions":[
+{"type":"single","prompt":"The strongest device identity option is:","options":["A shared API key","A per-device certificate with the key in a secure element","A password in the firmware","The MAC address"],"correct":1,"explanation":"Non-extractable key."},
+{"type":"single","prompt":"In mutual TLS:","options":["Only the server authenticates","Both client and server present certificates","No encryption is used","Only passwords are used"],"correct":1,"explanation":"Both sides."},
+{"type":"single","prompt":"What happened to the certificate signed by a different key?","options":["It was accepted","Verification failed","It became the CA","It expired"],"correct":1,"explanation":"Not signed by the trusted CA."},
+{"type":"single","prompt":"The device's identity on the platform should come from:","options":["A field in each message","Its certificate","Its IP address","The dashboard"],"correct":1,"explanation":"Authenticated identity."},
+{"type":"single","prompt":"If one device's key is extracted and you use per-device certificates:","options":["All devices are compromised","Only that device is affected; revoke it","Nothing can be done","The CA must be public"],"correct":1,"explanation":"Limited blast radius."},
+{"type":"truefalse","prompt":"Devices should validate the server's certificate.","correct":true,"explanation":"Prevent server impersonation."}]}

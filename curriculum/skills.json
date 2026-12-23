@@ -1433,5 +1433,26 @@
   "school": "it-support-it-administration",
   "description": "Diagnoses and resolves common account, device, network, email, printing and software issues methodically, locally and remotely.",
   "evidence": "Resolves a set of realistic support scenarios with documented steps."
+ },
+ {
+  "slug": "iot-architecture-connectivity",
+  "name": "IoT architecture and connectivity",
+  "school": "iot-edge-computing",
+  "description": "Designs IoT systems from sensors to applications, choosing devices, power budgets, wireless technologies and messaging protocols.",
+  "evidence": "Designs and justifies an IoT architecture for a real use case."
+ },
+ {
+  "slug": "edge-data-processing",
+  "name": "Edge and IoT data processing",
+  "school": "iot-edge-computing",
+  "description": "Processes data at the edge and in platforms: filtering, aggregation, anomaly detection, TinyML, time-series storage, dashboards and integration.",
+  "evidence": "Builds an edge-to-cloud data pipeline with dashboards and alerts."
+ },
+ {
+  "slug": "iot-security-operations",
+  "name": "IoT security and fleet operations",
+  "school": "iot-edge-computing",
+  "description": "Secures devices with unique identities, TLS and signed updates, and deploys, monitors and maintains fleets including industrial systems.",
+  "evidence": "Implements secure provisioning and OTA updates for a device fleet."
  }
 ]

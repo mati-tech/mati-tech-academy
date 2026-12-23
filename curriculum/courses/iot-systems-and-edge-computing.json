@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "slug": "iot-systems-and-edge-computing",
+ "title": "IoT Systems and Edge Computing",
+ "division": "iot-edge-computing",
+ "level": "intermediate",
+ "summary": "Design connected systems from sensor to cloud: devices and power budgets, BLE, Wi-Fi, Thread, LoRaWAN and NB-IoT, MQTT and CoAP, edge processing and TinyML, IoT platforms, time-series data, digital twins, device identity, secure OTA updates, fleet operations and industrial IoT.",
+ "audience": "Developers and engineers who know embedded basics and networking and want to build complete IoT and edge solutions.",
+ "outcomes": [
+  "Design IoT architectures from devices to applications",
+  "Choose connectivity and protocols for range, power and data needs",
+  "Process data at the edge and decide what to send to the cloud",
+  "Store, visualise and integrate device data",
+  "Secure devices with identity, encryption and signed updates",
+  "Deploy and operate fleets, including industrial systems"
+ ],
+ "tools": [
+  "Python 3 (simulations and edge code)",
+  "An MQTT broker such as Mosquitto",
+  "ESP32 or Raspberry Pi (optional hardware)",
+  "Node-RED or Grafana",
+  "A time-series database such as InfluxDB or TimescaleDB"
+ ],
+ "tags": [
+  "iot",
+  "edge computing",
+  "mqtt",
+  "lorawan",
+  "embedded",
+  "iiot"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "embedded-systems-programming",
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "MQTT Version 5.0 (OASIS Standard)",
+   "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html"
+  },
+  {
+   "title": "LoRa Alliance: LoRaWAN specifications",
+   "url": "https://lora-alliance.org/lorawan-for-developers/"
+  },
+  {
+   "title": "ETSI EN 303 645: Cyber security for consumer IoT",
+   "url": "https://www.etsi.org/technologies/consumer-iot-security"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What IoT and edge computing are",
+     "objectives": [
+      "Describe IoT architecture layers",
+      "Explain where edge computing fits",
+      "Recognise typical IoT use cases"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Sensors, actuators and devices",
+     "objectives": [
+      "Choose sensors and actuators",
+      "Compare microcontrollers and single-board computers",
+      "Handle signals, sampling and calibration"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Power and energy budgets",
+     "objectives": [
+      "Estimate battery life from duty cycles",
+      "Use sleep modes",
+      "Choose power sources and energy harvesting"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Connectivity",
+   "lessons": [
+    {
+     "title": "Short-range wireless",
+     "objectives": [
+      "Compare BLE, Wi-Fi, Zigbee and Thread",
+      "Explain Matter for smart homes",
+      "Choose topologies"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "LPWAN and cellular",
+     "objectives": [
+      "Explain LoRaWAN, NB-IoT and LTE-M",
+      "Calculate airtime and duty-cycle limits",
+      "Choose long-range connectivity"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "IoT messaging protocols",
+     "objectives": [
+      "Use MQTT topics, QoS and retained messages",
+      "Compare MQTT, CoAP and HTTP",
+      "Design topic and payload schemes"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Edge computing",
+   "lessons": [
+    {
+     "title": "Edge versus cloud",
+     "objectives": [
+      "Decide what runs at the edge",
+      "Design gateways",
+      "Handle offline operation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Processing data at the edge",
+     "objectives": [
+      "Filter, aggregate and compress data",
+      "Detect anomalies locally",
+      "Reduce bandwidth and cost"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Edge AI and TinyML",
+     "objectives": [
+      "Explain on-device machine learning",
+      "Optimise models for small devices",
+      "Know the toolchains"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Platforms and data",
+   "lessons": [
+    {
+     "title": "IoT platforms and device management",
+     "objectives": [
+      "Compare IoT cloud and open-source platforms",
+      "Use device twins and shadows",
+      "Manage device configuration"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Time-series data and dashboards",
+     "objectives": [
+      "Store sensor data in time-series databases",
+      "Downsample and retain data",
+      "Build dashboards and alerts"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Digital twins and integration",
+     "objectives": [
+      "Model assets as digital twins",
+      "Integrate IoT data with business systems",
+      "Use rules engines and flows"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "lessons": [
+    {
+     "title": "IoT security threats and standards",
+     "objectives": [
+      "Recognise common IoT vulnerabilities",
+      "Apply ETSI EN 303 645 and the OWASP IoT Top 10",
+      "Threat-model a device"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Device identity and secure communication",
+     "objectives": [
+      "Give devices unique identities",
+      "Use TLS with certificates",
+      "Provision devices securely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Secure firmware updates",
+     "objectives": [
+      "Design OTA update systems",
+      "Sign and verify firmware",
+      "Handle rollback and failures"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Operations and industry",
+   "lessons": [
+    {
+     "title": "Deploying and operating fleets",
+     "objectives": [
+      "Plan installation and commissioning",
+      "Monitor fleet health",
+      "Manage the device lifecycle"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Industrial IoT",
+     "objectives": [
+      "Explain Modbus and OPC UA",
+      "Bridge OT and IT safely",
+      "Apply IIoT to predictive maintenance"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Design an IoT solution end to end",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}
