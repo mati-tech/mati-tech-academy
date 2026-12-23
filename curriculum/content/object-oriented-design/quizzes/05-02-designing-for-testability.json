@@ -1,0 +1,7 @@
+{"title":"Check yourself: testability","pass_mark":70,"questions":[
+{"type":"single","prompt":"Calling date.today() inside business logic makes tests:","options":["Faster","Depend on the real date; inject a clock instead","More reliable","Unnecessary"],"correct":1,"explanation":"Hidden dependency."},
+{"type":"single","prompt":"'Functional core, imperative shell' means:","options":["Everything is functional","Pure decision logic inside, I/O in a thin outer layer","No tests","Only shell scripts"],"correct":1,"explanation":"Easy unit tests for the core."},
+{"type":"single","prompt":"An in-memory repository used in tests is a:","options":["Dummy","Fake","Mock","Spy"],"correct":1,"explanation":"Working lightweight implementation."},
+{"type":"single","prompt":"Why avoid mocking everything?","options":["Mocks are slow","Tests couple to implementation and break on refactoring","Mocks are illegal","They catch too many bugs"],"correct":1,"explanation":"Prefer state-based tests."},
+{"type":"single","prompt":"'Don't mock what you don't own' suggests:","options":["Mock third-party APIs directly","Wrap third-party APIs in adapters and mock your port","Never use third-party code","Skip tests"],"correct":1,"explanation":"Test adapters with integration tests."},
+{"type":"truefalse","prompt":"Painful tests are often a signal of a design problem.","correct":true,"explanation":"Fix the design."}]}

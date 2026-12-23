@@ -1,0 +1,7 @@
+{"title":"Check yourself: behavioural patterns","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which pattern encapsulates interchangeable algorithms?","options":["Observer","Strategy","Composite","Singleton"],"correct":1,"explanation":"e.g. pricing rules."},
+{"type":"single","prompt":"Undo and redo are naturally implemented with:","options":["Command","Facade","Builder","Proxy"],"correct":0,"explanation":"Commands store what's needed to reverse."},
+{"type":"single","prompt":"Why does Delete store 'removed'?","options":["Logging","To restore the text on undo","Performance","It's required by Python"],"correct":1,"explanation":"Undo needs the old state."},
+{"type":"single","prompt":"A subject notifying subscribers without knowing them is:","options":["Observer","Visitor","Adapter","Template method"],"correct":0,"explanation":"Publish–subscribe."},
+{"type":"single","prompt":"Middleware pipelines are an example of:","options":["Chain of responsibility","Singleton","Flyweight","Builder"],"correct":0,"explanation":"Handlers in sequence."},
+{"type":"truefalse","prompt":"You should add patterns early for flexibility even without a current need.","correct":false,"explanation":"Refactor to patterns when needed."}]}

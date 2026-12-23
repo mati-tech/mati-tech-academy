@@ -1,0 +1,7 @@
+{"title":"Check yourself: creational patterns","pass_mark":70,"questions":[
+{"type":"single","prompt":"What do creational patterns address?","options":["Object creation","Sorting","Networking","UI layout"],"correct":0,"explanation":"How objects are created."},
+{"type":"single","prompt":"Which pattern creates families of related objects that must match?","options":["Builder","Abstract factory","Singleton","Prototype"],"correct":1,"explanation":"e.g. widget families."},
+{"type":"single","prompt":"A builder is most useful for:","options":["Objects with two fields","Complex objects with many optional parts and validation","Global access","Copying objects"],"correct":1,"explanation":"Step-by-step construction."},
+{"type":"single","prompt":"Main problem with singletons:","options":["They are slow","They are global state with hidden dependencies, hard to test","They use too much memory","They can't have methods"],"correct":1,"explanation":"Prefer injection."},
+{"type":"single","prompt":"Instead of a growing if/elif chain on a type string, a factory can use:","options":["More elifs","A registry mapping keys to constructors","Global variables","Inheritance from all classes"],"correct":1,"explanation":"Open for extension."},
+{"type":"truefalse","prompt":"Patterns should be applied as often as possible to make code professional.","correct":false,"explanation":"Only for real problems."}]}

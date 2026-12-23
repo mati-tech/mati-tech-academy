@@ -1272,5 +1272,26 @@
   "school": "game-engineering",
   "description": "Designs core loops and difficulty, playtests, optimises and publishes complete games.",
   "evidence": "Publishes a complete, playtested game with a design document."
+ },
+ {
+  "slug": "oo-modelling",
+  "name": "Object-oriented modelling",
+  "school": "software-engineering",
+  "description": "Models problems with well-encapsulated classes, abstractions, composition, polymorphism, UML and domain modelling.",
+  "evidence": "Designs and documents a domain model with clear responsibilities and diagrams."
+ },
+ {
+  "slug": "solid-design-principles",
+  "name": "SOLID design principles",
+  "school": "software-engineering",
+  "description": "Applies single responsibility, open–closed, Liskov, interface segregation and dependency inversion to keep code changeable and testable.",
+  "evidence": "Refactors a codebase to remove SOLID violations, with tests."
+ },
+ {
+  "slug": "design-patterns-refactoring",
+  "name": "Design patterns and refactoring",
+  "school": "software-engineering",
+  "description": "Uses creational, structural and behavioural patterns appropriately and refactors code smells safely.",
+  "evidence": "Improves a legacy module with patterns and step-by-step refactoring."
  }
 ]

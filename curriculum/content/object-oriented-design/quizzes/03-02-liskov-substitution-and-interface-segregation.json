@@ -1,0 +1,7 @@
+{"title":"Check yourself: LSP and ISP","pass_mark":70,"questions":[
+{"type":"single","prompt":"LSP requires that a subtype:","options":["Has more methods","Can replace its base type without breaking correctness","Is faster","Uses the same field names"],"correct":1,"explanation":"Honour the contract."},
+{"type":"single","prompt":"A subtype that accepts fewer inputs than its parent is:","options":["Strengthening preconditions: a violation","Fine","Weakening preconditions","ISP"],"correct":0,"explanation":"Clients may pass valid inputs that now fail."},
+{"type":"single","prompt":"Why did the mutable Square break stretch()?","options":["Bug in Python","Setting width also changed height, breaking the rectangle's contract","Area is wrong for squares","Floating point"],"correct":1,"explanation":"Broken postcondition."},
+{"type":"single","prompt":"ISP recommends:","options":["One big interface per system","Small client-specific interfaces","No interfaces","Abstract classes only"],"correct":1,"explanation":"Clients depend only on what they use."},
+{"type":"single","prompt":"An override that raises NotImplementedError often signals:","options":["Good design","A fat interface or LSP violation","Polymorphism","Encapsulation"],"correct":1,"explanation":"The abstraction is wrong."},
+{"type":"truefalse","prompt":"If something 'is a' something else in the real world, inheritance is always safe.","correct":false,"explanation":"Base inheritance on behaviour."}]}

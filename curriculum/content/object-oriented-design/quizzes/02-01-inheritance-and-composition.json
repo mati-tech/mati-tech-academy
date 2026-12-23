@@ -1,0 +1,7 @@
+{"title":"Check yourself: inheritance and composition","pass_mark":70,"questions":[
+{"type":"single","prompt":"Inheritance is most appropriate for:","options":["Reusing a few methods","True, substitutable is-a relationships","Every relationship","Database access"],"correct":1,"explanation":"Type relationships."},
+{"type":"single","prompt":"The fragile base class problem means:","options":["Base classes are slow","Changes in a parent unexpectedly break subclasses","Classes can't be deleted","Memory leaks"],"correct":1,"explanation":"Implementation coupling."},
+{"type":"single","prompt":"Why did InstrumentedSet miscount?","options":["A Python bug","It depended on how the parent implemented its methods","Sets are unordered","Composition"],"correct":1,"explanation":"|= bypassed add()."},
+{"type":"single","prompt":"Three channels × two schedules with composition needs about:","options":["6 subclasses","3 + 2 small classes","1 class","12 classes"],"correct":1,"explanation":"Variations combine."},
+{"type":"single","prompt":"Composition depends on collaborators':","options":["Private fields","Public interfaces","Source code","Parent classes"],"correct":1,"explanation":"Looser coupling."},
+{"type":"truefalse","prompt":"Subclassing list to make a Stack is a good way to protect stack behaviour.","correct":false,"explanation":"It exposes insert, sort, etc."}]}

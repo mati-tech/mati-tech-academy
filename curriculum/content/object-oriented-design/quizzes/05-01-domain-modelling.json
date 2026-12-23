@@ -1,0 +1,7 @@
+{"title":"Check yourself: domain modelling","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is best modelled as a value object?","options":["A student","Money (amount and currency)","An order","A bank account"],"correct":1,"explanation":"Defined by values, immutable."},
+{"type":"single","prompt":"An entity is distinguished by:","options":["Its values","Its identity","Being immutable","Having no methods"],"correct":1,"explanation":"Identity persists."},
+{"type":"single","prompt":"Changes to an aggregate should go through:","options":["Any object inside","The aggregate root","The database directly","A global"],"correct":1,"explanation":"Root enforces invariants."},
+{"type":"single","prompt":"How should one aggregate refer to another?","options":["By holding the full object graph","By ID","By copying it","By inheritance"],"correct":1,"explanation":"Keeps boundaries small."},
+{"type":"single","prompt":"Using strings and floats for emails and money everywhere is:","options":["Ubiquitous language","Primitive obsession","Encapsulation","DDD"],"correct":1,"explanation":"Introduce value objects."},
+{"type":"truefalse","prompt":"The same word can mean different things in different bounded contexts.","correct":true,"explanation":"e.g. 'account'."}]}

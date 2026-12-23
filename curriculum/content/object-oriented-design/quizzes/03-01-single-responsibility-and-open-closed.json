@@ -1,0 +1,7 @@
+{"title":"Check yourself: SRP and OCP","pass_mark":70,"questions":[
+{"type":"single","prompt":"SRP says a module should have:","options":["One method","One reason to change","One field","One test"],"correct":1,"explanation":"Responsible to one actor."},
+{"type":"single","prompt":"Which suggests an SRP violation?","options":["A small value class","A class used by finance, operations and the database team for different reasons","An interface","A pure function"],"correct":1,"explanation":"Several actors."},
+{"type":"single","prompt":"OCP: new behaviour should be added by:","options":["Editing existing tested code","Adding new code at extension points","Copy-paste","Deleting tests"],"correct":1,"explanation":"Open for extension."},
+{"type":"single","prompt":"In the example, adding BulkDiscount required changing:","options":["PriceCalculator","Only adding a new class and registering it","All discount classes","The Order class"],"correct":1,"explanation":"Closed for modification."},
+{"type":"single","prompt":"When should you introduce an extension point?","options":["For every possible future change","When change has happened or is clearly coming","Never","Only in frameworks"],"correct":1,"explanation":"Avoid speculative generality."},
+{"type":"truefalse","prompt":"SRP means every class should have exactly one method.","correct":false,"explanation":"It's about reasons to change."}]}

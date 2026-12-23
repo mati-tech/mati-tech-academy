@@ -1,0 +1,7 @@
+{"title":"Check yourself: refactoring","pass_mark":70,"questions":[
+{"type":"single","prompt":"Refactoring means:","options":["Adding features","Changing structure without changing behaviour","Rewriting from scratch","Fixing bugs only"],"correct":1,"explanation":"Behaviour preserved."},
+{"type":"single","prompt":"A method using another class's data more than its own is:","options":["Feature envy","Data clump","Long method","Message chain"],"correct":0,"explanation":"Move function."},
+{"type":"single","prompt":"One change requiring edits in many classes is:","options":["Divergent change","Shotgun surgery","Primitive obsession","Comments"],"correct":1,"explanation":"Gather related code."},
+{"type":"single","prompt":"Before refactoring legacy code without tests, write:","options":["Documentation","Characterisation tests","A rewrite plan","Nothing"],"correct":1,"explanation":"Capture current behaviour."},
+{"type":"single","prompt":"The strangler fig pattern:","options":["Rewrites everything at once","Replaces a legacy system gradually","Deletes old code immediately","Is a test double"],"correct":1,"explanation":"Lower risk."},
+{"type":"truefalse","prompt":"It's best to mix refactoring and new features in the same commit.","correct":false,"explanation":"Keep them separate."}]}

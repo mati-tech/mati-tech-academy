@@ -30,6 +30,7 @@ EXISTING = {
     "pm": "it-project-management",
     "db-perf": "advanced-database-design-and-performance",
     "game": "game-development-with-a-game-engine",
+    "oop": "object-oriented-design",
 }
 
 PLANNED = {

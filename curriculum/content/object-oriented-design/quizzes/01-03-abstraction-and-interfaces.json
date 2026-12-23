@@ -1,0 +1,7 @@
+{"title":"Check yourself: abstraction","pass_mark":70,"questions":[
+{"type":"single","prompt":"A good abstraction is defined by:","options":["The implementation's details","The behaviour clients need","The database schema","The number of methods"],"correct":1,"explanation":"Client-focused."},
+{"type":"single","prompt":"'Program to an interface' means:","options":["Write GUIs","Depend on abstraction types and choose implementations in one place","Avoid classes","Use only abstract classes"],"correct":1,"explanation":"Swap implementations easily."},
+{"type":"single","prompt":"A Python Protocol is:","options":["A network standard","A structural interface: any class with matching methods fits","An abstract class requiring inheritance","A decorator"],"correct":1,"explanation":"Duck typing with types."},
+{"type":"single","prompt":"Returning provider-specific error codes from a 'PaymentGateway' interface is:","options":["Good encapsulation","A leaky abstraction","Polymorphism","Required"],"correct":1,"explanation":"Clients learn hidden details."},
+{"type":"single","prompt":"Where are abstractions most valuable?","options":["Everywhere","At boundaries (external services, storage, time) and real variation points","Only in tests","Around string functions"],"correct":1,"explanation":"Don't abstract stable details."},
+{"type":"truefalse","prompt":"An abstract class can be instantiated directly.","correct":false,"explanation":"Only concrete subclasses."}]}

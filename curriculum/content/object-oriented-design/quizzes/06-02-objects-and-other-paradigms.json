@@ -1,0 +1,7 @@
+{"title":"Check yourself: paradigms","pass_mark":70,"questions":[
+{"type":"single","prompt":"A key benefit of immutable objects is:","options":["They are always faster","They're safe to share and easy to reason about","They use no memory","They can't have methods"],"correct":1,"explanation":"No unexpected changes."},
+{"type":"single","prompt":"Deriving state by folding a list of events is:","options":["Event sourcing","Singleton","Inheritance","ECS"],"correct":0,"explanation":"Rebuild any past state."},
+{"type":"single","prompt":"Data-oriented design organises data by:","options":["Entity","How it's processed (e.g. arrays of the same field)","Alphabet","Class hierarchy"],"correct":1,"explanation":"Cache-friendly."},
+{"type":"single","prompt":"Which suits a closed set of cases with many operations?","options":["Deep inheritance","Algebraic data types with pattern matching","Singletons","Global variables"],"correct":1,"explanation":"Easy to add operations."},
+{"type":"single","prompt":"For rich business rules with invariants, a good fit is usually:","options":["Columnar arrays","Objects: entities and value objects","Shell scripts","No structure"],"correct":1,"explanation":"Intent and protection."},
+{"type":"truefalse","prompt":"Every helper function should be wrapped in a class.","correct":false,"explanation":"Functions are fine."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: dependency inversion","pass_mark":70,"questions":[
+{"type":"single","prompt":"DIP says high-level modules should depend on:","options":["Low-level modules","Abstractions","Databases","Global variables"],"correct":1,"explanation":"Both sides depend on abstractions."},
+{"type":"single","prompt":"Who should own the repository interface?","options":["The database driver","The domain or application layer that needs it","The UI","Nobody"],"correct":1,"explanation":"Inverts source dependencies."},
+{"type":"single","prompt":"Dependency injection means:","options":["Creating dependencies inside methods","Passing dependencies in from outside","Using globals","Inheriting dependencies"],"correct":1,"explanation":"Usually via constructors."},
+{"type":"single","prompt":"Where are concrete implementations wired together?","options":["In every class","In the composition root","In tests only","In the database"],"correct":1,"explanation":"One place knows all."},
+{"type":"single","prompt":"In hexagonal architecture, an adapter is:","options":["An interface in the core","An implementation of a port for a technology","A test","A database table"],"correct":1,"explanation":"Ports and adapters."},
+{"type":"truefalse","prompt":"A constructor needing ten dependencies often signals that the class does too much.","correct":true,"explanation":"Consider SRP."}]}

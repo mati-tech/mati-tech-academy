@@ -1,0 +1,7 @@
+{"title":"Check yourself: encapsulation","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is an invariant?","options":["A loop","A rule that must always hold for a valid object","A constant variable","A test"],"correct":1,"explanation":"Methods keep it true."},
+{"type":"single","prompt":"Which interface protects an account's rules best?","options":["set_balance(x)","withdraw(amount) and deposit(amount)","A public balance field","get_all_fields()"],"correct":1,"explanation":"Meaningful operations."},
+{"type":"single","prompt":"'Tell, don't ask' means:","options":["Read all fields first","Ask objects to perform actions instead of making decisions outside with their data","Never call methods","Use globals"],"correct":1,"explanation":"Rules stay inside."},
+{"type":"single","prompt":"Why return a copy of an internal list?","options":["Speed","So callers can't modify the object's internals","It's required","Memory"],"correct":1,"explanation":"Protects state."},
+{"type":"single","prompt":"Objects with only getters and setters and logic elsewhere form:","options":["A rich domain model","An anaemic domain model","A design pattern","A protocol"],"correct":1,"explanation":"Rules scattered."},
+{"type":"truefalse","prompt":"Validating only in the user interface is enough to keep objects valid.","correct":false,"explanation":"Other code paths bypass the UI."}]}

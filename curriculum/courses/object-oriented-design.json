@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "slug": "object-oriented-design",
+ "title": "Object-Oriented Design",
+ "division": "software-engineering",
+ "level": "intermediate",
+ "summary": "Design maintainable object-oriented software: encapsulation, abstraction, inheritance versus composition, polymorphism, UML, the SOLID principles, creational, structural and behavioural design patterns, domain modelling, testable design, refactoring, contracts and when other paradigms fit better.",
+ "audience": "Developers who can write programs in an object-oriented language (Python, Java, C#, Kotlin, C++) and want to design code that stays easy to change.",
+ "outcomes": [
+  "Apply encapsulation, abstraction and polymorphism to model problems",
+  "Choose between inheritance and composition",
+  "Apply the SOLID principles and recognise their violations",
+  "Use common design patterns appropriately",
+  "Model domains with entities, value objects and aggregates",
+  "Refactor code smells into testable, maintainable designs"
+ ],
+ "tools": [
+  "Python 3 (examples)",
+  "Your preferred OO language (Java, C#, Kotlin, C++)",
+  "pytest",
+  "PlantUML or draw.io for diagrams",
+  "An IDE with refactoring tools"
+ ],
+ "tags": [
+  "object-oriented design",
+  "solid",
+  "design patterns",
+  "uml",
+  "refactoring",
+  "domain-driven design"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [],
+ "sources": [
+  {
+   "title": "Refactoring.Guru: design patterns",
+   "url": "https://refactoring.guru/design-patterns"
+  },
+  {
+   "title": "Martin Fowler: Refactoring catalogue",
+   "url": "https://refactoring.com/catalog/"
+  },
+  {
+   "title": "Python documentation: classes",
+   "url": "https://docs.python.org/3/tutorial/classes.html"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "Why design matters",
+     "objectives": [
+      "Explain what makes code easy or hard to change",
+      "Describe coupling and cohesion",
+      "Recognise the cost of poor design"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Objects, classes and encapsulation",
+     "objectives": [
+      "Model state and behaviour with classes",
+      "Protect invariants with encapsulation",
+      "Tell, don't ask"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Abstraction and interfaces",
+     "objectives": [
+      "Design abstractions around behaviour",
+      "Use interfaces and abstract classes",
+      "Program to an interface"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Relationships",
+   "lessons": [
+    {
+     "title": "Inheritance and composition",
+     "objectives": [
+      "Use inheritance for true is-a relationships",
+      "Prefer composition for reuse",
+      "Recognise fragile base classes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Polymorphism",
+     "objectives": [
+      "Replace conditionals with polymorphism",
+      "Use duck typing and protocols",
+      "Apply double dispatch where needed"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Modelling with UML",
+     "objectives": [
+      "Draw class diagrams with associations and multiplicities",
+      "Draw sequence diagrams",
+      "Use diagrams to communicate, not to over-specify"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "SOLID principles",
+   "lessons": [
+    {
+     "title": "Single responsibility and open–closed",
+     "objectives": [
+      "Split classes by reasons to change",
+      "Extend behaviour without modifying code",
+      "Avoid speculative generality"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Liskov substitution and interface segregation",
+     "objectives": [
+      "Design substitutable subtypes",
+      "Spot LSP violations",
+      "Split fat interfaces"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Dependency inversion and injection",
+     "objectives": [
+      "Depend on abstractions",
+      "Inject dependencies",
+      "Structure layers with ports and adapters"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Design patterns",
+   "lessons": [
+    {
+     "title": "Creational patterns",
+     "objectives": [
+      "Use factory methods and abstract factories",
+      "Build complex objects with a builder",
+      "Know the problems with singletons"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Structural patterns",
+     "objectives": [
+      "Use adapter, decorator and facade",
+      "Compose trees with composite",
+      "Choose wrappers wisely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Behavioural patterns",
+     "objectives": [
+      "Use strategy, observer and command",
+      "Model states with the state pattern",
+      "Avoid pattern overuse"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Design in practice",
+   "lessons": [
+    {
+     "title": "Domain modelling",
+     "objectives": [
+      "Model entities and value objects",
+      "Design aggregates that protect invariants",
+      "Use ubiquitous language"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Designing for testability",
+     "objectives": [
+      "Write code that's easy to unit test",
+      "Use test doubles appropriately",
+      "Let tests drive design"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Refactoring and code smells",
+     "objectives": [
+      "Recognise common code smells",
+      "Refactor safely in small steps",
+      "Pay down design debt"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Beyond the basics",
+   "lessons": [
+    {
+     "title": "Contracts and error handling",
+     "objectives": [
+      "Specify preconditions, postconditions and invariants",
+      "Design exception hierarchies",
+      "Fail fast at boundaries"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Objects and other paradigms",
+     "objectives": [
+      "Combine OO with functional techniques",
+      "Know when data-oriented design fits better",
+      "Choose immutability"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Design and critique a small system",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

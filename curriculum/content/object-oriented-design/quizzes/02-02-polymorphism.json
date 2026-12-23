@@ -1,0 +1,7 @@
+{"title":"Check yourself: polymorphism","pass_mark":70,"questions":[
+{"type":"single","prompt":"What smell does polymorphism typically remove?","options":["Long names","Repeated type-switch conditionals","Comments","Small classes"],"correct":1,"explanation":"Replace conditional with polymorphism."},
+{"type":"single","prompt":"With polymorphic methods, what's easy to add?","options":["New operations","New types","New databases","Nothing"],"correct":1,"explanation":"One new class."},
+{"type":"single","prompt":"A compiler with fixed node types and many operations suits:","options":["Deep inheritance","A visitor or pattern matching over sealed types","Global variables","String type codes"],"correct":1,"explanation":"Operations change more."},
+{"type":"single","prompt":"Duck typing means:","options":["Checking the class name","Using any object that has the needed methods","Using only built-ins","Multiple inheritance"],"correct":1,"explanation":"Behaviour over class."},
+{"type":"single","prompt":"Collision behaviour depending on both objects' types needs:","options":["Single dispatch only","Double dispatch","No design","Inheritance from both"],"correct":1,"explanation":"Visitor or dispatch table."},
+{"type":"truefalse","prompt":"Every two-branch if statement should become a class hierarchy.","correct":false,"explanation":"Use polymorphism where variation is real."}]}

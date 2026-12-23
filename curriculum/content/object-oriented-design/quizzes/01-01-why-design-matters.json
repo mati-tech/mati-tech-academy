@@ -1,0 +1,7 @@
+{"title":"Check yourself: why design matters","pass_mark":70,"questions":[
+{"type":"single","prompt":"Good design mainly reduces:","options":["Lines of code","The cost of future changes","Runtime memory","The number of classes"],"correct":1,"explanation":"Change is most of a program's life."},
+{"type":"single","prompt":"Low coupling means:","options":["Modules share all details","Modules can change without forcing changes in others","No classes","Fast code"],"correct":1,"explanation":"Few dependencies on details."},
+{"type":"single","prompt":"High cohesion means:","options":["A class does many unrelated things","Everything in a module belongs together for one purpose","Many dependencies","Global variables"],"correct":1,"explanation":"Focused modules."},
+{"type":"single","prompt":"Changing one thing breaks something unrelated. This is:","options":["Rigidity","Fragility","Cohesion","Polymorphism"],"correct":1,"explanation":"A design smell."},
+{"type":"single","prompt":"Building abstractions for needs that may never come is:","options":["Good practice always","Speculative generality","Refactoring","Encapsulation"],"correct":1,"explanation":"Over-engineering."},
+{"type":"truefalse","prompt":"The cleverest-looking design is usually the best one.","correct":false,"explanation":"Judge by ease of change."}]}

@@ -259,6 +259,9 @@ def test_real_content_is_valid():
     gamedev = contents["game-development-with-a-game-engine"]
     assert len(gamedev.lessons) == 18 and all(l.quiz for l in gamedev.lessons) and gamedev.capstone
     assert sum(1 for l in gamedev.lessons if l.practice) == 6
+    ood = contents["object-oriented-design"]
+    assert len(ood.lessons) == 18 and all(l.quiz for l in ood.lessons) and ood.capstone
+    assert sum(1 for l in ood.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

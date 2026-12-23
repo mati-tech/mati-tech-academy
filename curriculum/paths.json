@@ -1009,9 +1009,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Object-oriented design",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "object-oriented-design"
     },
     {
      "course": "software-testing-fundamentals"
@@ -1059,9 +1057,7 @@
      "optional": true
     },
     {
-     "title": "Object-oriented design",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "object-oriented-design"
     },
     {
      "title": "Software architecture",
@@ -1262,9 +1258,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Object-oriented design",
-     "division": "software-engineering",
-     "note": "Coming soon.",
+     "course": "object-oriented-design",
      "optional": true
     }
    ]

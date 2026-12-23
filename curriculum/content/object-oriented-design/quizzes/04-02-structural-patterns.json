@@ -1,0 +1,7 @@
+{"title":"Check yourself: structural patterns","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which pattern converts a provider's API into your interface?","options":["Decorator","Adapter","Composite","Singleton"],"correct":1,"explanation":"Interface translation."},
+{"type":"single","prompt":"Adding caching without changing the wrapped class and keeping its interface is a:","options":["Facade","Decorator","Builder","Visitor"],"correct":1,"explanation":"Same interface, extra behaviour."},
+{"type":"single","prompt":"In the example, how many real API calls happened for 4 requests?","options":["4","3 (2 successful plus one failed attempt)","1","0"],"correct":1,"explanation":"Cache served repeats; retry handled the failure."},
+{"type":"single","prompt":"Files and folders both having size() is the:","options":["Composite pattern","Adapter pattern","Strategy","Singleton"],"correct":0,"explanation":"Parts and wholes alike."},
+{"type":"single","prompt":"A facade's purpose is to:","options":["Hide all features","Offer a simple interface to a complex subsystem","Replace the subsystem","Add retries"],"correct":1,"explanation":"Simplicity for common uses."},
+{"type":"truefalse","prompt":"Adapter, decorator and proxy differ mainly in intent.","correct":true,"explanation":"All wrap objects."}]}

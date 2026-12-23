@@ -1,0 +1,16 @@
+{"title":"Final quiz: Object-Oriented Design","pass_mark":70,"questions":[
+{"type":"single","prompt":"Good design is best judged by:","options":["Number of patterns","Ease and cost of future change","Lines of code","Cleverness"],"correct":1,"explanation":"Design stamina."},
+{"type":"single","prompt":"Encapsulation primarily protects:","options":["Performance","An object's invariants","Network calls","File size"],"correct":1,"explanation":"Rules in one place."},
+{"type":"single","prompt":"'Tell, don't ask' encourages:","options":["Getters everywhere","Asking objects to act rather than deciding with their data elsewhere","Global state","Static methods"],"correct":1,"explanation":"Behaviour with data."},
+{"type":"single","prompt":"For code reuse, generally prefer:","options":["Deep inheritance","Composition","Copy-paste","Singletons"],"correct":1,"explanation":"Favour composition."},
+{"type":"single","prompt":"A repeated switch on a type code suggests:","options":["Replace conditional with polymorphism","Add more cases","Use globals","Inline everything"],"correct":0,"explanation":"One class per variant."},
+{"type":"single","prompt":"Which SOLID principle says subtypes must be substitutable?","options":["SRP","OCP","LSP","ISP"],"correct":2,"explanation":"Liskov substitution."},
+{"type":"single","prompt":"Which SOLID principle says clients shouldn't depend on methods they don't use?","options":["DIP","ISP","OCP","SRP"],"correct":1,"explanation":"Interface segregation."},
+{"type":"single","prompt":"Under DIP, who owns the repository interface?","options":["The database driver","The application/domain core","The UI","The test suite"],"correct":1,"explanation":"Inverted dependency."},
+{"type":"single","prompt":"Adding retries around a client while keeping its interface is the:","options":["Adapter","Decorator","Facade","Builder"],"correct":1,"explanation":"Same interface, more behaviour."},
+{"type":"single","prompt":"Undo/redo is naturally implemented with:","options":["Command","Singleton","Composite","Prototype"],"correct":0,"explanation":"Actions as objects."},
+{"type":"single","prompt":"The main problem with singletons is:","options":["Speed","Hidden global state that's hard to test","Memory","Syntax"],"correct":1,"explanation":"Inject single instances instead."},
+{"type":"single","prompt":"Money(100, 'RUB') is best modelled as:","options":["An entity","A value object","An aggregate root","A service"],"correct":1,"explanation":"Immutable, compared by value."},
+{"type":"single","prompt":"Aggregates should reference other aggregates:","options":["By full object","By ID","By inheritance","Not at all"],"correct":1,"explanation":"Small boundaries."},
+{"type":"single","prompt":"Before refactoring untested legacy code, you should:","options":["Rewrite it","Add characterisation tests","Delete it","Add comments"],"correct":1,"explanation":"Capture behaviour."},
+{"type":"single","prompt":"'Functional core, imperative shell' puts:","options":["I/O in the core","Pure logic inside and I/O at the edges","Everything in one function","Tests in production"],"correct":1,"explanation":"Testable design."}]}

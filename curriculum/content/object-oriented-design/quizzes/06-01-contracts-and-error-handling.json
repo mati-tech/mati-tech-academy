@@ -1,0 +1,7 @@
+{"title":"Check yourself: contracts and errors","pass_mark":70,"questions":[
+{"type":"single","prompt":"A precondition is:","options":["What a method guarantees","What must be true before a call","A database rule","A test"],"correct":1,"explanation":"Caller's obligation."},
+{"type":"single","prompt":"'Parse, don't validate' means:","options":["Skip validation","Convert input once into types that guarantee validity","Validate in every function","Use regex everywhere"],"correct":1,"explanation":"Types carry proof."},
+{"type":"single","prompt":"Where should a database UniqueViolation become a Conflict error?","options":["In the UI","At the infrastructure–domain boundary (repository adapter)","Nowhere","In every caller"],"correct":1,"explanation":"Exception translation."},
+{"type":"single","prompt":"What's wrong with 'except: pass'?","options":["Nothing","It swallows errors and hides bugs","It's slow","It's not valid Python"],"correct":1,"explanation":"Catch only what you can handle."},
+{"type":"single","prompt":"A small domain exception hierarchy helps:","options":["Map errors to responses in one place","Make code slower","Avoid tests","Hide errors"],"correct":0,"explanation":"Consistent handling."},
+{"type":"truefalse","prompt":"Failing fast means detecting invalid states as close to their cause as possible.","correct":true,"explanation":"Faster debugging."}]}
