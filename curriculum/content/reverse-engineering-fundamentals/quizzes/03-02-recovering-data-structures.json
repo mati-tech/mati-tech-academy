@@ -1,0 +1,7 @@
+{"title":"Check yourself: data structures","pass_mark":70,"questions":[
+{"type":"single","prompt":"'mov rdi,[rdi+0x18]' then 'test rdi,rdi' in a loop suggests:","options":["An array index","Following a linked list's next pointer","A string compare","A vtable call"],"correct":1,"explanation":"p = p->next until NULL."},
+{"type":"single","prompt":"'movsd xmm1,[rdi+0x10]' reads:","options":["A char","A double at offset 0x10","A pointer","An int"],"correct":1,"explanation":"Scalar double."},
+{"type":"single","prompt":"An access pattern [base + i*0x20 + 0x10] indicates:","options":["A 16-byte struct","An array of 32-byte structs, field at 0x10","A string","A list"],"correct":1,"explanation":"Stride 0x20."},
+{"type":"single","prompt":"A gap of 4 bytes between an int and a double is probably:","options":["A hidden field","Alignment padding","An error","A pointer"],"correct":1,"explanation":"double aligned to 8."},
+{"type":"single","prompt":"In the example, why is struct item 32 bytes?","options":["Random","4 + 12 + 8 + 8 with no padding needed","Compiler bug","It includes a vtable"],"correct":1,"explanation":"Fields fill exactly."},
+{"type":"truefalse","prompt":"movzx on a byte load suggests an unsigned char.","correct":true,"explanation":"Zero extension."}]}

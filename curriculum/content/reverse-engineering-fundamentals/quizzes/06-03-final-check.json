@@ -1,0 +1,16 @@
+{"title":"Final quiz: Reverse Engineering Fundamentals","pass_mark":70,"questions":[
+{"type":"single","prompt":"Where should untrusted samples be analysed?","options":["Your laptop","An isolated, snapshotted VM without real network","A production server","A shared folder"],"correct":1,"explanation":"Containment."},
+{"type":"single","prompt":"Which ELF section usually holds string constants?","options":[".text",".rodata",".bss",".got"],"correct":1,"explanation":"Read-only data."},
+{"type":"single","prompt":"A 'stripped' binary still has:","options":["Local function names","Dynamic imports like strlen and puts","Debug info","Source code"],"correct":1,"explanation":"Imports stay."},
+{"type":"single","prompt":"On Linux x86-64, the second integer argument is in:","options":["rdi","rsi","rcx","rax"],"correct":1,"explanation":"rdi, rsi, rdx, rcx, r8, r9."},
+{"type":"single","prompt":"'cmp edi,5; ja default; jmp [rdi*8+table]' is:","options":["A loop","A switch jump table","A function call","A string copy"],"correct":1,"explanation":"Dense switch."},
+{"type":"single","prompt":"Decompiler output is best treated as:","options":["Exact source","A hypothesis to refine and verify","Useless","Machine code"],"correct":1,"explanation":"Rename, retype, verify."},
+{"type":"single","prompt":"'mov rdi,[rdi+0x18]; test rdi,rdi' in a loop suggests:","options":["A linked list","An array of ints","A jump table","Encryption"],"correct":0,"explanation":"p = p->next."},
+{"type":"single","prompt":"Multiplication by a magic constant followed by a shift usually implements:","options":["Hashing","Division by a constant","Random numbers","Encryption"],"correct":1,"explanation":"Strength reduction."},
+{"type":"single","prompt":"0xEDB88320 indicates:","options":["SHA-256","CRC-32","AES","MD5"],"correct":1,"explanation":"CRC polynomial."},
+{"type":"single","prompt":"To read a decrypted buffer in GDB after a function runs:","options":["kill","finish, then x/s on the saved buffer pointer","starti","info files"],"correct":1,"explanation":"Break, finish, examine."},
+{"type":"single","prompt":"strace mainly shows:","options":["System calls","Source lines","Decompiled code","Imports"],"correct":0,"explanation":"Files, network, processes."},
+{"type":"single","prompt":"When patching a conditional jump, you must:","options":["Change the file size","Keep instruction lengths the same","Recompile","Remove imports"],"correct":1,"explanation":"Nops or same-length jumps."},
+{"type":"single","prompt":"Which indicator is hardest for attackers to change?","options":["Hash","IP","Techniques and behaviours","File name"],"correct":2,"explanation":"Pyramid of Pain."},
+{"type":"single","prompt":"High entropy, few imports and strings suggest:","options":["Debug build","Packing","Plain text","Script"],"correct":1,"explanation":"Unpack at run time."},
+{"type":"single","prompt":"After finding a vulnerability in a vendor's product, you should:","options":["Publish an exploit","Report privately and coordinate disclosure","Sell it","Test it on customers' systems"],"correct":1,"explanation":"Responsible disclosure."}]}

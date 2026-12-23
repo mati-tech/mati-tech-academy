@@ -1,0 +1,7 @@
+{"title":"Check yourself: control flow","pass_mark":70,"questions":[
+{"type":"single","prompt":"A basic block has:","options":["Many entries","One entry and one exit","No instructions","Only calls"],"correct":1,"explanation":"Straight-line code."},
+{"type":"single","prompt":"'if (x == 5) {...}' is often compiled as:","options":["cmp x,5; je skip","cmp x,5; jne skip","jmp always","call x"],"correct":1,"explanation":"Inverted condition."},
+{"type":"single","prompt":"Why does 'cmp edi,5; ja default' also reject negative codes?","options":["It doesn't","Negative values are huge when compared unsigned","ja is signed","edi is always positive"],"correct":1,"explanation":"Unsigned trick."},
+{"type":"single","prompt":"Where was the switch's jump table stored?","options":[".text",".rodata",".bss","The stack"],"correct":1,"explanation":"Read-only data."},
+{"type":"single","prompt":"The address 0x402012 for 'start' pointed into 'restart' because of:","options":["A bug","String tail merging","Encryption","ASLR"],"correct":1,"explanation":"Shared storage."},
+{"type":"truefalse","prompt":"A back edge in a CFG usually indicates a loop.","correct":true,"explanation":"Jump to an earlier block."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: calling conventions","pass_mark":70,"questions":[
+{"type":"single","prompt":"On Linux x86-64, the first integer argument is in:","options":["rcx","rdi","rax","rsp"],"correct":1,"explanation":"rdi, rsi, rdx, rcx, r8, r9."},
+{"type":"single","prompt":"Where is an integer return value?","options":["rdi","rax","rbx","The stack"],"correct":1,"explanation":"rax (eax, al)."},
+{"type":"single","prompt":"In the example, where was argument g?","options":["r9","[rbp+0x10]","[rbp-0x10]","rax"],"correct":1,"explanation":"7th argument, on the stack."},
+{"type":"single","prompt":"On Windows x64, the first argument is in:","options":["rdi","rcx","r8","rax"],"correct":1,"explanation":"rcx, rdx, r8, r9."},
+{"type":"single","prompt":"Which register must a function preserve on System V?","options":["rax","rbx","rcx","rdi"],"correct":1,"explanation":"Callee-saved."},
+{"type":"truefalse","prompt":"Floating-point arguments on System V are passed in xmm registers.","correct":true,"explanation":"xmm0–xmm7."}]}

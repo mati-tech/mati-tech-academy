@@ -1,0 +1,7 @@
+{"title":"Check yourself: decompilers","pass_mark":70,"questions":[
+{"type":"single","prompt":"Decompiler output should be treated as:","options":["Original source","A hypothesis to verify","Always wrong","Machine code"],"correct":1,"explanation":"Types and structure are guesses."},
+{"type":"single","prompt":"A fast way to find the code using a message string in Ghidra:","options":["Read every function","Follow the string's cross-references","Search the hex dump","Recompile it"],"correct":1,"explanation":"XREFs."},
+{"type":"single","prompt":"Retyping param_2 to char ** mainly:","options":["Speeds up Ghidra","Turns pointer arithmetic into readable array access","Changes the binary","Removes the function"],"correct":1,"explanation":"*(long*)(p+8) → argv[1]."},
+{"type":"single","prompt":"Ghidra's intermediate representation is called:","options":["LLVM IR","P-code","Bytecode","SSA-C"],"correct":1,"explanation":"Lifted form."},
+{"type":"single","prompt":"Which most often breaks decompiler structuring?","options":["Comments","Control-flow flattening and other obfuscation","Debug symbols","Strings"],"correct":1,"explanation":"Lesson 5.3."},
+{"type":"truefalse","prompt":"Fixing a function's signature in Ghidra also improves the decompilation of its callers.","correct":true,"explanation":"Propagates types."}]}

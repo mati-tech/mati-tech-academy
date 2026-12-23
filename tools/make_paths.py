@@ -31,6 +31,7 @@ EXISTING = {
     "db-perf": "advanced-database-design-and-performance",
     "game": "game-development-with-a-game-engine",
     "oop": "object-oriented-design",
+    "reverse": "reverse-engineering-fundamentals",
 }
 
 PLANNED = {

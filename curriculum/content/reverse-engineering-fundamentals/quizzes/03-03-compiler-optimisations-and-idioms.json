@@ -1,0 +1,7 @@
+{"title":"Check yourself: optimisations","pass_mark":70,"questions":[
+{"type":"single","prompt":"'imul' by 0xc22e4507 then 'shr 48' computed:","options":["x × 86400","x / 86400","x % 48","A hash"],"correct":1,"explanation":"2^48 / magic ≈ 86400."},
+{"type":"single","prompt":"Which constant identifies CRC-32?","options":["0x6A09E667","0xEDB88320","0x9E3779B9","0x811C9DC5"],"correct":1,"explanation":"Reflected polynomial."},
+{"type":"single","prompt":"'expand 32-byte k' in a binary suggests:","options":["AES","ChaCha20 or Salsa20","MD5","Base64"],"correct":1,"explanation":"Constant string."},
+{"type":"single","prompt":"How should you treat a statically linked printf?","options":["Reverse it fully","Identify it (signatures, behaviour) and move on","Delete it","Patch it"],"correct":1,"explanation":"Save time."},
+{"type":"single","prompt":"'lea eax,[rdi+rdi*4]' computes:","options":["x + 4","x × 5","x / 4","An address only"],"correct":1,"explanation":"lea arithmetic."},
+{"type":"truefalse","prompt":"Finding a magic constant always proves which algorithm is used.","correct":false,"explanation":"Confirm by context; variants exist."}]}

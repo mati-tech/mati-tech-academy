@@ -1,0 +1,7 @@
+{"title":"Check yourself: tracing","pass_mark":70,"questions":[
+{"type":"single","prompt":"strace shows:","options":["Library calls only","System calls made to the kernel","Source code","Disassembly"],"correct":1,"explanation":"Files, network, processes."},
+{"type":"single","prompt":"Which option follows child processes?","options":["-c","-f","-s","-o"],"correct":1,"explanation":"Fork-follow."},
+{"type":"single","prompt":"What did the traced 'updater' try to connect to?","options":["An external IP on port 443","127.0.0.1 port 8443","Nothing","A UNIX socket"],"correct":1,"explanation":"Refused connection."},
+{"type":"single","prompt":"Frida is used for:","options":["Disassembly only","Injecting scripts to hook functions in running processes","Compiling","Packing"],"correct":1,"explanation":"Dynamic instrumentation."},
+{"type":"single","prompt":"On Windows, file and registry activity is commonly traced with:","options":["strace","Process Monitor","gdb","readelf"],"correct":1,"explanation":"Sysinternals."},
+{"type":"truefalse","prompt":"A clean sandbox report proves a sample is harmless.","correct":false,"explanation":"Evasion and triggers exist."}]}

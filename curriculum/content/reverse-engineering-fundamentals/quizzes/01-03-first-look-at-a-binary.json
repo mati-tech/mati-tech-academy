@@ -1,0 +1,7 @@
+{"title":"Check yourself: triage","pass_mark":70,"questions":[
+{"type":"single","prompt":"A 'stripped' binary has lost:","options":["Its code","Local symbol names","Its imports","Its entry point"],"correct":1,"explanation":"Dynamic imports remain."},
+{"type":"single","prompt":"Why record a SHA-256 hash of a sample?","options":["To decrypt it","To identify the exact file in reports and lookups","To run it","To compress it"],"correct":1,"explanation":"Fingerprint."},
+{"type":"single","prompt":"Few strings, few imports and entropy near 8 suggest:","options":["A debug build","Packing or encryption","A text file","A script"],"correct":1,"explanation":"Unpacked at runtime."},
+{"type":"single","prompt":"Which option finds UTF-16 strings common in Windows programs?","options":["strings -n 2","strings -e l","nm -D","readelf -h"],"correct":1,"explanation":"Little-endian 16-bit."},
+{"type":"single","prompt":"What does the import strlen suggest in a licence checker?","options":["Network use","The key's length is checked","Encryption","File deletion"],"correct":1,"explanation":"A behavioural hint."},
+{"type":"truefalse","prompt":"Triage should come before running a sample.","correct":true,"explanation":"Static first."}]}

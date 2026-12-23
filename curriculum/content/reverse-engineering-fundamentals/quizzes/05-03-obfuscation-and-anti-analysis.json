@@ -1,0 +1,7 @@
+{"title":"Check yourself: obfuscation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why did 'strings' not find the URL in obf?","options":["It was compressed with zlib","It was XOR-encoded","It was in .bss","It didn't exist"],"correct":1,"explanation":"Decoded at runtime."},
+{"type":"single","prompt":"Why did the program behave differently under strace?","options":["strace changes the code","strace uses ptrace, so TracerPid was non-zero","The URL was blocked","Random"],"correct":1,"explanation":"Anti-debugging check."},
+{"type":"single","prompt":"Signs of packing include:","options":["Many readable strings and imports","High entropy, few imports, odd section names","Debug symbols","Small data sections"],"correct":1,"explanation":"Payload hidden."},
+{"type":"single","prompt":"Generic unpacking usually means:","options":["Reading the stub in full","Running in a lab until the OEP and dumping memory","Deleting sections","Recompiling"],"correct":1,"explanation":"Let the stub do the work."},
+{"type":"single","prompt":"Control-flow flattening turns code into:","options":["A state machine driven by a big switch","Bytecode for a VM","Encrypted strings","Inline assembly"],"correct":0,"explanation":"Hides structure."},
+{"type":"truefalse","prompt":"A sample that does nothing in a sandbox is proven safe.","correct":false,"explanation":"Evasion is common."}]}

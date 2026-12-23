@@ -262,6 +262,9 @@ def test_real_content_is_valid():
     ood = contents["object-oriented-design"]
     assert len(ood.lessons) == 18 and all(l.quiz for l in ood.lessons) and ood.capstone
     assert sum(1 for l in ood.lessons if l.practice) == 6
+    revfund = contents["reverse-engineering-fundamentals"]
+    assert len(revfund.lessons) == 18 and all(l.quiz for l in revfund.lessons) and revfund.capstone
+    assert sum(1 for l in revfund.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

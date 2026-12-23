@@ -2483,9 +2483,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Reverse engineering fundamentals",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "reverse-engineering-fundamentals"
     }
    ]
   },
@@ -2523,9 +2521,7 @@
      "course": "computer-architecture-and-assembly"
     },
     {
-     "title": "Reverse engineering fundamentals",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "reverse-engineering-fundamentals"
     },
     {
      "title": "Malware analysis in a safe lab",
@@ -2703,9 +2699,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Reverse engineering fundamentals",
-     "division": "cybersecurity",
-     "note": "Coming soon.",
+     "course": "reverse-engineering-fundamentals",
      "optional": true
     }
    ]

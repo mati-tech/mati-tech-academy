@@ -1,0 +1,7 @@
+{"title":"Check yourself: disassembly","pass_mark":70,"questions":[
+{"type":"single","prompt":"In Intel syntax, 'mov rax, rbx' copies:","options":["rax into rbx","rbx into rax","Both ways","Nothing"],"correct":1,"explanation":"Destination first."},
+{"type":"single","prompt":"What does 'xor eax, eax' do?","options":["Nothing","Sets eax to 0","Inverts eax","Compares eax"],"correct":1,"explanation":"Common zeroing idiom."},
+{"type":"single","prompt":"In a stripped Linux binary, main's address is usually passed to:","options":["printf","__libc_start_main in rdi","strlen","exit"],"correct":1,"explanation":"From _start."},
+{"type":"single","prompt":"'mov rbx, [rsi+0x8]' in main (rsi = argv) loads:","options":["argc","argv[1]","argv[0]","envp"],"correct":1,"explanation":"Pointers are 8 bytes."},
+{"type":"single","prompt":"'shl esi,5' then 'sub esi,eax' (with esi = eax before) computes:","options":["eax × 31","eax × 32","eax + 5","eax / 31"],"correct":0,"explanation":"32x − x."},
+{"type":"truefalse","prompt":"Linear sweep disassembly can be confused by data embedded in code.","correct":true,"explanation":"It decodes bytes in order."}]}

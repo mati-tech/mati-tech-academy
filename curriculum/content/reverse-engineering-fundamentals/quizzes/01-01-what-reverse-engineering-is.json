@@ -1,0 +1,7 @@
+{"title":"Check yourself: what RE is","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is an example of static analysis?","options":["Running a program under a debugger","Reading its strings and disassembly without running it","Watching its network traffic","Tracing system calls"],"correct":1,"explanation":"No execution."},
+{"type":"single","prompt":"Where should untrusted samples be analysed?","options":["On your work laptop","In an isolated, disposable VM without network access","On a production server","In the cloud with full internet"],"correct":1,"explanation":"Containment."},
+{"type":"single","prompt":"A common legal basis for decompilation in EU law is:","options":["Curiosity","Interoperability, under conditions","Any commercial purpose","None ever"],"correct":1,"explanation":"Directive 2009/24/EC Article 6."},
+{"type":"single","prompt":"What should you usually do first with an unknown binary?","options":["Read every instruction","Triage: file type, strings, imports","Patch it","Upload it everywhere"],"correct":1,"explanation":"Start broad."},
+{"type":"single","prompt":"Why keep notes during analysis?","options":["They're required by law","To make findings reproducible and track hypotheses","To slow down","For grading only"],"correct":1,"explanation":"RE is detective work."},
+{"type":"truefalse","prompt":"Bypassing copy protection can be illegal even when analysis itself is allowed.","correct":true,"explanation":"Anti-circumvention laws."}]}

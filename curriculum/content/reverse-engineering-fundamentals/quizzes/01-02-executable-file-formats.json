@@ -1,0 +1,7 @@
+{"title":"Check yourself: file formats","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which section usually holds string literals?","options":[".text",".rodata",".bss",".plt"],"correct":1,"explanation":"Read-only data."},
+{"type":"single","prompt":"What does the loader use to map an ELF into memory?","options":["Section headers","Program headers (segments)","Comments","Debug info"],"correct":1,"explanation":"Segments with permissions."},
+{"type":"single","prompt":"ELF Type 'DYN' for an executable indicates:","options":["A crashed program","A position-independent executable","A 32-bit file","A Windows program"],"correct":1,"explanation":"PIE, randomised base."},
+{"type":"single","prompt":"Calls to printf in a dynamically linked ELF go through:","options":["The PLT and GOT","The .bss section","The ELF header","The stack only"],"correct":0,"explanation":"Resolved by the dynamic linker."},
+{"type":"single","prompt":"The Windows equivalent of ELF is:","options":["Mach-O","PE","APK","JAR"],"correct":1,"explanation":"Portable Executable."},
+{"type":"truefalse","prompt":"Section names in a binary are always trustworthy.","correct":false,"explanation":"They can be renamed or stripped."}]}

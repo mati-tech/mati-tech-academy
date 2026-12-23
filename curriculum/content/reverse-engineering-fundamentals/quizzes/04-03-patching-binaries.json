@@ -1,0 +1,7 @@
+{"title":"Check yourself: patching","pass_mark":70,"questions":[
+{"type":"single","prompt":"A short jne is encoded as:","options":["90","75 plus an 8-bit offset","e8 plus 32-bit offset","c3"],"correct":1,"explanation":"Two bytes."},
+{"type":"single","prompt":"Why keep instruction lengths the same when patching?","options":["Speed","Overwriting part of the next instruction corrupts the code","Legal requirement","For signatures"],"correct":1,"explanation":"Fill with nops."},
+{"type":"single","prompt":"Why search for a unique byte pattern instead of a fixed offset?","options":["Offsets differ between builds; uniqueness avoids wrong patches","It's faster","Patterns are encrypted","No reason"],"correct":0,"explanation":"Safer patching."},
+{"type":"single","prompt":"LD_PRELOAD works by:","options":["Editing the binary","Loading a library first so its functions take priority","Disabling ASLR","Debugging"],"correct":1,"explanation":"Interposition."},
+{"type":"single","prompt":"What breaks when you patch a signed Android or Windows binary?","options":["Nothing","Its code signature","Its strings","Its imports"],"correct":1,"explanation":"Must be re-signed."},
+{"type":"truefalse","prompt":"LD_PRELOAD can override calls inside a statically linked binary.","correct":false,"explanation":"Only dynamically linked calls."}]}

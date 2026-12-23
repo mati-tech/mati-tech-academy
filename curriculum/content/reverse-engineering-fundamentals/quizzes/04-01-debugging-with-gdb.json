@@ -1,0 +1,7 @@
+{"title":"Check yourself: GDB","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which command stops at the very first instruction?","options":["run","starti","finish","continue"],"correct":1,"explanation":"Useful for stripped or packed binaries."},
+{"type":"single","prompt":"'x/s $rdi' shows:","options":["The rdi register as hex","The string at the address in rdi","The stack","Instructions"],"correct":1,"explanation":"Examine as string."},
+{"type":"single","prompt":"To run a whole function and see its result:","options":["stepi repeatedly","finish, then read rax","kill","watch"],"correct":1,"explanation":"Return value in rax."},
+{"type":"single","prompt":"To find which code writes to a buffer:","options":["A watchpoint on it","info registers","print main","x/i"],"correct":0,"explanation":"Stops on change."},
+{"type":"single","prompt":"In the session, what was edx for TESTKEYS at the comparison?","options":["123","683","977","0"],"correct":1,"explanation":"Not 123, so rejected."},
+{"type":"truefalse","prompt":"PIE binaries need the load base added to file offsets when setting breakpoints.","correct":true,"explanation":"Unless randomisation is disabled and base known."}]}

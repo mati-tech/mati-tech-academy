@@ -1293,5 +1293,26 @@
   "school": "software-engineering",
   "description": "Uses creational, structural and behavioural patterns appropriately and refactors code smells safely.",
   "evidence": "Improves a legacy module with patterns and step-by-step refactoring."
+ },
+ {
+  "slug": "binary-static-analysis",
+  "name": "Static binary analysis",
+  "school": "cybersecurity",
+  "description": "Analyses compiled programs without running them: file formats, disassembly, calling conventions, control flow, decompilation and data structure recovery.",
+  "evidence": "Reconstructs the logic of an unknown binary into documented pseudocode."
+ },
+ {
+  "slug": "binary-dynamic-analysis",
+  "name": "Dynamic binary analysis",
+  "school": "cybersecurity",
+  "description": "Observes and modifies running programs with debuggers, tracers, instrumentation and patching to confirm and extend static findings.",
+  "evidence": "Uses GDB and tracing to explain and patch a program's behaviour."
+ },
+ {
+  "slug": "malware-triage-analysis",
+  "name": "Malware triage and analysis",
+  "school": "cybersecurity",
+  "description": "Safely triages suspicious files, extracts indicators, recognises obfuscation and anti-analysis, and writes detection rules.",
+  "evidence": "Produces a triage report with IOCs and a tested YARA rule."
  }
 ]

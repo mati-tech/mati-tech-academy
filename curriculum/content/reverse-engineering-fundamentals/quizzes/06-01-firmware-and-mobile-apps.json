@@ -1,0 +1,7 @@
+{"title":"Check yourself: firmware and mobile","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does 'binwalk -e' do?","options":["Encrypts firmware","Scans for known signatures and extracts components","Flashes a device","Decompiles Java"],"correct":1,"explanation":"Extraction."},
+{"type":"single","prompt":"Uniformly high entropy across a firmware image suggests:","options":["Plain text","Encryption","An empty image","A filesystem"],"correct":1,"explanation":"Need keys or another route."},
+{"type":"single","prompt":"Which tool decompiles Android DEX bytecode to Java?","options":["binwalk","jadx","GDB","readelf"],"correct":1,"explanation":"Close to source."},
+{"type":"single","prompt":"To run a single MIPS binary from a firmware on a PC:","options":["Run it directly","Use qemu-user with the extracted root filesystem","Use jadx","Use strace only"],"correct":1,"explanation":"User-mode emulation."},
+{"type":"single","prompt":"Analysing bare-metal firmware in Ghidra requires:","options":["The Java source","The load address and memory map","An APK","Nothing"],"correct":1,"explanation":"From the datasheet and vector table."},
+{"type":"truefalse","prompt":"Native libraries inside an APK are ELF files.","correct":true,"explanation":"Analyse with binary tools."}]}

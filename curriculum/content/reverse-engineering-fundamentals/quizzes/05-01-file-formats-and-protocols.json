@@ -1,0 +1,7 @@
+{"title":"Check yourself: formats and protocols","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why collect several samples that differ in one known way?","options":["To fill disk","To map changes to specific fields","For encryption","No reason"],"correct":1,"explanation":"Diffing reveals fields."},
+{"type":"single","prompt":"Bytes '1f 8b' at the start of data suggest:","options":["PNG","gzip compression","An ELF file","UTF-16"],"correct":1,"explanation":"gzip magic."},
+{"type":"single","prompt":"In the save file, '17 00 00 00' at offset 6 was:","options":["A version","A 32-bit little-endian body length (23)","A name","A CRC"],"correct":1,"explanation":"Matches data size."},
+{"type":"single","prompt":"How was the checksum confirmed?","options":["By guessing","By computing CRC-32 of the body in a parser and comparing","By asking the vendor","It wasn't"],"correct":1,"explanation":"Verify hypotheses."},
+{"type":"single","prompt":"To see plaintext of an app's TLS traffic in your own test setup you might:","options":["Read the encrypted bytes","Use an intercepting proxy with a trusted test certificate or hook the TLS library","Change the port","Use ping"],"correct":1,"explanation":"Control an endpoint."},
+{"type":"truefalse","prompt":"Kaitai Struct descriptions can generate parsers in several languages.","correct":true,"explanation":"Documentation as code."}]}

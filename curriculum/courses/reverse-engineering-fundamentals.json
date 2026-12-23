@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "slug": "reverse-engineering-fundamentals",
+ "title": "Reverse Engineering Fundamentals",
+ "division": "cybersecurity",
+ "level": "advanced",
+ "summary": "Analyse compiled programs without source code: ELF and PE formats, strings and imports, disassembly and calling conventions, decompilers, data structures, debugging with GDB, tracing, patching your own binaries, file-format and protocol analysis, safe malware triage and anti-analysis tricks.",
+ "audience": "Security learners and developers who know C and some assembly and want to understand, audit and defend compiled software.",
+ "outcomes": [
+  "Explain the legal and ethical limits of reverse engineering",
+  "Identify a binary's format, architecture, imports and protections",
+  "Read x86-64 compiler output and reconstruct control flow and data structures",
+  "Use decompilers, debuggers and tracers together",
+  "Triage a suspicious sample safely and write detection rules",
+  "Recognise common obfuscation and anti-analysis techniques"
+ ],
+ "tools": [
+  "Linux with gcc, binutils (objdump, readelf, nm, strings) and GDB",
+  "Ghidra",
+  "strace and ltrace",
+  "A disposable analysis VM without network access",
+  "YARA"
+ ],
+ "tags": [
+  "reverse engineering",
+  "disassembly",
+  "ghidra",
+  "gdb",
+  "malware analysis",
+  "elf"
+ ],
+ "duration_hours": [
+  40,
+  55
+ ],
+ "prerequisites": [
+  "c-programming",
+  "computer-architecture-and-assembly"
+ ],
+ "sources": [
+  {
+   "title": "Ghidra (NSA)",
+   "url": "https://ghidra-sre.org/"
+  },
+  {
+   "title": "GDB documentation",
+   "url": "https://sourceware.org/gdb/documentation/"
+  },
+  {
+   "title": "System V AMD64 ABI",
+   "url": "https://gitlab.com/x86-psABIs/x86-64-ABI"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What reverse engineering is",
+     "objectives": [
+      "Describe uses of reverse engineering",
+      "Explain legal and ethical limits",
+      "Set up a safe workflow"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Executable file formats",
+     "objectives": [
+      "Describe ELF sections, segments and symbols",
+      "Compare ELF with PE and Mach-O",
+      "Explain loading and dynamic linking"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "First look at a binary",
+     "objectives": [
+      "Identify file type, architecture and protections",
+      "Extract strings, symbols and imports",
+      "Form hypotheses before deep analysis"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Static analysis",
+   "lessons": [
+    {
+     "title": "Disassembly",
+     "objectives": [
+      "Disassemble with objdump",
+      "Read x86-64 instructions in AT&T and Intel syntax",
+      "Find main and important functions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Calling conventions and the stack",
+     "objectives": [
+      "Apply the System V AMD64 calling convention",
+      "Read prologues, epilogues and stack frames",
+      "Recover function arguments"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Control flow in assembly",
+     "objectives": [
+      "Recognise if/else, loops and switch tables",
+      "Draw control-flow graphs",
+      "Reconstruct C from assembly"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Decompilation and data",
+   "lessons": [
+    {
+     "title": "Decompilers",
+     "objectives": [
+      "Use Ghidra to decompile functions",
+      "Rename and retype to improve output",
+      "Know the limits of decompilers"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Recovering data structures",
+     "objectives": [
+      "Recognise arrays, structs and strings in memory",
+      "Infer struct layouts from accesses",
+      "Identify linked structures"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Compiler optimisations and idioms",
+     "objectives": [
+      "Recognise optimised code patterns",
+      "Identify inlined library functions",
+      "Spot common crypto and hashing constants"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Dynamic analysis",
+   "lessons": [
+    {
+     "title": "Debugging with GDB",
+     "objectives": [
+      "Set breakpoints and inspect registers and memory",
+      "Step through unknown code",
+      "Script GDB for repetitive tasks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Tracing and instrumentation",
+     "objectives": [
+      "Trace system calls with strace",
+      "Trace library calls with ltrace",
+      "Know dynamic instrumentation tools"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Patching binaries",
+     "objectives": [
+      "Patch instructions in a binary you own",
+      "Use LD_PRELOAD to intercept functions",
+      "Verify patches safely"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Applied reverse engineering",
+   "lessons": [
+    {
+     "title": "File formats and protocols",
+     "objectives": [
+      "Reverse a binary file format",
+      "Analyse an unknown network protocol",
+      "Document formats for reimplementation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Malware triage",
+     "objectives": [
+      "Triage a suspicious sample safely",
+      "Extract indicators of compromise",
+      "Write YARA rules"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Obfuscation and anti-analysis",
+     "objectives": [
+      "Recognise packing and obfuscation",
+      "Recognise anti-debugging tricks",
+      "Choose strategies to analyse protected code"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Beyond the basics",
+   "lessons": [
+    {
+     "title": "Firmware and mobile apps",
+     "objectives": [
+      "Extract and analyse firmware images",
+      "Decompile Android apps",
+      "Know platform-specific tools"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Reverse engineering for vulnerability research",
+     "objectives": [
+      "Triage crashes",
+      "Recognise vulnerable code patterns in binaries",
+      "Disclose findings responsibly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a complete binary analysis",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}
