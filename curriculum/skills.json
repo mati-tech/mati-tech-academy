@@ -1188,5 +1188,26 @@
   "school": "cybersecurity",
   "description": "Investigates endpoints and networks, hunts threats, preserves evidence and builds incident timelines.",
   "evidence": "Produces a forensic timeline and findings from endpoint and network data."
+ },
+ {
+  "slug": "descriptive-statistics-probability",
+  "name": "Descriptive statistics and probability",
+  "school": "mathematics-logic-physics",
+  "description": "Summarises and visualises data and applies probability rules and distributions to real problems.",
+  "evidence": "Produces a correct descriptive analysis and probability calculations for a real dataset."
+ },
+ {
+  "slug": "statistical-inference",
+  "name": "Statistical inference",
+  "school": "mathematics-logic-physics",
+  "description": "Builds confidence intervals, runs and interprets hypothesis tests, A/B tests and resampling methods with effect sizes.",
+  "evidence": "Analyses an experiment with correct tests, intervals and honest interpretation."
+ },
+ {
+  "slug": "regression-modelling",
+  "name": "Regression modelling",
+  "school": "mathematics-logic-physics",
+  "description": "Fits and interprets correlation, linear and logistic regression models and checks their assumptions.",
+  "evidence": "Builds and critiques a regression model answering a real question."
  }
 ]

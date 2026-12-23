@@ -1,0 +1,7 @@
+{"title":"Check yourself: categorical data","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does the chi-squared test of independence compare?","options":["Means","Observed and expected counts","Medians","Correlations"],"correct":1,"explanation":"Expected under independence."},
+{"type":"single","prompt":"When should you use Fisher's exact test?","options":["Large samples only","2×2 tables with small expected counts","Numeric data","Never"],"correct":1,"explanation":"Exact for small counts."},
+{"type":"single","prompt":"Why look at row percentages?","options":["Counts depend on group sizes","They're prettier","Tests need them","No reason"],"correct":0,"explanation":"Compare like with like."},
+{"type":"single","prompt":"What does Cramér's V measure?","options":["Significance","Strength of association","Sample size","Variance"],"correct":1,"explanation":"0 to 1."},
+{"type":"single","prompt":"Testing whether a 50/50 A/B split really is 50/50 uses:","options":["Goodness-of-fit chi-squared","Regression","t-test","Correlation"],"correct":0,"explanation":"Sample ratio mismatch check."},
+{"type":"truefalse","prompt":"You can run a chi-squared test directly on percentages.","correct":false,"explanation":"It needs counts."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: hypothesis testing","pass_mark":70,"questions":[
+{"type":"single","prompt":"What is a p-value?","options":["P(H₀ is true)","The chance of results at least this extreme if H₀ were true","The effect size","The sample size"],"correct":1,"explanation":"Conditional on H₀."},
+{"type":"single","prompt":"p = 0.03 with α = 0.05 means:","options":["Accept H₀","Reject H₀","The effect is large","H₀ is 3% likely"],"correct":1,"explanation":"Statistically significant."},
+{"type":"single","prompt":"A Type I error is:","options":["Missing a real effect","Rejecting a true H₀","A data typo","A small sample"],"correct":1,"explanation":"False positive."},
+{"type":"single","prompt":"Which increases power?","options":["Smaller sample","Larger sample","Lower α only","Random tests"],"correct":1,"explanation":"Also bigger effects."},
+{"type":"single","prompt":"p = 0.2 in a small study means:","options":["There's definitely no effect","The data doesn't give strong evidence against H₀","The effect is 20%","Accept H₁"],"correct":1,"explanation":"Absence of evidence."},
+{"type":"truefalse","prompt":"It's fine to switch to a one-sided test after seeing which direction the data went.","correct":false,"explanation":"Decide in advance."}]}

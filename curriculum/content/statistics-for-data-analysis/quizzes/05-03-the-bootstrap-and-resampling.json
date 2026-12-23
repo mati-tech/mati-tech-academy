@@ -1,0 +1,7 @@
+{"title":"Check yourself: bootstrap and permutation tests","pass_mark":70,"questions":[
+{"type":"single","prompt":"How does the bootstrap draw resamples?","options":["Without replacement","With replacement, same size as the data","Only the first half","From a normal distribution"],"correct":1,"explanation":"With replacement."},
+{"type":"single","prompt":"Which statistic especially benefits from the bootstrap?","options":["Mean of normal data","The median or 95th percentile","A known proportion","None"],"correct":1,"explanation":"No simple SE formula."},
+{"type":"single","prompt":"What does a permutation test shuffle?","options":["Values within a group","Group labels","Column names","The random seed"],"correct":1,"explanation":"Builds the null distribution."},
+{"type":"single","prompt":"Orders are clustered by customer. How should you bootstrap?","options":["Resample orders","Resample whole customers","Don't resample","Shuffle dates"],"correct":1,"explanation":"Preserve dependence."},
+{"type":"single","prompt":"Can the bootstrap fix an unrepresentative sample?","options":["Yes","No","Only with BCa","Only for means"],"correct":1,"explanation":"It only knows your data."},
+{"type":"truefalse","prompt":"Setting a random seed makes bootstrap results reproducible.","correct":true,"explanation":"Same resamples each run."}]}

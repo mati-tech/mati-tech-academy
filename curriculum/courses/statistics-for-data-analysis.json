@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "statistics-for-data-analysis",
+ "title": "Statistics for Data Analysis",
+ "division": "mathematics-logic-physics",
+ "level": "beginner",
+ "summary": "The statistics data analysts need: describing data, probability and distributions, the central limit theorem, confidence intervals, hypothesis tests, comparing groups, regression, categorical data, A/B testing, the bootstrap, Bayesian thinking and pitfalls, in Python.",
+ "audience": "Beginners in data analysis, students and professionals who work with data and want to draw sound conclusions from it. Basic Python helps; school maths is enough.",
+ "outcomes": [
+  "Describe and visualise data with suitable statistics and charts",
+  "Use probability and common distributions",
+  "Estimate with confidence intervals and test hypotheses correctly",
+  "Compare groups and analyse categorical data",
+  "Model relationships with correlation and regression",
+  "Run A/B tests, use resampling and avoid common statistical mistakes"
+ ],
+ "tools": [
+  "Python 3",
+  "pandas",
+  "NumPy",
+  "SciPy",
+  "Matplotlib or seaborn",
+  "Jupyter or VS Code"
+ ],
+ "tags": [
+  "statistics",
+  "probability",
+  "hypothesis testing",
+  "regression",
+  "a/b testing",
+  "python"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [],
+ "sources": [
+  {
+   "title": "OpenIntro Statistics (free textbook)",
+   "url": "https://www.openintro.org/book/os/"
+  },
+  {
+   "title": "SciPy statistics reference",
+   "url": "https://docs.scipy.org/doc/scipy/reference/stats.html"
+  },
+  {
+   "title": "Seeing Theory (Brown University)",
+   "url": "https://seeing-theory.brown.edu/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Describing data",
+   "lessons": [
+    {
+     "title": "Why statistics",
+     "objectives": [
+      "Explain what statistics is for",
+      "Distinguish populations, samples, parameters and statistics",
+      "Recognise types of variables"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Descriptive statistics",
+     "objectives": [
+      "Compute measures of centre and spread",
+      "Choose robust measures for skewed data",
+      "Summarise data with pandas"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Visualising distributions",
+     "objectives": [
+      "Plot histograms, box plots and density plots",
+      "Describe shape, skew and outliers",
+      "Compare groups visually"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Probability",
+   "lessons": [
+    {
+     "title": "Probability basics",
+     "objectives": [
+      "Apply rules of probability",
+      "Use conditional probability and independence",
+      "Apply Bayes' theorem"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Probability distributions",
+     "objectives": [
+      "Use binomial, Poisson and normal distributions",
+      "Compute probabilities and quantiles with SciPy",
+      "Choose a distribution for a situation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Sampling and the central limit theorem",
+     "objectives": [
+      "Explain sampling distributions",
+      "Apply the central limit theorem",
+      "Compute standard errors"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Inference",
+   "lessons": [
+    {
+     "title": "Confidence intervals",
+     "objectives": [
+      "Construct confidence intervals for means and proportions",
+      "Interpret confidence intervals correctly",
+      "Relate interval width to sample size"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Hypothesis testing",
+     "objectives": [
+      "Set up null and alternative hypotheses",
+      "Interpret p-values and errors",
+      "Explain statistical power"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Comparing groups",
+     "objectives": [
+      "Use t-tests for two groups",
+      "Use non-parametric tests",
+      "Compare several groups with ANOVA"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Relationships",
+   "lessons": [
+    {
+     "title": "Correlation",
+     "objectives": [
+      "Compute and interpret Pearson and Spearman correlation",
+      "Recognise misleading correlations",
+      "Distinguish correlation from causation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Linear regression",
+     "objectives": [
+      "Fit and interpret a simple linear regression",
+      "Check residuals and assumptions",
+      "Make predictions with uncertainty"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Multiple and logistic regression",
+     "objectives": [
+      "Fit regressions with several predictors",
+      "Interpret coefficients while controlling for others",
+      "Model binary outcomes with logistic regression"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Applied methods",
+   "lessons": [
+    {
+     "title": "Categorical data and chi-squared tests",
+     "objectives": [
+      "Build contingency tables",
+      "Test independence with chi-squared",
+      "Compare proportions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "A/B testing",
+     "objectives": [
+      "Design an A/B test with a sample size",
+      "Analyse conversion experiments",
+      "Avoid peeking and other A/B mistakes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "The bootstrap and resampling",
+     "objectives": [
+      "Estimate uncertainty with the bootstrap",
+      "Run permutation tests",
+      "Know when resampling helps"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Thinking statistically",
+   "lessons": [
+    {
+     "title": "Bayesian thinking",
+     "objectives": [
+      "Update beliefs with Bayes' theorem",
+      "Use beta-binomial models for rates",
+      "Compare Bayesian and frequentist answers"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Pitfalls and communicating results",
+     "objectives": [
+      "Recognise Simpson's paradox, survivorship and regression to the mean",
+      "Correct for multiple comparisons",
+      "Report results honestly and clearly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Analyse a dataset end to end",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

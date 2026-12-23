@@ -1,0 +1,7 @@
+{"title":"Check yourself: A/B testing","pass_mark":70,"questions":[
+{"type":"single","prompt":"When should the sample size be decided?","options":["After seeing results","Before starting the test","When p < 0.05","Never"],"correct":1,"explanation":"Based on MDE, power and α."},
+{"type":"single","prompt":"What does peeking and stopping at p < 0.05 do?","options":["Nothing","Inflates false positives","Improves power","Fixes bias"],"correct":1,"explanation":"About 25% false wins in the simulation."},
+{"type":"single","prompt":"A 50/50 test gives 51 000 vs 49 000 users. You should:","options":["Celebrate","Check for sample ratio mismatch","Ignore it","Delete users"],"correct":1,"explanation":"Something may be broken."},
+{"type":"single","prompt":"What is a guardrail metric?","options":["The primary metric","A metric that must not get worse","A random metric","A segment"],"correct":1,"explanation":"Such as revenue or load time."},
+{"type":"single","prompt":"Smaller minimum detectable effects require:","options":["Smaller samples","Larger samples","No change","Shorter tests"],"correct":1,"explanation":"n grows with 1/effect²."},
+{"type":"truefalse","prompt":"Finding a significant lift in one of 15 user segments proves the change works for that segment.","correct":false,"explanation":"Likely chance; treat it as a hypothesis."}]}

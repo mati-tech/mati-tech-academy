@@ -1,0 +1,7 @@
+{"title":"Check yourself: why statistics","pass_mark":70,"questions":[
+{"type":"single","prompt":"The average age of all a bank's customers is a:","options":["Statistic","Parameter","Sample","Variable type"],"correct":1,"explanation":"It describes the population."},
+{"type":"single","prompt":"The average of 200 surveyed customers is a:","options":["Parameter","Statistic","Population","Census"],"correct":1,"explanation":"Computed from a sample."},
+{"type":"single","prompt":"Payment method (card, cash, SBP) is:","options":["Continuous","Nominal categorical","Ordinal","Discrete numerical"],"correct":1,"explanation":"Unordered categories."},
+{"type":"single","prompt":"Why do different samples give different means?","options":["Mistakes","Sampling variability","Bad software","They don't"],"correct":1,"explanation":"Inference quantifies it."},
+{"type":"single","prompt":"Which study supports causal conclusions best?","options":["Observational sales data","A randomised experiment","A survey","A case study"],"correct":1,"explanation":"Random assignment."},
+{"type":"truefalse","prompt":"A satisfaction rating from 1 to 5 is an ordinal variable.","correct":true,"explanation":"Ordered categories."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: correlation","pass_mark":70,"questions":[
+{"type":"single","prompt":"r = 0.3 means a linear fit explains about what share of variance?","options":["30%","9%","3%","90%"],"correct":1,"explanation":"r² = 0.09."},
+{"type":"single","prompt":"Which correlation resists outliers and captures monotonic curves?","options":["Pearson","Spearman","Covariance","None"],"correct":1,"explanation":"Rank-based."},
+{"type":"single","prompt":"A perfect U-shaped relationship has Pearson r close to:","options":["1","−1","0","0.5"],"correct":2,"explanation":"Not linear."},
+{"type":"single","prompt":"Ice cream sales and drownings correlate because of:","options":["Causation","A confounder (hot weather)","Reverse causation","Measurement error"],"correct":1,"explanation":"Heat drives both."},
+{"type":"single","prompt":"Two unrelated series both rising over 10 years will likely show:","options":["No correlation","Strong spurious correlation","Negative correlation","Undefined r"],"correct":1,"explanation":"Correlate changes instead."},
+{"type":"truefalse","prompt":"A strong correlation proves that one variable causes the other.","correct":false,"explanation":"Correlation is not causation."}]}

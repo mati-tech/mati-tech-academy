@@ -1,0 +1,7 @@
+{"title":"Check yourself: confidence intervals","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does a 95% CI procedure guarantee?","options":["95% of data lies inside","About 95% of such intervals contain the true value","The estimate is 95% accurate","Nothing"],"correct":1,"explanation":"A property of the method."},
+{"type":"single","prompt":"How does a CI change with a larger sample?","options":["Wider","Narrower","Unchanged","Shifts up"],"correct":1,"explanation":"Width ∝ 1/√n."},
+{"type":"single","prompt":"Which CI is better for 3 successes out of 40?","options":["Normal approximation","Wilson interval","No interval","Mean ± SD"],"correct":1,"explanation":"Small counts."},
+{"type":"single","prompt":"A 99% CI compared with a 95% CI is:","options":["Narrower","Wider","The same","Undefined"],"correct":1,"explanation":"More confidence, more width."},
+{"type":"single","prompt":"p̂ = 0.5, n = 100. Approximate 95% margin of error?","options":["±1%","±10%","±0.5%","±50%"],"correct":1,"explanation":"1.96 × 0.05 ≈ 0.098."},
+{"type":"truefalse","prompt":"A confidence interval accounts for bias in how the sample was collected.","correct":false,"explanation":"Only sampling error."}]}

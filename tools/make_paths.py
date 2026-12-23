@@ -26,6 +26,7 @@ EXISTING = {
     "iam": "identity-and-access-management",
     "research": "research-methods-and-scientific-writing",
     "soc": "security-operations-and-incident-response",
+    "stats": "statistics-for-data-analysis",
 }
 
 PLANNED = {

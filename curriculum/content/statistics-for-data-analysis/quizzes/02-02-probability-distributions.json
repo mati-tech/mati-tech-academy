@@ -1,0 +1,7 @@
+{"title":"Check yourself: distributions","pass_mark":70,"questions":[
+{"type":"single","prompt":"Number of buyers among 500 visitors, each buying with p = 0.02, follows:","options":["Normal only","Binomial","Exponential","Uniform"],"correct":1,"explanation":"Successes in n trials."},
+{"type":"single","prompt":"Calls per hour at a steady average rate follow:","options":["Poisson","Binomial","Uniform","Log-normal"],"correct":0,"explanation":"Counts in an interval."},
+{"type":"single","prompt":"Which SciPy method gives P(X > x)?","options":["pdf","cdf","sf","ppf"],"correct":2,"explanation":"Survival function."},
+{"type":"single","prompt":"A value 2.5 SDs above the mean has z-score:","options":["−2.5","2.5","0.25","25"],"correct":1,"explanation":"(x − μ) ÷ σ."},
+{"type":"single","prompt":"Which distribution suits right-skewed positive values like response times?","options":["Normal","Log-normal","Uniform","Binomial"],"correct":1,"explanation":"Long right tail."},
+{"type":"truefalse","prompt":"For a continuous variable, P(X = exactly 45) is zero.","correct":true,"explanation":"Probabilities come from ranges."}]}

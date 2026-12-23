@@ -1,0 +1,7 @@
+{"title":"Check yourself: Bayesian thinking","pass_mark":70,"questions":[
+{"type":"single","prompt":"In Bayesian analysis, the posterior is proportional to:","options":["Prior + data","Likelihood × prior","p-value × α","Mean ÷ SD"],"correct":1,"explanation":"Bayes' theorem."},
+{"type":"single","prompt":"Prior Beta(1,1) and 7 successes in 20 trials give the posterior:","options":["Beta(7, 13)","Beta(8, 14)","Beta(1, 1)","Beta(20, 7)"],"correct":1,"explanation":"Add successes and failures."},
+{"type":"single","prompt":"Which question does a Bayesian A/B analysis answer directly?","options":["P(data | H₀)","P(B is better than A)","The sample size","Type I error"],"correct":1,"explanation":"From the posterior."},
+{"type":"single","prompt":"With a lot of data, posteriors from different reasonable priors:","options":["Diverge","Converge","Become flat","Become undefined"],"correct":1,"explanation":"Data dominates."},
+{"type":"single","prompt":"What should you report alongside a Bayesian result?","options":["Nothing","The prior and a sensitivity check","Only the p-value","The seed only"],"correct":1,"explanation":"Transparency."},
+{"type":"truefalse","prompt":"A Bayesian analysis corrects for confounding in observational data automatically.","correct":false,"explanation":"Bad data stays bad."}]}

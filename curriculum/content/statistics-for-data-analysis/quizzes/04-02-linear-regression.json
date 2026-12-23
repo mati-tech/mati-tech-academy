@@ -1,0 +1,7 @@
+{"title":"Check yourself: linear regression","pass_mark":70,"questions":[
+{"type":"single","prompt":"In price = 1.5 + 0.21 × area, what does 0.21 mean?","options":["Price of a flat","Average price change per extra m²","R²","The error"],"correct":1,"explanation":"The slope."},
+{"type":"single","prompt":"What does least squares minimise?","options":["Sum of residuals","Sum of squared residuals","R²","Number of points"],"correct":1,"explanation":"Squared errors."},
+{"type":"single","prompt":"Which interval is wider?","options":["CI for the mean response","Prediction interval for one new observation","They're equal","Neither"],"correct":1,"explanation":"Individuals vary more."},
+{"type":"single","prompt":"A funnel-shaped residual plot suggests:","options":["Perfect fit","Non-constant variance","Independence","No data"],"correct":1,"explanation":"Consider a log transform."},
+{"type":"single","prompt":"Predicting a 400 m² flat from data on 30–120 m² flats is:","options":["Interpolation","Extrapolation","Ideal","Correlation"],"correct":1,"explanation":"Outside the data range."},
+{"type":"truefalse","prompt":"A low R² means the slope estimate is useless.","correct":false,"explanation":"A slope can be precise even with low R²."}]}

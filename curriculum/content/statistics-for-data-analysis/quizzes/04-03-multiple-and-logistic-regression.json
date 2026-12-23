@@ -1,0 +1,7 @@
+{"title":"Check yourself: multiple and logistic regression","pass_mark":70,"questions":[
+{"type":"single","prompt":"In multiple regression, a coefficient describes the change in y per unit of x:","options":["Ignoring other predictors","Holding the other predictors constant","Only for categorical x","As a probability"],"correct":1,"explanation":"Controlling for others."},
+{"type":"single","prompt":"Why did metro distance alone show an exaggerated effect?","options":["Random error","Area was a confounder correlated with distance","The model was logistic","Too much data"],"correct":1,"explanation":"Omitted variable."},
+{"type":"single","prompt":"A logistic coefficient of 0.69 corresponds to an odds ratio of about:","options":["0.69","2","1.69","0.5"],"correct":1,"explanation":"e^0.69 ≈ 2."},
+{"type":"single","prompt":"Which outcome needs logistic regression?","options":["House price","Whether a customer churns","Temperature","Revenue"],"correct":1,"explanation":"Binary outcome."},
+{"type":"single","prompt":"Which library gives p-values and CIs for regression in Python?","options":["statsmodels","Matplotlib","requests","Flask"],"correct":0,"explanation":"scikit-learn focuses on prediction."},
+{"type":"truefalse","prompt":"Controlling for measured variables removes all confounding.","correct":false,"explanation":"Unmeasured confounders remain."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: distributions","pass_mark":70,"questions":[
+{"type":"single","prompt":"In a right-skewed distribution:","options":["Mean < median","Mean > median","Mean = median always","No median exists"],"correct":1,"explanation":"The tail pulls the mean up."},
+{"type":"single","prompt":"Two peaks in a histogram usually suggest:","options":["An error","Two groups mixed together","Normal data","Too much data"],"correct":1,"explanation":"Split and compare."},
+{"type":"single","prompt":"Which plot compares many groups compactly?","options":["Pie chart","Box plot","Single histogram","Table only"],"correct":1,"explanation":"Median, quartiles, outliers per group."},
+{"type":"single","prompt":"What does Anscombe's quartet show?","options":["Means are enough","Datasets with identical summaries can look completely different","Plots lie","Regression is useless"],"correct":1,"explanation":"Always plot."},
+{"type":"single","prompt":"With 6 data points per group, a good choice is:","options":["Box plot only","Show the individual points","Pie chart","3D chart"],"correct":1,"explanation":"Strip or swarm plot."},
+{"type":"truefalse","prompt":"When comparing groups, each histogram should use its own axis scale.","correct":false,"explanation":"Use the same scale."}]}

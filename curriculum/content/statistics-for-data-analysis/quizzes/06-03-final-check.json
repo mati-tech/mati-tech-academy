@@ -1,0 +1,16 @@
+{"title":"Final quiz: Statistics for Data Analysis","pass_mark":70,"questions":[
+{"type":"single","prompt":"The mean income of all residents of a city is a:","options":["Statistic","Parameter","Sample","Test"],"correct":1,"explanation":"Population value."},
+{"type":"single","prompt":"For heavily skewed data, the best centre is usually:","options":["Mean","Median","Range","Mode"],"correct":1,"explanation":"Robust to the tail."},
+{"type":"single","prompt":"0.5% of users are bots; a detector catches 90% of bots and flags 5% of humans. Most flagged users are:","options":["Bots","Humans","Half and half","Unknown"],"correct":1,"explanation":"Base rate."},
+{"type":"single","prompt":"Calls arriving at an average of 8 per hour follow approximately:","options":["Binomial","Poisson","Uniform","Normal only"],"correct":1,"explanation":"Counts at a rate."},
+{"type":"single","prompt":"SD = 30, n = 900. SE of the mean?","options":["30","1","10","0.1"],"correct":1,"explanation":"30 ÷ 30."},
+{"type":"single","prompt":"What does a 95% confidence interval procedure ensure?","options":["95% of data inside","About 95% of such intervals contain the true value","The estimate is 95% right","No bias"],"correct":1,"explanation":"Long-run coverage."},
+{"type":"single","prompt":"Rejecting a true null hypothesis is a:","options":["Type I error","Type II error","Power","Bias"],"correct":0,"explanation":"False positive."},
+{"type":"single","prompt":"Before-and-after scores of the same people need:","options":["Independent t-test","Paired test","Chi-squared","Correlation"],"correct":1,"explanation":"Paired data."},
+{"type":"single","prompt":"Spearman correlation is preferred when:","options":["Data is perfectly linear","The relationship is monotonic or there are outliers","Data is categorical","Never"],"correct":1,"explanation":"Rank-based."},
+{"type":"single","prompt":"A prediction interval for one new observation compared with a CI for the mean is:","options":["Narrower","Wider","Equal","Unrelated"],"correct":1,"explanation":"Individuals vary."},
+{"type":"single","prompt":"A logistic coefficient of 0.4 gives an odds ratio of about:","options":["0.4","1.49","2.0","0.67"],"correct":1,"explanation":"e^0.4."},
+{"type":"single","prompt":"A 2×2 table has an expected count of 2. Use:","options":["Chi-squared anyway","Fisher's exact test","t-test","ANOVA"],"correct":1,"explanation":"Small counts."},
+{"type":"single","prompt":"Checking an A/B test daily and stopping at p < 0.05:","options":["Is best practice","Inflates false positives","Improves power","Removes bias"],"correct":1,"explanation":"Peeking."},
+{"type":"single","prompt":"The bootstrap resamples:","options":["Without replacement","With replacement","Only outliers","Group labels"],"correct":1,"explanation":"Permutation tests shuffle labels."},
+{"type":"single","prompt":"Courier B is better overall but worse on every route type. This is:","options":["Regression to the mean","Simpson's paradox","Overfitting","Survivorship"],"correct":1,"explanation":"Route mix differs."}]}

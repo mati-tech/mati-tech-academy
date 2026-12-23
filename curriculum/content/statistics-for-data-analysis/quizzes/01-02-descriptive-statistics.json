@@ -1,0 +1,7 @@
+{"title":"Check yourself: descriptive statistics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which centre is robust to outliers?","options":["Mean","Median","Range","Variance"],"correct":1,"explanation":"The middle value barely moves."},
+{"type":"single","prompt":"What does the IQR measure?","options":["The spread of the middle 50%","The maximum","The mean","The count"],"correct":0,"explanation":"Q3 − Q1."},
+{"type":"single","prompt":"For salaries in a company with a few very high earners, report:","options":["Mean only","Median and IQR","Mode","Range only"],"correct":1,"explanation":"Skewed data."},
+{"type":"single","prompt":"What should you do with an extreme value?","options":["Always delete it","Check whether it's an error or real, and report your decision","Double it","Ignore it silently"],"correct":1,"explanation":"Investigate."},
+{"type":"single","prompt":"For bell-shaped data, about what share lies within 2 SD of the mean?","options":["50%","68%","95%","100%"],"correct":2,"explanation":"The 68–95 rule."},
+{"type":"truefalse","prompt":"The mean is always the best summary of typical values.","correct":false,"explanation":"Not for skewed data."}]}

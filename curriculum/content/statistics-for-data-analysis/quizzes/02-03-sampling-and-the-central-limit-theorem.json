@@ -1,0 +1,7 @@
+{"title":"Check yourself: CLT and standard error","pass_mark":70,"questions":[
+{"type":"single","prompt":"What does the standard error describe?","options":["Spread of individual values","Uncertainty of an estimate across samples","Bias","The median"],"correct":1,"explanation":"SD of the sampling distribution."},
+{"type":"single","prompt":"SD = 50, n = 100. SE of the mean?","options":["50","5","0.5","500"],"correct":1,"explanation":"50 ÷ √100."},
+{"type":"single","prompt":"To halve the SE you need:","options":["Twice the data","Four times the data","Half the data","Ten times"],"correct":1,"explanation":"√n scaling."},
+{"type":"single","prompt":"The CLT says that for large n:","options":["Data becomes normal","Sample means are approximately normal","Bias disappears","SE grows"],"correct":1,"explanation":"About means, not values."},
+{"type":"single","prompt":"Why might many orders from the same customers make the SE too small?","options":["They're not independent","Customers lie","It's a bigger sample","No reason"],"correct":0,"explanation":"Clustered data."},
+{"type":"truefalse","prompt":"A very large but biased sample gives an accurate estimate.","correct":false,"explanation":"Precise but wrong."}]}

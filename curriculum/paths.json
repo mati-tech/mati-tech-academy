@@ -1650,9 +1650,7 @@
      "course": "programming-fundamentals-python"
     },
     {
-     "title": "Statistics for data analysis",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "statistics-for-data-analysis"
     },
     {
      "title": "Data analysis with pandas",
@@ -1692,9 +1690,7 @@
      "course": "sql-database-fundamentals"
     },
     {
-     "title": "Statistics for data analysis",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "statistics-for-data-analysis"
     },
     {
      "title": "Business intelligence and data modelling",
@@ -1742,9 +1738,7 @@
      "course": "sql-database-fundamentals"
     },
     {
-     "title": "Statistics for data analysis",
-     "division": "mathematics-logic-physics",
-     "note": "Coming soon."
+     "course": "statistics-for-data-analysis"
     },
     {
      "title": "Data analysis with pandas",

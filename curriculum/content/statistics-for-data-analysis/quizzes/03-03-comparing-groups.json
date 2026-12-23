@@ -1,0 +1,7 @@
+{"title":"Check yourself: comparing groups","pass_mark":70,"questions":[
+{"type":"single","prompt":"Scores of the same 25 people before and after training should be compared with:","options":["Independent t-test","Paired t-test","Chi-squared","ANOVA"],"correct":1,"explanation":"Same units measured twice."},
+{"type":"single","prompt":"Why use Welch's t-test by default?","options":["It's faster","It doesn't assume equal variances","It's non-parametric","It needs no data"],"correct":1,"explanation":"Safer default."},
+{"type":"single","prompt":"Small, skewed samples with outliers suit:","options":["Mann–Whitney U","t-test only","ANOVA","Correlation"],"correct":0,"explanation":"Non-parametric."},
+{"type":"single","prompt":"ANOVA is significant. What next?","options":["Stop","Corrected post-hoc comparisons such as Tukey","Many uncorrected t-tests","Delete a group"],"correct":1,"explanation":"Find which groups differ."},
+{"type":"single","prompt":"Cohen's d of 0.8 is usually considered:","options":["Small","Medium","Large","Zero"],"correct":2,"explanation":"Rough guide."},
+{"type":"truefalse","prompt":"Running all pairwise t-tests between 6 groups without correction keeps the false-positive rate at 5%.","correct":false,"explanation":"15 tests inflate it."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: probability","pass_mark":70,"questions":[
+{"type":"single","prompt":"P(A) = 0.3. What is P(not A)?","options":["0.3","0.7","1.3","0"],"correct":1,"explanation":"Complement rule."},
+{"type":"single","prompt":"Two independent events have probabilities 0.5 and 0.2. P(both)?","options":["0.7","0.1","0.25","0.3"],"correct":1,"explanation":"Multiply."},
+{"type":"single","prompt":"Why are most fraud flags false when fraud is rare?","options":["The model is broken","Legitimate transactions vastly outnumber fraud (base rate)","Random chance","They aren't"],"correct":1,"explanation":"Base-rate effect."},
+{"type":"single","prompt":"P(at least one of 3 independent events with p = 0.1) equals:","options":["0.3","1 − 0.9³ ≈ 0.271","0.001","0.9"],"correct":1,"explanation":"Use the complement."},
+{"type":"single","prompt":"After 5 coin flips landing heads, P(tails next) for a fair coin is:","options":["Higher","0.5","Lower","1"],"correct":1,"explanation":"Gambler's fallacy."},
+{"type":"truefalse","prompt":"P(A | B) is always equal to P(B | A).","correct":false,"explanation":"Bayes' theorem relates them."}]}
