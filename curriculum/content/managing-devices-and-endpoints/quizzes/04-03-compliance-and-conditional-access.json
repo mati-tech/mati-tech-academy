@@ -1,0 +1,7 @@
+{"title":"Check yourself: compliance and access","pass_mark":70,"questions":[
+{"type":"single","prompt":"Compliance policies on their own:","options":["Block access automatically","Only mark devices; conditional access enforces access","Encrypt disks","Install apps"],"correct":1,"explanation":"Need enforcement."},
+{"type":"single","prompt":"Why was bob blocked on the laptop with an EDR alert?","options":["Wrong app","Device non-compliant due to high EDR risk","No MFA","He's not an admin"],"correct":1,"explanation":"Risk feeds compliance."},
+{"type":"single","prompt":"Alice's personal phone was allowed email because:","options":["It's enrolled","She used an approved app with app protection","Email is never protected","She is an admin"],"correct":1,"explanation":"MAM path."},
+{"type":"single","prompt":"Before enforcing a conditional access policy, use:","options":["Report-only mode","Immediate block for all","No testing","Legacy authentication"],"correct":0,"explanation":"See impact first."},
+{"type":"single","prompt":"Break-glass accounts exist to:","options":["Bypass all security daily","Prevent full lockout if policies go wrong","Share with users","Replace MFA"],"correct":1,"explanation":"Emergency access."},
+{"type":"truefalse","prompt":"Zero trust means not trusting a device just because it's on the office network.","correct":true,"explanation":"Verify explicitly."}]}

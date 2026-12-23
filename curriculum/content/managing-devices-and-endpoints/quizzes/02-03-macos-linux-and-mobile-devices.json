@@ -1,0 +1,7 @@
+{"title":"Check yourself: other platforms","pass_mark":70,"questions":[
+{"type":"single","prompt":"PPPC profiles on macOS are used to:","options":["Change wallpapers","Pre-approve apps' privacy access, such as security tools reading files","Install Windows","Wipe devices"],"correct":1,"explanation":"Privacy preferences."},
+{"type":"single","prompt":"Linux workstations are commonly managed with:","options":["Group Policy","Configuration management like Ansible","Only by hand","Apple Business Manager"],"correct":1,"explanation":"Desired state."},
+{"type":"single","prompt":"Ansible changes a machine:","options":["Every time completely","Only where the actual state differs from the desired state","Never","Only on reboot"],"correct":1,"explanation":"Idempotent."},
+{"type":"single","prompt":"To protect work email on personal phones without managing them, use:","options":["Fully managed mode","App protection policies with conditional access","No controls","Kiosk mode"],"correct":1,"explanation":"MAM."},
+{"type":"single","prompt":"Selective wipe removes:","options":["Everything","Only corporate data","Only photos","The operating system"],"correct":1,"explanation":"Personal data untouched."},
+{"type":"truefalse","prompt":"Macs need management and security controls just like Windows PCs.","correct":true,"explanation":"No platform is exempt."}]}

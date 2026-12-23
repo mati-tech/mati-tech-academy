@@ -1,0 +1,7 @@
+{"title":"Check yourself: enrolment","pass_mark":70,"questions":[
+{"type":"single","prompt":"For zero-touch to work, the device must be:","options":["Imaged by IT","Registered with your tenant (hash or serial) at purchase","Joined to Wi-Fi by IT","Rooted"],"correct":1,"explanation":"Registration enables automatic enrolment."},
+{"type":"single","prompt":"Apple's zero-touch method is:","options":["Autopilot","Automated Device Enrollment via Apple Business Manager","Knox","WSUS"],"correct":1,"explanation":"ADE."},
+{"type":"single","prompt":"On a BYOD Android phone, the usual approach is:","options":["Fully managed mode with full wipe","A work profile separating work data","No security at all","Rooting the phone"],"correct":1,"explanation":"Work data only."},
+{"type":"single","prompt":"Why limit required apps during setup?","options":["Licensing","To avoid long setup times and failures","Apps aren't needed","For colour"],"correct":1,"explanation":"Essentials first."},
+{"type":"single","prompt":"A wiped stolen Autopilot device that connects to the internet:","options":["Becomes the thief's","Enrols back into your management","Explodes","Is deleted from the vendor"],"correct":1,"explanation":"Registration persists."},
+{"type":"truefalse","prompt":"Users should be told what IT can and can't see on their devices.","correct":true,"explanation":"Trust and privacy law."}]}

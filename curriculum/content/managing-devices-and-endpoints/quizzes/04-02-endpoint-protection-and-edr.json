@@ -1,0 +1,7 @@
+{"title":"Check yourself: EDR","pass_mark":70,"questions":[
+{"type":"single","prompt":"EDR mainly adds:","options":["Faster Wi-Fi","Recorded behaviour telemetry and response actions","Backup","Printing"],"correct":1,"explanation":"Detection and response."},
+{"type":"single","prompt":"Which chain was flagged HIGH in the example?","options":["The IT temp-size script","Word spawning hidden encoded PowerShell that connected out","Outlook starting","None"],"correct":1,"explanation":"Phishing pattern."},
+{"type":"single","prompt":"ASR rules should first be deployed in:","options":["Enforce mode everywhere","Audit mode to review impact","Never","Only on servers"],"correct":1,"explanation":"Avoid breaking business apps."},
+{"type":"single","prompt":"Why are broad exclusions dangerous?","options":["They slow devices","They create blind spots attackers can use","They cost money","They're required"],"correct":1,"explanation":"Keep them narrow."},
+{"type":"single","prompt":"During active compromise, a good first containment step is:","options":["Wait a week","Isolate the device through EDR","Email the attacker","Uninstall EDR"],"correct":1,"explanation":"Stop spread, keep visibility."},
+{"type":"truefalse","prompt":"Tamper protection prevents attackers and users from switching off endpoint protection.","correct":true,"explanation":"Keep it on."}]}

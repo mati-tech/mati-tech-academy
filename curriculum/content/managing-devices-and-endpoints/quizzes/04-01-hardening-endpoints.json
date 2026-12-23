@@ -1,0 +1,7 @@
+{"title":"Check yourself: hardening","pass_mark":70,"questions":[
+{"type":"single","prompt":"LAPS prevents:","options":["Disk failure","Lateral movement with one shared local admin password","Phishing emails","Printer errors"],"correct":1,"explanation":"Unique rotated passwords."},
+{"type":"single","prompt":"Why escrow BitLocker recovery keys?","options":["For speed","So data can be recovered when the user can't unlock the device","To share with users","It's optional decoration"],"correct":1,"explanation":"Otherwise data is lost."},
+{"type":"single","prompt":"Which failure was NOT on PC-0207?","options":["SMBv1 enabled","Firewall off","LAPS disabled","Extra local admins"],"correct":1,"explanation":"Firewall was on."},
+{"type":"single","prompt":"Instead of standing admin rights, give users:","options":["The domain admin password","Just-in-time or managed elevation for approved tasks","Nothing ever","A shared account"],"correct":1,"explanation":"Least privilege."},
+{"type":"single","prompt":"CIS Benchmarks provide:","options":["Antivirus signatures","Recommended secure configuration settings with audit steps","Hardware","Licences"],"correct":1,"explanation":"Baselines."},
+{"type":"truefalse","prompt":"Hardening should cover the existing fleet, not only new devices.","correct":true,"explanation":"Old devices are often the weakest."}]}

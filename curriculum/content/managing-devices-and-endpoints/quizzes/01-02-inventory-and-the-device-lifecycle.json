@@ -1,0 +1,7 @@
+{"title":"Check yourself: inventory","pass_mark":70,"questions":[
+{"type":"single","prompt":"The best key for reconciling device records is:","options":["Hostname","Serial number","User's first name","IP address"],"correct":1,"explanation":"Stable across renames."},
+{"type":"single","prompt":"In the example, what was found for 5CG09?","options":["Not encrypted","Enrolled in MDM but not in the asset register","Disposed","Stale"],"correct":1,"explanation":"An unknown device."},
+{"type":"single","prompt":"Which CIS Control is inventory of enterprise assets?","options":["Control 1","Control 7","Control 18","Control 12"],"correct":0,"explanation":"The foundation."},
+{"type":"single","prompt":"A device marked disposed but still enrolled suggests:","options":["Everything is fine","A broken disposal process or a device that wasn't really disposed","Better security","Faster updates"],"correct":1,"explanation":"Investigate."},
+{"type":"single","prompt":"How often should reconciliation run?","options":["Once a year","Regularly and automatically, for example weekly","Never","Only during audits"],"correct":1,"explanation":"Keep it current."},
+{"type":"truefalse","prompt":"Every lifecycle transition should update the inventory.","correct":true,"explanation":"Ideally automatically."}]}

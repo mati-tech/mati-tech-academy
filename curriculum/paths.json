@@ -164,9 +164,7 @@
      "course": "windows-and-active-directory-administration"
     },
     {
-     "title": "Managing devices and endpoints",
-     "division": "it-support-it-administration",
-     "note": "Coming soon."
+     "course": "managing-devices-and-endpoints"
     },
     {
      "course": "introduction-to-cybersecurity",
@@ -312,9 +310,7 @@
      "course": "windows-and-active-directory-administration"
     },
     {
-     "title": "Managing devices and endpoints",
-     "division": "it-support-it-administration",
-     "note": "Coming soon."
+     "course": "managing-devices-and-endpoints"
     },
     {
      "course": "shell-scripting-and-automation"

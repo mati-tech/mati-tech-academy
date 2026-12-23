@@ -1454,5 +1454,26 @@
   "school": "iot-edge-computing",
   "description": "Secures devices with unique identities, TLS and signed updates, and deploys, monitors and maintains fleets including industrial systems.",
   "evidence": "Implements secure provisioning and OTA updates for a device fleet."
+ },
+ {
+  "slug": "endpoint-provisioning-configuration",
+  "name": "Endpoint provisioning and configuration",
+  "school": "it-support-it-administration",
+  "description": "Keeps device inventories, enrols devices with zero-touch methods, and configures Windows, macOS, Linux and mobile devices with policies, profiles and scripts.",
+  "evidence": "Provisions and configures a set of devices through an endpoint management tool."
+ },
+ {
+  "slug": "patch-application-management",
+  "name": "Patch and application management",
+  "school": "it-support-it-administration",
+  "description": "Packages and deploys applications and runs update rings for operating systems, apps, drivers and firmware with measured compliance.",
+  "evidence": "Runs an update ring design and reports patch compliance for a fleet."
+ },
+ {
+  "slug": "endpoint-security-compliance",
+  "name": "Endpoint security and compliance",
+  "school": "it-support-it-administration",
+  "description": "Hardens endpoints, manages encryption, local admin rights and EDR, enforces compliance with conditional access, and retires devices securely.",
+  "evidence": "Implements baselines, compliance policies and secure retirement for a fleet."
  }
 ]

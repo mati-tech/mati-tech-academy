@@ -1,0 +1,7 @@
+{"title":"Check yourself: monitoring","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the example, what explained the high crash rate?","options":["A specific BIOS version on one model","Bad Wi-Fi","Users","Desktop models"],"correct":0,"explanation":"Breaking down by model and BIOS."},
+{"type":"single","prompt":"Why break down fleet averages?","options":["To make reports longer","Averages can hide a bad subgroup","It's required by law","For colours"],"correct":1,"explanation":"Find outliers."},
+{"type":"single","prompt":"osquery lets you:","options":["Query OS data with SQL","Replace EDR","Install Windows","Encrypt disks"],"correct":0,"explanation":"Ad-hoc fleet questions."},
+{"type":"single","prompt":"A good report should:","options":["Hide denominators","Link numbers to devices and owners","Change definitions monthly","Be manual"],"correct":1,"explanation":"Actionable."},
+{"type":"single","prompt":"After finding the bad BIOS, the first action was:","options":["Replace all laptops","Pause that BIOS rollout and investigate","Ignore it","Disable crash reporting"],"correct":1,"explanation":"Stop the harm."},
+{"type":"truefalse","prompt":"Collecting usage data about individuals needs a legal basis and transparency.","correct":true,"explanation":"Privacy law."}]}

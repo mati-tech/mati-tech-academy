@@ -1,0 +1,7 @@
+{"title":"Check yourself: endpoint management","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which approach protects corporate data inside apps on personal phones without managing the whole device?","options":["Imaging","MAM (app protection)","Group Policy","WSUS"],"correct":1,"explanation":"Suits BYOD."},
+{"type":"single","prompt":"Co-management means:","options":["Two admins share a password","Configuration Manager and Intune manage Windows devices together","Users manage their own PCs","No management"],"correct":1,"explanation":"Move workloads gradually."},
+{"type":"single","prompt":"A key strength of cloud MDM is:","options":["Works only on the LAN","Reaches devices anywhere with internet","Needs more servers","No identity needed"],"correct":1,"explanation":"Remote work."},
+{"type":"single","prompt":"UEM differs from basic MDM by:","options":["Only managing phones","Covering all platforms with apps, security and analytics in one console","Removing policies","Being on paper"],"correct":1,"explanation":"Unified."},
+{"type":"single","prompt":"Which is a common mistake?","options":["Pilot rollouts","A GPO and an MDM profile setting the same thing differently","Documenting policies","Inventory"],"correct":1,"explanation":"Conflicting tools."},
+{"type":"truefalse","prompt":"Endpoint management includes user experience as well as security.","correct":true,"explanation":"People must be able to work."}]}

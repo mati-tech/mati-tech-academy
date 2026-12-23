@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "slug": "managing-devices-and-endpoints",
+ "title": "Managing Devices and Endpoints",
+ "division": "it-support-it-administration",
+ "level": "intermediate",
+ "summary": "Manage Windows, macOS, Linux and mobile devices at scale: inventory and lifecycle, zero-touch enrolment, configuration profiles, app deployment, patch rings, hardening, BitLocker and LAPS, EDR, compliance and conditional access, automation, remote support and secure retirement.",
+ "audience": "IT support and system administrators who know Windows and Active Directory and want to run modern endpoint management with Intune, Jamf and similar tools.",
+ "outcomes": [
+  "Keep an accurate device inventory across the lifecycle",
+  "Enrol and provision devices with zero-touch methods",
+  "Configure devices with policies and profiles instead of manual work",
+  "Deploy applications and updates in safe rings",
+  "Harden and protect endpoints and enforce compliance",
+  "Automate, monitor, support and retire devices securely"
+ ],
+ "tools": [
+  "Microsoft Intune (trial or developer tenant)",
+  "Windows 11 virtual machines",
+  "PowerShell 7",
+  "Python 3 for reports",
+  "Optional: Jamf, Ansible or osquery"
+ ],
+ "tags": [
+  "endpoint management",
+  "intune",
+  "mdm",
+  "patching",
+  "windows",
+  "it administration"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [
+  "windows-and-active-directory-administration"
+ ],
+ "sources": [
+  {
+   "title": "Microsoft Learn: Microsoft Intune documentation",
+   "url": "https://learn.microsoft.com/en-us/mem/intune/"
+  },
+  {
+   "title": "CIS Benchmarks",
+   "url": "https://www.cisecurity.org/cis-benchmarks"
+  },
+  {
+   "title": "NIST SP 800-40 Rev. 4: Enterprise patch management planning",
+   "url": "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "Modern endpoint management",
+     "objectives": [
+      "Explain MDM, UEM and co-management",
+      "Compare on-premises and cloud management",
+      "Describe the endpoint team's responsibilities"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Inventory and the device lifecycle",
+     "objectives": [
+      "Build and reconcile a device inventory",
+      "Track the lifecycle from purchase to disposal",
+      "Use inventory data for decisions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Enrolment and zero-touch provisioning",
+     "objectives": [
+      "Explain Autopilot, Apple ADE and Android zero-touch",
+      "Choose enrolment methods for corporate and BYOD devices",
+      "Design a first-day setup experience"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Configuration",
+   "lessons": [
+    {
+     "title": "Configuration profiles and policies",
+     "objectives": [
+      "Use configuration profiles, CSPs and Group Policy",
+      "Apply security baselines",
+      "Resolve policy conflicts"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Windows management with PowerShell",
+     "objectives": [
+      "Query and change device settings with PowerShell",
+      "Write safe remediation scripts",
+      "Use proactive remediations"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "macOS, Linux and mobile devices",
+     "objectives": [
+      "Manage macOS with profiles and Jamf-style tools",
+      "Manage Linux with configuration management",
+      "Protect BYOD data with app protection policies"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Applications and updates",
+   "lessons": [
+    {
+     "title": "Application deployment",
+     "objectives": [
+      "Package and deploy applications",
+      "Use required and available assignments",
+      "Handle dependencies, supersedence and removal"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Patch and update management",
+     "objectives": [
+      "Design update rings and deadlines",
+      "Measure patch compliance",
+      "Handle emergency patches"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Drivers, firmware and feature upgrades",
+     "objectives": [
+      "Manage driver and firmware updates",
+      "Plan Windows feature upgrades",
+      "Test hardware and app compatibility"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Security and compliance",
+   "lessons": [
+    {
+     "title": "Hardening endpoints",
+     "objectives": [
+      "Apply CIS and vendor baselines",
+      "Configure BitLocker and FileVault",
+      "Manage local admin rights and LAPS"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Endpoint protection and EDR",
+     "objectives": [
+      "Configure antivirus, firewall and attack surface reduction",
+      "Explain EDR and how it helps responders",
+      "Respond to endpoint alerts"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Compliance and conditional access",
+     "objectives": [
+      "Define compliance policies",
+      "Tie device health to access with conditional access",
+      "Report on compliance"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Automation and support",
+   "lessons": [
+    {
+     "title": "Monitoring and reporting",
+     "objectives": [
+      "Collect endpoint health data",
+      "Build compliance and inventory reports",
+      "Spot problems from fleet data"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Automation at scale",
+     "objectives": [
+      "Automate repetitive endpoint tasks",
+      "Use APIs such as Microsoft Graph",
+      "Make automation safe and auditable"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Remote support and troubleshooting",
+     "objectives": [
+      "Support users remotely and securely",
+      "Troubleshoot enrolment and policy problems",
+      "Collect logs and diagnostics"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Lifecycle and operations",
+   "lessons": [
+    {
+     "title": "Reset, retirement and secure disposal",
+     "objectives": [
+      "Choose between wipe, retire and reset",
+      "Sanitise media following NIST SP 800-88",
+      "Handle lost and stolen devices"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Running endpoint operations",
+     "objectives": [
+      "Plan changes and pilots for the fleet",
+      "Measure the endpoint service",
+      "Plan migrations and tool changes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Design endpoint management for an organisation",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

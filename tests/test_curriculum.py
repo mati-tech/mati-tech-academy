@@ -286,6 +286,9 @@ def test_real_content_is_valid():
     iotedge = contents["iot-systems-and-edge-computing"]
     assert len(iotedge.lessons) == 18 and all(l.quiz for l in iotedge.lessons) and iotedge.capstone
     assert sum(1 for l in iotedge.lessons if l.practice) == 6
+    endpointmgmt = contents["managing-devices-and-endpoints"]
+    assert len(endpointmgmt.lessons) == 18 and all(l.quiz for l in endpointmgmt.lessons) and endpointmgmt.capstone
+    assert sum(1 for l in endpointmgmt.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

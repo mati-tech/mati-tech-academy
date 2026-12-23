@@ -1,0 +1,186 @@
+{
+ "title": "Final quiz: managing devices and endpoints",
+ "pass_mark": 70,
+ "questions": [
+  {
+   "type": "single",
+   "prompt": "A company wants to protect email on personal phones without managing the devices. Which approach fits?",
+   "options": [
+    "Full device wipe policy",
+    "App protection (MAM) with conditional access requiring approved apps",
+    "Group Policy",
+    "Imaging"
+   ],
+   "correct": 1,
+   "explanation": "Work data only."
+  },
+  {
+   "type": "single",
+   "prompt": "The best key for reconciling device inventories is:",
+   "options": [
+    "Hostname",
+    "Serial number",
+    "Username",
+    "IP address"
+   ],
+   "correct": 1,
+   "explanation": "Stable."
+  },
+  {
+   "type": "single",
+   "prompt": "Zero-touch provisioning depends on:",
+   "options": [
+    "IT imaging each device",
+    "Devices being registered to your tenant at purchase",
+    "Users installing agents",
+    "Bluetooth"
+   ],
+   "correct": 1,
+   "explanation": "Registration."
+  },
+  {
+   "type": "single",
+   "prompt": "Two policies set different screen-lock times on the same device. This is:",
+   "options": [
+    "A baseline",
+    "A policy conflict to resolve so one policy owns the setting",
+    "Normal and harmless",
+    "A compliance policy"
+   ],
+   "correct": 1,
+   "explanation": "One owner per setting."
+  },
+  {
+   "type": "single",
+   "prompt": "A remediation detection script found an issue. It should exit with:",
+   "options": [
+    "0",
+    "1",
+    "-1 always",
+    "No exit code"
+   ],
+   "correct": 1,
+   "explanation": "1 triggers remediation."
+  },
+  {
+   "type": "single",
+   "prompt": "An app installs with exit code 0 but shows as failed. Most likely cause:",
+   "options": [
+    "Network outage",
+    "Wrong detection rule",
+    "Disk encryption",
+    "Antivirus"
+   ],
+   "correct": 1,
+   "explanation": "Detection mismatch."
+  },
+  {
+   "type": "single",
+   "prompt": "Update rings with deadlines exist to:",
+   "options": [
+    "Prevent all restarts",
+    "Catch bad updates in pilots while ensuring timely installation",
+    "Skip testing",
+    "Slow security"
+   ],
+   "correct": 1,
+   "explanation": "Balance."
+  },
+  {
+   "type": "single",
+   "prompt": "Patch compliance should count devices where the update is:",
+   "options": [
+    "Approved",
+    "Installed and restarted",
+    "Downloaded",
+    "Announced"
+   ],
+   "correct": 1,
+   "explanation": "Real protection."
+  },
+  {
+   "type": "single",
+   "prompt": "Before upgrading to a new Windows version, assess:",
+   "options": [
+    "Only wallpaper",
+    "CPU, TPM, UEFI, RAM, disk and app compatibility",
+    "Nothing",
+    "Printer colour"
+   ],
+   "correct": 1,
+   "explanation": "Readiness."
+  },
+  {
+   "type": "single",
+   "prompt": "LAPS protects against:",
+   "options": [
+    "Phishing",
+    "Lateral movement with a shared local admin password",
+    "Disk failure",
+    "Slow boot"
+   ],
+   "correct": 1,
+   "explanation": "Unique passwords."
+  },
+  {
+   "type": "single",
+   "prompt": "ASR rules should first be rolled out in:",
+   "options": [
+    "Audit mode",
+    "Enforce mode to all",
+    "Never",
+    "Only on Macs"
+   ],
+   "correct": 0,
+   "explanation": "Review impact."
+  },
+  {
+   "type": "single",
+   "prompt": "A compliance policy marks a device non-compliant. What blocks its access to company apps?",
+   "options": [
+    "Nothing else is needed",
+    "Conditional access requiring compliant devices",
+    "The device wallpaper",
+    "The asset register"
+   ],
+   "correct": 1,
+   "explanation": "Enforcement."
+  },
+  {
+   "type": "single",
+   "prompt": "Automation that retires devices should include:",
+   "options": [
+    "No limits",
+    "Dry-run by default and a limit on how many devices it affects",
+    "Global admin passwords in the script",
+    "No logging"
+   ],
+   "correct": 1,
+   "explanation": "Safety."
+  },
+  {
+   "type": "single",
+   "prompt": "Before reselling a laptop, remove:",
+   "options": [
+    "Its stickers only",
+    "Its zero-touch (Autopilot/ADE) registration, after sanitising storage",
+    "Nothing",
+    "Its keyboard"
+   ],
+   "correct": 1,
+   "explanation": "Otherwise it enrols to you."
+  },
+  {
+   "type": "single",
+   "prompt": "Destructive console actions like bulk wipes are best protected by:",
+   "options": [
+    "Shared admin accounts",
+    "RBAC and multiple administrative approval with audit alerts",
+    "Turning off logs",
+    "Giving everyone global admin"
+   ],
+   "correct": 1,
+   "explanation": "Protect the console."
+  }
+ ]
+}

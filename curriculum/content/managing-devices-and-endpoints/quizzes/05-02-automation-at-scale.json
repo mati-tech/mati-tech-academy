@@ -1,0 +1,7 @@
+{"title":"Check yourself: automation","pass_mark":70,"questions":[
+{"type":"single","prompt":"If a script ignores @odata.nextLink, it will:","options":["Run faster and be correct","Silently process only the first page","Crash immediately","Retire devices"],"correct":1,"explanation":"Always follow pagination."},
+{"type":"single","prompt":"On HTTP 429, the client should:","options":["Retry immediately in a loop","Wait for Retry-After (or back off) and retry","Give up forever","Switch to a global admin account"],"correct":1,"explanation":"Respect throttling."},
+{"type":"single","prompt":"Why did the demo refuse to retire stale devices?","options":["Dry run was off","The count exceeded the safety limit, suggesting a problem","No devices were stale","Throttling"],"correct":1,"explanation":"136 > 25."},
+{"type":"single","prompt":"The best authentication for automation is usually:","options":["A user's password in the script","Certificates or managed identities with least privilege","Global admin","No authentication"],"correct":1,"explanation":"No secrets in code."},
+{"type":"single","prompt":"Configuration as code means:","options":["Writing policies on paper","Keeping settings in version-controlled files deployed by pipelines","Clicking faster","Deleting policies"],"correct":1,"explanation":"Reviewable changes."},
+{"type":"truefalse","prompt":"Destructive automation should default to dry-run.","correct":true,"explanation":"Act only explicitly."}]}

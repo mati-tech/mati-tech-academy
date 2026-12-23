@@ -39,6 +39,7 @@ EXISTING = {
     "pandas": "data-analysis-with-pandas",
     "helpdesk": "help-desk-practice-and-itsm",
     "iot": "iot-systems-and-edge-computing",
+    "endpoint": "managing-devices-and-endpoints",
 }
 
 PLANNED = {

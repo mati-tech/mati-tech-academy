@@ -1,0 +1,7 @@
+{"title":"Check yourself: PowerShell","pass_mark":70,"questions":[
+{"type":"single","prompt":"A detection script signals an issue by:","options":["Exit code 1","Exit code 0","Printing nothing","Rebooting"],"correct":0,"explanation":"1 triggers remediation."},
+{"type":"single","prompt":"Idempotent scripts:","options":["Run only once ever","Can run repeatedly without harm","Need user input","Must reboot"],"correct":1,"explanation":"Check before changing."},
+{"type":"single","prompt":"Why limit the temp cleanup to files older than 7 days?","options":["Speed","To avoid deleting files in active use","It's required","For logging"],"correct":1,"explanation":"Narrow and safe."},
+{"type":"single","prompt":"Scripts deployed by management tools often run as:","options":["The CEO","SYSTEM","Guest","Nobody"],"correct":1,"explanation":"Know the context."},
+{"type":"single","prompt":"Where should passwords used by scripts be kept?","options":["In the script","Not in scripts; use certificates, managed identities or secure tool features","In a comment","In the file name"],"correct":1,"explanation":"Scripts are readable."},
+{"type":"truefalse","prompt":"PowerShell returns objects whose properties can be filtered and selected.","correct":true,"explanation":"Not just text."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: drivers and upgrades","pass_mark":70,"questions":[
+{"type":"single","prompt":"Windows 10 standard support ended on:","options":["14 October 2025","1 January 2030","It never ends","14 October 2020"],"correct":0,"explanation":"Paid ESU was available afterwards."},
+{"type":"single","prompt":"In the readiness example, PC-006 showed no TPM. The recommended first step was:","options":["Replace it","Check whether a firmware TPM is disabled and enable it","Ignore it","Downgrade it"],"correct":1,"explanation":"Often just disabled."},
+{"type":"single","prompt":"What was the status of PC-002 with an unsupported CPU?","options":["Ready","Fix, then upgrade","Replace hardware","Unknown"],"correct":2,"explanation":"CPU can't be fixed."},
+{"type":"single","prompt":"Driver updates should be:","options":["Approved automatically for all models without testing","Piloted per hardware model","Never installed","Installed only by users"],"correct":1,"explanation":"Models differ."},
+{"type":"single","prompt":"Who should test business-critical apps before an upgrade?","options":["Nobody","Their owners and pilot users","Only the vendor","Only security"],"correct":1,"explanation":"They know the workflows."},
+{"type":"truefalse","prompt":"Firmware can have security vulnerabilities and needs updating too.","correct":true,"explanation":"Attacks below the OS."}]}

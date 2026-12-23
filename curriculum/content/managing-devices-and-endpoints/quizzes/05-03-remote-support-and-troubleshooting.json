@@ -1,0 +1,7 @@
+{"title":"Check yourself: remote support","pass_mark":70,"questions":[
+{"type":"single","prompt":"Before a remote session, you should:","options":["Ask for the user's password","Verify the user and get consent","Connect silently","Disable logging"],"correct":1,"explanation":"Secure support."},
+{"type":"single","prompt":"Why did TaxReport show as failed?","options":["Installer exit code 1","Detection rule looked for a registry value that wasn't written","No disk space","No network"],"correct":1,"explanation":"Exit 0 but not detected."},
+{"type":"single","prompt":"When a policy isn't applying, check first:","options":["The device's wallpaper","Assignment, filters, conflicts and applicability","The BIOS","The printer"],"correct":1,"explanation":"Central causes first."},
+{"type":"single","prompt":"If 50 devices fail the same way, you should:","options":["Fix each by hand","Fix the package, policy or process centrally","Ignore them","Replace the devices"],"correct":1,"explanation":"Problem management."},
+{"type":"single","prompt":"Win32 app logs on Windows are found under:","options":["C:\\ProgramData\\Microsoft\\IntuneManagementExtension\\Logs","C:\\Windows\\Fonts","The recycle bin","The user's desktop"],"correct":0,"explanation":"IME logs."},
+{"type":"truefalse","prompt":"Attackers impersonate IT support to get users to start remote sessions.","correct":true,"explanation":"Warn users."}]}

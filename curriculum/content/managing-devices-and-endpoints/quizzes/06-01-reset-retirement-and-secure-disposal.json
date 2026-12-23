@@ -1,0 +1,7 @@
+{"title":"Check yourself: retirement","pass_mark":70,"questions":[
+{"type":"single","prompt":"For a leaver's personal phone with app-protected Outlook, use:","options":["Full wipe","Retire (selective wipe)","Shredding","Nothing"],"correct":1,"explanation":"Personal data stays."},
+{"type":"single","prompt":"Before reselling a laptop, you must also:","options":["Install games","Remove its Autopilot/ADE registration","Enable Bluetooth","Keep it in MDM"],"correct":1,"explanation":"Otherwise it enrols into your tenant."},
+{"type":"single","prompt":"Why is overwriting not reliable on SSDs?","options":["It's too fast","Wear levelling keeps old copies of data in hidden areas","SSDs can't be written","It voids warranty"],"correct":1,"explanation":"Use purge methods."},
+{"type":"single","prompt":"Destroying the encryption key of an encrypted drive is called:","options":["Clear","Cryptographic erase (purge)","Defragmentation","Formatting"],"correct":1,"explanation":"NIST SP 800-88."},
+{"type":"single","prompt":"Under 152-FZ, a personal data incident must be notified to Roskomnadzor within:","options":["24 hours of discovery","1 year","Never","30 days"],"correct":0,"explanation":"Initial notification."},
+{"type":"truefalse","prompt":"Disposal vendor certificates should be reconciled against the inventory.","correct":true,"explanation":"Prove every device was handled."}]}

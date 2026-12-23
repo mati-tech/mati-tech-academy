@@ -1,0 +1,7 @@
+{"title":"Check yourself: policies","pass_mark":70,"questions":[
+{"type":"single","prompt":"On Windows, MDM settings map to:","options":["CSPs","DNS records","BIOS only","Printer drivers"],"correct":0,"explanation":"Configuration service providers."},
+{"type":"single","prompt":"Which setting conflicted on finance-laptop-17?","options":["FirewallEnabled","MinDevicePasswordLength (12, 14 and 8)","AllowStorageCard","None"],"correct":1,"explanation":"Three different values."},
+{"type":"single","prompt":"Dynamic groups are useful because:","options":["They're static","Membership updates automatically from attributes","They need no rules","They delete devices"],"correct":1,"explanation":"Keep targeting current."},
+{"type":"single","prompt":"Current guidance on periodic password expiry is:","options":["Force every 30 days","Don't force periodic expiry without a reason such as compromise","Every 90 days","Daily"],"correct":1,"explanation":"NIST SP 800-63B."},
+{"type":"single","prompt":"Before assigning a new policy broadly, you should:","options":["Assign to All devices","Pilot it with a test group","Email it","Delete old policies first"],"correct":1,"explanation":"Rings for policies too."},
+{"type":"truefalse","prompt":"Baselines may need documented deviations for business apps.","correct":true,"explanation":"Don't copy blindly."}]}

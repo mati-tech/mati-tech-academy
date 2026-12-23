@@ -1,0 +1,7 @@
+{"title":"Check yourself: patching","pass_mark":70,"questions":[
+{"type":"single","prompt":"Update rings exist to:","options":["Slow everything","Balance speed with catching bad updates early","Avoid restarts forever","Replace testing"],"correct":1,"explanation":"Pilot before broad."},
+{"type":"single","prompt":"A patch counts as deployed when it is:","options":["Approved","Downloaded","Installed and the device restarted","Announced"],"correct":2,"explanation":"Real protection."},
+{"type":"single","prompt":"Why report offline devices separately?","options":["They don't matter","Excluding them silently hides unpatched devices","They patch faster","They are always lost"],"correct":1,"explanation":"Hidden risk."},
+{"type":"single","prompt":"Which source flags vulnerabilities actively exploited in the wild?","options":["CISA KEV catalogue","A company newsletter","The device's wallpaper","DNS"],"correct":0,"explanation":"Prioritise those."},
+{"type":"single","prompt":"Deadlines in rings ensure:","options":["Users can postpone forever","Installation and restart happen within a set time","No updates install","Updates skip testing"],"correct":1,"explanation":"Forced completion."},
+{"type":"truefalse","prompt":"Third-party applications are often the biggest patching gap.","correct":true,"explanation":"Browsers, PDF readers, Java and more."}]}

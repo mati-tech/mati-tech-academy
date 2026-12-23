@@ -1,0 +1,7 @@
+{"title":"Check yourself: app deployment","pass_mark":70,"questions":[
+{"type":"single","prompt":"A wrong detection rule typically causes:","options":["Faster installs","Reinstall loops or false failure reports","Better security","Smaller packages"],"correct":1,"explanation":"Tool can't tell the app is installed."},
+{"type":"single","prompt":"Apps that users install from the company portal when needed use which assignment?","options":["Required","Available","Uninstall","Blocked"],"correct":1,"explanation":"Self-service."},
+{"type":"single","prompt":"Supersedence means:","options":["A new version replaces an old one","Two versions side by side forever","Deleting all apps","An install requirement"],"correct":0,"explanation":"Clean upgrades."},
+{"type":"single","prompt":"Which format supports silent install and clean uninstall by design?","options":["MSI","A ZIP of screenshots","A PDF","An EXE without switches"],"correct":0,"explanation":"Standard installer."},
+{"type":"single","prompt":"Users needing software shouldn't get:","options":["A company portal","Permanent local admin rights","Approved elevation","Self-service"],"correct":1,"explanation":"Least privilege."},
+{"type":"truefalse","prompt":"You should test install, upgrade and uninstall on a clean VM before deployment.","correct":true,"explanation":"Catch problems early."}]}
