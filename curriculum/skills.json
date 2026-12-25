@@ -1636,5 +1636,26 @@
   "school": "computer-vision",
   "description": "Calibrates cameras, tracks objects in video, deploys optimised vision models and addresses privacy and bias risks.",
   "evidence": "Deploys a measured, responsible vision application."
+ },
+ {
+  "slug": "malware-static-analysis",
+  "name": "Malware static analysis",
+  "school": "cybersecurity",
+  "description": "Safely handles samples and triages them with hashing, strings, entropy, executable format and code analysis in an isolated lab.",
+  "evidence": "Produces a static triage of a sample in a lab."
+ },
+ {
+  "slug": "malware-dynamic-analysis",
+  "name": "Malware dynamic analysis",
+  "school": "cybersecurity",
+  "description": "Observes malware behaviour in sandboxes with process, file, registry, network and memory analysis, mapping behaviours to ATT&CK.",
+  "evidence": "Documents a sample's behaviour from a controlled lab run."
+ },
+ {
+  "slug": "malware-detection-reporting",
+  "name": "Malware detection and reporting",
+  "school": "cybersecurity",
+  "description": "Turns analysis into YARA rules, indicators, detections and clear reports for responders and leaders.",
+  "evidence": "Writes a tested YARA rule and an analysis report."
  }
 ]

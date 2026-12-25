@@ -2383,9 +2383,7 @@
      "course": "security-operations-and-incident-response"
     },
     {
-     "title": "Malware analysis in a safe lab",
-     "division": "cybersecurity",
-     "note": "Coming soon.",
+     "course": "malware-analysis-in-a-safe-lab",
      "optional": true
     }
    ]
@@ -2430,9 +2428,7 @@
      "course": "computer-architecture-and-assembly"
     },
     {
-     "title": "Malware analysis in a safe lab",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "malware-analysis-in-a-safe-lab"
     },
     {
      "course": "reverse-engineering-fundamentals"
@@ -2476,9 +2472,7 @@
      "course": "reverse-engineering-fundamentals"
     },
     {
-     "title": "Malware analysis in a safe lab",
-     "division": "cybersecurity",
-     "note": "Coming soon.",
+     "course": "malware-analysis-in-a-safe-lab",
      "optional": true
     }
    ]

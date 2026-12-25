@@ -48,6 +48,7 @@ EXISTING = {
     "tpm": "technology-product-management",
     "sec-arch": "security-architecture",
     "cv": "computer-vision",
+    "malware": "malware-analysis-in-a-safe-lab",
 }
 
 PLANNED = {
