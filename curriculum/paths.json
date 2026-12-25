@@ -1271,9 +1271,7 @@
      "course": "game-development-with-a-game-engine"
     },
     {
-     "title": "Computer graphics and rendering",
-     "division": "graphics-rendering",
-     "note": "Coming soon.",
+     "course": "computer-graphics-and-rendering",
      "optional": true
     }
    ]
@@ -2818,9 +2816,7 @@
      "course": "linear-algebra-for-computing"
     },
     {
-     "title": "Computer graphics and rendering",
-     "division": "graphics-rendering",
-     "note": "Coming soon."
+     "course": "computer-graphics-and-rendering"
     },
     {
      "course": "game-development-with-a-game-engine",

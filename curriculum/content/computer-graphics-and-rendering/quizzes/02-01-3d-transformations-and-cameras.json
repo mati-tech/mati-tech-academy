@@ -1,0 +1,7 @@
+{"title":"Check yourself: 3D transforms and cameras","pass_mark":70,"questions":[
+{"type":"single","prompt":"The order of transforms for a vertex is:","options":["Projection · View · Model · vertex","Model · View · Projection applied left to right on the vertex first","View only","Viewport first"],"correct":0,"explanation":"clip = P · V · M · v."},
+{"type":"single","prompt":"Perspective division means:","options":["Dividing x, y, z by w","Dividing by the aspect ratio","Dividing the screen","Dividing textures"],"correct":0,"explanation":"Clip to NDC."},
+{"type":"single","prompt":"In OpenGL view space, the camera looks along:","options":["+z","−z","+y","−x"],"correct":1,"explanation":"Right-handed convention."},
+{"type":"single","prompt":"Why were the NDC depth values close together in the example?","options":["Perspective depth is non-linear, concentrating precision near the near plane","The cube was flat","A bug","Orthographic projection"],"correct":0,"explanation":"Non-linear depth."},
+{"type":"single","prompt":"A wrong aspect ratio causes:","options":["A stretched image","Missing textures","Wrong colours","Z-fighting"],"correct":0,"explanation":"Projection scaling."},
+{"type":"truefalse","prompt":"Vulkan and Direct3D use a depth range of [0, 1] in NDC.","correct":true,"explanation":"OpenGL uses [−1, 1]."}]}

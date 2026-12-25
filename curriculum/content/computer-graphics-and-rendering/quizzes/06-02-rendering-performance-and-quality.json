@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance and quality","pass_mark":70,"questions":[
+{"type":"single","prompt":"The frame budget at 60 fps is about:","options":["16.7 ms","33.3 ms","8.3 ms","60 ms"],"correct":0,"explanation":"1000 / 60."},
+{"type":"single","prompt":"Rendering at 50% resolution per axis reduces resolution-dependent cost to about:","options":["25%","50%","75%","100%"],"correct":0,"explanation":"Square of the scale."},
+{"type":"single","prompt":"In the example, which passes did not shrink with render scale?","options":["Shadow maps and the depth pre-pass","Lighting","Post-processing","G-buffer"],"correct":0,"explanation":"Not tied to screen resolution."},
+{"type":"single","prompt":"If the GPU takes 22 ms and the CPU 12 ms, the game is:","options":["GPU-bound","CPU-bound","Balanced","Network-bound"],"correct":0,"explanation":"Slower side sets the rate."},
+{"type":"single","prompt":"Shader compilation at run time often causes:","options":["Frame-time spikes (stutter)","Better quality","Lower memory","Nothing"],"correct":0,"explanation":"Precompile or cache."},
+{"type":"truefalse","prompt":"Performance should be tested on the lowest supported hardware.","correct":true,"explanation":"Not just developer machines."}]}

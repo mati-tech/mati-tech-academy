@@ -1,0 +1,7 @@
+{"title":"Check yourself: path tracing","pass_mark":70,"questions":[
+{"type":"single","prompt":"Monte Carlo noise falls as:","options":["1 / N","1 / √N","1 / N²","It doesn't fall"],"correct":1,"explanation":"Quadruple samples, halve noise."},
+{"type":"single","prompt":"In the example, cosine-weighted sampling compared with uniform sampling:","options":["Had lower error at each sample count","Had higher error","Was identical","Was biased"],"correct":0,"explanation":"Importance sampling."},
+{"type":"single","prompt":"Russian roulette:","options":["Terminates paths randomly while keeping the estimate unbiased","Adds noise deliberately","Is a denoiser","Chooses lights"],"correct":0,"explanation":"Unbiased termination."},
+{"type":"single","prompt":"Next-event estimation means:","options":["Sampling lights directly at each hit","Skipping lights","Rendering the next frame","Denoising"],"correct":0,"explanation":"Reduces noise from small lights."},
+{"type":"single","prompt":"To go from 8% to 2% noise at 64 spp you need about:","options":["1,024 spp","128 spp","256 spp","100,000 spp"],"correct":0,"explanation":"16× samples."},
+{"type":"truefalse","prompt":"Denoisers can make low sample counts usable.","correct":true,"explanation":"Neural and filter-based."}]}

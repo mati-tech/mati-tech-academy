@@ -1,0 +1,7 @@
+{"title":"Check yourself: GPU pipeline","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which stage is programmable?","options":["Rasterisation","Fragment shader","Output merger blending","Input assembly"],"correct":1,"explanation":"Vertex and fragment shaders are programmable."},
+{"type":"single","prompt":"Instancing lets you:","options":["Draw many copies of a mesh in one call","Compress textures","Avoid shaders","Disable depth"],"correct":0,"explanation":"Fewer draw calls."},
+{"type":"single","prompt":"In the example, one draw call per object:","options":["Exceeded the 60 fps frame budget on CPU submission alone","Fit easily","Was faster than instancing","Had no cost"],"correct":0,"explanation":"Draw-call overhead."},
+{"type":"single","prompt":"Reading GPU results back on the CPU immediately can:","options":["Stall the CPU–GPU pipeline","Speed things up","Compress data","Fix z-fighting"],"correct":0,"explanation":"Breaks parallelism."},
+{"type":"single","prompt":"Which API targets browsers with a modern explicit-style design?","options":["WebGPU","OpenGL 1.1","Direct3D 9","Glide"],"correct":0,"explanation":"W3C standard."},
+{"type":"truefalse","prompt":"Compute shaders run general-purpose work outside the classic graphics pipeline.","correct":true,"explanation":"Culling, particles, post-processing."}]}

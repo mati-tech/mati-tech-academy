@@ -1,0 +1,7 @@
+{"title":"Check yourself: lighting","pass_mark":70,"questions":[
+{"type":"single","prompt":"Lambert diffuse brightness depends on:","options":["N·L, the cosine of the angle to the light","The view direction","Texture size","The camera's field of view"],"correct":0,"explanation":"Cosine law."},
+{"type":"single","prompt":"A higher Blinn–Phong shininess exponent gives:","options":["A smaller, sharper highlight","A larger highlight","No highlight","A darker object"],"correct":0,"explanation":"Glossy look."},
+{"type":"single","prompt":"Per-pixel (Phong) shading interpolates:","options":["Normals, then lights each pixel","Colours only","Positions only","Nothing"],"correct":0,"explanation":"Accurate highlights."},
+{"type":"single","prompt":"Under non-uniform scaling, normals should be transformed with:","options":["The inverse transpose of the model matrix","The model matrix","The projection matrix","Nothing"],"correct":0,"explanation":"Keeps them perpendicular."},
+{"type":"single","prompt":"In the example, the unlit side looked flat because:","options":["Only a constant ambient term approximated indirect light","Normals were wrong","Specular was too high","The sphere was flat"],"correct":0,"explanation":"No global illumination."},
+{"type":"truefalse","prompt":"Negative N·L values should be clamped to zero.","correct":true,"explanation":"Light behind the surface."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: meshes","pass_mark":70,"questions":[
+{"type":"single","prompt":"A face normal is computed from:","options":["The cross product of two edges","The sum of vertex positions","The texture","The camera"],"correct":0,"explanation":"Perpendicular vector."},
+{"type":"single","prompt":"Indexed meshes save memory because:","options":["Shared vertices are stored once","Triangles are compressed","Normals are removed","Textures are smaller"],"correct":0,"explanation":"Indices reference vertices."},
+{"type":"single","prompt":"A cube for rendering often has 24 vertices because:","options":["Each face needs its own corner copies with its own normal","It's a bug","OBJ requires it","GPUs can't share vertices"],"correct":0,"explanation":"Sharp edges."},
+{"type":"single","prompt":"The sphere example gave an Euler characteristic of 0 instead of 2 because:","options":["Duplicate pole vertices made it topologically an open tube","The normals were wrong","Indexing was used","The sphere was too smooth"],"correct":0,"explanation":"Weld duplicate vertices."},
+{"type":"single","prompt":"Which format is designed as a GPU-friendly real-time transmission format with PBR materials?","options":["glTF 2.0","STL","BMP","CSV"],"correct":0,"explanation":"The 'JPEG of 3-D'."},
+{"type":"truefalse","prompt":"Inconsistent winding order can cause back-face culling to remove visible faces.","correct":true,"explanation":"Front faces identified by winding."}]}

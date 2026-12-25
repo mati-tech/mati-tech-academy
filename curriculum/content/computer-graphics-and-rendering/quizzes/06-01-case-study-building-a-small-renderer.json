@@ -1,0 +1,7 @@
+{"title":"Check yourself: small renderer","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why were about two thirds of the sphere's triangles culled?","options":["A nearby perspective camera sees only about a third of the sphere's surface","A bug","The sphere was inside out","Culling removes random triangles"],"correct":0,"explanation":"Visible cap smaller than a hemisphere."},
+{"type":"single","prompt":"The covered-pixel check compared the render with:","options":["The area predicted from the sphere's angular size and the field of view","A random number","Another renderer only","Nothing"],"correct":0,"explanation":"Analytic verification."},
+{"type":"single","prompt":"Gamma encoding in the renderer was applied:","options":["At the end, after lighting in linear light","Before lighting","Twice","Never"],"correct":0,"explanation":"Encode for display."},
+{"type":"single","prompt":"A sphere appearing inside out suggests:","options":["Reversed culling or depth test","Too many triangles","Wrong texture","High resolution"],"correct":0,"explanation":"Check signs and conventions."},
+{"type":"single","prompt":"Golden-image tests:","options":["Compare renders with approved references","Measure GPU temperature","Compress images","Generate textures"],"correct":0,"explanation":"Regression testing."},
+{"type":"truefalse","prompt":"Interpolated normals must be renormalised before lighting.","correct":true,"explanation":"Interpolation shortens them."}]}

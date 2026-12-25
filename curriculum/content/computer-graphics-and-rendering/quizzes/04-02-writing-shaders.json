@@ -1,0 +1,7 @@
+{"title":"Check yourself: shaders","pass_mark":70,"questions":[
+{"type":"single","prompt":"A uniform is:","options":["A value constant for a draw call, such as a matrix or time","A per-vertex attribute","A per-pixel output","A texture filter"],"correct":0,"explanation":"Same for all invocations."},
+{"type":"single","prompt":"Varyings are:","options":["Vertex shader outputs interpolated into fragment shader inputs","Uniforms","Textures","Draw calls"],"correct":0,"explanation":"Interpolated."},
+{"type":"single","prompt":"Why renormalise N in the fragment shader?","options":["Interpolation shortens unit vectors","GLSL requires it","For colour","To save time"],"correct":0,"explanation":"Lengths change."},
+{"type":"single","prompt":"In the NumPy emulation, changing only the time uniform:","options":["Animated the rings","Changed the resolution","Broke the shader","Changed the texture"],"correct":0,"explanation":"Same function, new input."},
+{"type":"single","prompt":"RenderDoc is used to:","options":["Capture and inspect frames and shader inputs","Compress meshes","Write music","Compile C"],"correct":0,"explanation":"Graphics debugger."},
+{"type":"truefalse","prompt":"Outputting normals as colours is a useful debugging technique.","correct":true,"explanation":"Visualise intermediate values."}]}

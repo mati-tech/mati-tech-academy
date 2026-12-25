@@ -1,0 +1,16 @@
+{"title":"Final quiz: computer graphics and rendering","pass_mark":70,"questions":[
+{"type":"single","prompt":"Lighting and blending should be computed in:","options":["Linear colour","sRGB-encoded values","HSV","CMYK"],"correct":0,"explanation":"Light adds linearly."},
+{"type":"single","prompt":"In homogeneous 2-D coordinates, translation is a:","options":["3 × 3 matrix multiplication","Division","Lookup","Square root"],"correct":0,"explanation":"Affine as linear."},
+{"type":"single","prompt":"Perspective division divides by:","options":["w","z only","The aspect ratio","Pi"],"correct":0,"explanation":"Clip to NDC."},
+{"type":"single","prompt":"Face normals come from:","options":["The cross product of two edges","Texture coordinates","The camera","Light colour"],"correct":0,"explanation":"Perpendicular vector."},
+{"type":"single","prompt":"A depth buffer resolves:","options":["Visibility per pixel","Texture filtering","Colour spaces","Draw-call cost"],"correct":0,"explanation":"Nearest surface."},
+{"type":"single","prompt":"Lambert diffuse depends on:","options":["N·L","N·V only","Texture size","The near plane"],"correct":0,"explanation":"Cosine law."},
+{"type":"single","prompt":"Mipmaps prevent:","options":["Aliasing in minified textures","Z-fighting","Draw calls","Shadow acne"],"correct":0,"explanation":"Prefiltered levels."},
+{"type":"single","prompt":"In PBR, metals have:","options":["No diffuse; tinted specular","Only diffuse","No Fresnel","Albedo 0"],"correct":0,"explanation":"F0 = base colour."},
+{"type":"single","prompt":"Instancing reduces:","options":["Draw calls","Triangle count","Texture memory","Shader length"],"correct":0,"explanation":"One call, many copies."},
+{"type":"single","prompt":"A uniform in a shader is:","options":["Constant for a draw call","Different per vertex","Interpolated per pixel","A texture filter"],"correct":0,"explanation":"Matrices, time."},
+{"type":"single","prompt":"Shadow acne is fixed mainly by:","options":["Depth bias","More lights","Higher frame rate","Disabling shadows"],"correct":0,"explanation":"Avoid self-shadowing."},
+{"type":"single","prompt":"A shadow ray is cast from:","options":["A hit point towards a light","The light to the camera","The sky","The texture"],"correct":0,"explanation":"Visibility test."},
+{"type":"single","prompt":"Path tracing noise with 4× the samples:","options":["Halves","Quarters","Doubles","Stays the same"],"correct":0,"explanation":"1/√N."},
+{"type":"single","prompt":"A BVH makes ray–scene cost grow roughly with:","options":["log N","N","N²","Constant"],"correct":0,"explanation":"Tree depth."},
+{"type":"single","prompt":"Rendering at 50% per axis reduces resolution-dependent cost to about:","options":["25%","50%","75%","10%"],"correct":0,"explanation":"Pixel count."}]}

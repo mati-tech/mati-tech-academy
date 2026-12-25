@@ -322,6 +322,9 @@ def test_real_content_is_valid():
     perfcourse = contents["performance-testing-and-tuning"]
     assert len(perfcourse.lessons) == 18 and all(l.quiz for l in perfcourse.lessons) and perfcourse.capstone
     assert sum(1 for l in perfcourse.lessons if l.practice) == 6
+    gfxcourse = contents["computer-graphics-and-rendering"]
+    assert len(gfxcourse.lessons) == 18 and all(l.quiz for l in gfxcourse.lessons) and gfxcourse.capstone
+    assert sum(1 for l in gfxcourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

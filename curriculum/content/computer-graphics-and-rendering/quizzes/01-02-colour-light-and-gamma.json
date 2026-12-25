@@ -1,0 +1,7 @@
+{"title":"Check yourself: colour and gamma","pass_mark":70,"questions":[
+{"type":"single","prompt":"sRGB value 128 (0.5) represents about how much of full light?","options":["50%","21%","75%","5%"],"correct":1,"explanation":"Gamma-encoded."},
+{"type":"single","prompt":"Lighting calculations should be done in:","options":["sRGB-encoded values","Linear colour","HSV","CMYK"],"correct":1,"explanation":"Light adds linearly."},
+{"type":"single","prompt":"In the example, a half-covered edge pixel between black and white should be about:","options":["128","188","64","255"],"correct":1,"explanation":"Linear average re-encoded."},
+{"type":"single","prompt":"Normal maps should be treated as:","options":["sRGB colour","Linear data","HDR images","Audio"],"correct":1,"explanation":"Data textures."},
+{"type":"single","prompt":"Tone mapping is used to:","options":["Compress HDR values into a display's range","Increase resolution","Remove alpha","Compress files"],"correct":0,"explanation":"HDR to display."},
+{"type":"truefalse","prompt":"Premultiplied alpha helps avoid dark halos when filtering and compositing.","correct":true,"explanation":"Correct filtering."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: ray tracing","pass_mark":70,"questions":[
+{"type":"single","prompt":"A shadow ray is cast:","options":["From the hit point towards a light","From the light to the camera","Randomly","From the camera only"],"correct":0,"explanation":"Visibility test."},
+{"type":"single","prompt":"The reflection direction is:","options":["R = D − 2(D·N)N","R = D + N","R = N","R = −D"],"correct":0,"explanation":"Mirror formula."},
+{"type":"single","prompt":"Why offset secondary rays by a small epsilon?","options":["To avoid hitting the surface they start on","To save memory","To add noise","For colour"],"correct":0,"explanation":"Self-intersection."},
+{"type":"single","prompt":"For a ray-sphere intersection you take:","options":["The smallest positive root","The largest root","Any root","No root"],"correct":0,"explanation":"Nearest visible hit."},
+{"type":"single","prompt":"Whitted-style ray tracing produces:","options":["Sharp shadows and perfect mirror reflections","Soft global illumination","Only textures","No shadows"],"correct":0,"explanation":"Soft effects need path tracing."},
+{"type":"truefalse","prompt":"A ray from the origin along −z hits a unit sphere centred at (0, 0, −5) at t = 4.","correct":true,"explanation":"Front surface at z = −4."}]}

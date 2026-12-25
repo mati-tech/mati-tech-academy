@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "computer-graphics-and-rendering",
+ "title": "Computer Graphics and Rendering",
+ "division": "graphics-rendering",
+ "level": "intermediate",
+ "summary": "Learn how images are made from geometry: colour and gamma, 2D and 3D transforms, cameras and projection, meshes, rasterisation and depth buffers, lighting and shading, textures, physically based rendering, the GPU pipeline and shaders, real-time techniques, ray and path tracing and BVHs.",
+ "audience": "Programmers who know Python and basic linear algebra and want to understand and build rendering systems for games, visualisation, film or design tools.",
+ "outcomes": [
+  "Represent colour correctly and transform 2D and 3D geometry",
+  "Project 3D scenes through a camera onto the screen",
+  "Rasterise triangles with depth testing and shading",
+  "Apply textures and physically based materials",
+  "Explain the GPU pipeline and write shaders",
+  "Render images with ray and path tracing and accelerate them"
+ ],
+ "tools": [
+  "Python 3 with NumPy (and Pillow or Matplotlib to save images)",
+  "A browser with WebGL/WebGPU or a desktop OpenGL/Vulkan setup for shader exercises",
+  "Optional: Blender for scenes and comparison"
+ ],
+ "tags": [
+  "computer graphics",
+  "rendering",
+  "rasterisation",
+  "ray tracing",
+  "shaders",
+  "gpu"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "linear-algebra-for-computing",
+  "programming-fundamentals-python"
+ ],
+ "sources": [
+  {
+   "title": "Pharr, Jakob and Humphreys: Physically Based Rendering (4th ed., free online)",
+   "url": "https://pbr-book.org/"
+  },
+  {
+   "title": "Scratchapixel: computer graphics lessons",
+   "url": "https://www.scratchapixel.com/"
+  },
+  {
+   "title": "Peter Shirley: Ray Tracing in One Weekend",
+   "url": "https://raytracing.github.io/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "How computers draw images",
+     "objectives": [
+      "Distinguish raster and vector graphics",
+      "Describe the rendering pipeline at a high level",
+      "Compare rasterisation and ray tracing"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Colour, light and gamma",
+     "objectives": [
+      "Represent colour in RGB and other spaces",
+      "Explain sRGB and linear colour",
+      "Blend and composite correctly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "2D graphics and transformations",
+     "objectives": [
+      "Use homogeneous coordinates in 2D",
+      "Compose translations, rotations and scaling",
+      "Draw lines and shapes on a raster"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "3D geometry and cameras",
+   "lessons": [
+    {
+     "title": "3D transformations and cameras",
+     "objectives": [
+      "Build model, view and projection matrices",
+      "Apply perspective division",
+      "Map to screen coordinates"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Meshes and geometry",
+     "objectives": [
+      "Represent meshes with vertices and indices",
+      "Compute normals",
+      "Load and inspect mesh files"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Rasterisation and depth",
+     "objectives": [
+      "Rasterise triangles with edge functions",
+      "Interpolate with barycentric coordinates",
+      "Resolve visibility with a depth buffer"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Shading and materials",
+   "lessons": [
+    {
+     "title": "Lighting and shading models",
+     "objectives": [
+      "Apply diffuse and specular lighting",
+      "Compare flat, Gouraud and Phong shading",
+      "Handle multiple lights"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Textures and sampling",
+     "objectives": [
+      "Map textures with UV coordinates",
+      "Filter textures with mipmaps",
+      "Reduce aliasing"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Physically based rendering",
+     "objectives": [
+      "Explain energy conservation and microfacets",
+      "Use metallic-roughness materials",
+      "Apply tone mapping"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "The GPU pipeline",
+   "lessons": [
+    {
+     "title": "The GPU rendering pipeline",
+     "objectives": [
+      "Describe vertex, rasterisation and fragment stages",
+      "Compare graphics APIs",
+      "Explain draw calls and state"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Writing shaders",
+     "objectives": [
+      "Write vertex and fragment shaders",
+      "Pass data with attributes, uniforms and varyings",
+      "Debug shaders"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Real-time rendering techniques",
+     "objectives": [
+      "Implement shadow mapping",
+      "Use deferred shading and culling",
+      "Manage level of detail"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Ray tracing",
+   "lessons": [
+    {
+     "title": "Ray tracing fundamentals",
+     "objectives": [
+      "Generate camera rays",
+      "Intersect rays with spheres and triangles",
+      "Trace shadows and reflections"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Path tracing and global illumination",
+     "objectives": [
+      "Explain the rendering equation",
+      "Estimate lighting with Monte Carlo sampling",
+      "Reduce noise"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Acceleration structures",
+     "objectives": [
+      "Build bounding volume hierarchies",
+      "Measure the speed-up",
+      "Explain hardware ray tracing"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: building a small renderer",
+     "objectives": [
+      "Combine geometry, rasterisation and shading",
+      "Verify a renderer against references",
+      "Structure rendering code"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Rendering performance and quality",
+     "objectives": [
+      "Work within frame budgets",
+      "Profile rendering",
+      "Balance quality and speed"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a rendering project from a brief",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

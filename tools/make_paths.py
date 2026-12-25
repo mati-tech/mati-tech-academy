@@ -51,6 +51,7 @@ EXISTING = {
     "malware": "malware-analysis-in-a-safe-lab",
     "hpc": "parallel-and-high-performance-computing",
     "perf": "performance-testing-and-tuning",
+    "graphics": "computer-graphics-and-rendering",
 }
 
 PLANNED = {

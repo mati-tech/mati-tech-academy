@@ -1,0 +1,7 @@
+{"title":"Check yourself: textures and sampling","pass_mark":70,"questions":[
+{"type":"single","prompt":"Mipmaps add about how much memory?","options":["One third","Double","Ten times","Nothing"],"correct":0,"explanation":"1/4 + 1/16 + … ≈ 1/3."},
+{"type":"single","prompt":"Point sampling a highly minified checkerboard produced:","options":["The correct grey","A misleading black-and-white pattern (aliasing)","Blurry colour","Nothing"],"correct":1,"explanation":"High frequencies alias."},
+{"type":"single","prompt":"Anisotropic filtering helps most for:","options":["Surfaces seen at grazing angles","UI icons","Magnified textures","Audio"],"correct":0,"explanation":"Stretched footprints."},
+{"type":"single","prompt":"Normal maps should be sampled as:","options":["sRGB colour","Linear data","HDR","Grayscale only"],"correct":1,"explanation":"Data, not colour."},
+{"type":"single","prompt":"A 4096² RGBA8 texture uncompressed is about:","options":["16 MB","64 MB","4 MB","1 GB"],"correct":1,"explanation":"4 bytes × 16.7 M texels."},
+{"type":"truefalse","prompt":"GPU texture compression formats are decoded in hardware.","correct":true,"explanation":"BC, ASTC, ETC2."}]}

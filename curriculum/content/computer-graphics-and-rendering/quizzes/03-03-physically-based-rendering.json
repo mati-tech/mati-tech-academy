@@ -1,0 +1,7 @@
+{"title":"Check yourself: PBR","pass_mark":70,"questions":[
+{"type":"single","prompt":"Energy conservation means a surface:","options":["Reflects at most the light it receives","Always reflects 100%","Absorbs all light","Emits light"],"correct":0,"explanation":"Diffuse + specular ≤ incoming."},
+{"type":"single","prompt":"Dielectrics like plastic reflect head-on about:","options":["4%","50%","100%","0%"],"correct":0,"explanation":"F0 ≈ 0.04."},
+{"type":"single","prompt":"Why does the Lambertian BRDF include 1/π?","options":["So the reflected energy equals the albedo","For speed","To make it darker artistically","It doesn't"],"correct":0,"explanation":"Monte Carlo check."},
+{"type":"single","prompt":"Increasing roughness makes highlights:","options":["Lower and wider","Sharper and brighter","Disappear entirely","Coloured"],"correct":0,"explanation":"Spread microfacets."},
+{"type":"single","prompt":"Metals in the metallic workflow have:","options":["No diffuse; colour comes from specular reflection","Only diffuse","Albedo of zero","No Fresnel"],"correct":0,"explanation":"F0 = base colour."},
+{"type":"truefalse","prompt":"Reflectance increases at grazing angles for all surfaces (Fresnel).","correct":true,"explanation":"Look across a lake."}]}

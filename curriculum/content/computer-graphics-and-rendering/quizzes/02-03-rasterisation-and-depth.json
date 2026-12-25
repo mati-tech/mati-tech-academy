@@ -1,0 +1,7 @@
+{"title":"Check yourself: rasterisation","pass_mark":70,"questions":[
+{"type":"single","prompt":"A pixel is inside a triangle when:","options":["All three edge functions have the same sign","Any edge function is zero","Its depth is smallest","Its colour matches"],"correct":0,"explanation":"Consistent side of all edges."},
+{"type":"single","prompt":"Barycentric coordinates are used to:","options":["Interpolate vertex attributes across a triangle","Sort triangles","Clip lines","Compress textures"],"correct":0,"explanation":"Weights summing to 1."},
+{"type":"single","prompt":"The depth buffer keeps:","options":["The nearest depth at each pixel","All depths","Only triangle centres","Colours only"],"correct":0,"explanation":"Visibility test."},
+{"type":"single","prompt":"In the example, the intersecting triangles were resolved correctly because:","options":["Depth was compared per pixel","They were sorted by average depth","One was transparent","They didn't overlap"],"correct":0,"explanation":"Painter's algorithm would fail."},
+{"type":"single","prompt":"Overdraw means:","options":["Shading pixels later overwritten","Drawing outside the screen","Using too many colours","Drawing lines"],"correct":0,"explanation":"Wasted work."},
+{"type":"truefalse","prompt":"Texture coordinates need perspective-correct interpolation under perspective projection.","correct":true,"explanation":"Interpolate attribute/w and 1/w."}]}

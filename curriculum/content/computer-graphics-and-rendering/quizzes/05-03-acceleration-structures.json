@@ -1,0 +1,7 @@
+{"title":"Check yourself: acceleration structures","pass_mark":70,"questions":[
+{"type":"single","prompt":"A BVH speeds up ray tracing by:","options":["Skipping groups of primitives whose bounding box the ray misses","Compressing triangles","Reducing resolution","Using textures"],"correct":0,"explanation":"Hierarchical culling."},
+{"type":"single","prompt":"BVH traversal cost grows roughly with:","options":["log(N)","N","N²","It's constant"],"correct":0,"explanation":"Tree depth."},
+{"type":"single","prompt":"In the example, the BVH found:","options":["The same nearest hits as brute force with far fewer sphere tests","Different hits","No hits","More tests than brute force"],"correct":0,"explanation":"Correct and faster."},
+{"type":"single","prompt":"The surface area heuristic is used to:","options":["Choose good splits when building a BVH","Shade surfaces","Filter textures","Tone map"],"correct":0,"explanation":"Cost model."},
+{"type":"single","prompt":"For animated meshes, a cheap alternative to rebuilding is:","options":["Refitting bounding boxes","Deleting the BVH","Brute force","Mipmapping"],"correct":0,"explanation":"Update boxes."},
+{"type":"truefalse","prompt":"Modern GPUs have dedicated hardware for BVH traversal and triangle tests.","correct":true,"explanation":"RT cores and ray accelerators."}]}

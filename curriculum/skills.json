@@ -1699,5 +1699,26 @@
   "school": "performance-reliability-engineering",
   "description": "Tunes caching, concurrency, memory and runtimes, guards against regressions in CI and plans capacity against SLOs.",
   "evidence": "Improves a service measurably and produces a capacity plan."
+ },
+ {
+  "slug": "rendering-fundamentals",
+  "name": "Rendering fundamentals",
+  "school": "graphics-rendering",
+  "description": "Handles colour spaces, transforms, cameras, meshes, rasterisation, depth buffering, shading, textures and physically based materials.",
+  "evidence": "Builds a software rasteriser that renders a shaded, textured mesh."
+ },
+ {
+  "slug": "real-time-graphics",
+  "name": "Real-time graphics",
+  "school": "graphics-rendering",
+  "description": "Uses the GPU pipeline, shaders and real-time techniques such as shadow maps, deferred shading, culling and LOD within frame budgets.",
+  "evidence": "Writes shaders for a real-time scene and profiles its frame time."
+ },
+ {
+  "slug": "ray-tracing-rendering",
+  "name": "Ray and path tracing",
+  "school": "graphics-rendering",
+  "description": "Renders images with ray tracing and Monte Carlo path tracing, accelerated with bounding volume hierarchies.",
+  "evidence": "Builds a path tracer with a BVH and measures noise and speed."
  }
 ]

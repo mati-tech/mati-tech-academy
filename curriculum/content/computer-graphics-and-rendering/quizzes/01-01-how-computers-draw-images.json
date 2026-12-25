@@ -1,0 +1,7 @@
+{"title":"Check yourself: drawing images","pass_mark":70,"questions":[
+{"type":"single","prompt":"Vector graphics:","options":["Are grids of pixels","Describe shapes mathematically and must be rasterised for display","Can't be scaled","Are only 3-D"],"correct":1,"explanation":"Resolution-independent."},
+{"type":"single","prompt":"Rasterisation loops:","options":["For each pixel over all objects","For each object over the pixels it covers","Only over lights","Randomly"],"correct":1,"explanation":"Project and fill."},
+{"type":"single","prompt":"Ray tracing naturally handles:","options":["Reflections, refractions and shadows","Only 2-D text","Only lines","Nothing visual"],"correct":0,"explanation":"Follows light paths."},
+{"type":"single","prompt":"In the circle example, partial coverage at the edge was used for:","options":["Anti-aliasing","Depth testing","Texture mapping","Shadows"],"correct":0,"explanation":"Smooth edges."},
+{"type":"single","prompt":"Modern games often use:","options":["Rasterisation only, never ray tracing","A hybrid of rasterisation and ray tracing","Vector graphics only","Film renderers"],"correct":1,"explanation":"Hybrid rendering."},
+{"type":"truefalse","prompt":"A 4K display at 120 Hz needs about a billion pixels per second.","correct":true,"explanation":"3840 × 2160 × 120."}]}

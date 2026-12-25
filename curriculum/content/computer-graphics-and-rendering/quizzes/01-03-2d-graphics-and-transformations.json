@@ -1,0 +1,7 @@
+{"title":"Check yourself: 2D transformations","pass_mark":70,"questions":[
+{"type":"single","prompt":"Homogeneous coordinates let translations be expressed as:","options":["Matrix multiplications","Divisions","Lookups","Integrals"],"correct":0,"explanation":"3 × 3 matrices in 2-D."},
+{"type":"single","prompt":"With column vectors, M = T · R · S applies first:","options":["T","R","S","All at once"],"correct":2,"explanation":"Right to left."},
+{"type":"single","prompt":"Why did the '.' box swing away in the example?","options":["It was translated first and then rotated about the canvas origin","Bresenham failed","It was scaled to zero","The canvas was too small"],"correct":0,"explanation":"Order matters."},
+{"type":"single","prompt":"To rotate about point p you use:","options":["T(p) · R · T(−p)","R only","T(p) only","S · R"],"correct":0,"explanation":"Move to origin and back."},
+{"type":"single","prompt":"Bresenham's algorithm draws lines using:","options":["Integer additions","Floating-point square roots","Ray tracing","Textures"],"correct":0,"explanation":"Efficient rasterisation."},
+{"type":"truefalse","prompt":"In a scene graph, a child's world transform is the product of its ancestors' transforms and its own.","correct":true,"explanation":"Hierarchical."}]}

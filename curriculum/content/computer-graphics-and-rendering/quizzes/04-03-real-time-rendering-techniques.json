@@ -1,0 +1,7 @@
+{"title":"Check yourself: real-time techniques","pass_mark":70,"questions":[
+{"type":"single","prompt":"A shadow map stores:","options":["Depth from the light's point of view","Colours from the camera","Normals only","Texture coordinates"],"correct":0,"explanation":"Pass 1."},
+{"type":"single","prompt":"In the example, without bias:","options":["Many lit points were wrongly shadowed (shadow acne)","Shadows were perfect","No shadows appeared","The box disappeared"],"correct":0,"explanation":"Limited resolution."},
+{"type":"single","prompt":"Too much shadow bias causes:","options":["Shadows detaching from objects (peter-panning)","Shadow acne","Aliasing in textures","Z-fighting"],"correct":0,"explanation":"Over-correction."},
+{"type":"single","prompt":"Deferred shading first writes:","options":["A G-buffer of surface attributes","The final image","Only shadows","Audio"],"correct":0,"explanation":"Then lighting per pixel."},
+{"type":"single","prompt":"Cascaded shadow maps help by:","options":["Giving higher resolution near the camera","Removing lights","Disabling culling","Compressing meshes"],"correct":0,"explanation":"Several ranges."},
+{"type":"truefalse","prompt":"Frustum culling skips objects outside the camera's view.","correct":true,"explanation":"Visibility."}]}
