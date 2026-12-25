@@ -1,0 +1,7 @@
+{"title":"Check yourself: USE method","pass_mark":70,"questions":[
+{"type":"single","prompt":"USE stands for:","options":["Usage, speed, efficiency","Utilisation, saturation, errors","Users, sessions, events","Uptime, storage, energy"],"correct":1,"explanation":"Gregg's method."},
+{"type":"single","prompt":"A run queue longer than the number of cores indicates:","options":["CPU saturation","Disk errors","Network drops","Idle CPUs"],"correct":0,"explanation":"Tasks waiting."},
+{"type":"single","prompt":"Linux PSI reports:","options":["Time tasks were stalled waiting for CPU, memory or I/O","Packet sizes","Disk capacity","Process IDs"],"correct":0,"explanation":"Saturation metric."},
+{"type":"single","prompt":"In the experiment, under load, which signal showed saturation beyond 100% utilisation?","options":["More running tasks than cores and rising CPU pressure","Free memory","Swap","Network errors"],"correct":0,"explanation":"Waiting tasks."},
+{"type":"single","prompt":"A container throttled at its CPU limit while the node is at 55%:","options":["Is saturated at the container level","Is idle","Has disk errors","Is fine"],"correct":0,"explanation":"cgroup quota."},
+{"type":"truefalse","prompt":"Connection pools and locks are resources to check with the USE method.","correct":true,"explanation":"Software resources."}]}

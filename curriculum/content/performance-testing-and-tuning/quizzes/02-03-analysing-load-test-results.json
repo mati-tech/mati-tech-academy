@@ -1,0 +1,7 @@
+{"title":"Check yourself: analysing results","pass_mark":70,"questions":[
+{"type":"single","prompt":"Usable capacity is:","options":["The saturation throughput","The highest load that still meets latency and error targets","The average load","The generator's limit"],"correct":1,"explanation":"Below the knee."},
+{"type":"single","prompt":"At saturation:","options":["Throughput keeps growing linearly","Throughput stops growing while latency and errors climb","Latency falls","Errors vanish"],"correct":1,"explanation":"Queues fill."},
+{"type":"single","prompt":"In the experiment, beyond capacity the service:","options":["Crashed","Shed load with 503 errors after 250 ms of queueing","Got faster","Ignored requests silently"],"correct":1,"explanation":"Load shedding."},
+{"type":"single","prompt":"To find the bottleneck at the knee, you:","options":["Check which resource saturates first on the same timeline","Increase load further only","Restart servers","Guess"],"correct":0,"explanation":"Correlate."},
+{"type":"single","prompt":"Holding each load step too briefly risks:","options":["Measuring before queues stabilise","More accurate results","Fewer errors","Nothing"],"correct":0,"explanation":"Steady state."},
+{"type":"truefalse","prompt":"Error responses should be reported alongside latency, not silently dropped.","correct":true,"explanation":"Fast errors are failures."}]}

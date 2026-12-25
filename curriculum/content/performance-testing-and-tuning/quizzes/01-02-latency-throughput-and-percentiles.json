@@ -1,0 +1,7 @@
+{"title":"Check yourself: latency and percentiles","pass_mark":70,"questions":[
+{"type":"single","prompt":"p95 latency is:","options":["The average","The value below which 95% of requests fall","The maximum","95 ms"],"correct":1,"explanation":"Percentile."},
+{"type":"single","prompt":"In the example, the mean latency was:","options":["Equal to the median","Far above the median but far below the tail","The same as p99.9","Zero"],"correct":1,"explanation":"Describes nobody."},
+{"type":"single","prompt":"Averaging two servers' p99 values:","options":["Gives the true p99","Is wrong; combine raw data or histograms","Is required","Gives p50"],"correct":1,"explanation":"Percentiles aren't averageable."},
+{"type":"single","prompt":"Coordinated omission occurs when:","options":["The load tester stops sending during a stall, hiding slow requests","Requests are encrypted","Errors are counted","Percentiles are used"],"correct":0,"explanation":"Closed-loop bias."},
+{"type":"single","prompt":"In the stall example, how many requests did arriving users experience as slower than 1 second?","options":["One","Hundreds","None","Exactly 10"],"correct":1,"explanation":"Open-loop truth."},
+{"type":"truefalse","prompt":"A page with 20 requests often hits a slow path that affects only 2% of requests.","correct":true,"explanation":"1 - 0.98^20 ≈ 33%."}]}

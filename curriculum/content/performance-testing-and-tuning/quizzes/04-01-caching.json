@@ -1,0 +1,7 @@
+{"title":"Check yourself: caching","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why can a small cache serve many requests?","options":["Access patterns are skewed: a few items are very popular","Caches compress data","All items are equally popular","Databases are slow"],"correct":0,"explanation":"Zipf-like popularity."},
+{"type":"single","prompt":"In the simulation, as the hit ratio rose, mean latency:","options":["Rose","Fell, because misses dominate the average","Stayed the same","Became zero"],"correct":1,"explanation":"40 ms misses."},
+{"type":"single","prompt":"In cache-aside, on a write it's safest to:","options":["Delete the cache entry","Never touch the cache","Update the cache before the database","Flush the whole cache"],"correct":0,"explanation":"Avoid races."},
+{"type":"single","prompt":"A cache stampede happens when:","options":["A hot entry expires and many requests hit the backend at once","The cache is too large","Hit ratio is 100%","Keys are versioned"],"correct":0,"explanation":"Thundering herd."},
+{"type":"single","prompt":"Which mitigates stampedes?","options":["Request coalescing and TTL jitter","Shorter TTLs for all keys at once","Disabling the cache","Unbounded caches"],"correct":0,"explanation":"Single flight, jitter."},
+{"type":"truefalse","prompt":"Personalised data must not be cached under a shared key.","correct":true,"explanation":"Data leaks."}]}

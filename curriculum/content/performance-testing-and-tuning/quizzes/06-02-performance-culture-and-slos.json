@@ -1,0 +1,7 @@
+{"title":"Check yourself: SLOs and culture","pass_mark":70,"questions":[
+{"type":"single","prompt":"With an SLO of 99% fast requests, the error budget is:","options":["1% of requests","99% of requests","0%","10%"],"correct":0,"explanation":"The allowed remainder."},
+{"type":"single","prompt":"A burn rate of 2x means:","options":["The budget is being used twice as fast as planned","Latency doubled","Traffic halved","No problem"],"correct":0,"explanation":"Relative to plan."},
+{"type":"single","prompt":"In the example, after the regression on day 20:","options":["The burn rate jumped and the 28-day budget was exhausted","Nothing changed","Latency improved","The SLO target changed"],"correct":0,"explanation":"Burn-rate alerting."},
+{"type":"single","prompt":"Component latency budgets help by:","options":["Giving each team a share of the end-to-end target","Removing SLOs","Increasing latency","Avoiding tests"],"correct":0,"explanation":"Ownership."},
+{"type":"single","prompt":"To stakeholders, performance is best explained as:","options":["Business impact on users and cost","Raw percentile tables only","Kernel parameters","Flame graphs"],"correct":0,"explanation":"Translate."},
+{"type":"truefalse","prompt":"Design reviews should consider expected load, latency budgets and round trips.","correct":true,"explanation":"Cheapest time to fix."}]}

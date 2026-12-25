@@ -1,0 +1,7 @@
+{"title":"Check yourself: capacity planning","pass_mark":70,"questions":[
+{"type":"single","prompt":"Capacity per instance should come from:","options":["Vendor marketing","Load tests at the latency SLO","Guesswork","CPU clock speed"],"correct":1,"explanation":"Usable capacity."},
+{"type":"single","prompt":"Surviving the loss of one of three zones means each zone must carry:","options":["One third of the load","Half of the load","All of the load","None"],"correct":1,"explanation":"Two zones remain."},
+{"type":"single","prompt":"In the forecast, the most important finding was:","options":["When the database would approach its limit","The exact number of CPUs","Network speed","Disk size"],"correct":0,"explanation":"Long lead time bottleneck."},
+{"type":"single","prompt":"Autoscaling is weakest for:","options":["Gradual daily growth","Sudden spikes and stateful databases","Stateless web servers","Batch jobs"],"correct":1,"explanation":"Reaction time."},
+{"type":"single","prompt":"Planning on average traffic instead of peaks:","options":["Leads to outages at peak","Saves money safely","Is best practice","Improves latency"],"correct":0,"explanation":"Plan for peaks."},
+{"type":"truefalse","prompt":"Forecasts should be revisited regularly and planned with ranges.","correct":true,"explanation":"Uncertainty."}]}

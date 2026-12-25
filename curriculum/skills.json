@@ -1678,5 +1678,26 @@
   "school": "hpc-scientific-computing",
   "description": "Designs MPI programs with parallel patterns, uses GPUs, clusters, schedulers and parallel I/O for large computations.",
   "evidence": "Runs a distributed or GPU computation on a cluster with a job script."
+ },
+ {
+  "slug": "performance-testing",
+  "name": "Performance testing",
+  "school": "performance-reliability-engineering",
+  "description": "Designs, runs and analyses load, stress, spike and soak tests with realistic workload models and correct latency percentiles.",
+  "evidence": "Runs a load test and reports latency percentiles, throughput and the saturation point."
+ },
+ {
+  "slug": "performance-diagnosis",
+  "name": "Performance diagnosis",
+  "school": "performance-reliability-engineering",
+  "description": "Finds bottlenecks with profiling, the USE method, queueing models and database and I/O analysis.",
+  "evidence": "Identifies the bottleneck of a slow service with evidence."
+ },
+ {
+  "slug": "performance-tuning-capacity",
+  "name": "Performance tuning and capacity planning",
+  "school": "performance-reliability-engineering",
+  "description": "Tunes caching, concurrency, memory and runtimes, guards against regressions in CI and plans capacity against SLOs.",
+  "evidence": "Improves a service measurably and produces a capacity plan."
  }
 ]

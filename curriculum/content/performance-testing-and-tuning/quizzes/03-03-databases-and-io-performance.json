@@ -1,0 +1,7 @@
+{"title":"Check yourself: databases and I/O","pass_mark":70,"questions":[
+{"type":"single","prompt":"The N+1 problem is:","options":["One query for a list plus one query per item","A missing primary key","Too many indexes","A network error"],"correct":0,"explanation":"Many round trips."},
+{"type":"single","prompt":"In the example, after creating the index, the plan changed from:","options":["An index search to a scan","A full table scan to an index search","Nothing","A join to a sort"],"correct":1,"explanation":"Direct lookup."},
+{"type":"single","prompt":"Queries should be prioritised by:","options":["Total time (calls × mean)","Alphabetical order","Only the slowest single query","Query length"],"correct":0,"explanation":"Overall impact."},
+{"type":"single","prompt":"Why is the N+1 penalty larger with a networked database?","options":["Each query adds a network round trip","SQLite is slower","Indexes don't work","It isn't"],"correct":0,"explanation":"Latency per call."},
+{"type":"single","prompt":"Keyset pagination uses:","options":["WHERE id > last_id LIMIT n","Large OFFSET values","Random sampling","Full scans"],"correct":0,"explanation":"Avoids skipping rows."},
+{"type":"truefalse","prompt":"Adding indexes speeds up reads but costs write time and storage.","correct":true,"explanation":"Trade-off."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: profiling","pass_mark":70,"questions":[
+{"type":"single","prompt":"Sampling profilers are suited to production because:","options":["They record every call","They have low overhead","They modify code","They need no permissions"],"correct":1,"explanation":"Periodic stack samples."},
+{"type":"single","prompt":"In the example, the dominant cost was:","options":["Sorting results","JSON-encoding every product on every search","Regular expressions","Printing"],"correct":1,"explanation":"Repeated serialisation."},
+{"type":"single","prompt":"In a flame graph, the x-axis represents:","options":["Time order","Share of samples","Memory addresses","Thread IDs"],"correct":1,"explanation":"Width = time share."},
+{"type":"single","prompt":"If requests are slow because they wait for a database, a CPU profile:","options":["Shows the wait clearly","May not show it; use wall-clock or off-CPU profiling","Shows the SQL","Speeds it up"],"correct":1,"explanation":"Waiting isn't CPU."},
+{"type":"single","prompt":"After optimising code you should:","options":["Verify results are identical and re-profile","Delete tests","Assume it works","Increase load immediately"],"correct":0,"explanation":"Correctness first."},
+{"type":"truefalse","prompt":"Compiling a regular expression on every request can be a significant CPU cost.","correct":true,"explanation":"Compile once."}]}

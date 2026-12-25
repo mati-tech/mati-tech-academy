@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "performance-testing-and-tuning",
+ "title": "Performance Testing and Tuning",
+ "division": "performance-reliability-engineering",
+ "level": "intermediate",
+ "summary": "Make systems fast and keep them fast: latency percentiles, queueing and Little's law, load test design and analysis, profiling, the USE method, database and I/O tuning, caching, connection pools, memory and GC, performance tests in CI, capacity planning and web performance.",
+ "audience": "Developers, testers and operations engineers who know Linux and Python basics and want to measure, test and improve the performance of applications and services.",
+ "outcomes": [
+  "Measure latency and throughput correctly with percentiles",
+  "Apply queueing theory and Little's law to predict behaviour",
+  "Design, run and analyse load tests",
+  "Find bottlenecks with profiling and resource analysis",
+  "Tune caching, concurrency, databases and runtimes",
+  "Build performance testing and capacity planning into delivery"
+ ],
+ "tools": [
+  "Python 3 (standard library, SQLite)",
+  "Linux with standard tools (top, vmstat, iostat, ss, perf)",
+  "A load testing tool such as k6, Locust, JMeter or Gatling"
+ ],
+ "tags": [
+  "performance testing",
+  "load testing",
+  "profiling",
+  "latency",
+  "capacity planning",
+  "tuning"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "linux-fundamentals",
+  "programming-fundamentals-python"
+ ],
+ "sources": [
+  {
+   "title": "Brendan Gregg: Systems Performance (2nd ed.)",
+   "url": "https://www.brendangregg.com/systems-performance-2nd-edition-book.html"
+  },
+  {
+   "title": "Google SRE book: Monitoring distributed systems",
+   "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+  },
+  {
+   "title": "Grafana k6 documentation",
+   "url": "https://grafana.com/docs/k6/latest/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What performance testing is",
+     "objectives": [
+      "Distinguish load, stress, spike, soak and scalability tests",
+      "Connect performance to users and business goals",
+      "Define performance requirements"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Latency, throughput and percentiles",
+     "objectives": [
+      "Measure latency distributions",
+      "Explain why averages mislead",
+      "Avoid coordinated omission"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Queueing and Little's law",
+     "objectives": [
+      "Apply Little's law",
+      "Explain how utilisation drives waiting time",
+      "Predict saturation"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Load testing",
+   "lessons": [
+    {
+     "title": "Designing a load test",
+     "objectives": [
+      "Build a workload model from real traffic",
+      "Choose open or closed load models",
+      "Plan test environments and data"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Running load tests",
+     "objectives": [
+      "Generate load against a service",
+      "Monitor the system under test",
+      "Avoid common load-generator pitfalls"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Analysing load test results",
+     "objectives": [
+      "Find the knee and saturation point",
+      "Correlate latency with resource use",
+      "Report results clearly"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Finding bottlenecks",
+   "lessons": [
+    {
+     "title": "Profiling applications",
+     "objectives": [
+      "Profile CPU time in applications",
+      "Read flame graphs",
+      "Profile in production safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "System resources and the USE method",
+     "objectives": [
+      "Apply the USE method",
+      "Measure CPU, memory, disk and network",
+      "Recognise saturation and errors"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Databases and I/O performance",
+     "objectives": [
+      "Find slow queries and N+1 patterns",
+      "Use indexes and query plans",
+      "Reduce I/O round trips"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Tuning",
+   "lessons": [
+    {
+     "title": "Caching",
+     "objectives": [
+      "Choose what and where to cache",
+      "Measure hit ratios and their effect",
+      "Handle invalidation and stampedes"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Concurrency and connection pools",
+     "objectives": [
+      "Size thread and connection pools",
+      "Use asynchronous I/O",
+      "Apply backpressure and timeouts"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Memory, garbage collection and runtimes",
+     "objectives": [
+      "Find memory leaks and allocation hotspots",
+      "Tune garbage collection",
+      "Tune runtime and OS settings"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Performance in practice",
+   "lessons": [
+    {
+     "title": "Performance testing in CI",
+     "objectives": [
+      "Run performance tests in pipelines",
+      "Detect regressions statistically",
+      "Manage noisy measurements"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Capacity planning",
+     "objectives": [
+      "Forecast demand",
+      "Model capacity and headroom",
+      "Plan for peaks and failures"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Web and frontend performance",
+     "objectives": [
+      "Measure Core Web Vitals",
+      "Optimise loading and rendering",
+      "Use real-user monitoring"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: tuning a slow API",
+     "objectives": [
+      "Apply the full method to a slow service",
+      "Prioritise fixes by impact",
+      "Verify improvements"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Performance culture and SLOs",
+     "objectives": [
+      "Set latency SLOs and budgets",
+      "Build performance into design reviews",
+      "Communicate performance to stakeholders"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a performance test from a brief",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

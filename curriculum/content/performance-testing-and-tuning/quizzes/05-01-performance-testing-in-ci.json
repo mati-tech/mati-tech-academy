@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance in CI","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why do single-run thresholds work badly in CI?","options":["Run-to-run noise makes them fail randomly","They are too slow","They need GPUs","They detect everything"],"correct":0,"explanation":"Flaky builds."},
+{"type":"single","prompt":"In the example with 8% noise, which slowdown was reliably flagged?","options":["Only the 15% slowdown","The 2% slowdown","All of them","None"],"correct":0,"explanation":"Small regressions need quieter machines or more runs."},
+{"type":"single","prompt":"Change-point detection over nightly results helps find:","options":["Gradual or step changes that per-commit checks miss","Syntax errors","Security bugs","Memory leaks only"],"correct":0,"explanation":"Trends."},
+{"type":"single","prompt":"Interleaving baseline and candidate runs (A/B/A/B) helps by:","options":["Cancelling drifts in machine performance","Doubling speed","Removing tests","Avoiding statistics"],"correct":0,"explanation":"Same conditions."},
+{"type":"single","prompt":"A performance regression found in CI should be:","options":["Treated like a bug: fix, revert or accept explicitly","Ignored","Hidden","Deleted from history"],"correct":0,"explanation":"Ownership."},
+{"type":"truefalse","prompt":"Counting queries or allocations can complement noisy timing measurements.","correct":true,"explanation":"Less noisy signals."}]}

@@ -724,9 +724,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Performance testing and tuning",
-     "division": "performance-reliability-engineering",
-     "note": "Coming soon.",
+     "course": "performance-testing-and-tuning",
      "optional": true
     }
    ]
@@ -1407,9 +1405,7 @@
      "course": "networking-fundamentals"
     },
     {
-     "title": "Performance testing and tuning",
-     "division": "performance-reliability-engineering",
-     "note": "Coming soon."
+     "course": "performance-testing-and-tuning"
     },
     {
      "course": "monitoring-and-observability"
@@ -3005,9 +3001,7 @@
      "course": "parallel-and-high-performance-computing"
     },
     {
-     "title": "Performance testing and tuning",
-     "division": "performance-reliability-engineering",
-     "note": "Coming soon.",
+     "course": "performance-testing-and-tuning",
      "optional": true
     }
    ]

@@ -1,0 +1,7 @@
+{"title":"Check yourself: queueing","pass_mark":70,"questions":[
+{"type":"single","prompt":"200 requests/s with 250 ms latency means on average how many requests in flight?","options":["50","800","0.8","250"],"correct":0,"explanation":"L = λW = 200 × 0.25."},
+{"type":"single","prompt":"In an M/M/1 queue, average time in system at 90% utilisation is:","options":["1.1 × service time","10 × service time","90 × service time","Unchanged"],"correct":1,"explanation":"S / (1 − 0.9)."},
+{"type":"single","prompt":"In the simulation, as utilisation rose to 95%:","options":["Latency stayed flat","Mean and especially p99 latency grew sharply","Latency fell","Throughput fell to zero"],"correct":1,"explanation":"1/(1 − U)."},
+{"type":"single","prompt":"A closed-loop test with 100 users, 1 s think time and 0.25 s response time can generate at most:","options":["400 req/s","80 req/s","100 req/s","1,000 req/s"],"correct":1,"explanation":"100 / 1.25."},
+{"type":"single","prompt":"The universal scalability law explains:","options":["Why adding servers may not add capacity linearly","Why percentiles can't be averaged","How caches work","Network encryption"],"correct":0,"explanation":"Contention and coherency."},
+{"type":"truefalse","prompt":"Capacity plans often keep critical resources well below 100% utilisation.","correct":true,"explanation":"Avoid the knee."}]}

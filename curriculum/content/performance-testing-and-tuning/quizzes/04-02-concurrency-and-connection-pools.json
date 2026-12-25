@@ -1,0 +1,7 @@
+{"title":"Check yourself: concurrency and pools","pass_mark":70,"questions":[
+{"type":"single","prompt":"300 requests/s, each holding a connection for 15 ms, needs on average about:","options":["4.5 connections","300 connections","15 connections","45 connections"],"correct":0,"explanation":"300 × 0.015."},
+{"type":"single","prompt":"In the experiment, thread-pool throughput was limited by:","options":["Pool size / wait time","CPU speed only","Disk","Nothing"],"correct":0,"explanation":"Little's law."},
+{"type":"single","prompt":"Asynchronous I/O helps most when work is:","options":["Waiting on I/O","CPU-bound","Memory-bound","Disk encryption"],"correct":0,"explanation":"Cheap waiting."},
+{"type":"single","prompt":"Retries should use:","options":["Exponential backoff with jitter and a budget","Immediate infinite retries","No timeouts","Larger pools"],"correct":0,"explanation":"Avoid retry storms."},
+{"type":"single","prompt":"An unbounded queue during overload causes:","options":["High latency for everyone and possible memory exhaustion","Faster responses","No effect","Lower memory"],"correct":0,"explanation":"Shed load instead."},
+{"type":"truefalse","prompt":"Larger database pools always make the database faster.","correct":false,"explanation":"Contention."}]}

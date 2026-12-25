@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance testing","pass_mark":70,"questions":[
+{"type":"single","prompt":"A test that runs moderate load for 24 hours to find memory leaks is a:","options":["Spike test","Soak test","Stress test","Unit test"],"correct":1,"explanation":"Endurance."},
+{"type":"single","prompt":"Which requirement is testable?","options":["The site should be fast","95% of searches finish within 300 ms at 1,200 requests per second","Users should be happy","It must scale"],"correct":1,"explanation":"Metric, percentile, load."},
+{"type":"single","prompt":"A stress test aims to:","options":["Confirm normal behaviour","Find where and how the system breaks","Check spelling","Measure code coverage"],"correct":1,"explanation":"Beyond capacity."},
+{"type":"single","prompt":"The cheapest time to fix performance problems is usually:","options":["After launch","During design","During incidents","Never"],"correct":1,"explanation":"Architecture choices."},
+{"type":"single","prompt":"Performance test results are mainly:","options":["Single pass/fail values","Distributions of latency, throughput, errors and resource use","Screenshots","Code reviews"],"correct":1,"explanation":"Distributions."},
+{"type":"truefalse","prompt":"Testing with a tiny database can hide performance problems.","correct":true,"explanation":"Unrealistic data volumes."}]}

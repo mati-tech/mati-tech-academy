@@ -1,0 +1,7 @@
+{"title":"Check yourself: slow API case study","pass_mark":70,"questions":[
+{"type":"single","prompt":"What did traces first reveal about the slow endpoint?","options":["Many database queries per request","High CPU in JSON encoding only","Network outages","Disk failures"],"correct":0,"explanation":"N+1 pattern."},
+{"type":"single","prompt":"After adding indexes only (v2), p95 was:","options":["Still above the 200 ms SLO","Below 3 ms","Unchanged","Worse"],"correct":0,"explanation":"Round trips remained."},
+{"type":"single","prompt":"The single joined query reduced queries per request from about 97 to:","options":["1","50","97","10"],"correct":0,"explanation":"One round trip."},
+{"type":"single","prompt":"Why verify that v1 and v3 return identical results?","options":["Optimisations must not change behaviour","To slow down tests","It's a style rule","To reduce queries"],"correct":0,"explanation":"Correctness."},
+{"type":"single","prompt":"A cheap, noise-free regression guard here is:","options":["Asserting the number of queries per request","Measuring CPU temperature","Counting log lines","Manual review"],"correct":0,"explanation":"Deterministic metric."},
+{"type":"truefalse","prompt":"Customers with very long histories often define the p99 and need specific testing.","correct":true,"explanation":"Tail data."}]}

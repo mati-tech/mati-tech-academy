@@ -1,0 +1,7 @@
+{"title":"Check yourself: memory and runtimes","pass_mark":70,"questions":[
+{"type":"single","prompt":"In a garbage-collected language, a leak is usually:","options":["Memory still referenced but no longer needed","Memory freed too early","A CPU bug","A network issue"],"correct":0,"explanation":"Unbounded structures."},
+{"type":"single","prompt":"In the example, tracemalloc's comparison pointed to:","options":["The line building the payload and appending it to a never-trimmed list","The print statement","The gc module","Nothing"],"correct":0,"explanation":"Growth by line."},
+{"type":"single","prompt":"Generational GC assumes:","options":["Most objects die young","All objects live forever","Objects never move","No allocation"],"correct":0,"explanation":"Young collections are cheap."},
+{"type":"single","prompt":"In containers, the heap size should be set:","options":["Relative to the container memory limit","To the host's total RAM","Randomly","To zero"],"correct":0,"explanation":"Avoid OOM kills."},
+{"type":"single","prompt":"Which test is most likely to reveal a slow memory leak?","options":["Soak test","Spike test","Unit test","Smoke test"],"correct":0,"explanation":"Long duration."},
+{"type":"truefalse","prompt":"Tuning flags from blog posts should be applied without measuring.","correct":false,"explanation":"Verify each change."}]}

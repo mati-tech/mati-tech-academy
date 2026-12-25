@@ -1,0 +1,7 @@
+{"title":"Check yourself: running load tests","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the experiment, latency started to rise noticeably when:","options":["Utilisation was 25%","Worker utilisation passed about 90%","The first request arrived","Never"],"correct":1,"explanation":"Queueing near saturation."},
+{"type":"single","prompt":"If the load generator's CPU is at 98%:","options":["Results are reliable","Results are suspect; add generators","The system is too fast","Latency is accurate"],"correct":1,"explanation":"Generator bottleneck."},
+{"type":"single","prompt":"k6 thresholds are used to:","options":["Fail a test automatically when metrics miss targets","Generate HTML","Compress data","Reduce load"],"correct":0,"explanation":"Pass/fail criteria."},
+{"type":"single","prompt":"A fast HTTP 503 response should be counted as:","options":["A success","A failure","Ignored","A cache hit"],"correct":1,"explanation":"Errors matter."},
+{"type":"single","prompt":"Why monitor the system under test during load tests?","options":["To explain where latency comes from","It's optional decoration","To slow it down","To reduce data"],"correct":0,"explanation":"Correlate client and server."},
+{"type":"truefalse","prompt":"wrk2 sends requests at a constant rate, avoiding coordinated omission.","correct":true,"explanation":"Open model."}]}

@@ -50,6 +50,7 @@ EXISTING = {
     "cv": "computer-vision",
     "malware": "malware-analysis-in-a-safe-lab",
     "hpc": "parallel-and-high-performance-computing",
+    "perf": "performance-testing-and-tuning",
 }
 
 PLANNED = {

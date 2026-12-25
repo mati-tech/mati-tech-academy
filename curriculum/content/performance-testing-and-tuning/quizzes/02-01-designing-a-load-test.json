@@ -1,0 +1,7 @@
+{"title":"Check yourself: load test design","pass_mark":70,"questions":[
+{"type":"single","prompt":"A realistic workload model is best derived from:","options":["Guesses","Access logs, analytics or tracing of real traffic","A single endpoint","Random numbers"],"correct":1,"explanation":"Real traffic."},
+{"type":"single","prompt":"In the log example, the busiest minute compared with the average was:","options":["Much higher","Lower","The same","Unknown"],"correct":0,"explanation":"Test at peak."},
+{"type":"single","prompt":"An open model:","options":["Sends requests at a set rate regardless of responses","Uses a fixed number of users waiting for responses","Never queues","Is only for databases"],"correct":0,"explanation":"Like internet traffic."},
+{"type":"single","prompt":"A closed model suits:","options":["A public website with millions of users","An internal app with a fixed user population","DDoS testing","CDNs"],"correct":1,"explanation":"Known population."},
+{"type":"single","prompt":"Why use many distinct test users and items?","options":["To avoid unrealistically high cache hit rates","To slow tests","It is required by law","To reduce data"],"correct":0,"explanation":"Realistic caching."},
+{"type":"truefalse","prompt":"Warm-up periods should be excluded from results.","correct":true,"explanation":"Caches and JIT stabilise."}]}

@@ -1,0 +1,16 @@
+{"title":"Final quiz: performance testing and tuning","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which requirement is testable?","options":["Fast enough","p95 < 300 ms at 1,200 req/s with < 0.1% errors","Scalable","Modern"],"correct":1,"explanation":"Metric, load, errors."},
+{"type":"single","prompt":"Why report percentiles instead of averages?","options":["Averages hide tail latency users experience","Percentiles are smaller","Averages can't be computed","Tradition"],"correct":0,"explanation":"Distributions."},
+{"type":"single","prompt":"Coordinated omission is avoided by:","options":["Open-model load generation at a fixed rate","Closed loops only","Fewer requests","Averaging"],"correct":0,"explanation":"Arrivals independent of responses."},
+{"type":"single","prompt":"Little's law states:","options":["L = λW","W = L + λ","λ = L × W","L = W / λ"],"correct":0,"explanation":"Concurrency = rate × time."},
+{"type":"single","prompt":"In an M/M/1 queue at 95% utilisation, average time in system is:","options":["20 × service time","1.05 × service time","95 × service time","Unchanged"],"correct":0,"explanation":"1 / (1 − 0.95)."},
+{"type":"single","prompt":"Usable capacity is:","options":["The highest load meeting SLOs, below the knee","Saturation throughput","Generator limit","Average load"],"correct":0,"explanation":"Not saturation."},
+{"type":"single","prompt":"If the load generator's CPU is at 98%:","options":["Results are suspect","The system is fine","Latency is exact","Add servers to the SUT"],"correct":0,"explanation":"Generator bottleneck."},
+{"type":"single","prompt":"Wide boxes at the top of a flame graph show:","options":["Where CPU time is spent","Time order","Memory addresses","Errors"],"correct":0,"explanation":"Width = samples."},
+{"type":"single","prompt":"A run queue longer than the core count shows CPU:","options":["Saturation","Idleness","Errors","Leaks"],"correct":0,"explanation":"USE method."},
+{"type":"single","prompt":"The N+1 problem is fixed by:","options":["Joins or batching","More threads","Bigger pools","Longer timeouts"],"correct":0,"explanation":"Fewer round trips."},
+{"type":"single","prompt":"A cache stampede is mitigated by:","options":["Request coalescing and TTL jitter","Synchronised expiry","Disabling caching","Unbounded caches"],"correct":0,"explanation":"Single flight."},
+{"type":"single","prompt":"Retries should use:","options":["Exponential backoff with jitter and budgets","Immediate infinite retries","No timeouts","Random endpoints"],"correct":0,"explanation":"Avoid storms."},
+{"type":"single","prompt":"Performance regressions in noisy CI are best detected by:","options":["Comparing distributions of repeated runs with a statistical test","One run with a 5% threshold","Guessing","Code review only"],"correct":0,"explanation":"Statistics."},
+{"type":"single","prompt":"Surviving loss of one of two zones requires each zone to handle:","options":["The full load","Half the load","A quarter","None"],"correct":0,"explanation":"N+1 across zones."},
+{"type":"single","prompt":"A 'good' INP at p75 is:","options":["≤ 200 ms","≤ 2.5 s","≤ 0.1","≤ 10 s"],"correct":0,"explanation":"Core Web Vitals."}]}
