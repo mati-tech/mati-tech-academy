@@ -1,0 +1,7 @@
+{"title":"Check yourself: anti-forensics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Data wiped with zeros has entropy close to:","options":["0 bits per byte","4 bits per byte","8 bits per byte","16 bits per byte"],"correct":0,"explanation":"Seen in the example."},
+{"type":"single","prompt":"High entropy alone indicates:","options":["Random-looking data: encrypted, compressed or wiped","Definitely encryption","Plain text","A deleted file"],"correct":0,"explanation":"Context decides."},
+{"type":"single","prompt":"The EventRecordID gap in the example showed:","options":["222 records missing","No tampering","The log was cleared normally","A clock problem"],"correct":0,"explanation":"48389 to 48612."},
+{"type":"single","prompt":"Running a wiping tool usually leaves:","options":["Artefacts of the tool itself, such as prefetch","No trace at all","A deleted MBR","An email"],"correct":0,"explanation":"The tool's own execution traces."},
+{"type":"single","prompt":"When reporting anti-forensics you should:","options":["State observations, alternatives and limits precisely","Claim the worst case","Ignore it","Assume innocence regardless"],"correct":0,"explanation":"Defensible reporting."},
+{"type":"truefalse","prompt":"Missing evidence proves that nothing happened.","correct":false,"explanation":"It may have been destroyed."}]}

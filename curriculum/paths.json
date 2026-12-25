@@ -2117,9 +2117,7 @@
      "course": "security-operations-and-incident-response"
     },
     {
-     "title": "Digital forensics",
-     "division": "cybersecurity",
-     "note": "Coming soon.",
+     "course": "digital-forensics",
      "optional": true
     }
    ]
@@ -2361,9 +2359,7 @@
      "course": "introduction-to-cybersecurity"
     },
     {
-     "title": "Digital forensics",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "digital-forensics"
     },
     {
      "course": "security-operations-and-incident-response"

@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "slug": "digital-forensics",
+ "title": "Digital Forensics",
+ "division": "cybersecurity",
+ "level": "intermediate",
+ "summary": "Investigate digital evidence properly: forensic process and chain of custody, acquisition and hashing, file systems, deleted file recovery and carving, metadata and timelines, Windows and Linux artefacts, memory, network, email, browser, mobile and cloud evidence, and reporting.",
+ "audience": "Security analysts, IT staff and students who know operating system and networking basics and want to collect, analyse and report on digital evidence soundly.",
+ "outcomes": [
+  "Follow a sound forensic process with documented chain of custody",
+  "Acquire and verify evidence with hashing",
+  "Analyse file systems, recover deleted data and interpret metadata",
+  "Examine operating system, memory, network, email and browser artefacts",
+  "Build timelines that reconstruct events",
+  "Write clear, defensible forensic reports"
+ ],
+ "tools": [
+  "Python 3 with the standard library",
+  "A Linux shell",
+  "Optional: Autopsy/The Sleuth Kit, Volatility 3 and Wireshark in a lab VM"
+ ],
+ "tags": [
+  "forensics",
+  "dfir",
+  "evidence",
+  "timeline",
+  "incident-response",
+  "security"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "computer-fundamentals",
+  "introduction-to-cybersecurity",
+  "linux-fundamentals",
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "NIST SP 800-86: Guide to integrating forensic techniques into incident response",
+   "url": "https://csrc.nist.gov/pubs/sp/800/86/final"
+  },
+  {
+   "title": "Brian Carrier: File System Forensic Analysis",
+   "url": "https://www.oreilly.com/library/view/file-system-forensic/0321268172/"
+  },
+  {
+   "title": "SANS digital forensics and incident response resources",
+   "url": "https://www.sans.org/digital-forensics-incident-response/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Forensic foundations",
+   "lessons": [
+    {
+     "title": "What digital forensics is",
+     "objectives": [
+      "Describe the forensic process",
+      "Distinguish forensics from incident response",
+      "Explain legal and ethical limits"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Evidence handling and chain of custody",
+     "objectives": [
+      "Preserve evidence integrity with hashes",
+      "Document chain of custody",
+      "Avoid contaminating evidence"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Acquiring evidence",
+     "objectives": [
+      "Follow the order of volatility",
+      "Image disks and memory",
+      "Verify acquisitions"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "File system forensics",
+   "lessons": [
+    {
+     "title": "How file systems store data",
+     "objectives": [
+      "Explain inodes, directories and allocation",
+      "Compare ext4, NTFS and FAT",
+      "Inspect file system structures"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Recovering deleted files and carving",
+     "objectives": [
+      "Explain what deletion leaves behind",
+      "Carve files by signature",
+      "Judge the reliability of recovered data"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Metadata and timestamps",
+     "objectives": [
+      "Interpret MAC and birth times",
+      "Extract document and image metadata",
+      "Recognise timestamp manipulation"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Operating system artefacts",
+   "lessons": [
+    {
+     "title": "Windows artefacts",
+     "objectives": [
+      "Find evidence in the registry and event logs",
+      "Use prefetch, LNK and jump lists",
+      "Trace program execution and logons"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Linux artefacts",
+     "objectives": [
+      "Analyse authentication and system logs",
+      "Find persistence and user activity",
+      "Investigate a compromised server"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Building timelines",
+     "objectives": [
+      "Combine sources into a super timeline",
+      "Normalise times and time zones",
+      "Find the story in a timeline"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Memory, network and application evidence",
+   "lessons": [
+    {
+     "title": "Memory forensics",
+     "objectives": [
+      "Explain what memory reveals",
+      "Analyse processes and connections with Volatility",
+      "Find artefacts in memory images"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Network forensics",
+     "objectives": [
+      "Analyse packet captures",
+      "Reconstruct DNS and HTTP activity",
+      "Use flow and proxy logs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Email and browser artefacts",
+     "objectives": [
+      "Trace emails through headers",
+      "Analyse browser history and downloads",
+      "Spot phishing evidence"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Specialised investigations",
+   "lessons": [
+    {
+     "title": "Mobile device forensics",
+     "objectives": [
+      "Describe mobile extraction types",
+      "Find evidence in app databases",
+      "Handle encryption and locked devices"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Cloud forensics",
+     "objectives": [
+      "Collect evidence from cloud logs",
+      "Investigate identity and API activity",
+      "Preserve cloud evidence"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Anti-forensics and evidence integrity",
+     "objectives": [
+      "Recognise wiping, encryption and hiding",
+      "Detect timestamp and log tampering",
+      "Report the limits of evidence"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: investigating insider data theft",
+     "objectives": [
+      "Plan an investigation",
+      "Correlate evidence across sources",
+      "Reach supported conclusions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Forensic reporting and testimony",
+     "objectives": [
+      "Write a clear forensic report",
+      "Separate facts from interpretation",
+      "Prepare to explain findings"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a forensic investigation",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

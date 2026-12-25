@@ -1762,5 +1762,26 @@
   "school": "database-systems",
   "description": "Runs replication, failover, connection pooling, partitioning and upgrades, and handles database incidents.",
   "evidence": "Sets up replication and performs a failover and upgrade rehearsal."
+ },
+ {
+  "slug": "forensic-evidence-handling",
+  "name": "Forensic evidence handling",
+  "school": "cybersecurity",
+  "description": "Acquires, hashes and preserves digital evidence with documented chain of custody, following the order of volatility.",
+  "evidence": "Acquires and verifies a disk or memory image with a custody record."
+ },
+ {
+  "slug": "forensic-artefact-analysis",
+  "name": "Forensic artefact analysis",
+  "school": "cybersecurity",
+  "description": "Analyses file systems, deleted data, metadata, operating system, memory, network, email, browser, mobile and cloud artefacts.",
+  "evidence": "Recovers and interprets evidence from a forensic image."
+ },
+ {
+  "slug": "forensic-timeline-reporting",
+  "name": "Forensic timelines and reporting",
+  "school": "cybersecurity",
+  "description": "Builds timelines across evidence sources and writes defensible reports separating facts from interpretation.",
+  "evidence": "Produces a timeline and report for a forensic case."
  }
 ]

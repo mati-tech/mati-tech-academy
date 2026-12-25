@@ -1,0 +1,7 @@
+{"title":"Check yourself: Windows artefacts","pass_mark":70,"questions":[
+{"type":"single","prompt":"UserAssist value names are encoded with:","options":["ROT13","Base64","AES","Nothing"],"correct":0,"explanation":"Decoded in the example."},
+{"type":"single","prompt":"The decoded UserAssist data showed the user ran:","options":["WinSCP from Downloads, then 7-Zip","Only Notepad","A web browser","PowerShell"],"correct":0,"explanation":"On 29 November."},
+{"type":"single","prompt":"Event ID 4624 with logon type 10 indicates:","options":["A successful remote desktop logon","A failed logon","A network share access","A service start"],"correct":0,"explanation":"Type 10 is RemoteInteractive."},
+{"type":"single","prompt":"Event ID 1102 means:","options":["The security log was cleared","A user logged off","A service crashed","A USB was connected"],"correct":0,"explanation":"Evidence of tampering."},
+{"type":"single","prompt":"Shellbags reveal:","options":["Folders a user browsed, including on removable drives","Passwords","Network packets","Deleted emails"],"correct":0,"explanation":"Stored in UsrClass.dat."},
+{"type":"truefalse","prompt":"A ShimCache entry always proves a program was executed.","correct":false,"explanation":"It often only shows presence."}]}

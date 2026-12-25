@@ -1,0 +1,7 @@
+{"title":"Check yourself: email and browser artefacts","pass_mark":70,"questions":[
+{"type":"single","prompt":"Received headers are read:","options":["Bottom-up, oldest hop last in the list","Top-down","Only the first one","Never"],"correct":0,"explanation":"Each server prepends one."},
+{"type":"single","prompt":"In the example, DMARC:","options":["Failed for the paypal.com From header","Passed","Was not checked","Blocked the email"],"correct":0,"explanation":"The From was spoofed."},
+{"type":"single","prompt":"SPF passing for the sender's domain means:","options":["The server was allowed to send for that domain, which may be the attacker's","The email is legitimate","The email is encrypted","DKIM passed"],"correct":0,"explanation":"Not proof of legitimacy."},
+{"type":"single","prompt":"Chromium browser times are stored as:","options":["Microseconds since 1601-01-01 UTC","Seconds since 1970","Local time strings","FAT dates"],"correct":0,"explanation":"WebKit timestamps."},
+{"type":"single","prompt":"The browser history showed the user:","options":["Searched about sending large files, downloaded WinSCP, then visited a file-sharing upload page","Only read email","Visited no sites","Downloaded malware by accident"],"correct":0,"explanation":"In time order."},
+{"type":"truefalse","prompt":"A visit to an upload page proves which files were uploaded.","correct":false,"explanation":"Corroborate with other records."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: mobile forensics","pass_mark":70,"questions":[
+{"type":"single","prompt":"After seizure, a phone should be:","options":["Isolated from networks and kept in its current power state if possible","Restarted","Connected to Wi-Fi to sync","Factory reset"],"correct":0,"explanation":"Prevents remote wipe and data loss."},
+{"type":"single","prompt":"Android SMS dates are typically stored as:","options":["Milliseconds since 1970","Nanoseconds since 2001","FILETIME","Local strings"],"correct":0,"explanation":"Unix milliseconds."},
+{"type":"single","prompt":"iOS message dates in the example were:","options":["Nanoseconds since 2001-01-01 UTC","Seconds since 1970","Microseconds since 1601","Days since 1900"],"correct":0,"explanation":"Apple absolute time."},
+{"type":"single","prompt":"Deleted SQLite records may survive in:","options":["The WAL file and free pages","The app icon","The SIM card only","Nowhere"],"correct":0,"explanation":"Check them."},
+{"type":"single","prompt":"Chip-off extraction on modern phones is limited because:","options":["Storage is encrypted with hardware-bound keys","Chips are too small","It's illegal everywhere","It's too fast"],"correct":0,"explanation":"Raw data is ciphertext."},
+{"type":"truefalse","prompt":"Gaps in the SMS _id sequence can indicate deleted messages.","correct":true,"explanation":"Deleted rows leave missing IDs."}]}

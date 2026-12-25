@@ -331,6 +331,9 @@ def test_real_content_is_valid():
     dbacourse = contents["database-administration-with-postgresql"]
     assert len(dbacourse.lessons) == 18 and all(l.quiz for l in dbacourse.lessons) and dbacourse.capstone
     assert sum(1 for l in dbacourse.lessons if l.practice) == 6
+    forensicscourse = contents["digital-forensics"]
+    assert len(forensicscourse.lessons) == 18 and all(l.quiz for l in forensicscourse.lessons) and forensicscourse.capstone
+    assert sum(1 for l in forensicscourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

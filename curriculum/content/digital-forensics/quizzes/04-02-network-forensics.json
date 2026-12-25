@@ -1,0 +1,7 @@
+{"title":"Check yourself: network forensics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which source keeps the longest history at low cost?","options":["Flow records","Full packet capture","Memory images","Screenshots"],"correct":0,"explanation":"Pcaps are large."},
+{"type":"single","prompt":"In the example, DNS tunnelling was suggested by:","options":["Long, random-looking first labels to one domain","Short queries to company.example","HTTP headers","TCP flags"],"correct":0,"explanation":"Data hidden in subdomains."},
+{"type":"single","prompt":"Decoding the tunnelled labels revealed:","options":["Customer records being exfiltrated","A software update","Nothing","Encrypted noise only"],"correct":0,"explanation":"Base32-encoded CSV."},
+{"type":"single","prompt":"Connections every 300 seconds for days suggest:","options":["Malware beaconing","Normal browsing","A backup","DNS caching"],"correct":0,"explanation":"Command and control."},
+{"type":"single","prompt":"To attribute an internal IP to a device at a given time, use:","options":["DHCP logs","EXIF data","The registry of another machine","Prefetch"],"correct":0,"explanation":"Addresses change."},
+{"type":"truefalse","prompt":"Encrypted traffic carries no forensic value.","correct":false,"explanation":"Metadata remains."}]}

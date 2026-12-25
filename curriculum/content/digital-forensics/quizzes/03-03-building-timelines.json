@@ -1,0 +1,7 @@
+{"title":"Check yourself: timelines","pass_mark":70,"questions":[
+{"type":"single","prompt":"Before merging sources, times should be:","options":["Normalised to UTC with original zones recorded","Left in each source's format","Rounded to the hour","Converted to local time of the examiner"],"correct":0,"explanation":"Avoid false contradictions."},
+{"type":"single","prompt":"In the example, without time zone conversion the file system events would have appeared:","options":["Three hours after the process events","At the same time","A day earlier","Not at all"],"correct":0,"explanation":"The laptop was UTC+03:00."},
+{"type":"single","prompt":"The phishing email came from:","options":["A look-alike domain, invoices-paypa1.com","The company's own domain","A known partner","An internal server"],"correct":0,"explanation":"paypa1 with a digit 1."},
+{"type":"single","prompt":"A pivot point is:","options":["A known event from which you expand the analysis","The first event in the disk","A tool","A time zone"],"correct":0,"explanation":"Filter around it."},
+{"type":"single","prompt":"Many file changes within seconds may indicate:","options":["Mass copying or encryption","A clock error only","Nothing","A network outage"],"correct":0,"explanation":"Clusters are worth investigating."},
+{"type":"truefalse","prompt":"If no log shows an event, you can conclude it didn't happen.","correct":false,"explanation":"Absence of evidence isn't evidence of absence."}]}

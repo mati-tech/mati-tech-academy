@@ -1,0 +1,7 @@
+{"title":"Check yourself: Linux artefacts","pass_mark":70,"questions":[
+{"type":"single","prompt":"On Debian/Ubuntu, SSH logins are recorded in:","options":["/var/log/auth.log","/etc/passwd","/var/log/dpkg.log","/proc/cpuinfo"],"correct":0,"explanation":"Or the journal."},
+{"type":"single","prompt":"In the example, the attacker gained access as:","options":["deploy, by password guessing","ana, with a key","root directly","oracle"],"correct":0,"explanation":"Accepted password after failures."},
+{"type":"single","prompt":"Which was NOT a persistence mechanism in the example?","options":["A changed web server logo","A cron entry","An SSH key","A UID 0 account"],"correct":0,"explanation":"The others were all found."},
+{"type":"single","prompt":"Why use trusted static binaries for live response?","options":["System tools may be replaced by a rootkit","They are faster","They change timestamps more","Linux has no tools"],"correct":0,"explanation":"Don't trust the host."},
+{"type":"single","prompt":"A deleted but running binary can be recovered from:","options":["/proc/<pid>/exe","/etc/hosts","~/.bashrc","/var/log/auth.log"],"correct":0,"explanation":"The kernel keeps it open."},
+{"type":"truefalse","prompt":"Shell history files are a complete and reliable record of commands.","correct":false,"explanation":"They can be disabled or wiped."}]}

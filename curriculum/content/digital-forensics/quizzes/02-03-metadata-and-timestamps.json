@@ -1,0 +1,7 @@
+{"title":"Check yourself: metadata and timestamps","pass_mark":70,"questions":[
+{"type":"single","prompt":"On Windows, a file whose modified time is earlier than its created time was most likely:","options":["Copied to that location","Edited in the future","Corrupted","Encrypted"],"correct":0,"explanation":"Copies get new creation times."},
+{"type":"single","prompt":"In the example, which timestamp exposed the timestomping?","options":["ctime","mtime","atime","EXIF DateTimeOriginal"],"correct":0,"explanation":"Users can't set ctime directly."},
+{"type":"single","prompt":"The DOCX core properties showed that the document was:","options":["Created by j.smith and last modified by m.karimi","Created by m.karimi only","Never edited","A photo"],"correct":0,"explanation":"creator and lastModifiedBy."},
+{"type":"single","prompt":"FAT and EXIF timestamps are usually stored in:","options":["Local time without a time zone","UTC with a zone","Unix epoch only","Nanoseconds UTC"],"correct":0,"explanation":"Record the device's zone."},
+{"type":"single","prompt":"An 'accessed' timestamp proves:","options":["Little on its own, since updates are often disabled or lazy","That a person read the file","That the file was printed","Who opened it"],"correct":0,"explanation":"Corroborate."},
+{"type":"truefalse","prompt":"Embedded metadata such as EXIF can be edited with ordinary tools.","correct":true,"explanation":"Treat it as a claim to test."}]}

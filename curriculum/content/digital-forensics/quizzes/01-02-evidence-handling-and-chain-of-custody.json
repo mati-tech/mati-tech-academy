@@ -1,0 +1,7 @@
+{"title":"Check yourself: evidence handling","pass_mark":70,"questions":[
+{"type":"single","prompt":"Flipping one bit in the image changed:","options":["About half of the SHA-256 bits","Exactly one hash bit","Nothing","Only the MD5"],"correct":0,"explanation":"The avalanche effect."},
+{"type":"single","prompt":"The recommended hash for integrity today is:","options":["SHA-256","MD5 alone","CRC32","None"],"correct":0,"explanation":"MD5 and SHA-1 are broken for collisions."},
+{"type":"single","prompt":"Chain of custody records:","options":["Who had the evidence, when, where and why","Only the suspect's name","Only the hash","The examiner's salary"],"correct":0,"explanation":"Every transfer."},
+{"type":"single","prompt":"A write blocker:","options":["Prevents any writes to the evidence media","Speeds up copying","Encrypts the drive","Deletes malware"],"correct":0,"explanation":"Preserves integrity."},
+{"type":"single","prompt":"Seized phones should be:","options":["Isolated from networks, for example in a Faraday bag","Left connected to Wi-Fi","Factory reset","Charged on a work PC"],"correct":0,"explanation":"Prevents remote wiping."},
+{"type":"truefalse","prompt":"If a received image's hash doesn't match, you should analyse it anyway and mention it later.","correct":false,"explanation":"Resolve the mismatch first."}]}

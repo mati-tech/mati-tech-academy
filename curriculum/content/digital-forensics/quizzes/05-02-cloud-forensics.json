@@ -1,0 +1,7 @@
+{"title":"Check yourself: cloud forensics","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the example, the attacker kept access by:","options":["Creating a new access key for another user","Changing the developer's password","Installing an agent","Deleting the bucket"],"correct":0,"explanation":"CreateAccessKey for backup-svc."},
+{"type":"single","prompt":"How many objects were downloaded?","options":["240","1","24","None"],"correct":0,"explanation":"GetObject calls."},
+{"type":"single","prompt":"S3 GetObject calls appear in CloudTrail only if:","options":["Data events are enabled for the bucket","The bucket is public","MFA is used","Always"],"correct":0,"explanation":"Management events don't include them."},
+{"type":"single","prompt":"StopLogging by the attacker means:","options":["Later activity may be missing from that trail; check other sources","The attack ended","Logs were encrypted","Nothing"],"correct":0,"explanation":"Anti-forensics."},
+{"type":"single","prompt":"For a compromised instance, prefer to:","options":["Isolate and snapshot it rather than terminate","Terminate it immediately","Reboot it","Delete its logs"],"correct":0,"explanation":"Preserve evidence."},
+{"type":"truefalse","prompt":"Under shared responsibility, the customer must enable and retain many logs themselves.","correct":true,"explanation":"Configure before incidents."}]}

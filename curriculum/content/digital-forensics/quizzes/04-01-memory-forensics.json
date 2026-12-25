@@ -1,0 +1,7 @@
+{"title":"Check yourself: memory forensics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which evidence is usually found only in memory?","options":["Injected code and decrypted keys","File system journals","Partition tables","Registry hives on disk"],"correct":0,"explanation":"Fileless techniques."},
+{"type":"single","prompt":"A process in psscan but not in pslist may be:","options":["Hidden by a rootkit, or exited","Always benign","A disk file","A network packet"],"correct":0,"explanation":"Compare both."},
+{"type":"single","prompt":"In the example, the assembled VaultKey was found:","options":["Only in process memory","On disk","In the registry","In a log file"],"correct":0,"explanation":"Built at runtime."},
+{"type":"single","prompt":"Most domains found in the memory dump were:","options":["Noise from the Python runtime's own strings","All malicious","Encrypted","Invalid"],"correct":0,"explanation":"Separate known-good from suspicious."},
+{"type":"single","prompt":"Genuine svchost.exe is normally started by:","options":["services.exe, with a -k argument","explorer.exe","winword.exe","powershell.exe"],"correct":0,"explanation":"A different parent is suspicious."},
+{"type":"truefalse","prompt":"pagefile.sys and hiberfil.sys can contain memory contents.","correct":true,"explanation":"Collect them too."}]}

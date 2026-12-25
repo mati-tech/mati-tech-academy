@@ -1,0 +1,7 @@
+{"title":"Check yourself: file systems","pass_mark":70,"questions":[
+{"type":"single","prompt":"In ext4, a file's size, timestamps and content location are stored in:","options":["Its inode","The directory entry only","The superblock","The journal only"],"correct":0,"explanation":"Directory entries map names to inodes."},
+{"type":"single","prompt":"The ext4 superblock magic number is:","options":["0xEF53","0x55AA","0xFFFF","0x1234"],"correct":0,"explanation":"Seen in the example."},
+{"type":"single","prompt":"Small NTFS files may be stored:","options":["Resident inside their MFT record","Only in the journal","In the boot sector","In RAM only"],"correct":0,"explanation":"Under about 700 bytes."},
+{"type":"single","prompt":"Slack space is:","options":["Unused bytes at the end of a file's last block","Free space on the disk","The swap file","The recycle bin"],"correct":0,"explanation":"May hold old data."},
+{"type":"single","prompt":"The Sleuth Kit command to list file names, including deleted ones, is:","options":["fls","icat","mmls","fsstat"],"correct":0,"explanation":"icat extracts content."},
+{"type":"truefalse","prompt":"NTFS keeps two sets of timestamps per file, which can help detect manipulation.","correct":true,"explanation":"$STANDARD_INFORMATION and $FILE_NAME."}]}

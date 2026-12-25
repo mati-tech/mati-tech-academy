@@ -1,0 +1,7 @@
+{"title":"Check yourself: reporting and testimony","pass_mark":70,"questions":[
+{"type":"single","prompt":"A methods section should allow:","options":["Another examiner to repeat the work","Only managers to understand","Nothing specific","The suspect to be identified"],"correct":0,"explanation":"Reproducibility."},
+{"type":"single","prompt":"'The device was first connected at 16:40 UTC according to the SYSTEM hive' is:","options":["A fact (observation)","An opinion","A limitation","A guess"],"correct":0,"explanation":"Sourced observation."},
+{"type":"single","prompt":"Why re-verify hashes at reporting time?","options":["To confirm analysed evidence still matches what was acquired","To make the report longer","To encrypt the evidence","It isn't needed"],"correct":0,"explanation":"Integrity throughout."},
+{"type":"single","prompt":"Which wording is most appropriate?","options":["The evidence is consistent with files being copied","This proves she is guilty","Certainly stolen","Obviously deleted"],"correct":0,"explanation":"Cautious and precise."},
+{"type":"single","prompt":"An expert witness's duty is to:","options":["The court or decision-maker","The side that pays","The suspect","The tool vendor"],"correct":0,"explanation":"Impartiality."},
+{"type":"truefalse","prompt":"Findings that weaken the case should be left out of the report.","correct":false,"explanation":"Report them."}]}

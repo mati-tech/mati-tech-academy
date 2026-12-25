@@ -1,0 +1,16 @@
+{"title":"Final quiz: Digital Forensics","pass_mark":70,"questions":[
+{"type":"single","prompt":"The first thing to establish before examining a device is:","options":["Legal authority and scope","The suspect's motive","Which tool is fastest","The device's price"],"correct":0,"explanation":"Lesson 1.1."},
+{"type":"single","prompt":"Evidence integrity is shown with:","options":["Cryptographic hashes and chain of custody","File names","Screenshots only","Verbal assurances"],"correct":0,"explanation":"Lesson 1.2."},
+{"type":"single","prompt":"On a running compromised system, capture first:","options":["Memory","The disk","Archived backups","Printed logs"],"correct":0,"explanation":"Order of volatility."},
+{"type":"single","prompt":"Deleting a file usually:","options":["Leaves content until overwritten","Erases it immediately","Encrypts it","Moves it to the cloud"],"correct":0,"explanation":"Lesson 2.2."},
+{"type":"single","prompt":"Carved files usually lack:","options":["Names, paths and timestamps","Content","Headers","Bytes"],"correct":0,"explanation":"No metadata."},
+{"type":"single","prompt":"A Windows file with modified time earlier than created time was likely:","options":["Copied","Never opened","Encrypted","Corrupted"],"correct":0,"explanation":"Lesson 2.3."},
+{"type":"single","prompt":"Which artefact records folders a user browsed?","options":["Shellbags","Prefetch","SRUM","$MFT only"],"correct":0,"explanation":"Lesson 3.1."},
+{"type":"single","prompt":"A second UID 0 account on Linux indicates:","options":["Possible attacker persistence","Normal configuration","A disk error","A network issue"],"correct":0,"explanation":"Lesson 3.2."},
+{"type":"single","prompt":"Before merging timeline sources, convert times to:","options":["UTC, recording original zones","The examiner's local time","Unix epoch only","Whatever each source uses"],"correct":0,"explanation":"Lesson 3.3."},
+{"type":"single","prompt":"Volatility's malfind looks for:","options":["Executable memory regions not backed by files","Deleted files","Email headers","Registry keys"],"correct":0,"explanation":"Lesson 4.1."},
+{"type":"single","prompt":"Long random-looking subdomains in DNS queries suggest:","options":["DNS tunnelling","Normal browsing","A slow DNS server","IPv6"],"correct":0,"explanation":"Lesson 4.2."},
+{"type":"single","prompt":"Email Received headers are read:","options":["Bottom-up","Top-down","Only the From line","Never"],"correct":0,"explanation":"Lesson 4.3."},
+{"type":"single","prompt":"Deleted SQLite records on phones may survive in:","options":["WAL files and free pages","The SIM PIN","App icons","Nowhere"],"correct":0,"explanation":"Lesson 5.1."},
+{"type":"single","prompt":"For a compromised cloud VM, prefer to:","options":["Isolate and snapshot rather than terminate","Terminate immediately","Delete its logs","Reboot repeatedly"],"correct":0,"explanation":"Lesson 5.2."},
+{"type":"truefalse","prompt":"A forensic report should label facts, interpretations and limitations clearly.","correct":true,"explanation":"Lesson 6.2."}]}

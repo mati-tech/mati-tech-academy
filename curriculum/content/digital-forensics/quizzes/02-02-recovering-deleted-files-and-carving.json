@@ -1,0 +1,7 @@
+{"title":"Check yourself: deleted files and carving","pass_mark":70,"questions":[
+{"type":"single","prompt":"Deleting a file on most file systems:","options":["Removes the name link and marks space free, leaving content until overwritten","Overwrites the content with zeros","Encrypts the content","Moves it to the cloud"],"correct":0,"explanation":"Hence recovery is possible."},
+{"type":"single","prompt":"File carving finds files by:","options":["Headers and footers in raw data","File names","Timestamps","Owner IDs"],"correct":0,"explanation":"It ignores the file system."},
+{"type":"single","prompt":"In the example, the carved PNG was shown identical to the original by:","options":["Matching SHA-256 hashes","Its file name","Its timestamp","Opening it in a browser"],"correct":0,"explanation":"Hash comparison."},
+{"type":"single","prompt":"A carved file usually lacks:","options":["Its name, path and timestamps","Its content","Its header","Its size"],"correct":0,"explanation":"No metadata."},
+{"type":"single","prompt":"Carving fragmented files risks:","options":["Mixing parts of different files","Nothing","Changing the evidence hash","Deleting other files"],"correct":0,"explanation":"Validate and review."},
+{"type":"truefalse","prompt":"You may save recovered files back onto the evidence drive for convenience.","correct":false,"explanation":"Never write to evidence."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: what digital forensics is","pass_mark":70,"questions":[
+{"type":"single","prompt":"The four NIST SP 800-86 phases are:","options":["Collection, examination, analysis, reporting","Prevention, detection, response, recovery","Plan, do, check, act","Scan, exploit, persist, exfiltrate"],"correct":0,"explanation":"The forensic process."},
+{"type":"single","prompt":"Compared with incident response, forensics prioritises:","options":["Rigour and defensible evidence","Speed of recovery only","Marketing","Patching"],"correct":0,"explanation":"Both overlap as DFIR."},
+{"type":"single","prompt":"In the example, holiday_photos.txt was really:","options":["A ZIP archive","A text file","A JPEG","A PDF"],"correct":0,"explanation":"Its signature was PK\\x03\\x04."},
+{"type":"single","prompt":"Before examining a device you need:","options":["Legal authority and a defined scope","Only curiosity","The suspect's password","A faster computer"],"correct":0,"explanation":"Otherwise evidence may be inadmissible."},
+{"type":"single","prompt":"An impartial examiner:","options":["Reports evidence that exonerates as well as incriminates","Looks only for guilt","Reports what the client wants","Avoids writing reports"],"correct":0,"explanation":"Avoid confirmation bias."},
+{"type":"truefalse","prompt":"Examiners should work on verified copies rather than original evidence where possible.","correct":true,"explanation":"Preserve the original."}]}

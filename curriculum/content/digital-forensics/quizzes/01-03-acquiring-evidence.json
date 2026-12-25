@@ -1,0 +1,7 @@
+{"title":"Check yourself: acquiring evidence","pass_mark":70,"questions":[
+{"type":"single","prompt":"According to the order of volatility, which comes first?","options":["Memory","Disk","Archival backups","Network topology diagrams"],"correct":0,"explanation":"Memory is lost at shutdown."},
+{"type":"single","prompt":"A forensic image differs from copying files because it includes:","options":["Unallocated space, slack and file system metadata","Only visible files","Only documents","Nothing extra"],"correct":0,"explanation":"Bit-for-bit copy."},
+{"type":"single","prompt":"In the example, the image hash was computed:","options":["While copying, then verified by re-hashing the image","Never","Only for the first block","By file name"],"correct":0,"explanation":"Hash on the fly, then verify."},
+{"type":"single","prompt":"Why act quickly with SSDs?","options":["TRIM may erase deleted blocks","SSDs are slower","SSDs can't be imaged","They have no file system"],"correct":0,"explanation":"Deleted data may vanish."},
+{"type":"single","prompt":"E01 images include:","options":["Compression, case metadata and hashes","Only raw data","Executable code","Passwords"],"correct":0,"explanation":"Expert Witness Format."},
+{"type":"truefalse","prompt":"Remote logs can be collected at leisure since they never expire.","correct":false,"explanation":"Retention may delete them."}]}
