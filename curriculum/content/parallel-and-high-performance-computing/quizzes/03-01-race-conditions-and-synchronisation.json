@@ -1,0 +1,7 @@
+{"title":"Check yourself: races","pass_mark":70,"questions":[
+{"type":"single","prompt":"`count += 1` from two threads without synchronisation can lose updates because:","options":["It is read, add, write and the steps interleave","Integers overflow","Threads cannot write","The compiler removes it"],"correct":0,"explanation":"Not atomic."},
+{"type":"single","prompt":"In the histogram example, the fastest correct method was:","options":["Atomic","Critical","Private histograms merged at the end","Racy"],"correct":2,"explanation":"Avoid sharing."},
+{"type":"single","prompt":"Why were atomics slow in the example?","options":["Atomics are always slow","Both threads contended for the same few counters","They were incorrect","They used the GPU"],"correct":1,"explanation":"Cache lines bounce between cores."},
+{"type":"single","prompt":"A deadlock can be prevented by:","options":["Acquiring locks in a consistent order","Using more threads","Removing all tests","Using volatile"],"correct":0,"explanation":"Lock ordering."},
+{"type":"single","prompt":"ThreadSanitizer is used to:","options":["Speed up code","Detect data races at run time","Compile CUDA","Profile I/O"],"correct":1,"explanation":"-fsanitize=thread."},
+{"type":"truefalse","prompt":"In C and C++, a data race is undefined behaviour.","correct":true,"explanation":"Anything can happen."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: processes and threads","pass_mark":70,"questions":[
+{"type":"single","prompt":"In standard CPython, threads speed up:","options":["CPU-bound pure-Python code","I/O-bound work and code that releases the GIL","Nothing","Only GPU code"],"correct":1,"explanation":"GIL limits bytecode execution."},
+{"type":"single","prompt":"In the example, which was fastest for the CPU-bound tasks?","options":["Threads","Two processes","Serial","All the same"],"correct":1,"explanation":"True parallelism."},
+{"type":"single","prompt":"To avoid copying big arrays to workers you can:","options":["Use shared memory or pass file paths","Pickle them twice","Use more threads","Disable the GIL by hand"],"correct":0,"explanation":"Reduce transfer."},
+{"type":"single","prompt":"Oversubscription happens when:","options":["Each process also starts multithreaded BLAS, creating more threads than cores","You use one process","Tasks are large","You use files"],"correct":0,"explanation":"Set OMP_NUM_THREADS=1 in workers."},
+{"type":"single","prompt":"The spawn start method requires:","options":["An if __name__ == '__main__': guard","Root access","A GPU","Threads"],"correct":0,"explanation":"Module is re-imported."},
+{"type":"truefalse","prompt":"Python 3.13+ offers an optional free-threaded build without the GIL.","correct":true,"explanation":"PEP 703."}]}

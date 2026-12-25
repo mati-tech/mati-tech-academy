@@ -1,0 +1,7 @@
+{"title":"Check yourself: measurement","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why warm up before timing?","options":["To heat the CPU","First runs pay one-time costs like cache misses and page faults","It is required by Python","To slow it down"],"correct":1,"explanation":"Exclude one-time effects."},
+{"type":"single","prompt":"Speed-up should be computed against:","options":["The parallel code on one thread","The best serial implementation","A deliberately slow version","Nothing"],"correct":1,"explanation":"Honest baseline."},
+{"type":"single","prompt":"In the profiling example, the main costs were:","options":["Loading data","Computing all pairwise distances and sorting them","Printing","Importing NumPy"],"correct":1,"explanation":"O(n²) work."},
+{"type":"single","prompt":"Parallel time 16 s, best serial 80 s, 8 threads: efficiency is:","options":["63%","100%","20%","80%"],"correct":0,"explanation":"5 / 8."},
+{"type":"single","prompt":"py-spy is:","options":["A sampling profiler for Python","A GPU","A compiler","An MPI library"],"correct":0,"explanation":"Low overhead."},
+{"type":"truefalse","prompt":"On shared cloud machines, run-to-run variation can be large.","correct":true,"explanation":"Repeat measurements."}]}

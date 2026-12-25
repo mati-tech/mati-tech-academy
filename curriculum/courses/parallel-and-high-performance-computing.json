@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "parallel-and-high-performance-computing",
+ "title": "Parallel and High-Performance Computing",
+ "division": "hpc-scientific-computing",
+ "level": "advanced",
+ "summary": "Make programs fast on many cores and many machines: speed-up laws, hardware and measurement, vectorisation, Python multiprocessing, OpenMP, races and synchronisation, caches and locality, load balancing, MPI, parallel patterns, scaling, GPUs, clusters and parallel I/O.",
+ "audience": "Programmers and scientists who know Python (and ideally some C) and need their computations to run faster on multicore machines, GPUs and clusters.",
+ "outcomes": [
+  "Predict and measure speed-up with Amdahl's and Gustafson's laws",
+  "Vectorise and parallelise code on shared-memory machines",
+  "Find and fix races, false sharing and load imbalance",
+  "Write distributed programs with MPI and parallel patterns",
+  "Explain GPU programming and run jobs on clusters",
+  "Engineer and report performance reproducibly"
+ ],
+ "tools": [
+  "Python 3 with NumPy",
+  "GCC with OpenMP (gcc -fopenmp)",
+  "MPI (Open MPI or MPICH) and mpi4py",
+  "Optional: an NVIDIA GPU or free GPU notebook, access to a Slurm cluster"
+ ],
+ "tags": [
+  "hpc",
+  "parallel computing",
+  "openmp",
+  "mpi",
+  "gpu",
+  "performance"
+ ],
+ "duration_hours": [
+  40,
+  50
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python"
+ ],
+ "sources": [
+  {
+   "title": "Victor Eijkhout: Introduction to High Performance Scientific Computing",
+   "url": "https://theartofhpc.com/"
+  },
+  {
+   "title": "OpenMP specifications",
+   "url": "https://www.openmp.org/specifications/"
+  },
+  {
+   "title": "MPI Forum: MPI standard",
+   "url": "https://www.mpi-forum.org/docs/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "Why parallel computing",
+     "objectives": [
+      "Explain why clock speeds stopped rising",
+      "Apply Amdahl's and Gustafson's laws",
+      "Identify parallelism in problems"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "How modern hardware runs code",
+     "objectives": [
+      "Describe cores, SIMD, caches and memory bandwidth",
+      "Use the roofline model",
+      "Compare CPUs, GPUs and clusters"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Measuring performance",
+     "objectives": [
+      "Time code reliably",
+      "Profile to find hotspots",
+      "Report speed-up and efficiency honestly"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Shared-memory parallelism",
+   "lessons": [
+    {
+     "title": "Vectorisation and array programming",
+     "objectives": [
+      "Replace loops with array operations",
+      "Explain SIMD and memory-bound kernels",
+      "Avoid temporary-array overheads"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Processes and threads in Python",
+     "objectives": [
+      "Explain the GIL and when threads help",
+      "Use process pools for CPU-bound work",
+      "Reduce overheads of data transfer"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "OpenMP in C",
+     "objectives": [
+      "Parallelise loops with OpenMP",
+      "Use reductions and private variables",
+      "Control threads and scheduling"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Correctness and performance",
+   "lessons": [
+    {
+     "title": "Race conditions and synchronisation",
+     "objectives": [
+      "Recognise data races",
+      "Use atomics, critical sections and reductions",
+      "Avoid deadlocks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Memory, caches and locality",
+     "objectives": [
+      "Exploit spatial and temporal locality",
+      "Block loops for cache reuse",
+      "Avoid false sharing"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Load balancing and scheduling",
+     "objectives": [
+      "Detect load imbalance",
+      "Choose static, dynamic and guided schedules",
+      "Use task-based parallelism"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Distributed-memory parallelism",
+   "lessons": [
+    {
+     "title": "Message passing with MPI",
+     "objectives": [
+      "Explain ranks, communicators and messages",
+      "Use point-to-point and collective operations",
+      "Decompose domains with halo exchange"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Parallel algorithms and patterns",
+     "objectives": [
+      "Apply map, reduce, scan and stencil patterns",
+      "Design parallel prefix sums and sorting",
+      "Choose patterns for problems"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Communication costs and scaling",
+     "objectives": [
+      "Model communication with latency and bandwidth",
+      "Measure strong and weak scaling",
+      "Overlap communication and computation"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Accelerators and clusters",
+   "lessons": [
+    {
+     "title": "GPU computing",
+     "objectives": [
+      "Explain the GPU execution model",
+      "Write a simple CUDA-style kernel",
+      "Decide when GPUs help"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Clusters and job schedulers",
+     "objectives": [
+      "Describe cluster architecture",
+      "Write Slurm job scripts",
+      "Use modules, containers and job arrays"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Parallel I/O and data",
+     "objectives": [
+      "Avoid I/O bottlenecks",
+      "Use HDF5 and chunked formats",
+      "Checkpoint long-running jobs"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: parallelising a heat simulation",
+     "objectives": [
+      "Parallelise a stencil code step by step",
+      "Measure and explain speed-ups",
+      "Choose between shared and distributed approaches"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Performance engineering and reproducibility",
+     "objectives": [
+      "Follow a performance engineering workflow",
+      "Report results reproducibly",
+      "Consider energy and cost"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan the parallelisation of a program",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

@@ -1657,5 +1657,26 @@
   "school": "cybersecurity",
   "description": "Turns analysis into YARA rules, indicators, detections and clear reports for responders and leaders.",
   "evidence": "Writes a tested YARA rule and an analysis report."
+ },
+ {
+  "slug": "parallel-programming",
+  "name": "Parallel programming",
+  "school": "hpc-scientific-computing",
+  "description": "Writes vectorised, multiprocess and OpenMP code on shared-memory machines, with correct synchronisation and load balancing.",
+  "evidence": "Parallelises a CPU-bound program and verifies its results."
+ },
+ {
+  "slug": "parallel-performance-analysis",
+  "name": "Parallel performance analysis",
+  "school": "hpc-scientific-computing",
+  "description": "Measures, profiles and models parallel performance with speed-up laws, rooflines, cache behaviour and scaling studies, and reports results reproducibly.",
+  "evidence": "Produces a scaling study with an explanation of bottlenecks."
+ },
+ {
+  "slug": "distributed-hpc-computing",
+  "name": "Distributed and accelerated computing",
+  "school": "hpc-scientific-computing",
+  "description": "Designs MPI programs with parallel patterns, uses GPUs, clusters, schedulers and parallel I/O for large computations.",
+  "evidence": "Runs a distributed or GPU computation on a cluster with a job script."
  }
 ]

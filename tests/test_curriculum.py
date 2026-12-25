@@ -316,6 +316,9 @@ def test_real_content_is_valid():
     malwarecourse = contents["malware-analysis-in-a-safe-lab"]
     assert len(malwarecourse.lessons) == 18 and all(l.quiz for l in malwarecourse.lessons) and malwarecourse.capstone
     assert sum(1 for l in malwarecourse.lessons if l.practice) == 6
+    hpccourse = contents["parallel-and-high-performance-computing"]
+    assert len(hpccourse.lessons) == 18 and all(l.quiz for l in hpccourse.lessons) and hpccourse.capstone
+    assert sum(1 for l in hpccourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

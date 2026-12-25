@@ -1,0 +1,16 @@
+{"title":"Final quiz: parallel and high-performance computing","pass_mark":70,"questions":[
+{"type":"single","prompt":"With 90% parallel code, the maximum speed-up is:","options":["9x","10x","90x","Unlimited"],"correct":1,"explanation":"1 / 0.1."},
+{"type":"single","prompt":"A kernel with low arithmetic intensity is usually:","options":["Compute-bound","Memory-bound","I/O-bound","Network-bound"],"correct":1,"explanation":"Roofline."},
+{"type":"single","prompt":"Speed-up should be measured against:","options":["The best serial implementation","The parallel code on one thread","Nothing","A weaker machine"],"correct":0,"explanation":"Honest baseline."},
+{"type":"single","prompt":"For CPU-bound pure-Python work under the GIL, use:","options":["Threads","Processes","More imports","Async I/O"],"correct":1,"explanation":"True parallelism."},
+{"type":"single","prompt":"An OpenMP accumulation should use:","options":["reduction","shared without sync","volatile","goto"],"correct":0,"explanation":"Correct and fast."},
+{"type":"single","prompt":"The fastest correct histogram in lesson 3.1 used:","options":["Atomics","Critical sections","Private histograms merged at the end","No synchronisation"],"correct":2,"explanation":"Avoid sharing."},
+{"type":"single","prompt":"False sharing is fixed by:","options":["Padding per-thread data to separate cache lines","Adding threads","Removing caches","Using locks"],"correct":0,"explanation":"Separate lines."},
+{"type":"single","prompt":"Uneven iteration costs are best handled by:","options":["schedule(static)","schedule(dynamic) or guided","One thread","Barriers"],"correct":1,"explanation":"Load balancing."},
+{"type":"single","prompt":"In MPI domain decomposition, ghost cells are updated by:","options":["Halo exchange","Random sampling","Disk writes","Recompiling"],"correct":0,"explanation":"Neighbour messages."},
+{"type":"single","prompt":"A parallel scan of n elements takes about how many parallel steps?","options":["n","log n (times a small constant)","n²","1"],"correct":1,"explanation":"Tree-based."},
+{"type":"single","prompt":"Strong scaling stops improving when:","options":["Per-rank work shrinks and communication dominates","Problems grow","Caches grow","Disks fill"],"correct":0,"explanation":"Latency per message."},
+{"type":"single","prompt":"A single memory-bound operation on data in CPU memory is often slower on a GPU because of:","options":["PCIe transfer time","Warp size","Shared memory","Coalescing"],"correct":0,"explanation":"Transfers dominate."},
+{"type":"single","prompt":"Many independent cluster runs should be submitted as:","options":["A job array","Separate login-node processes","One giant MPI job","Emails"],"correct":0,"explanation":"Slurm arrays."},
+{"type":"single","prompt":"Parallel file systems struggle most with:","options":["Millions of small files","Large contiguous writes","Striped files","HDF5"],"correct":0,"explanation":"Metadata load."},
+{"type":"single","prompt":"In the heat case study, the biggest gain came from:","options":["Leaving the Python interpreter","A second core","Printing","Checkpointing"],"correct":0,"explanation":"Vectorise and compile first."}]}

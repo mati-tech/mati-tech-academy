@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance engineering","pass_mark":70,"questions":[
+{"type":"single","prompt":"The first step in performance engineering is:","options":["Adding GPUs","Defining the goal and a correct baseline","Rewriting in assembly","Buying hardware"],"correct":1,"explanation":"Know when to stop."},
+{"type":"single","prompt":"Why change one thing at a time?","options":["To know what helped","Because compilers require it","To save memory","It's faster"],"correct":0,"explanation":"Attribution."},
+{"type":"single","prompt":"Medians and IQRs are useful because they:","options":["Resist outliers","Are always larger","Need one run","Hide variability"],"correct":0,"explanation":"Robust statistics."},
+{"type":"single","prompt":"Energy to solution equals:","options":["Average power × time","Peak power","Number of nodes","Clock speed"],"correct":0,"explanation":"Faster can mean less energy."},
+{"type":"single","prompt":"Running at 45% efficiency on many nodes instead of 85% on fewer:","options":["Wastes allocation and energy unless time-to-solution is critical","Always saves money","Is always best","Has no cost"],"correct":0,"explanation":"Throughput vs latency."},
+{"type":"truefalse","prompt":"Recording compiler, library versions and thread pinning helps reproduce results.","correct":true,"explanation":"Environment matters."}]}

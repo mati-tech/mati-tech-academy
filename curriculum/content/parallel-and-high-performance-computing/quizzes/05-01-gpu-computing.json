@@ -1,0 +1,7 @@
+{"title":"Check yourself: GPUs","pass_mark":70,"questions":[
+{"type":"single","prompt":"A warp on NVIDIA GPUs has:","options":["8 threads","32 threads","1,024 threads","1 thread"],"correct":1,"explanation":"SIMT group."},
+{"type":"single","prompt":"Divergence occurs when:","options":["Threads in a warp take different branches","Memory is coalesced","Data stays on the GPU","Kernels are fused"],"correct":0,"explanation":"Branches serialise."},
+{"type":"single","prompt":"In the model, one axpy on data starting in CPU memory was faster on:","options":["The GPU","The CPU","Both equal","Neither"],"correct":1,"explanation":"PCIe transfer dominates."},
+{"type":"single","prompt":"1,000 axpy steps were about 18x faster on the GPU because:","options":["Data stayed on the GPU, so the transfer was paid once","axpy is compute-bound","The CPU was broken","PCIe is faster than memory"],"correct":0,"explanation":"Bandwidth advantage once resident."},
+{"type":"single","prompt":"Coalesced access means:","options":["Consecutive threads read consecutive addresses","Random access","Disk access","Using the CPU"],"correct":0,"explanation":"Few memory transactions."},
+{"type":"truefalse","prompt":"Keeping data resident on the GPU across many steps is key to performance.","correct":true,"explanation":"Avoid transfers."}]}

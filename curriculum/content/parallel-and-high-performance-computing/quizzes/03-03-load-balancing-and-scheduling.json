@@ -1,0 +1,7 @@
+{"title":"Check yourself: load balancing","pass_mark":70,"questions":[
+{"type":"single","prompt":"Load imbalance is measured as:","options":["Max work / average work","Total time / cores","Cache misses","Number of threads"],"correct":0,"explanation":"1.0 is perfect."},
+{"type":"single","prompt":"For the triangular workload, plain static scheduling:","options":["Was perfectly balanced","Gave one thread much more work","Was fastest","Gave wrong results"],"correct":1,"explanation":"Expensive iterations at the end."},
+{"type":"single","prompt":"Dynamic scheduling assigns iterations:","options":["Up front in equal blocks","To threads as they finish previous chunks","Randomly once","Only to thread 0"],"correct":1,"explanation":"On demand."},
+{"type":"single","prompt":"A cut-off in recursive tasks:","options":["Avoids creating too many tiny tasks","Stops the program","Disables threads","Improves accuracy"],"correct":0,"explanation":"Overhead control."},
+{"type":"single","prompt":"Work stealing means:","options":["Idle threads take tasks from busy threads' queues","Threads overwrite each other","The OS kills threads","Copying memory"],"correct":0,"explanation":"Automatic balance."},
+{"type":"truefalse","prompt":"Dynamic scheduling has no overhead.","correct":false,"explanation":"Synchronisation per chunk, worse locality."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: MPI","pass_mark":70,"questions":[
+{"type":"single","prompt":"In MPI, processes share data by:","options":["Shared variables","Explicit messages","Global locks","Files only"],"correct":1,"explanation":"Distributed memory."},
+{"type":"single","prompt":"Allreduce:","options":["Sends data to rank 0 only","Combines values from all ranks and gives the result to every rank","Deletes data","Is point-to-point"],"correct":1,"explanation":"Collective."},
+{"type":"single","prompt":"Halo cells hold:","options":["Copies of neighbouring ranks' boundary values","Random numbers","Results only","Code"],"correct":0,"explanation":"Needed for stencils."},
+{"type":"single","prompt":"In the simulation, the decomposed result compared with the global one:","options":["Differed significantly","Matched exactly","Was faster","Crashed"],"correct":1,"explanation":"Verify against serial reference."},
+{"type":"single","prompt":"A safe way to exchange data with a neighbour without deadlock is:","options":["Two blocking Sends first","Sendrecv or non-blocking Isend/Irecv","A barrier only","Using rank 0"],"correct":1,"explanation":"Paired or non-blocking."},
+{"type":"truefalse","prompt":"Hybrid codes often use MPI between nodes and OpenMP threads within them.","correct":true,"explanation":"Fewer messages and halos."}]}

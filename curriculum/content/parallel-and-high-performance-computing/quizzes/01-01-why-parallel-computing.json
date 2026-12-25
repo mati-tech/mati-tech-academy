@@ -1,0 +1,7 @@
+{"title":"Check yourself: why parallel","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why did clock speeds stop rising around 2005?","options":["Transistors stopped shrinking","Power density and heat (the power wall)","Software was too slow","Lack of demand"],"correct":1,"explanation":"Power grows with frequency and voltage squared."},
+{"type":"single","prompt":"With 95% parallel code, Amdahl's maximum speed-up is:","options":["95x","20x","100x","Unlimited"],"correct":1,"explanation":"1 / 0.05."},
+{"type":"single","prompt":"Gustafson's law assumes:","options":["Fixed problem size","Problem size grows with the number of processors","No serial work","GPUs only"],"correct":1,"explanation":"Scaled problems."},
+{"type":"single","prompt":"Running 1,000 independent simulations with different parameters is:","options":["Embarrassingly parallel","Tightly coupled","Serial","Pipeline only"],"correct":0,"explanation":"No communication."},
+{"type":"single","prompt":"Efficiency of a speed-up of 16 on 64 cores is:","options":["400%","25%","64%","16%"],"correct":1,"explanation":"16 / 64."},
+{"type":"truefalse","prompt":"A better serial algorithm can matter more than adding cores.","correct":true,"explanation":"Optimise first."}]}

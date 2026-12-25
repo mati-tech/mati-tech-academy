@@ -1,0 +1,7 @@
+{"title":"Check yourself: patterns","pass_mark":70,"questions":[
+{"type":"single","prompt":"Applying a filter to every pixel independently is the:","options":["Map pattern","Scan pattern","Pipeline pattern","Stencil only"],"correct":0,"explanation":"Independent elements."},
+{"type":"single","prompt":"A prefix sum (scan) computes:","options":["Only the total","Running combinations out[i] = x[0] ⊕ … ⊕ x[i]","Sorted output","Random numbers"],"correct":1,"explanation":"Running totals."},
+{"type":"single","prompt":"For n = 2^20, the Blelloch scan needed how many parallel steps?","options":["40","2^20","20","1"],"correct":0,"explanation":"log2 n up-sweep + log2 n down-sweep."},
+{"type":"single","prompt":"Parallel reductions require the operator to be:","options":["Associative","Commutative only","Non-linear","Floating-point"],"correct":0,"explanation":"Regrouping must be valid."},
+{"type":"single","prompt":"Stream compaction uses a scan to find:","options":["Each kept element's output position","The maximum","Random splitters","Cache lines"],"correct":0,"explanation":"Offsets."},
+{"type":"truefalse","prompt":"Floating-point addition is exactly associative.","correct":false,"explanation":"Only approximately."}]}

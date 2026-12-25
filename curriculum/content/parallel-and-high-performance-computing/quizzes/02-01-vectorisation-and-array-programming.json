@@ -1,0 +1,7 @@
+{"title":"Check yourself: vectorisation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why is NumPy much faster than a Python loop?","options":["It uses more memory","It avoids per-element interpreter overhead and can use SIMD","It runs on the GPU","It skips calculations"],"correct":1,"explanation":"Compiled loops."},
+{"type":"single","prompt":"`x ** 2 + y ** 2` in NumPy:","options":["Creates temporary arrays","Uses no memory","Runs in Python","Is always fused"],"correct":0,"explanation":"Each operation makes an array."},
+{"type":"single","prompt":"Which layout vectorises better?","options":["Array of structures","Structure of arrays","Linked list","Hash map"],"correct":1,"explanation":"Contiguous fields."},
+{"type":"single","prompt":"A loop computing a[i] = a[i-1] + b[i] is hard to vectorise because:","options":["It has a loop-carried dependency","It is too short","It uses addition","It is in C"],"correct":0,"explanation":"Iterations depend on each other."},
+{"type":"single","prompt":"np.where(x > y, x, 0.5 * (x + y)):","options":["Evaluates both branches for all elements","Evaluates only one branch","Is a Python loop","Fails on arrays"],"correct":0,"explanation":"Fine for cheap expressions."},
+{"type":"truefalse","prompt":"Vectorising a hot loop can give a bigger speed-up than adding cores.","correct":true,"explanation":"Often 10–100x in Python."}]}

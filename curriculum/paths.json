@@ -3002,9 +3002,7 @@
      "course": "scientific-computing-with-python"
     },
     {
-     "title": "Parallel and high-performance computing",
-     "division": "hpc-scientific-computing",
-     "note": "Coming soon."
+     "course": "parallel-and-high-performance-computing"
     },
     {
      "title": "Performance testing and tuning",
@@ -3055,9 +3053,7 @@
      "course": "research-methods-and-scientific-writing"
     },
     {
-     "title": "Parallel and high-performance computing",
-     "division": "hpc-scientific-computing",
-     "note": "Coming soon.",
+     "course": "parallel-and-high-performance-computing",
      "optional": true
     }
    ]
@@ -3639,9 +3635,7 @@
      "course": "research-methods-and-scientific-writing"
     },
     {
-     "title": "Parallel and high-performance computing",
-     "division": "hpc-scientific-computing",
-     "note": "Coming soon.",
+     "course": "parallel-and-high-performance-computing",
      "optional": true
     }
    ]

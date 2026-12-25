@@ -1,0 +1,7 @@
+{"title":"Check yourself: scaling","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the model T(m) = α + m/β, small messages are dominated by:","options":["Bandwidth","Latency","Computation","Disk"],"correct":1,"explanation":"α is fixed per message."},
+{"type":"single","prompt":"In the strong-scaling model, efficiency collapsed at very high rank counts because:","options":["Computation grew","Blocks became tiny and communication dominated","The network got faster","Memory ran out"],"correct":1,"explanation":"Latency per message stays."},
+{"type":"single","prompt":"Weak scaling keeps constant:","options":["Total problem size","Problem size per process","Number of messages per job","Wall time always"],"correct":1,"explanation":"Grow the problem with p."},
+{"type":"single","prompt":"Overlapping communication with computation means:","options":["Posting non-blocking halo exchanges, computing the interior, then waiting","Sending twice","Using blocking calls","Skipping halos"],"correct":0,"explanation":"Hide latency."},
+{"type":"single","prompt":"A cubic decomposition is preferred over slabs at scale because:","options":["It has smaller halos relative to computation","It is simpler","It uses more messages","It avoids MPI"],"correct":0,"explanation":"Surface-to-volume."},
+{"type":"truefalse","prompt":"Aggregating many small messages into fewer large ones usually reduces communication time.","correct":true,"explanation":"Fewer latency costs."}]}

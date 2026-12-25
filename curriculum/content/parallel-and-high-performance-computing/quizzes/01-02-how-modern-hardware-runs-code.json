@@ -1,0 +1,7 @@
+{"title":"Check yourself: hardware","pass_mark":70,"questions":[
+{"type":"single","prompt":"A cache line is typically:","options":["8 bytes","64 bytes","4 KB","1 MB"],"correct":1,"explanation":"Unit of transfer."},
+{"type":"single","prompt":"Arithmetic intensity is:","options":["Clock speed","Flops per byte moved from memory","Cores per socket","Cache size"],"correct":1,"explanation":"Roofline x-axis."},
+{"type":"single","prompt":"Vector addition c = a + b is usually:","options":["Compute-bound","Memory-bound","Network-bound","Disk-bound"],"correct":1,"explanation":"1 flop per 24 bytes."},
+{"type":"single","prompt":"Dense matrix multiplication can approach peak flops because:","options":["It uses no memory","It reuses data many times from cache","It has no flops","It runs on disk"],"correct":1,"explanation":"High arithmetic intensity."},
+{"type":"single","prompt":"Why might memory-bound code not speed up with more cores?","options":["Cores share limited memory bandwidth","Cores are too fast","Caches are disabled","It always speeds up"],"correct":0,"explanation":"Bandwidth limit."},
+{"type":"truefalse","prompt":"GPUs speed up every kind of program.","correct":false,"explanation":"Transfers and branchy code can be slower."}]}

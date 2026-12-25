@@ -1,0 +1,7 @@
+{"title":"Check yourself: heat simulation","pass_mark":70,"questions":[
+{"type":"single","prompt":"The largest single speed-up in the case study came from:","options":["Adding a second core","Leaving the Python interpreter (NumPy, then C)","Printing less","Using a GPU"],"correct":1,"explanation":"Tens to hundreds of times."},
+{"type":"single","prompt":"Why did OpenMP give about 1.5x rather than 2x on two cores?","options":["A bug","Shared cache/memory bandwidth, per-step parallel overhead and noise","The C code was wrong","OpenMP was disabled"],"correct":1,"explanation":"Stencils are bandwidth-bound."},
+{"type":"single","prompt":"The measured traffic exceeded main-memory bandwidth because:","options":["The arrays fit in the large L3 cache","The measurement was wrong","The GPU helped","Data was compressed"],"correct":0,"explanation":"Served from cache."},
+{"type":"single","prompt":"Why use two buffers in the C stencil?","options":["Updating in place would mix old and new values","To use more memory","OpenMP requires it","It is faster to allocate"],"correct":0,"explanation":"Double buffering."},
+{"type":"single","prompt":"The explicit scheme is stable for:","options":["r ≤ 0.25","r ≤ 1","Any r","r ≥ 1"],"correct":0,"explanation":"2-D stability limit."},
+{"type":"truefalse","prompt":"The parallel and serial versions produced the same total heat.","correct":true,"explanation":"Verified result."}]}

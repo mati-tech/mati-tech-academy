@@ -1,0 +1,7 @@
+{"title":"Check yourself: locality","pass_mark":70,"questions":[
+{"type":"single","prompt":"NumPy and C store 2-D arrays:","options":["Column-major","Row-major","Randomly","As linked lists"],"correct":1,"explanation":"Rows contiguous."},
+{"type":"single","prompt":"In the example, column-wise summation of a row-major array was:","options":["Faster","Several times slower","Identical","Incorrect"],"correct":1,"explanation":"Wastes cache lines."},
+{"type":"single","prompt":"Blocking (tiling) improves:","options":["Network bandwidth","Cache reuse","Disk speed","Compile time"],"correct":1,"explanation":"Tiles stay in cache."},
+{"type":"single","prompt":"False sharing happens when:","options":["Threads write different variables in the same cache line","Threads share a lock","Data is read-only","Threads use different arrays far apart"],"correct":0,"explanation":"The line bounces between cores."},
+{"type":"single","prompt":"A fix for false sharing is:","options":["Padding per-thread data to 64 bytes","Adding more threads","Using volatile everywhere","Smaller cache lines"],"correct":0,"explanation":"Separate lines."},
+{"type":"truefalse","prompt":"Using a tuned BLAS library is usually better than writing your own matrix multiply.","correct":true,"explanation":"Register and cache blocking, SIMD."}]}

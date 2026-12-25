@@ -1,0 +1,7 @@
+{"title":"Check yourself: OpenMP","pass_mark":70,"questions":[
+{"type":"single","prompt":"Variables declared outside an OpenMP parallel region are by default:","options":["Private","Shared","Constant","Deleted"],"correct":1,"explanation":"Shared unless specified."},
+{"type":"single","prompt":"`reduction(+:sum)` makes the loop:","options":["Serial","Correct by giving each thread a private partial sum combined at the end","Slower always","Use GPUs"],"correct":1,"explanation":"Safe accumulation."},
+{"type":"single","prompt":"In the example, the loop without a reduction gave:","options":["The correct value of pi","A wrong value because of a data race","A compile error","A faster correct value"],"correct":1,"explanation":"Lost updates."},
+{"type":"single","prompt":"Which environment variable sets the number of OpenMP threads?","options":["OMP_NUM_THREADS","PATH","OMP_PI","NUM_CORES"],"correct":0,"explanation":"Standard variable."},
+{"type":"single","prompt":"Parallel floating-point sums may differ slightly from serial ones because:","options":["Of bugs in OpenMP","Additions happen in a different order","Threads round differently","Memory is shared"],"correct":1,"explanation":"Floating-point addition isn't associative."},
+{"type":"truefalse","prompt":"Code with OpenMP directives still compiles and runs serially without -fopenmp.","correct":true,"explanation":"Pragmas are ignored."}]}

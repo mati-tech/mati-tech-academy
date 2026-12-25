@@ -1,0 +1,7 @@
+{"title":"Check yourself: parallel I/O","pass_mark":70,"questions":[
+{"type":"single","prompt":"Parallel file systems are slow for:","options":["Large contiguous writes","Creating and opening millions of small files","Striped files","Collective writes"],"correct":1,"explanation":"Metadata-heavy work."},
+{"type":"single","prompt":"In the demo, writing one file instead of 5,000 small files was:","options":["Slower","Much faster","Identical","Impossible"],"correct":1,"explanation":"Fewer metadata operations."},
+{"type":"single","prompt":"Parallel HDF5 lets ranks:","options":["Write one shared file collectively","Avoid MPI","Skip metadata","Use only rank 0"],"correct":0,"explanation":"Built on MPI-IO."},
+{"type":"single","prompt":"Young's approximation for checkpoint interval with 5 min cost and 24 h MTBF is about:","options":["5 minutes","2 hours","24 hours","1 week"],"correct":1,"explanation":"√(2 × 5 × 1440) ≈ 120 min."},
+{"type":"single","prompt":"Writing a checkpoint to a temporary name and renaming it:","options":["Prevents corrupting the last good checkpoint on a crash","Makes it slower only","Deletes data","Is required by HDF5"],"correct":0,"explanation":"Atomic replace."},
+{"type":"truefalse","prompt":"Chunk shapes should match how the data will be read.","correct":true,"explanation":"Access patterns."}]}
