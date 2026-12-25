@@ -1,0 +1,7 @@
+{"title":"Check yourself: balanced trees and heaps","pass_mark":70,"questions":[
+{"type":"single","prompt":"B-trees are widely used in:","options":["Database and file system indexes","Image compression","Network routing only","Graphics shaders"],"correct":0,"explanation":"Many keys per page."},
+{"type":"single","prompt":"In an array-based heap, the children of index i are:","options":["2i + 1 and 2i + 2","i + 1 and i + 2","i / 2","2i and 3i"],"correct":0,"explanation":"Complete binary tree layout."},
+{"type":"single","prompt":"Popping the minimum from a binary heap costs:","options":["O(log n)","O(1)","O(n)","O(n log n)"],"correct":0,"explanation":"Sift down."},
+{"type":"single","prompt":"In the task example, the counter in each tuple ensured:","options":["Equal priorities are processed in arrival order","Tasks are deleted","Higher numbers go first","Nothing"],"correct":0,"explanation":"Fair tie-breaking."},
+{"type":"single","prompt":"Python's heapq implements:","options":["A min-heap","A max-heap","A balanced BST","A hash table"],"correct":0,"explanation":"Negate keys for max."},
+{"type":"truefalse","prompt":"Searching a heap for an arbitrary value is O(log n).","correct":false,"explanation":"O(n): heaps only order parent-child."}]}

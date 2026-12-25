@@ -52,6 +52,7 @@ EXISTING = {
     "hpc": "parallel-and-high-performance-computing",
     "perf": "performance-testing-and-tuning",
     "graphics": "computer-graphics-and-rendering",
+    "dsa": "data-structures-and-algorithms",
 }
 
 PLANNED = {

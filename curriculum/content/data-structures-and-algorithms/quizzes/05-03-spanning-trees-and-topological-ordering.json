@@ -1,0 +1,7 @@
+{"title":"Check yourself: MSTs and topological sort","pass_mark":70,"questions":[
+{"type":"single","prompt":"A spanning tree of V vertices has how many edges?","options":["V − 1","V","2V","E"],"correct":0,"explanation":"Connected and acyclic."},
+{"type":"single","prompt":"Kruskal's algorithm uses union–find to:","options":["Skip edges that would form a cycle","Sort edges","Find shortest paths","Colour the graph"],"correct":0,"explanation":"Cycle check."},
+{"type":"single","prompt":"Topological sorting is possible only for:","options":["Directed acyclic graphs","Undirected graphs","Graphs with cycles","Complete graphs"],"correct":0,"explanation":"DAGs."},
+{"type":"single","prompt":"In the example, adding 'Programming' depends on 'Compilers' caused Kahn's algorithm to:","options":["Report that no valid order exists","Produce a longer order","Ignore the dependency","Crash"],"correct":0,"explanation":"Cycle detected."},
+{"type":"single","prompt":"An MST gives:","options":["The cheapest way to connect all vertices","Shortest paths between every pair","A topological order","The maximum flow"],"correct":0,"explanation":"Not shortest routes."},
+{"type":"truefalse","prompt":"Python's standard library includes a topological sorter in graphlib.","correct":true,"explanation":"graphlib.TopologicalSorter."}]}

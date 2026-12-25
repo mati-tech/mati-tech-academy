@@ -1,0 +1,7 @@
+{"title":"Check yourself: hash tables","pass_mark":70,"questions":[
+{"type":"single","prompt":"Average lookup time in a well-designed hash table is:","options":["O(1)","O(n)","O(log n)","O(n²)"],"correct":0,"explanation":"Short buckets."},
+{"type":"single","prompt":"A collision happens when:","options":["Two different keys map to the same bucket","A key is missing","The table is empty","Keys are sorted"],"correct":0,"explanation":"Same bucket."},
+{"type":"single","prompt":"In the experiment, the length-based hash caused:","options":["Hundreds of comparisons per lookup","Faster lookups","No collisions","An error"],"correct":0,"explanation":"Keys cluster in few buckets."},
+{"type":"single","prompt":"Why do languages randomise string hashing?","options":["To prevent hash-flooding attacks","To save memory","To sort keys","For readability"],"correct":0,"explanation":"Adversarial collisions."},
+{"type":"single","prompt":"Which can be a Python dict key?","options":["A tuple of strings","A list","A dict","A set"],"correct":0,"explanation":"Hashable, immutable."},
+{"type":"truefalse","prompt":"Hash tables efficiently answer 'all keys between A and C'.","correct":false,"explanation":"Use sorted structures."}]}

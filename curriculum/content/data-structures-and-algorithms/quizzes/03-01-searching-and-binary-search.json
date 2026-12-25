@@ -1,0 +1,7 @@
+{"title":"Check yourself: searching","pass_mark":70,"questions":[
+{"type":"single","prompt":"Binary search requires:","options":["Sorted data or a monotonic condition","A hash table","A linked list","Unique values only"],"correct":0,"explanation":"Discard half safely."},
+{"type":"single","prompt":"About how many comparisons does binary search need for a billion items?","options":["30","1,000","1 billion","500 million"],"correct":0,"explanation":"log2(10^9) ≈ 30."},
+{"type":"single","prompt":"In the shipping example, binary search on the answer worked because:","options":["Feasibility is monotonic in capacity","The weights were sorted","It used a hash table","It checked every capacity"],"correct":0,"explanation":"Bigger capacity never needs more days."},
+{"type":"single","prompt":"(lo + hi) / 2 can overflow in:","options":["Fixed-width integer languages like Java or C","Python","Nowhere","Only in SQL"],"correct":0,"explanation":"Use lo + (hi − lo) / 2."},
+{"type":"single","prompt":"bisect_right([50, 65, 80, 90], 80) returns:","options":["3","2","4","1"],"correct":0,"explanation":"After existing equal values."},
+{"type":"truefalse","prompt":"git bisect uses binary search over commits.","correct":true,"explanation":"log2(n) test runs."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: greedy and problem solving","pass_mark":70,"questions":[
+{"type":"single","prompt":"For booking the most non-overlapping meetings, the provably optimal greedy rule is:","options":["Earliest finish time first","Earliest start first","Shortest meeting first","Latest finish first"],"correct":0,"explanation":"Exchange argument."},
+{"type":"single","prompt":"With coins {1, 3, 4}, greedy for 6 gives:","options":["3 coins, while the optimum is 2","2 coins","1 coin","6 coins"],"correct":0,"explanation":"4 + 1 + 1 vs 3 + 3."},
+{"type":"single","prompt":"Greedy coin change is optimal for:","options":["Standard currency systems like the rouble's","Every coin system","No coin system","Only coins of 1"],"correct":0,"explanation":"Canonical systems."},
+{"type":"single","prompt":"A brute-force solution is useful because:","options":["It provides a reference for testing faster solutions","It is always fast enough","It replaces analysis","It avoids bugs automatically"],"correct":0,"explanation":"Compare on random inputs."},
+{"type":"single","prompt":"For NP-hard problems in practice you typically use:","options":["Heuristics, approximation or solvers","Guaranteed polynomial exact algorithms","Binary search","Hash tables only"],"correct":0,"explanation":"No known polynomial algorithm."},
+{"type":"truefalse","prompt":"Input size constraints can indicate the required time complexity.","correct":true,"explanation":"n ≤ 10^5 suggests about n log n."}]}

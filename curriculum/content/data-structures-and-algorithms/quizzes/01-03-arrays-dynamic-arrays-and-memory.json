@@ -1,0 +1,7 @@
+{"title":"Check yourself: arrays","pass_mark":70,"questions":[
+{"type":"single","prompt":"Accessing element i of an array is:","options":["O(1)","O(n)","O(log n)","O(n²)"],"correct":0,"explanation":"Address arithmetic."},
+{"type":"single","prompt":"Appending to a dynamic array is:","options":["O(1) amortised","O(n) always","O(log n)","O(n²)"],"correct":0,"explanation":"Rare resizes."},
+{"type":"single","prompt":"In the doubling experiment, copies per append were:","options":["Below 2 regardless of n","Growing with n","Exactly n","Zero"],"correct":0,"explanation":"Geometric growth."},
+{"type":"single","prompt":"`list.pop(0)` in Python is:","options":["O(n)","O(1)","O(log n)","Free"],"correct":0,"explanation":"Shifts elements."},
+{"type":"single","prompt":"For a fixed-size window of recent items, use:","options":["collections.deque(maxlen=k)","list.insert(0, x)","a string","a set"],"correct":0,"explanation":"O(1) at both ends."},
+{"type":"truefalse","prompt":"A NumPy array of floats stores raw values contiguously, unlike a Python list of floats.","correct":true,"explanation":"Lists store pointers."}]}

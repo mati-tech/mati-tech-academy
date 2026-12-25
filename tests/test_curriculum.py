@@ -325,6 +325,9 @@ def test_real_content_is_valid():
     gfxcourse = contents["computer-graphics-and-rendering"]
     assert len(gfxcourse.lessons) == 18 and all(l.quiz for l in gfxcourse.lessons) and gfxcourse.capstone
     assert sum(1 for l in gfxcourse.lessons if l.practice) == 6
+    dsacourse = contents["data-structures-and-algorithms"]
+    assert len(dsacourse.lessons) == 18 and all(l.quiz for l in dsacourse.lessons) and dsacourse.capstone
+    assert sum(1 for l in dsacourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

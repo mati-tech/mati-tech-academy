@@ -1,0 +1,7 @@
+{"title":"Check yourself: linked lists","pass_mark":70,"questions":[
+{"type":"single","prompt":"Accessing the k-th element of a linked list is:","options":["O(k)","O(1)","O(log k)","O(k²)"],"correct":0,"explanation":"Follow pointers."},
+{"type":"single","prompt":"Inserting after a node you already hold is:","options":["O(1)","O(n)","O(log n)","Impossible"],"correct":0,"explanation":"Relink pointers."},
+{"type":"single","prompt":"In the experiment, which was fastest for front insertion?","options":["deque","list.insert(0)","The linked list was always faster than deque","None"],"correct":0,"explanation":"Blocks of arrays."},
+{"type":"single","prompt":"Scanning a linked list is slower than scanning an array mainly because:","options":["Pointer chasing has poor cache locality","It has more elements","Python is slow","Arrays are sorted"],"correct":0,"explanation":"Memory access pattern."},
+{"type":"single","prompt":"Floyd's algorithm detects:","options":["Cycles in a linked list","Duplicates in an array","Shortest paths","Sorted order"],"correct":0,"explanation":"Tortoise and hare."},
+{"type":"truefalse","prompt":"LRU caches commonly combine a hash map with a doubly linked list.","correct":true,"explanation":"O(1) move-to-front."}]}

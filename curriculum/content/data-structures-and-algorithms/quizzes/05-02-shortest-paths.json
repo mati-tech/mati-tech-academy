@@ -1,0 +1,7 @@
+{"title":"Check yourself: shortest paths","pass_mark":70,"questions":[
+{"type":"single","prompt":"For non-negative edge weights, the standard algorithm is:","options":["Dijkstra","BFS","DFS","Topological sort"],"correct":0,"explanation":"Priority queue relaxation."},
+{"type":"single","prompt":"In the road example, BFS's route compared with Dijkstra's:","options":["Used fewer roads but took longer","Was faster","Was identical","Was impossible"],"correct":0,"explanation":"Weights matter."},
+{"type":"single","prompt":"Bellman–Ford is needed when:","options":["Edges can have negative weights","All weights are 1","The graph is a tree","There are no edges"],"correct":0,"explanation":"Also detects negative cycles."},
+{"type":"single","prompt":"An admissible A* heuristic:","options":["Never overestimates the remaining cost","Always overestimates","Is random","Ignores the goal"],"correct":0,"explanation":"Keeps paths optimal."},
+{"type":"single","prompt":"A negative cycle in exchange-rate graphs (with −log weights) indicates:","options":["An arbitrage opportunity","No path","A bug in BFS","A tree"],"correct":0,"explanation":"Profit around a loop."},
+{"type":"truefalse","prompt":"Dijkstra's algorithm works correctly with negative edge weights.","correct":false,"explanation":"Use Bellman–Ford."}]}

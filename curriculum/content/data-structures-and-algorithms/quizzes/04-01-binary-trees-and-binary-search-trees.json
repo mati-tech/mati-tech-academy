@@ -1,0 +1,7 @@
+{"title":"Check yourself: BSTs","pass_mark":70,"questions":[
+{"type":"single","prompt":"In-order traversal of a BST visits keys:","options":["In sorted order","In insertion order","Randomly","Level by level"],"correct":0,"explanation":"Left, node, right."},
+{"type":"single","prompt":"BST search costs:","options":["O(height)","O(1)","O(n²)","O(n log n)"],"correct":0,"explanation":"One root-to-leaf path."},
+{"type":"single","prompt":"In the experiment, inserting sorted keys produced a tree of height:","options":["n (a chain)","log2 n","1","n / 2"],"correct":0,"explanation":"Degenerate tree."},
+{"type":"single","prompt":"Which query do BSTs support efficiently but hash tables don't?","options":["All keys in a range","Exact key lookup","Insertion","Deletion"],"correct":0,"explanation":"Ordered queries."},
+{"type":"single","prompt":"Deleting a node with two children replaces its key with:","options":["Its in-order successor","The root","A random key","Its parent"],"correct":0,"explanation":"Smallest key in the right subtree."},
+{"type":"truefalse","prompt":"Real systems use self-balancing trees to guarantee O(log n) height.","correct":true,"explanation":"Red-black, AVL, B-trees."}]}

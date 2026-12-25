@@ -978,9 +978,7 @@
      "course": "sql-database-fundamentals"
     },
     {
-     "title": "Data structures and algorithms",
-     "division": "computer-science",
-     "note": "Coming soon."
+     "course": "data-structures-and-algorithms"
     },
     {
      "course": "object-oriented-design"
@@ -1023,9 +1021,7 @@
    ],
    "steps": [
     {
-     "title": "Data structures and algorithms",
-     "division": "computer-science",
-     "note": "Coming soon.",
+     "course": "data-structures-and-algorithms",
      "optional": true
     },
     {

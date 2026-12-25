@@ -1,0 +1,7 @@
+{"title":"Check yourself: sorting","pass_mark":70,"questions":[
+{"type":"single","prompt":"Merge sort's time complexity is:","options":["O(n log n) in all cases","O(n²) always","O(n)","O(log n)"],"correct":0,"explanation":"Divide and merge."},
+{"type":"single","prompt":"Insertion sort is fast on:","options":["Nearly sorted data","Reverse-sorted huge data","Random huge data","Nothing"],"correct":0,"explanation":"O(n) best case."},
+{"type":"single","prompt":"A stable sort:","options":["Keeps equal elements in their original order","Never crashes","Uses no memory","Is always fastest"],"correct":0,"explanation":"Order preserved."},
+{"type":"single","prompt":"In the experiment, the fastest sort was:","options":["Python's built-in sorted (Timsort)","Insertion sort","Hand-written merge sort","Hand-written quick sort"],"correct":0,"explanation":"Tuned C implementation."},
+{"type":"single","prompt":"Comparison sorts need at least about:","options":["n log n comparisons","n comparisons","log n comparisons","n² comparisons"],"correct":0,"explanation":"log2(n!) lower bound."},
+{"type":"truefalse","prompt":"heapq.nlargest is better than a full sort for the top 10 of 10 million items.","correct":true,"explanation":"O(n log k)."}]}

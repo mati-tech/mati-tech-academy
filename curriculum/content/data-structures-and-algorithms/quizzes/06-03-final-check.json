@@ -1,0 +1,16 @@
+{"title":"Final quiz: data structures and algorithms","pass_mark":70,"questions":[
+{"type":"single","prompt":"An algorithm that compares every pair of n items is:","options":["O(n²)","O(n)","O(log n)","O(1)"],"correct":0,"explanation":"Nested loops."},
+{"type":"single","prompt":"Appending to a Python list is:","options":["O(1) amortised","O(n) always","O(log n)","O(n²)"],"correct":0,"explanation":"Geometric growth."},
+{"type":"single","prompt":"The right structure for a FIFO queue in Python is:","options":["collections.deque","list with pop(0)","dict","str"],"correct":0,"explanation":"O(1) both ends."},
+{"type":"single","prompt":"Average lookup in a hash table is:","options":["O(1)","O(n)","O(log n)","O(n log n)"],"correct":0,"explanation":"Short buckets."},
+{"type":"single","prompt":"Binary search needs:","options":["Sorted data or a monotonic condition","A hash function","A heap","A graph"],"correct":0,"explanation":"Halving."},
+{"type":"single","prompt":"Comparison sorting needs at least about:","options":["n log n comparisons","n comparisons","log n comparisons","n² comparisons"],"correct":0,"explanation":"Lower bound."},
+{"type":"single","prompt":"Memoisation turns naive recursive Fibonacci from:","options":["Exponential to linear time","Linear to constant","Quadratic to cubic","Nothing"],"correct":0,"explanation":"Each subproblem once."},
+{"type":"single","prompt":"Inserting sorted keys into a plain BST gives height:","options":["n","log n","1","√n"],"correct":0,"explanation":"Degenerate chain."},
+{"type":"single","prompt":"To repeatedly get the most urgent task, use:","options":["A heap (priority queue)","A linked list","A trie","A set"],"correct":0,"explanation":"O(log n) pop."},
+{"type":"single","prompt":"Autocomplete by prefix is a natural fit for:","options":["A trie","A heap","A queue","Union–find"],"correct":0,"explanation":"Shared prefixes."},
+{"type":"single","prompt":"Fewest-edge paths in an unweighted graph are found by:","options":["BFS","DFS","Kruskal","Topological sort"],"correct":0,"explanation":"Level by level."},
+{"type":"single","prompt":"Shortest paths with non-negative weights:","options":["Dijkstra","BFS","Bellman–Ford only","Prim"],"correct":0,"explanation":"Priority queue."},
+{"type":"single","prompt":"An order of tasks respecting prerequisites is a:","options":["Topological sort","Minimum spanning tree","Heap","Hash"],"correct":0,"explanation":"DAG ordering."},
+{"type":"single","prompt":"The edit distance between two strings is computed with:","options":["Dynamic programming","Greedy choice","Binary search","Hashing"],"correct":0,"explanation":"Table of prefixes."},
+{"type":"single","prompt":"Greedy coin change with coins {1, 3, 4} for 6:","options":["Fails (3 coins instead of 2)","Is optimal","Gives 1 coin","Cannot run"],"correct":0,"explanation":"Use DP."}]}

@@ -1,0 +1,245 @@
+{
+ "schema": 1,
+ "slug": "data-structures-and-algorithms",
+ "title": "Data Structures and Algorithms",
+ "division": "computer-science",
+ "level": "intermediate",
+ "summary": "Write programs that stay fast as data grows: Big-O analysis, arrays, stacks, queues, linked lists and hash tables, searching and sorting, recursion and divide and conquer, trees, heaps and tries, graph traversal, shortest paths and spanning trees, dynamic programming and greedy algorithms.",
+ "audience": "People who can already write basic programs in Python (variables, loops, functions, lists) and want to choose and implement the right data structures and algorithms, including for technical interviews.",
+ "outcomes": [
+  "Analyse running time and memory with Big-O",
+  "Implement and choose linear data structures and hash tables",
+  "Search and sort efficiently and reason about recursion",
+  "Use trees, heaps and tries",
+  "Solve graph problems with traversal, shortest paths and spanning trees",
+  "Design dynamic programming and greedy solutions"
+ ],
+ "tools": [
+  "Python 3",
+  "A code editor or Jupyter",
+  "Optional: an online judge (for example LeetCode, Codeforces or Timus) for practice"
+ ],
+ "tags": [
+  "algorithms",
+  "data structures",
+  "big-o",
+  "sorting",
+  "graphs",
+  "dynamic programming"
+ ],
+ "duration_hours": [
+  40,
+  50
+ ],
+ "prerequisites": [],
+ "sources": [
+  {
+   "title": "Cormen, Leiserson, Rivest and Stein: Introduction to Algorithms (4th ed.)",
+   "url": "https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/"
+  },
+  {
+   "title": "MIT OpenCourseWare 6.006: Introduction to Algorithms",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/"
+  },
+  {
+   "title": "Python documentation: TimeComplexity (wiki)",
+   "url": "https://wiki.python.org/moin/TimeComplexity"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What algorithms and data structures are",
+     "objectives": [
+      "Explain what algorithms and data structures are",
+      "Describe why efficiency matters as data grows",
+      "State an algorithm precisely"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Measuring efficiency with Big-O",
+     "objectives": [
+      "Analyse running time with Big-O notation",
+      "Compare common growth rates",
+      "Check analysis with measurements"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Arrays, dynamic arrays and memory",
+     "objectives": [
+      "Explain how arrays are stored",
+      "Analyse dynamic array growth and amortised cost",
+      "Choose operations by their cost"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Linear structures and hashing",
+   "lessons": [
+    {
+     "title": "Stacks and queues",
+     "objectives": [
+      "Implement stacks and queues",
+      "Apply them to parsing and scheduling",
+      "Use deques"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Linked lists",
+     "objectives": [
+      "Implement singly and doubly linked lists",
+      "Compare linked lists with arrays",
+      "Recognise pointer manipulation patterns"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Hash tables",
+     "objectives": [
+      "Explain hashing and collisions",
+      "Implement a hash table with resizing",
+      "Use sets and dictionaries effectively"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Searching, sorting and recursion",
+   "lessons": [
+    {
+     "title": "Searching and binary search",
+     "objectives": [
+      "Implement linear and binary search",
+      "Apply binary search to answers, not just arrays",
+      "Avoid off-by-one errors"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Sorting algorithms",
+     "objectives": [
+      "Implement insertion, merge and quick sort",
+      "Compare their costs and stability",
+      "Explain the comparison-sorting lower bound"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Recursion and divide and conquer",
+     "objectives": [
+      "Write correct recursive functions",
+      "Analyse recurrences",
+      "Use memoisation"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Trees and heaps",
+   "lessons": [
+    {
+     "title": "Binary trees and binary search trees",
+     "objectives": [
+      "Traverse binary trees",
+      "Implement search, insertion and deletion in BSTs",
+      "Explain why balance matters"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Balanced trees and heaps",
+     "objectives": [
+      "Describe self-balancing trees",
+      "Implement a binary heap",
+      "Use priority queues"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Tries and other specialised trees",
+     "objectives": [
+      "Implement a trie",
+      "Describe segment trees and union–find",
+      "Choose specialised structures"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Graphs",
+   "lessons": [
+    {
+     "title": "Graph representations and traversal",
+     "objectives": [
+      "Represent graphs with adjacency lists and matrices",
+      "Traverse with BFS and DFS",
+      "Find connected components and cycles"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Shortest paths",
+     "objectives": [
+      "Use BFS for unweighted shortest paths",
+      "Implement Dijkstra's algorithm",
+      "Know when Bellman–Ford is needed"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Spanning trees and topological ordering",
+     "objectives": [
+      "Build minimum spanning trees",
+      "Order tasks with topological sort",
+      "Apply graph algorithms to real problems"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Algorithm design",
+   "lessons": [
+    {
+     "title": "Dynamic programming",
+     "objectives": [
+      "Recognise overlapping subproblems",
+      "Build top-down and bottom-up solutions",
+      "Reconstruct optimal solutions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Greedy algorithms and problem solving",
+     "objectives": [
+      "Apply greedy choices and prove them",
+      "Recognise when greedy fails",
+      "Follow a problem-solving method"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Choose structures and algorithms for a problem",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

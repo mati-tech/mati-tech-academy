@@ -1,0 +1,7 @@
+{"title":"Check yourself: specialised trees","pass_mark":70,"questions":[
+{"type":"single","prompt":"Looking up a word of length L in a trie costs:","options":["O(L)","O(n)","O(log n)","O(n·L)"],"correct":0,"explanation":"Independent of word count."},
+{"type":"single","prompt":"Tries are especially good for:","options":["Prefix queries like autocomplete","Range sums","Shortest paths","Sorting numbers"],"correct":0,"explanation":"Shared prefixes."},
+{"type":"single","prompt":"In the union–find example, linking 7–5 reported:","options":["Already connected (a cycle)","Merged groups","An error","A new group"],"correct":0,"explanation":"5, 6 and 7 were already joined."},
+{"type":"single","prompt":"A Bloom filter can give:","options":["False positives but no false negatives","False negatives only","Exact answers always","Sorted output"],"correct":0,"explanation":"'Maybe' or 'definitely not'."},
+{"type":"single","prompt":"Range sums over an array with frequent updates are best handled by:","options":["A Fenwick or segment tree","Recomputing each time","A trie","A Bloom filter"],"correct":0,"explanation":"O(log n) both."},
+{"type":"truefalse","prompt":"Union–find with path compression and union by size runs in nearly constant amortised time per operation.","correct":true,"explanation":"Inverse Ackermann."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: recursion","pass_mark":70,"questions":[
+{"type":"single","prompt":"Every recursive function needs:","options":["A base case and progress towards it","A loop","A global variable","Memoisation"],"correct":0,"explanation":"Otherwise infinite recursion."},
+{"type":"single","prompt":"T(n) = 2T(n/2) + O(n) solves to:","options":["O(n log n)","O(n²)","O(log n)","O(n)"],"correct":0,"explanation":"Merge sort."},
+{"type":"single","prompt":"In the example, naive fib(30) made about:","options":["2.7 million calls","30 calls","1,000 calls","300 calls"],"correct":0,"explanation":"Exponential repeated work."},
+{"type":"single","prompt":"Memoisation:","options":["Caches results so each subproblem is solved once","Deletes recursion","Sorts data","Adds threads"],"correct":0,"explanation":"Avoid recomputation."},
+{"type":"single","prompt":"fib_memo(5000) failed because:","options":["Python's recursion limit (about 1,000) was exceeded","Memoisation was wrong","The number was too big","Out of memory"],"correct":0,"explanation":"Use iteration."},
+{"type":"truefalse","prompt":"Fast exponentiation computes x^n with O(log n) multiplications.","correct":true,"explanation":"Repeated squaring."}]}

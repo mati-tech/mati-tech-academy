@@ -1,0 +1,7 @@
+{"title":"Check yourself: stacks and queues","pass_mark":70,"questions":[
+{"type":"single","prompt":"A stack removes:","options":["The most recently added item","The oldest item","A random item","The smallest item"],"correct":0,"explanation":"LIFO."},
+{"type":"single","prompt":"Which Python structure is a good queue?","options":["collections.deque","list with pop(0)","str","tuple"],"correct":0,"explanation":"O(1) at both ends."},
+{"type":"single","prompt":"In the bracket checker, 'print((1 + 2)' was reported as:","options":["balanced","unclosed '(' from position 5","unexpected ')'","empty"],"correct":1,"explanation":"One opening bracket left on the stack."},
+{"type":"single","prompt":"As n doubled, list.pop(0) queue time grew roughly:","options":["Fourfold (quadratic overall)","Not at all","Halved","Linearly like deque"],"correct":0,"explanation":"Each pop shifts elements."},
+{"type":"single","prompt":"Postfix `3 4 + 2 *` evaluates to:","options":["14","11","24","10"],"correct":0,"explanation":"(3 + 4) × 2."},
+{"type":"truefalse","prompt":"Breadth-first search uses a queue.","correct":true,"explanation":"Process in order of discovery."}]}

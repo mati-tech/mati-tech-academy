@@ -1,0 +1,7 @@
+{"title":"Check yourself: algorithms and data structures","pass_mark":70,"questions":[
+{"type":"single","prompt":"An algorithm must:","options":["Be precise and finish for every valid input","Use a computer","Be written in Python","Be recursive"],"correct":0,"explanation":"Finite and unambiguous."},
+{"type":"single","prompt":"In the experiment, doubling n made the all-pairs method:","options":["About four times slower","Twice as slow","No slower","Faster"],"correct":0,"explanation":"Quadratic growth."},
+{"type":"single","prompt":"Why was the set method so much faster?","options":["Membership tests in a hash set take roughly constant time","It used less code","Sets are sorted","It skipped items"],"correct":0,"explanation":"Data structure choice."},
+{"type":"single","prompt":"An invariant is:","options":["A property true at every step, used to prove correctness","A constant variable","A type of loop","A bug"],"correct":0,"explanation":"Correctness argument."},
+{"type":"single","prompt":"Testing only with small inputs:","options":["Can hide poor growth behaviour","Proves efficiency","Is enough","Measures memory"],"correct":0,"explanation":"Everything is fast when n is small."},
+{"type":"truefalse","prompt":"A faster computer can always make up for an algorithm with poor growth.","correct":false,"explanation":"Growth dominates."}]}

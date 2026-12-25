@@ -1720,5 +1720,26 @@
   "school": "graphics-rendering",
   "description": "Renders images with ray tracing and Monte Carlo path tracing, accelerated with bounding volume hierarchies.",
   "evidence": "Builds a path tracer with a BVH and measures noise and speed."
+ },
+ {
+  "slug": "algorithm-analysis",
+  "name": "Algorithm analysis",
+  "school": "computer-science",
+  "description": "Analyses running time and memory with Big-O, amortised and recurrence analysis, and confirms analysis with measurements.",
+  "evidence": "Analyses and benchmarks competing solutions to a problem."
+ },
+ {
+  "slug": "data-structure-implementation",
+  "name": "Data structure implementation",
+  "school": "computer-science",
+  "description": "Implements and chooses arrays, stacks, queues, linked lists, hash tables, trees, heaps and tries, with searching and sorting algorithms.",
+  "evidence": "Implements and tests a data structure library."
+ },
+ {
+  "slug": "graph-and-dynamic-programming",
+  "name": "Graph algorithms and dynamic programming",
+  "school": "computer-science",
+  "description": "Solves problems with graph traversal, shortest paths, spanning trees, topological sorting, dynamic programming and greedy algorithms.",
+  "evidence": "Solves a set of graph and optimisation problems with justified algorithms."
  }
 ]

@@ -1,0 +1,7 @@
+{"title":"Check yourself: Big-O","pass_mark":70,"questions":[
+{"type":"single","prompt":"3n² + 10n + 50 is:","options":["O(n²)","O(n)","O(1)","O(n³)"],"correct":0,"explanation":"Keep the fastest-growing term."},
+{"type":"single","prompt":"Binary search on a sorted list is:","options":["O(log n)","O(n)","O(n²)","O(1)"],"correct":0,"explanation":"Halving each step."},
+{"type":"single","prompt":"If doubling n multiplies time by about 4, the algorithm is likely:","options":["O(n²)","O(n)","O(log n)","O(1)"],"correct":0,"explanation":"Quadratic."},
+{"type":"single","prompt":"`x in list` in Python is:","options":["O(n)","O(1)","O(log n)","O(n²)"],"correct":0,"explanation":"Linear scan."},
+{"type":"single","prompt":"In the measurements, set lookups had a doubling ratio near:","options":["1","2","4","8"],"correct":0,"explanation":"Constant time."},
+{"type":"truefalse","prompt":"Big-O gives the exact running time in seconds.","correct":false,"explanation":"It describes growth."}]}
