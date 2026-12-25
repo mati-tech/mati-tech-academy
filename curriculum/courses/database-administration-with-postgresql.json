@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "database-administration-with-postgresql",
+ "title": "Database Administration with PostgreSQL",
+ "division": "database-systems",
+ "level": "intermediate",
+ "summary": "Run PostgreSQL in production: architecture, configuration, roles, privileges and row-level security, authentication and auditing, MVCC and vacuum, index maintenance, monitoring, logical and physical backups, point-in-time recovery, replication, pooling, partitioning, upgrades and incident response.",
+ "audience": "Developers, system administrators and junior DBAs who know SQL and basic Linux and want to operate PostgreSQL databases safely and reliably.",
+ "outcomes": [
+  "Explain PostgreSQL's architecture and configure a server",
+  "Secure databases with roles, privileges, authentication and auditing",
+  "Maintain storage with vacuum and index care",
+  "Monitor performance and diagnose problems",
+  "Back up and restore databases, including point-in-time recovery",
+  "Run replication, pooling and upgrades, and respond to incidents"
+ ],
+ "tools": [
+  "PostgreSQL 16 or 17 (local install, Docker or a managed service)",
+  "psql and standard client tools (pg_dump, pg_restore, pg_basebackup)",
+  "A Linux shell"
+ ],
+ "tags": [
+  "postgresql",
+  "dba",
+  "backup",
+  "replication",
+  "monitoring",
+  "security"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "computer-fundamentals",
+  "sql-database-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "PostgreSQL 16 documentation: Server administration",
+   "url": "https://www.postgresql.org/docs/16/admin.html"
+  },
+  {
+   "title": "PostgreSQL wiki: Tuning your PostgreSQL server",
+   "url": "https://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server"
+  },
+  {
+   "title": "Hans-Jürgen Schönig: Mastering PostgreSQL",
+   "url": "https://www.packtpub.com/en-us/product/mastering-postgresql-17-9781836205975"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What a database administrator does",
+     "objectives": [
+      "Describe the DBA's responsibilities",
+      "Explain why databases need operations care",
+      "Distinguish self-managed and managed PostgreSQL"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "PostgreSQL architecture",
+     "objectives": [
+      "Describe processes, memory and storage",
+      "Explain the write-ahead log",
+      "Inspect a running server"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Configuring PostgreSQL",
+     "objectives": [
+      "Find and change configuration settings",
+      "Tune memory and connection settings",
+      "Control client access with pg_hba.conf"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Security and access",
+   "lessons": [
+    {
+     "title": "Roles and privileges",
+     "objectives": [
+      "Create roles and groups",
+      "Grant least-privilege access",
+      "Use default privileges and schemas"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Row-level security",
+     "objectives": [
+      "Restrict rows per user with policies",
+      "Build multi-tenant isolation",
+      "Avoid common RLS pitfalls"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Authentication, encryption and auditing",
+     "objectives": [
+      "Configure SCRAM and TLS",
+      "Audit activity with logging and pgAudit",
+      "Protect sensitive data"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Maintenance and monitoring",
+   "lessons": [
+    {
+     "title": "MVCC, vacuum and bloat",
+     "objectives": [
+      "Explain MVCC and dead tuples",
+      "Tune autovacuum",
+      "Prevent transaction ID wraparound"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Index maintenance and statistics",
+     "objectives": [
+      "Find unused and duplicate indexes",
+      "Rebuild indexes safely",
+      "Keep planner statistics accurate"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Monitoring PostgreSQL",
+     "objectives": [
+      "Monitor activity, locks and waits",
+      "Find expensive queries with pg_stat_statements",
+      "Set up alerts"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Backup and recovery",
+   "lessons": [
+    {
+     "title": "Logical backups",
+     "objectives": [
+      "Back up with pg_dump and pg_dumpall",
+      "Restore selectively with pg_restore",
+      "Choose backup formats"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Physical backups and point-in-time recovery",
+     "objectives": [
+      "Take base backups",
+      "Archive WAL for PITR",
+      "Recover to a point in time"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Testing restores and disaster recovery",
+     "objectives": [
+      "Test restores regularly",
+      "Define RPO and RTO for databases",
+      "Plan for disasters"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "High availability and scaling",
+   "lessons": [
+    {
+     "title": "Streaming replication and failover",
+     "objectives": [
+      "Set up streaming replication",
+      "Monitor replication lag",
+      "Plan failover with tools like Patroni"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Connection pooling and partitioning",
+     "objectives": [
+      "Pool connections with PgBouncer",
+      "Partition large tables",
+      "Scale reads with replicas"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Upgrades and migrations",
+     "objectives": [
+      "Upgrade major versions with pg_upgrade",
+      "Migrate with logical replication",
+      "Change schemas without downtime"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: an incident at 3 a.m.",
+     "objectives": [
+      "Diagnose a production incident",
+      "Resolve locks, bloat and disk issues",
+      "Write a post-incident review"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Automation and operational excellence",
+     "objectives": [
+      "Automate routine DBA tasks",
+      "Write runbooks and checklists",
+      "Work with developers on database health"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan operations for a new database",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

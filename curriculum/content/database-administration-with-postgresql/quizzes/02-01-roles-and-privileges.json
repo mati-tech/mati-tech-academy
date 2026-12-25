@@ -1,0 +1,7 @@
+{"title":"Check yourself: roles and privileges","pass_mark":70,"questions":[
+{"type":"single","prompt":"In PostgreSQL, users and groups are both:","options":["Roles","Schemas","Tables","Databases"],"correct":0,"explanation":"Unified concept."},
+{"type":"single","prompt":"What happened when anna_analyst tried DELETE?","options":["Permission denied","It deleted all rows","It deleted one row","The server crashed"],"correct":0,"explanation":"Read-only group."},
+{"type":"single","prompt":"Why could the analyst read shop.payments, created after the GRANT ON ALL TABLES?","options":["ALTER DEFAULT PRIVILEGES covered new tables","Superuser access","It was public","A bug"],"correct":0,"explanation":"Future objects."},
+{"type":"single","prompt":"The application role couldn't drop tables because:","options":["It only had data privileges, not ownership","Tables can't be dropped","It was a superuser","DROP is disabled"],"correct":0,"explanation":"Least privilege."},
+{"type":"single","prompt":"Privileges are best granted to:","options":["Group roles","Each person individually","PUBLIC","Superuser"],"correct":0,"explanation":"Manageable."},
+{"type":"truefalse","prompt":"Since PostgreSQL 15, ordinary users can't create objects in the public schema by default.","correct":true,"explanation":"CREATE revoked from PUBLIC."}]}

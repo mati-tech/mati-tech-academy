@@ -1442,9 +1442,7 @@
      "course": "linux-fundamentals"
     },
     {
-     "title": "Database administration with PostgreSQL",
-     "division": "database-systems",
-     "note": "Coming soon."
+     "course": "database-administration-with-postgresql"
     },
     {
      "course": "advanced-database-design-and-performance"
@@ -1498,9 +1496,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Database administration with PostgreSQL",
-     "division": "database-systems",
-     "note": "Coming soon.",
+     "course": "database-administration-with-postgresql",
      "optional": true
     }
    ]

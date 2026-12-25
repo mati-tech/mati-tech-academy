@@ -53,6 +53,7 @@ EXISTING = {
     "perf": "performance-testing-and-tuning",
     "graphics": "computer-graphics-and-rendering",
     "dsa": "data-structures-and-algorithms",
+    "dba": "database-administration-with-postgresql",
 }
 
 PLANNED = {

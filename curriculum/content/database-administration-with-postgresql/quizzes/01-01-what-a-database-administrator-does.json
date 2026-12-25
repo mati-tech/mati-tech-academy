@@ -1,0 +1,7 @@
+{"title":"Check yourself: the DBA role","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is a core DBA responsibility?","options":["Backups and restore testing","Designing logos","Writing marketing copy","Hiring sales staff"],"correct":0,"explanation":"Data safety."},
+{"type":"single","prompt":"With a managed database service, you are still responsible for:","options":["Schema, queries, access control and restore testing","Nothing","Data centre power","Hypervisor patches"],"correct":0,"explanation":"Shared responsibility."},
+{"type":"single","prompt":"The GitLab 2017 outage showed that:","options":["Several backup methods hadn't been working and were never tested","Backups always work","Replication replaces backups","Managed services fail"],"correct":0,"explanation":"Test restores."},
+{"type":"single","prompt":"Backups stored on the same disk as the database:","options":["Can be lost together with the database","Are best practice","Are faster to restore and safe","Are required"],"correct":0,"explanation":"Copy off the machine."},
+{"type":"single","prompt":"Applications should connect as:","options":["Least-privilege roles","Superuser","The postgres OS user","Anonymous users"],"correct":0,"explanation":"Limit damage."},
+{"type":"truefalse","prompt":"A backup is only proven useful once a restore has been tested.","correct":true,"explanation":"Untested backups may not work."}]}

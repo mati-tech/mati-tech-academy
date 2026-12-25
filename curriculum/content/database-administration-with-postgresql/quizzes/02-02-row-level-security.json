@@ -1,0 +1,7 @@
+{"title":"Check yourself: row-level security","pass_mark":70,"questions":[
+{"type":"single","prompt":"With RLS enabled and no policies, an ordinary user sees:","options":["No rows","All rows","Half the rows","An error always"],"correct":0,"explanation":"Default deny."},
+{"type":"single","prompt":"WITH CHECK restricts:","options":["Which rows can be inserted or updated","Which rows are visible","Column types","Indexes"],"correct":0,"explanation":"New row values."},
+{"type":"single","prompt":"In the example, updating another tenant's invoice:","options":["Affected zero rows","Changed the amount","Crashed","Deleted the row"],"correct":0,"explanation":"Filtered by USING."},
+{"type":"single","prompt":"With pooled connections, the tenant should be set with:","options":["SET LOCAL inside each transaction","A permanent session SET","pg_hba.conf","ALTER SYSTEM"],"correct":0,"explanation":"Avoid leaking to the next request."},
+{"type":"single","prompt":"Which roles bypass RLS by default?","options":["Table owners, superusers and BYPASSRLS roles","All login roles","Read-only roles","No one"],"correct":0,"explanation":"Unless FORCE ROW LEVEL SECURITY."},
+{"type":"truefalse","prompt":"An index on tenant_id helps RLS-filtered queries stay fast.","correct":true,"explanation":"Policies add filters."}]}

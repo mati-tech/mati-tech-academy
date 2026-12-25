@@ -1,0 +1,7 @@
+{"title":"Check yourself: monitoring","pass_mark":70,"questions":[
+{"type":"single","prompt":"Sessions 'idle in transaction' are dangerous because they:","options":["Hold locks and block vacuum","Use no resources","Speed up queries","Are always harmless"],"correct":0,"explanation":"Open transaction."},
+{"type":"single","prompt":"An ALTER TABLE needs which lock?","options":["AccessExclusiveLock","RowExclusiveLock","No lock","ShareLock only"],"correct":0,"explanation":"Conflicts with everything."},
+{"type":"single","prompt":"In the pg_stat_statements example, the three per-user counts appeared as:","options":["One normalised statement with three calls","Three separate entries","Nothing","An error"],"correct":0,"explanation":"Parameters normalised."},
+{"type":"single","prompt":"To find what costs the server most overall, sort by:","options":["total_exec_time","query text","calls only","rows only"],"correct":0,"explanation":"Overall cost."},
+{"type":"single","prompt":"Migrations should set:","options":["lock_timeout","work_mem = 0","fsync = off","max_connections = 1"],"correct":0,"explanation":"Fail fast instead of piling up."},
+{"type":"truefalse","prompt":"pg_blocking_pids(pid) shows which sessions block a given session.","correct":true,"explanation":"Lock diagnosis."}]}

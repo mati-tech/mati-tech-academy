@@ -1,0 +1,7 @@
+{"title":"Check yourself: logical backups","pass_mark":70,"questions":[
+{"type":"single","prompt":"pg_dump backs up:","options":["One database consistently","All roles","The WAL","The OS"],"correct":0,"explanation":"Use pg_dumpall for globals."},
+{"type":"single","prompt":"Which format supports selective restore of one table?","options":["Custom (-Fc) or directory (-Fd)","Plain SQL only","CSV","None"],"correct":0,"explanation":"pg_restore -t."},
+{"type":"single","prompt":"In the example, the table was restored:","options":["Into a separate database first","Over production directly","Into a file only","Not at all"],"correct":0,"explanation":"Safer."},
+{"type":"single","prompt":"Roles and their password hashes are captured by:","options":["pg_dumpall --globals-only","pg_dump of one database","pg_restore -l","VACUUM"],"correct":0,"explanation":"Cluster-wide objects."},
+{"type":"single","prompt":"Changes made after a nightly dump are recoverable only with:","options":["WAL archiving and point-in-time recovery","Another dump of the same time","Indexes","VACUUM FULL"],"correct":0,"explanation":"Lesson 4.2."},
+{"type":"truefalse","prompt":"pg_dump blocks all writes while it runs.","correct":false,"explanation":"It uses a snapshot."}]}

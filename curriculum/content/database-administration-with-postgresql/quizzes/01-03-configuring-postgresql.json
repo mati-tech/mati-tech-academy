@@ -1,0 +1,7 @@
+{"title":"Check yourself: configuration","pass_mark":70,"questions":[
+{"type":"single","prompt":"Changing shared_buffers requires:","options":["A server restart","A reload","Nothing","A new database"],"correct":0,"explanation":"Context 'postmaster'."},
+{"type":"single","prompt":"work_mem can be changed:","options":["Per session with SET","Only by restart","Only in pg_hba.conf","Never"],"correct":0,"explanation":"Context 'user'."},
+{"type":"single","prompt":"In pg_hba.conf, which line applies?","options":["The first matching line","The last line","All lines","The most permissive line"],"correct":0,"explanation":"First match wins."},
+{"type":"single","prompt":"The recommended password authentication method is:","options":["scram-sha-256","trust","md5","password in plain text"],"correct":0,"explanation":"Secure challenge-response."},
+{"type":"single","prompt":"On SSDs, random_page_cost is often lowered because:","options":["Random reads are almost as cheap as sequential ones","SSDs are slower","It disables indexes","It saves memory"],"correct":0,"explanation":"Default 4 assumes spinning disks."},
+{"type":"truefalse","prompt":"Raising max_connections to several thousand is a good substitute for connection pooling.","correct":false,"explanation":"Process per connection."}]}

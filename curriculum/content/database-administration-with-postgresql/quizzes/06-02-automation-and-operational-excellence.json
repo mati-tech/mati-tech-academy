@@ -1,0 +1,7 @@
+{"title":"Check yourself: automation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Toil is:","options":["Manual, repetitive work that can be automated","Any database work","Incident response","Code review"],"correct":0,"explanation":"SRE term."},
+{"type":"single","prompt":"In the health-check example, which items were flagged?","options":["A table with many dead rows and an unused index","Transaction ID wraparound","Failed WAL archiving","Too many connections"],"correct":0,"explanation":"The rest were ok."},
+{"type":"single","prompt":"An index with zero scans should be dropped:","options":["Only after statistics cover a long period, including periodic jobs","Immediately","Never","Only if it's unique"],"correct":0,"explanation":"Month-end jobs may use it."},
+{"type":"single","prompt":"Each alert should link to:","options":["A runbook","A blame list","The source code","Nothing"],"correct":0,"explanation":"Guidance under pressure."},
+{"type":"single","prompt":"Migration linting in CI can enforce:","options":["lock_timeout and concurrent index creation","Faster disks","More RAM","Fewer users"],"correct":0,"explanation":"Safe schema changes."},
+{"type":"truefalse","prompt":"Health checks that flag everything as a warning are effective.","correct":false,"explanation":"Noise gets ignored."}]}

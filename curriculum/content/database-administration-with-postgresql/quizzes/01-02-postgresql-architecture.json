@@ -1,0 +1,7 @@
+{"title":"Check yourself: architecture","pass_mark":70,"questions":[
+{"type":"single","prompt":"PostgreSQL serves each client connection with:","options":["A separate backend process","A thread in a single process","The checkpointer","A replica"],"correct":0,"explanation":"Process per connection."},
+{"type":"single","prompt":"A transaction is durable once:","options":["Its WAL record is safely on disk","Its data pages are written","A checkpoint runs","The client disconnects"],"correct":0,"explanation":"Write-ahead logging."},
+{"type":"single","prompt":"work_mem applies:","options":["Per sort or hash operation in each backend","Once for the whole server","Only to VACUUM","Only to replicas"],"correct":0,"explanation":"Can multiply."},
+{"type":"single","prompt":"In the WAL demo, inserting about a megabyte of rows produced:","options":["A comparable amount of WAL","No WAL","Gigabytes of WAL","Negative WAL"],"correct":0,"explanation":"Every change is logged."},
+{"type":"single","prompt":"PostgreSQL's page size is:","options":["8 KB","1 MB","512 bytes","64 KB"],"correct":0,"explanation":"Default block size."},
+{"type":"truefalse","prompt":"The WAL is also used for replication and point-in-time recovery.","correct":true,"explanation":"Same change stream."}]}

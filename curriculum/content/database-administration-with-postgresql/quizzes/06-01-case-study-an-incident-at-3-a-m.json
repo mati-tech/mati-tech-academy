@@ -1,0 +1,7 @@
+{"title":"Check yourself: incident case study","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why did simple SELECTs block in the incident?","options":["They queued behind a migration waiting for an ACCESS EXCLUSIVE lock","SELECTs always block","The disk was full","Autovacuum locked them"],"correct":0,"explanation":"Lock requests queue in order."},
+{"type":"single","prompt":"The root blocker was:","options":["An idle-in-transaction admin session","The migration","A web query","Autovacuum"],"correct":0,"explanation":"pg_blocking_pids showed the chain."},
+{"type":"single","prompt":"The targeted fix was:","options":["pg_terminate_backend on the root blocker","Restarting PostgreSQL","Killing all web sessions","Dropping the table"],"correct":0,"explanation":"Everything else then proceeded."},
+{"type":"single","prompt":"Which setting would have prevented the abandoned session from holding locks for long?","options":["idle_in_transaction_session_timeout","shared_buffers","work_mem","fsync"],"correct":0,"explanation":"Ends idle transactions."},
+{"type":"single","prompt":"With pg_wal filling the disk, you must never:","options":["Delete files from pg_wal by hand","Check replication slots","Check pg_stat_archiver","Extend the disk"],"correct":0,"explanation":"It corrupts the cluster."},
+{"type":"truefalse","prompt":"A blameless review focuses on systemic causes and action items rather than blame.","correct":true,"explanation":"Encourages honest reporting."}]}

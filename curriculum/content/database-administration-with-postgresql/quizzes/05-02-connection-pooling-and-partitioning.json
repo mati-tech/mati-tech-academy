@@ -1,0 +1,7 @@
+{"title":"Check yourself: pooling and partitioning","pass_mark":70,"questions":[
+{"type":"single","prompt":"PgBouncer in transaction mode assigns a server connection:","options":["For each transaction","For the client's whole life","For each statement only","Never"],"correct":0,"explanation":"Most common mode."},
+{"type":"single","prompt":"Which feature breaks under transaction pooling?","options":["Session-level SET and LISTEN","Simple SELECTs","INSERTs in a transaction","COMMIT"],"correct":0,"explanation":"Session state isn't kept."},
+{"type":"single","prompt":"In the partitioning example, the query for one December day scanned:","options":["Only the December partition","All partitions","No partitions","The October partition"],"correct":0,"explanation":"Partition pruning."},
+{"type":"single","prompt":"Removing a month of data from a partitioned table is fastest by:","options":["Detaching and dropping the partition","DELETE with a WHERE clause","VACUUM FULL","REINDEX"],"correct":0,"explanation":"Metadata operation."},
+{"type":"single","prompt":"Why must partitioned tables' primary keys include the partition key?","options":["Uniqueness is enforced per partition","It's faster","It's optional","Indexes can't exist otherwise"],"correct":0,"explanation":"No global unique indexes."},
+{"type":"truefalse","prompt":"Reads from replicas may return slightly stale data.","correct":true,"explanation":"Replication lag."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: authentication and auditing","pass_mark":70,"questions":[
+{"type":"single","prompt":"The recommended password method is:","options":["scram-sha-256","md5","trust","password"],"correct":0,"explanation":"Default since PostgreSQL 14."},
+{"type":"single","prompt":"What does pg_authid store for a SCRAM password?","options":["A salted verifier, not the password","The plain password","Nothing","An MD5 of the username"],"correct":0,"explanation":"SCRAM-SHA-256$..."},
+{"type":"single","prompt":"To make clients verify the server's certificate, use:","options":["sslmode=verify-full","sslmode=disable","trust","peer"],"correct":0,"explanation":"Prevents impersonation."},
+{"type":"single","prompt":"pgAudit is used for:","options":["Structured audit logging for compliance","Backups","Replication","Indexing"],"correct":0,"explanation":"Classes of statements."},
+{"type":"single","prompt":"Audit logs should be stored:","options":["Centrally, out of database administrators' control","Only on the database server","Nowhere","In the same table"],"correct":0,"explanation":"Tamper resistance."},
+{"type":"truefalse","prompt":"Backups should be encrypted because they contain a full copy of the data.","correct":true,"explanation":"Protect copies too."}]}

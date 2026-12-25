@@ -1,0 +1,7 @@
+{"title":"Check yourself: MVCC and vacuum","pass_mark":70,"questions":[
+{"type":"single","prompt":"In PostgreSQL, an UPDATE:","options":["Writes a new row version and marks the old one dead","Overwrites the row in place always","Deletes the table","Locks the whole database"],"correct":0,"explanation":"MVCC."},
+{"type":"single","prompt":"After three full-table updates in the demo, the table:","options":["Grew to about four times its compact size, full of dead tuples and free space","Stayed the same size","Shrank","Was deleted"],"correct":0,"explanation":"Old versions remain."},
+{"type":"single","prompt":"Plain VACUUM:","options":["Makes dead space reusable without shrinking the file","Always returns space to the OS","Locks the table exclusively","Deletes live rows"],"correct":0,"explanation":"Space is reused."},
+{"type":"single","prompt":"VACUUM FULL's main drawback is:","options":["An exclusive lock blocking reads and writes","It doesn't compact","It's always fast","It removes indexes"],"correct":0,"explanation":"Use pg_repack online."},
+{"type":"single","prompt":"Long-running transactions:","options":["Prevent vacuum from removing newer dead tuples","Speed up vacuum","Have no effect","Freeze rows"],"correct":0,"explanation":"Snapshot horizon."},
+{"type":"truefalse","prompt":"If freezing falls far behind, PostgreSQL can refuse new transactions to prevent wraparound.","correct":true,"explanation":"Protects data."}]}

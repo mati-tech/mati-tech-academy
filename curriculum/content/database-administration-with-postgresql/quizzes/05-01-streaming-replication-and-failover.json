@@ -1,0 +1,7 @@
+{"title":"Check yourself: replication","pass_mark":70,"questions":[
+{"type":"single","prompt":"Streaming replication works by:","options":["Shipping WAL from the primary to standbys continuously","Copying tables nightly","Running the same SQL twice","Sharing a disk"],"correct":0,"explanation":"WAL sender and receiver."},
+{"type":"single","prompt":"What happened when the demo tried to INSERT on the standby?","options":["It was rejected: read-only transaction","It succeeded","It crashed the primary","It duplicated data"],"correct":0,"explanation":"Hot standby is read-only."},
+{"type":"single","prompt":"Synchronous replication provides:","options":["Zero loss of committed transactions, at a latency cost","Faster commits","No need for backups","Automatic failover"],"correct":0,"explanation":"Commits wait for confirmation."},
+{"type":"single","prompt":"An abandoned replication slot can:","options":["Fill the primary's disk with retained WAL","Speed up replication","Delete data","Encrypt WAL"],"correct":0,"explanation":"Monitor slots."},
+{"type":"single","prompt":"Patroni is used to:","options":["Automate failover safely with consensus","Back up to tape","Tune queries","Write SQL"],"correct":0,"explanation":"Avoid split brain."},
+{"type":"truefalse","prompt":"A replica protects you from an accidental DROP TABLE.","correct":false,"explanation":"The drop replicates too."}]}

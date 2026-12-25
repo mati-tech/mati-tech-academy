@@ -1,0 +1,7 @@
+{"title":"Check yourself: physical backups and PITR","pass_mark":70,"questions":[
+{"type":"single","prompt":"Point-in-time recovery requires:","options":["A base backup plus archived WAL","Only a pg_dump","Only indexes","A replica"],"correct":0,"explanation":"Replay WAL to a target."},
+{"type":"single","prompt":"In the demo, the recovered server had:","options":["1,500 rows: base backup plus replayed WAL","1,000 rows","0 rows","The table was missing"],"correct":0,"explanation":"Stopped before the DROP."},
+{"type":"single","prompt":"After recovery, PostgreSQL starts:","options":["A new timeline","The old timeline","No WAL","A replica"],"correct":0,"explanation":"Separate history."},
+{"type":"single","prompt":"RPO for WAL archiving depends mainly on:","options":["How quickly WAL reaches the archive","Index count","CPU speed","The number of users"],"correct":0,"explanation":"Seconds to minutes."},
+{"type":"single","prompt":"If archiving silently fails:","options":["PITR beyond that point is impossible and pg_wal can fill the disk","Nothing happens","Backups get faster","Data is deleted"],"correct":0,"explanation":"Monitor pg_stat_archiver."},
+{"type":"truefalse","prompt":"pgBackRest supports incremental backups, compression and encryption.","correct":true,"explanation":"Production tool."}]}

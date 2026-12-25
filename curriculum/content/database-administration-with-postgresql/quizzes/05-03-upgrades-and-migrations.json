@@ -1,0 +1,7 @@
+{"title":"Check yourself: upgrades and migrations","pass_mark":70,"questions":[
+{"type":"single","prompt":"Each PostgreSQL major version is supported for about:","options":["5 years","1 year","10 years","Forever"],"correct":0,"explanation":"Versioning policy."},
+{"type":"single","prompt":"pg_upgrade with --link typically takes:","options":["Minutes, even for large databases","Days","Proportional to data size like dump/restore","No time and no downtime"],"correct":0,"explanation":"Reuses data files."},
+{"type":"single","prompt":"After pg_upgrade you should:","options":["Rebuild statistics with ANALYZE","Drop all indexes","Disable autovacuum","Change passwords"],"correct":0,"explanation":"Statistics aren't carried over."},
+{"type":"single","prompt":"In the example, adding a column with a constant default:","options":["Didn't rewrite the table (atthasmissing)","Rewrote all 200,000 rows","Failed","Locked the table for minutes"],"correct":0,"explanation":"Instant since PostgreSQL 11."},
+{"type":"single","prompt":"Expand and contract means:","options":["Backwards-compatible steps: add, backfill, switch, then remove","Resizing disks","Partitioning","Vacuuming"],"correct":0,"explanation":"Zero-downtime migrations."},
+{"type":"truefalse","prompt":"A NOT VALID constraint is enforced for new rows before old rows are validated.","correct":true,"explanation":"Validate later without blocking writes."}]}

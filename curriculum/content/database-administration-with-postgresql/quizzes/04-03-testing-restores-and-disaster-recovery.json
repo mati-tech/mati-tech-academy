@@ -1,0 +1,7 @@
+{"title":"Check yourself: restore testing and DR","pass_mark":70,"questions":[
+{"type":"single","prompt":"The main lesson of GitLab's 2017 outage was:","options":["Backups must be restore-tested regularly","Replication replaces backups","Never use PostgreSQL","Dumps are always reliable"],"correct":0,"explanation":"Silent failures."},
+{"type":"single","prompt":"A good restore test checks:","options":["That data matches expectations and indexes are valid, with timings","Only that the command exited","Nothing","Only disk space"],"correct":0,"explanation":"Verify contents."},
+{"type":"single","prompt":"In the example, amcheck was used to:","options":["Verify B-tree index integrity","Compress the dump","Encrypt data","Create replicas"],"correct":0,"explanation":"bt_index_check."},
+{"type":"single","prompt":"An RPO of 1 minute requires:","options":["Continuous WAL archiving or replication","Nightly dumps","Weekly backups","No backups"],"correct":0,"explanation":"Frequent WAL shipping."},
+{"type":"single","prompt":"Ransomware protection for backups includes:","options":["Immutable backups in a separate account","Backups on the same server","Deleting old backups","Plain-text storage"],"correct":0,"explanation":"Attackers delete backups."},
+{"type":"truefalse","prompt":"Restore times measured on tiny test databases reliably predict production RTO.","correct":false,"explanation":"Test at full size."}]}

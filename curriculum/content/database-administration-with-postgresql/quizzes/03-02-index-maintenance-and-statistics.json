@@ -1,0 +1,7 @@
+{"title":"Check yourself: indexes and statistics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Index usage counts are found in:","options":["pg_stat_user_indexes","pg_hba.conf","pg_roles","postgresql.conf"],"correct":0,"explanation":"idx_scan."},
+{"type":"single","prompt":"In the example, orders_customer_idx was redundant because:","options":["Its column was the leading column of the composite index","It was unique","It was too small","It was corrupt"],"correct":0,"explanation":"Prefix of (customer_id, created_at)."},
+{"type":"single","prompt":"To rebuild an index without blocking writes, use:","options":["REINDEX INDEX CONCURRENTLY","VACUUM FULL","DROP TABLE","TRUNCATE"],"correct":0,"explanation":"PostgreSQL 12+."},
+{"type":"single","prompt":"Before dropping an apparently unused index, check:","options":["Usage over a representative period and on replicas","Only today's usage","Nothing","The index name"],"correct":0,"explanation":"Monthly jobs, replicas."},
+{"type":"single","prompt":"Extended statistics help when:","options":["Columns are correlated","Tables are empty","Indexes are unused","There is no WHERE clause"],"correct":0,"explanation":"Planner assumes independence otherwise."},
+{"type":"truefalse","prompt":"Every index adds cost to inserts and updates.","correct":true,"explanation":"Maintained on every write."}]}

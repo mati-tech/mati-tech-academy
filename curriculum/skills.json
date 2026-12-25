@@ -1741,5 +1741,26 @@
   "school": "computer-science",
   "description": "Solves problems with graph traversal, shortest paths, spanning trees, topological sorting, dynamic programming and greedy algorithms.",
   "evidence": "Solves a set of graph and optimisation problems with justified algorithms."
+ },
+ {
+  "slug": "postgresql-administration",
+  "name": "PostgreSQL administration",
+  "school": "database-systems",
+  "description": "Configures, secures, maintains and monitors PostgreSQL servers: roles, privileges, row-level security, authentication, vacuum, indexes and statistics.",
+  "evidence": "Configures and hardens a PostgreSQL server with monitoring."
+ },
+ {
+  "slug": "database-backup-recovery",
+  "name": "Database backup and recovery",
+  "school": "database-systems",
+  "description": "Designs and tests logical and physical backups, WAL archiving and point-in-time recovery against RPO and RTO targets.",
+  "evidence": "Restores a database to a point in time from backups."
+ },
+ {
+  "slug": "database-high-availability",
+  "name": "Database high availability and operations",
+  "school": "database-systems",
+  "description": "Runs replication, failover, connection pooling, partitioning and upgrades, and handles database incidents.",
+  "evidence": "Sets up replication and performs a failover and upgrade rehearsal."
  }
 ]

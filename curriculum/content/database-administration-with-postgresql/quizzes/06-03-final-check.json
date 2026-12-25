@@ -1,0 +1,16 @@
+{"title":"Final quiz: Database Administration with PostgreSQL","pass_mark":70,"questions":[
+{"type":"single","prompt":"WAL is written before data pages so that:","options":["Committed changes survive crashes and can be replayed","Queries are faster to parse","Indexes are smaller","Users can log in"],"correct":0,"explanation":"Write-ahead logging."},
+{"type":"single","prompt":"A setting with context 'postmaster' requires:","options":["A server restart","Only a reload","Nothing","A new database"],"correct":0,"explanation":"Lesson 1.3."},
+{"type":"single","prompt":"Applications should connect as:","options":["A least-privilege role, not the owner or superuser","postgres","The table owner","Any superuser"],"correct":0,"explanation":"Least privilege."},
+{"type":"single","prompt":"Row-level security policies:","options":["Filter which rows each role can see or change","Encrypt rows","Compress tables","Replace backups"],"correct":0,"explanation":"Lesson 2.2."},
+{"type":"single","prompt":"Dead row versions are created by:","options":["UPDATE and DELETE under MVCC","SELECT","CREATE INDEX","ANALYZE"],"correct":0,"explanation":"Vacuum reclaims them."},
+{"type":"single","prompt":"Transaction ID wraparound is prevented by:","options":["Vacuum freezing old rows","Adding indexes","Restarting the server","pg_dump"],"correct":0,"explanation":"Watch datfrozenxid age."},
+{"type":"single","prompt":"pg_stat_statements is used to:","options":["Find the queries using the most total time","Back up databases","Create roles","Replicate data"],"correct":0,"explanation":"Lesson 3.3."},
+{"type":"single","prompt":"To restore one table from a custom-format dump, use:","options":["pg_restore -t","psql -f","pg_basebackup","VACUUM"],"correct":0,"explanation":"Lesson 4.1."},
+{"type":"single","prompt":"Point-in-time recovery needs:","options":["A base backup and archived WAL","Only a replica","Only pg_dump","Only indexes"],"correct":0,"explanation":"Lesson 4.2."},
+{"type":"single","prompt":"A backup is proven only when:","options":["It has been restored and the data verified","The backup command succeeded","It is large","It is recent"],"correct":0,"explanation":"Lesson 4.3."},
+{"type":"single","prompt":"Synchronous replication gives:","options":["Zero loss of committed transactions at a latency cost","Faster writes","Automatic backups","No need for monitoring"],"correct":0,"explanation":"Lesson 5.1."},
+{"type":"single","prompt":"PgBouncer in transaction mode:","options":["Shares server connections between clients per transaction","Partitions tables","Encrypts backups","Replaces replication"],"correct":0,"explanation":"Lesson 5.2."},
+{"type":"single","prompt":"Old data in a partitioned table is removed fastest by:","options":["Detaching and dropping a partition","DELETE","VACUUM FULL","REINDEX"],"correct":0,"explanation":"Metadata operation."},
+{"type":"single","prompt":"In a lock chain, you should first:","options":["Find and handle the root blocker","Restart PostgreSQL","Kill all waiting sessions","Drop the table"],"correct":0,"explanation":"Lesson 6.1."},
+{"type":"truefalse","prompt":"A streaming replica protects against an accidental DROP TABLE.","correct":false,"explanation":"The drop replicates; use backups and PITR."}]}

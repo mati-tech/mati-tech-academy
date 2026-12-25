@@ -328,6 +328,9 @@ def test_real_content_is_valid():
     dsacourse = contents["data-structures-and-algorithms"]
     assert len(dsacourse.lessons) == 18 and all(l.quiz for l in dsacourse.lessons) and dsacourse.capstone
     assert sum(1 for l in dsacourse.lessons if l.practice) == 6
+    dbacourse = contents["database-administration-with-postgresql"]
+    assert len(dbacourse.lessons) == 18 and all(l.quiz for l in dbacourse.lessons) and dbacourse.capstone
+    assert sum(1 for l in dbacourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):
