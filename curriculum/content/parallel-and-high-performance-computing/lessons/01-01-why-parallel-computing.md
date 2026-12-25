@@ -11,7 +11,7 @@ objectives:
 skills: [parallel-performance-analysis]
 sources:
   - title: "Herb Sutter (2005): The free lunch is over"
-    url: http://www.gotw.ca/publications/concurrency-ddj.htm
+    url: https://www.gotw.ca/publications/concurrency-ddj.htm
   - title: "Amdahl (1967): Validity of the single processor approach to achieving large scale computing capabilities"
     url: https://dl.acm.org/doi/10.1145/1465482.1465560
   - title: "TOP500 supercomputer list"
