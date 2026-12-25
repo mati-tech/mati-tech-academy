@@ -1,0 +1,7 @@
+{"title":"Check yourself: stakeholders","pass_mark":70,"questions":[
+{"type":"single","prompt":"Stakeholders with high influence and high interest should be:","options":["Ignored","Involved closely with early previews and regular contact","Sent monthly newsletters only","Blocked"],"correct":1,"explanation":"Manage closely."},
+{"type":"single","prompt":"Pre-wiring means:","options":["Installing cables","Discussing proposals one-to-one before a big meeting","Writing code first","Hiding decisions"],"correct":1,"explanation":"No surprises."},
+{"type":"single","prompt":"A good response to a stakeholder request includes:","options":["Silent rejection","The decision with reasoning, and closing the loop later","Always yes","Forwarding to engineering"],"correct":1,"explanation":"Transparency."},
+{"type":"single","prompt":"When an executive asks for a feature you doubt, first:","options":["Refuse","Understand their reasoning and the problem they want solved","Build it immediately","Complain to the team"],"correct":1,"explanation":"They may know something."},
+{"type":"single","prompt":"Evidence such as customer quotes and data helps by:","options":["Making decisions personal","Depersonalising decisions","Replacing strategy","Ending meetings"],"correct":1,"explanation":"Objective basis."},
+{"type":"truefalse","prompt":"Saying yes to every request keeps stakeholders happy in the long run.","correct":false,"explanation":"Overcommitment fails everyone."}]}

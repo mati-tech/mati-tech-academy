@@ -1,0 +1,7 @@
+{"title":"Check yourself: growth","pass_mark":70,"questions":[
+{"type":"single","prompt":"Activation means:","options":["Creating an account","A new user's first experience of core value","Paying","Opening an email"],"correct":1,"explanation":"Aha moment."},
+{"type":"single","prompt":"A retention curve that flattens indicates:","options":["The product is failing","A core of users keeps getting value","A bug","Too many users"],"correct":1,"explanation":"Product-market fit for that segment."},
+{"type":"single","prompt":"'Made with ShopBuilder' on every shop footer is part of a:","options":["Paid loop","Viral/content-style growth loop","Dark pattern","Pricing tier"],"correct":1,"explanation":"Users bring users."},
+{"type":"single","prompt":"Which is a dark pattern?","options":["Clear pricing","A free trial that silently becomes paid with hard cancellation","A helpful checklist","Opt-in reminders"],"correct":1,"explanation":"Forced continuity."},
+{"type":"single","prompt":"If retention is poor, spending more on acquisition usually:","options":["Fixes growth","Wastes money as users leak away","Improves LTV","Is free"],"correct":1,"explanation":"Fix the leak first."},
+{"type":"truefalse","prompt":"Cancellation should be as easy as sign-up.","correct":true,"explanation":"Responsible growth."}]}

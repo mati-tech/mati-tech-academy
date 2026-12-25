@@ -1,0 +1,186 @@
+{
+ "title": "Final quiz: technology product management",
+ "pass_mark": 70,
+ "questions": [
+  {
+   "type": "single",
+   "prompt": "A product manager is primarily responsible for:",
+   "options": [
+    "Usability and feasibility",
+    "Value and viability, working with design and engineering",
+    "Writing code",
+    "Server uptime"
+   ],
+   "correct": 1,
+   "explanation": "Cagan's model."
+  },
+  {
+   "type": "single",
+   "prompt": "Which is an outcome rather than an output?",
+   "options": [
+    "Launch a mobile app",
+    "25% of weekly active customers order on mobile",
+    "Write the spec",
+    "Add three screens"
+   ],
+   "correct": 1,
+   "explanation": "Behaviour change."
+  },
+  {
+   "type": "single",
+   "prompt": "A Mom Test interview question is:",
+   "options": [
+    "Would you use this?",
+    "Tell me about the last time you did this",
+    "How much would you pay?",
+    "Do you like my idea?"
+   ],
+   "correct": 1,
+   "explanation": "Past behaviour."
+  },
+  {
+   "type": "single",
+   "prompt": "In an opportunity solution tree, opportunities are:",
+   "options": [
+    "Features",
+    "Customer needs and pain points in their words",
+    "Deadlines",
+    "Metrics"
+   ],
+   "correct": 1,
+   "explanation": "Problem space."
+  },
+  {
+   "type": "single",
+   "prompt": "Before running an assumption test you should:",
+   "options": [
+    "Build the full feature",
+    "Write down the success criteria",
+    "Skip measurement",
+    "Ask only colleagues"
+   ],
+   "correct": 1,
+   "explanation": "Pre-registered criteria."
+  },
+  {
+   "type": "single",
+   "prompt": "A strategy that excludes nothing is:",
+   "options": [
+    "Strong",
+    "Not really a strategy",
+    "Required",
+    "Agile"
+   ],
+   "correct": 1,
+   "explanation": "Strategy is choice."
+  },
+  {
+   "type": "single",
+   "prompt": "RICE stands for:",
+   "options": [
+    "Reach, Impact, Confidence, Effort",
+    "Risk, Income, Cost, Ease",
+    "Rank, Idea, Check, Execute",
+    "Revenue, Interest, Change, Effort"
+   ],
+   "correct": 0,
+   "explanation": "Intercom."
+  },
+  {
+   "type": "single",
+   "prompt": "An outcome-based roadmap shows:",
+   "options": [
+    "Features with exact dates",
+    "Problems and outcomes in time horizons",
+    "Only budgets",
+    "Staff names"
+   ],
+   "correct": 1,
+   "explanation": "Now/next/later."
+  },
+  {
+   "type": "single",
+   "prompt": "Acceptance criteria written as Given–When–Then:",
+   "options": [
+    "Replace testing",
+    "Define done and can become tests",
+    "Are for budgets",
+    "Are optional decoration"
+   ],
+   "correct": 1,
+   "explanation": "Behaviour scenarios."
+  },
+  {
+   "type": "single",
+   "prompt": "Which is a vanity metric?",
+   "options": [
+    "Cohort retention",
+    "Total sign-ups ever",
+    "Activation rate",
+    "Conversion to first purchase"
+   ],
+   "correct": 1,
+   "explanation": "Only goes up."
+  },
+  {
+   "type": "single",
+   "prompt": "Peeking at an A/B test and stopping when p < 0.05:",
+   "options": [
+    "Is best practice",
+    "Inflates false positives",
+    "Has no effect",
+    "Reduces sample size needs correctly"
+   ],
+   "correct": 1,
+   "explanation": "Decide duration in advance."
+  },
+  {
+   "type": "single",
+   "prompt": "LTV/CAC measures:",
+   "options": [
+    "Code quality",
+    "Customer lifetime value relative to acquisition cost",
+    "Server cost",
+    "Number of features"
+   ],
+   "correct": 1,
+   "explanation": "Unit economics."
+  },
+  {
+   "type": "single",
+   "prompt": "Separating release from launch allows:",
+   "options": [
+    "Skipping tests",
+    "Gradual rollout and learning before the market launch",
+    "Avoiding support",
+    "Faster marketing only"
+   ],
+   "correct": 1,
+   "explanation": "Staged rollout."
+  },
+  {
+   "type": "single",
+   "prompt": "Which is a dark pattern?",
+   "options": [
+    "Easy cancellation",
+    "Hidden costs added at checkout",
+    "Clear pricing",
+    "Opt-in notifications"
+   ],
+   "correct": 1,
+   "explanation": "Manipulation."
+  },
+  {
+   "type": "single",
+   "prompt": "Being 'data-informed' means:",
+   "options": [
+    "Ignoring data",
+    "Combining data with research and judgement",
+    "Following every metric",
+    "Only qualitative research"
+   ],
+   "correct": 1,
+   "explanation": "Balance."
+  }
+ ]
+}

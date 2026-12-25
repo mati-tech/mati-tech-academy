@@ -1,0 +1,7 @@
+{"title":"Check yourself: launches","pass_mark":70,"questions":[
+{"type":"single","prompt":"The difference between release and launch is:","options":["None","Release is technical availability; launch is the coordinated market event","Launch comes first","Release is marketing"],"correct":1,"explanation":"Decouple them."},
+{"type":"single","prompt":"A percentage rollout helps by:","options":["Hiding features","Limiting impact while monitoring metrics and errors","Avoiding support","Skipping tests"],"correct":1,"explanation":"Safe exposure."},
+{"type":"single","prompt":"Support teams should learn about a launch:","options":["From customers","Before launch, with articles and training","Never","A month after"],"correct":1,"explanation":"Readiness."},
+{"type":"single","prompt":"Good launch messaging focuses on:","options":["Technical features","The customer problem solved and why it's better","Engineering effort","Internal names"],"correct":1,"explanation":"Customer language."},
+{"type":"single","prompt":"Launch tiers mean:","options":["All launches are big","Matching launch effort to impact (major, minor, silent)","Launching only on Fridays","No marketing"],"correct":1,"explanation":"Proportionate."},
+{"type":"truefalse","prompt":"A launch should have measurable goals and a retrospective.","correct":true,"explanation":"Learn and improve."}]}

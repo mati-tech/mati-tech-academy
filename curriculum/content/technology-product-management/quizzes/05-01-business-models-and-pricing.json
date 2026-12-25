@@ -1,0 +1,7 @@
+{"title":"Check yourself: business models","pass_mark":70,"questions":[
+{"type":"single","prompt":"A commission on transactions between buyers and sellers is a:","options":["Subscription","Marketplace/transactional model","Advertising model","One-time licence"],"correct":1,"explanation":"Commission."},
+{"type":"single","prompt":"LTV for a subscription is roughly:","options":["Price × margin ÷ churn","CAC × churn","Price only","Margin − CAC"],"correct":0,"explanation":"Lifetime = 1/churn."},
+{"type":"single","prompt":"In the example, raising monthly churn from 3.5% to 10%:","options":["Increased LTV","Cut LTV/CAC from about 3.7 to about 1.3","Had no effect","Doubled payback only"],"correct":1,"explanation":"Churn matters."},
+{"type":"single","prompt":"Value-based pricing means pricing according to:","options":["Your costs plus a margin","The value customers get","Competitors exactly","Random tests"],"correct":1,"explanation":"Customer value."},
+{"type":"single","prompt":"A common rule of thumb for healthy SaaS is LTV/CAC of at least:","options":["0.5","1","3","100"],"correct":2,"explanation":"With payback within ~12 months."},
+{"type":"truefalse","prompt":"A value metric should ideally grow as the customer gets more value.","correct":true,"explanation":"Aligns price with value."}]}

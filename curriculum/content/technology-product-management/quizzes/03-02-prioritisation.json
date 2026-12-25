@@ -1,0 +1,7 @@
+{"title":"Check yourself: prioritisation","pass_mark":70,"questions":[
+{"type":"single","prompt":"RICE stands for:","options":["Risk, Impact, Cost, Effort","Reach, Impact, Confidence, Effort","Revenue, Interest, Cost, Ease","Rank, Idea, Check, Execute"],"correct":1,"explanation":"Intercom's formula."},
+{"type":"single","prompt":"CD3 favours items that are:","options":["Long and low value","Short and valuable or urgent","Popular with executives","Technically interesting"],"correct":1,"explanation":"Cost of delay ÷ duration."},
+{"type":"single","prompt":"What ranked first in the example?","options":["Dark mode","The legally required tax receipt change","Product import","Template gallery"],"correct":1,"explanation":"Reach, certainty and urgency."},
+{"type":"single","prompt":"In the Kano model, secure login and working payments are:","options":["Delighters","Basic expectations","Performance features","Unimportant"],"correct":1,"explanation":"Absence causes dissatisfaction."},
+{"type":"single","prompt":"A low-confidence, high-impact idea should often be:","options":["Dropped","Tested through its riskiest assumptions","Built immediately","Given to sales"],"correct":1,"explanation":"Raise confidence cheaply."},
+{"type":"truefalse","prompt":"Prioritisation scores should be treated as objective truth.","correct":false,"explanation":"Conversation starters."}]}

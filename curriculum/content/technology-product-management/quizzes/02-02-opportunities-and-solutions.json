@@ -1,0 +1,7 @@
+{"title":"Check yourself: opportunities","pass_mark":70,"questions":[
+{"type":"single","prompt":"The top of an opportunity solution tree is:","options":["A feature","The desired outcome","A deadline","A persona"],"correct":1,"explanation":"Outcome first."},
+{"type":"single","prompt":"Which is phrased as an opportunity?","options":["Build a template gallery","\"I don't know what to put on my shop page\"","Add AI","Launch in Q3"],"correct":1,"explanation":"Customer need in their words."},
+{"type":"single","prompt":"Why compare several solutions?","options":["To delay decisions","Comparison exposes weaknesses and finds better options","It's required by Scrum","To please stakeholders"],"correct":1,"explanation":"Avoid first-idea bias."},
+{"type":"single","prompt":"Which assumptions should be tested first?","options":["Unimportant ones with strong evidence","Important ones with weak evidence","All at once","None"],"correct":1,"explanation":"Biggest risk."},
+{"type":"single","prompt":"'We can build 20 templates in a month' is a:","options":["Desirability assumption","Feasibility assumption","Viability assumption","Usability assumption"],"correct":1,"explanation":"Can we build it?"},
+{"type":"truefalse","prompt":"Testing a whole built solution is usually cheaper than testing its riskiest assumptions.","correct":false,"explanation":"Test assumptions first."}]}

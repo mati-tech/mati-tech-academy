@@ -1,0 +1,7 @@
+{"title":"Check yourself: vision and strategy","pass_mark":70,"questions":[
+{"type":"single","prompt":"A good product vision is:","options":["A feature list","Customer-centred and stable over years","A quarterly plan","A budget"],"correct":1,"explanation":"Long-term direction."},
+{"type":"single","prompt":"Which is a competitive alternative many teams forget?","options":["Their main competitor","Spreadsheets or doing nothing","Their own app","Investors"],"correct":1,"explanation":"Non-obvious alternatives."},
+{"type":"single","prompt":"'Playing to Win' asks first:","options":["How much will it cost?","Where will we play?","Who is the CEO?","What tools?"],"correct":1,"explanation":"Choice of arena."},
+{"type":"single","prompt":"Explicit exclusions in a strategy:","options":["Are a sign of weakness","Make choices and focus clear","Should be hidden","Are illegal"],"correct":1,"explanation":"Strategy is choice."},
+{"type":"single","prompt":"According to Porter, strategy involves:","options":["Being everything to everyone","Being different in ways that matter and accepting trade-offs","Copying leaders","Lowest price always"],"correct":1,"explanation":"Trade-offs."},
+{"type":"truefalse","prompt":"Strategy should be connected to the roadmap and revisited.","correct":true,"explanation":"Living strategy."}]}

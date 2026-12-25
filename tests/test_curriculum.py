@@ -304,6 +304,9 @@ def test_real_content_is_valid():
     techlead = contents["technical-leadership"]
     assert len(techlead.lessons) == 18 and all(l.quiz for l in techlead.lessons) and techlead.capstone
     assert sum(1 for l in techlead.lessons if l.practice) == 6
+    tpmcourse = contents["technology-product-management"]
+    assert len(tpmcourse.lessons) == 18 and all(l.quiz for l in tpmcourse.lessons) and tpmcourse.capstone
+    assert sum(1 for l in tpmcourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

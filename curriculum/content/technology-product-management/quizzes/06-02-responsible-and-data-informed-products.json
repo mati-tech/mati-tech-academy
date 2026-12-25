@@ -1,0 +1,7 @@
+{"title":"Check yourself: responsible products","pass_mark":70,"questions":[
+{"type":"single","prompt":"Data minimisation means:","options":["Collecting as much as possible","Collecting only what's needed for the purpose","Deleting all data","Encrypting everything"],"correct":1,"explanation":"Privacy principle."},
+{"type":"single","prompt":"Accessibility is best handled:","options":["As a final audit","In design systems and acceptance criteria from the start","Only for government sites","Never"],"correct":1,"explanation":"Built in."},
+{"type":"single","prompt":"To reduce harm from AI hallucinations, you should:","options":["Hide that it's AI","Design for verification, such as review, sources and editing","Use AI for all high-stakes decisions","Remove evaluation"],"correct":1,"explanation":"Human oversight."},
+{"type":"single","prompt":"'Data-informed' means:","options":["Ignoring data","Combining data with qualitative research and judgement","Following every metric blindly","Only surveys"],"correct":1,"explanation":"Data plus judgement."},
+{"type":"single","prompt":"WCAG principles are:","options":["Fast, cheap, good","Perceivable, operable, understandable, robust","Secure, scalable, simple","Red, amber, green"],"correct":1,"explanation":"POUR."},
+{"type":"truefalse","prompt":"Ethics in product decisions is only the legal department's responsibility.","correct":false,"explanation":"Product teams share it."}]}

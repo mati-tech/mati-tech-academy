@@ -1,0 +1,7 @@
+{"title":"Check yourself: A/B tests","pass_mark":70,"questions":[
+{"type":"single","prompt":"Randomisation in an A/B test ensures:","options":["Equal revenue","Groups are alike except for the change","More users","Faster tests"],"correct":1,"explanation":"Causal comparison."},
+{"type":"single","prompt":"Detecting smaller effects requires:","options":["Smaller samples","Larger samples","No samples","Shorter tests"],"correct":1,"explanation":"Power."},
+{"type":"single","prompt":"Stopping a test as soon as p < 0.05 after daily checks:","options":["Is best practice","Inflates false positives","Has no effect","Is required"],"correct":1,"explanation":"Peeking."},
+{"type":"single","prompt":"A sample ratio mismatch suggests:","options":["A great result","Something is broken in assignment or logging","Network effects","Novelty"],"correct":1,"explanation":"Don't trust the result."},
+{"type":"single","prompt":"In the example, the treatment's effect was about:","options":["+0.5 points","+5 points with a CI above zero","No effect","Negative"],"correct":1,"explanation":"40.2% → 45.0%."},
+{"type":"truefalse","prompt":"A statistically significant result is always worth shipping.","correct":false,"explanation":"Check practical significance and guardrails."}]}

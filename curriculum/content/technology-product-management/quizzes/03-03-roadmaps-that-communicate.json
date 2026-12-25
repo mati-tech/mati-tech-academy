@@ -1,0 +1,7 @@
+{"title":"Check yourself: roadmaps","pass_mark":70,"questions":[
+{"type":"single","prompt":"An outcome-based roadmap shows mainly:","options":["Features with exact dates","Problems and outcomes in time horizons","Developer names","Budgets only"],"correct":1,"explanation":"Direction and priorities."},
+{"type":"single","prompt":"In Now/Next/Later, 'Later' items are:","options":["Fixed commitments","Directions open to change","Cancelled","Already shipped"],"correct":1,"explanation":"Decreasing certainty."},
+{"type":"single","prompt":"Firm dates on a roadmap should appear:","options":["For everything","Only where real commitments exist, such as legal deadlines","Never","Only for delighters"],"correct":1,"explanation":"Honest uncertainty."},
+{"type":"single","prompt":"A roadmap that never changes suggests:","options":["Excellent planning","The team isn't learning or updating it","Perfect forecasts","Strong strategy"],"correct":1,"explanation":"Learning means change."},
+{"type":"single","prompt":"Different audiences should get:","options":["The same detailed document","Tailored views generated from one source of truth","Nothing","Separate unrelated roadmaps"],"correct":1,"explanation":"One truth, many views."},
+{"type":"truefalse","prompt":"Sales should promise roadmap features to close deals without product agreement.","correct":false,"explanation":"Avoid uncommitted promises."}]}

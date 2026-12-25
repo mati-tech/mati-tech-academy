@@ -1,0 +1,7 @@
+{"title":"Check yourself: the product role","pass_mark":70,"questions":[
+{"type":"single","prompt":"In Cagan's model, the product manager is mainly responsible for:","options":["Usability and feasibility","Value and viability","Only deadlines","Code quality"],"correct":1,"explanation":"Design: usability; engineering: feasibility."},
+{"type":"single","prompt":"Which question best describes the product manager's role?","options":["Are we building the right thing?","Are we on budget?","Is the code clean?","Are servers up?"],"correct":0,"explanation":"Project managers focus on delivery."},
+{"type":"single","prompt":"The 'build trap' means:","options":["Building too slowly","Measuring success by features shipped rather than value delivered","Using the wrong framework","Hiring too many engineers"],"correct":1,"explanation":"Output vs outcomes."},
+{"type":"single","prompt":"A sales request for a feature should first lead to:","options":["Adding it to the backlog unchanged","Understanding the underlying problem and who has it","Refusing","Building it immediately"],"correct":1,"explanation":"Problem first."},
+{"type":"single","prompt":"Product managers usually lead the team through:","options":["Formal authority","Influence, knowledge and trust","Threats","Approvals"],"correct":1,"explanation":"No direct authority."},
+{"type":"truefalse","prompt":"A good PM specifies problems and outcomes rather than dictating exact solutions.","correct":true,"explanation":"Let the team find solutions."}]}

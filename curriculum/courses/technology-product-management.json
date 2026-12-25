@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "slug": "technology-product-management",
+ "title": "Technology Product Management",
+ "division": "technology-product-management",
+ "level": "intermediate",
+ "summary": "Lead digital products from problem to outcome: the product manager role, customer discovery and interviews, jobs to be done, vision and strategy, prioritisation, roadmaps, experiments and A/B tests, product metrics, working with engineering and design, pricing, launches and growth.",
+ "audience": "Engineers, analysts, designers and junior product managers who want to decide what to build and why, and lead digital products to measurable outcomes.",
+ "outcomes": [
+  "Explain what product managers do and how they work with engineering and design",
+  "Discover real customer problems through interviews and data",
+  "Set a product vision, strategy and outcome-based roadmap",
+  "Prioritise and define work that delivers value",
+  "Measure products with the right metrics and run sound experiments",
+  "Launch, price and grow products responsibly"
+ ],
+ "tools": [
+  "A document and whiteboard tool",
+  "A spreadsheet or Python 3 for metrics",
+  "A prototyping tool such as Figma (free plan)"
+ ],
+ "tags": [
+  "product management",
+  "discovery",
+  "roadmaps",
+  "metrics",
+  "experiments",
+  "strategy"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [
+  "web-foundations"
+ ],
+ "sources": [
+  {
+   "title": "Marty Cagan: Inspired (SVPG)",
+   "url": "https://www.svpg.com/inspired-how-to-create-products-customers-love/"
+  },
+  {
+   "title": "Teresa Torres: Continuous Discovery Habits",
+   "url": "https://www.producttalk.org/continuous-discovery-habits/"
+  },
+  {
+   "title": "Kohavi, Tang, Xu: Trustworthy Online Controlled Experiments",
+   "url": "https://experimentguide.com/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "The product role",
+   "lessons": [
+    {
+     "title": "What product managers do",
+     "objectives": [
+      "Describe the product manager role and its responsibilities",
+      "Distinguish product, project and engineering management",
+      "Explain what good product management achieves"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Product, design and engineering together",
+     "objectives": [
+      "Work in a product trio",
+      "Balance value, usability, feasibility and viability",
+      "Build trust with engineering"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Outcomes over outputs",
+     "objectives": [
+      "Distinguish outcomes from outputs",
+      "Write outcome-based goals",
+      "Use OKRs without gaming them"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Discovery",
+   "lessons": [
+    {
+     "title": "Understanding customers",
+     "objectives": [
+      "Run customer interviews that avoid bias",
+      "Use jobs to be done",
+      "Synthesise research into insights"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Opportunities and solutions",
+     "objectives": [
+      "Map opportunities with an opportunity solution tree",
+      "Generate and compare solution ideas",
+      "Identify risky assumptions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Prototypes and assumption tests",
+     "objectives": [
+      "Choose the right prototype",
+      "Test value and usability cheaply",
+      "Decide from evidence"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Strategy and planning",
+   "lessons": [
+    {
+     "title": "Vision and product strategy",
+     "objectives": [
+      "Write a product vision",
+      "Analyse market and competitors",
+      "Choose where to play and how to win"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Prioritisation",
+     "objectives": [
+      "Use RICE, Kano and cost of delay",
+      "Say no well",
+      "Balance new value, quality and debt"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Roadmaps that communicate",
+     "objectives": [
+      "Build outcome-based roadmaps",
+      "Communicate uncertainty",
+      "Align stakeholders around the roadmap"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Delivery and measurement",
+   "lessons": [
+    {
+     "title": "Defining and shipping work",
+     "objectives": [
+      "Write clear problem statements and user stories",
+      "Slice work into increments",
+      "Work through delivery with the team"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Product metrics",
+     "objectives": [
+      "Choose a north star and supporting metrics",
+      "Analyse funnels, retention and cohorts",
+      "Avoid vanity metrics"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Experiments and A/B tests",
+     "objectives": [
+      "Design A/B tests with enough power",
+      "Interpret results correctly",
+      "Avoid common experimentation traps"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Business and go-to-market",
+   "lessons": [
+    {
+     "title": "Business models and pricing",
+     "objectives": [
+      "Explain common business models",
+      "Set and test prices",
+      "Understand unit economics"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Launching products",
+     "objectives": [
+      "Plan a launch",
+      "Work with marketing, sales and support",
+      "Run staged rollouts"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Growth and retention",
+     "objectives": [
+      "Use growth loops and onboarding",
+      "Improve activation and retention",
+      "Grow responsibly without dark patterns"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Leading products",
+   "lessons": [
+    {
+     "title": "Stakeholders and influence",
+     "objectives": [
+      "Manage stakeholders and requests",
+      "Lead without authority",
+      "Handle disagreement with executives"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Responsible and data-informed products",
+     "objectives": [
+      "Handle privacy, accessibility and ethics",
+      "Use AI features responsibly",
+      "Balance data with judgement"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a product from problem to launch",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

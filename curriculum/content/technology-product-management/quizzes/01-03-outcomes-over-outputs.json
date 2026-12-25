@@ -1,0 +1,7 @@
+{"title":"Check yourself: outcomes","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is an outcome?","options":["Launch the mobile app","30% of weekly active customers order on mobile","Write 20 user stories","Hire two engineers"],"correct":1,"explanation":"Change in behaviour."},
+{"type":"single","prompt":"An outcome is defined by Seiden as:","options":["A feature","A change in human behaviour that drives business results","A deadline","Revenue"],"correct":1,"explanation":"Behaviour change."},
+{"type":"single","prompt":"Which is a poor key result?","options":["Increase repeat purchases from 18% to 24%","Ship the template gallery","Reduce time to first sale to 10 days","Keep support contacts ≤ 1.2 per shop"],"correct":1,"explanation":"A task, not a result."},
+{"type":"single","prompt":"Guardrail metrics are used to:","options":["Add more work","Ensure pursuing one goal doesn't damage something else","Replace objectives","Rank people"],"correct":1,"explanation":"Avoid gaming."},
+{"type":"single","prompt":"Tying OKRs directly to individual bonuses tends to:","options":["Improve ambition","Encourage sandbagging and gaming","Have no effect","Remove the need for metrics"],"correct":1,"explanation":"Incentive distortion."},
+{"type":"truefalse","prompt":"Impact metrics like company revenue are usually the best team-level goals for a quarter.","correct":false,"explanation":"Too far from the team's control."}]}

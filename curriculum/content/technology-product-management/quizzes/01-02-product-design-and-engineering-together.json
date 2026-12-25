@@ -1,0 +1,7 @@
+{"title":"Check yourself: the trio","pass_mark":70,"questions":[
+{"type":"single","prompt":"The product trio consists of:","options":["CEO, CFO, CTO","Product manager, designer and tech lead","Three engineers","Sales, marketing and support"],"correct":1,"explanation":"Core decision group."},
+{"type":"single","prompt":"Which risk asks 'can we build it?'","options":["Value","Usability","Feasibility","Viability"],"correct":2,"explanation":"Engineering-led."},
+{"type":"single","prompt":"Viability risk includes:","options":["Button colours","Legal, financial, sales and support constraints","Code style","Server speed"],"correct":1,"explanation":"Works for the business."},
+{"type":"single","prompt":"Engineers should be involved in discovery:","options":["Never","Early, including hearing customers first-hand","Only after design","Only for estimates"],"correct":1,"explanation":"Better solutions."},
+{"type":"single","prompt":"The biggest risks should be addressed:","options":["After launch","Before building, cheaply","Only by the PM","Never"],"correct":1,"explanation":"Discovery."},
+{"type":"truefalse","prompt":"Design is best used as a final step to make features look nice.","correct":false,"explanation":"Design is part of discovery."}]}

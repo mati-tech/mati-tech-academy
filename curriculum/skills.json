@@ -1573,5 +1573,26 @@
   "school": "professional-skills-ethics-leadership",
   "description": "Plans and forecasts with teams, leads incidents, works with product and stakeholders, hires fairly, grows careers and leads ethically and sustainably.",
   "evidence": "Leads delivery of a project with forecasts, stakeholder updates and a retrospective."
+ },
+ {
+  "slug": "product-discovery",
+  "name": "Product discovery",
+  "school": "technology-product-management",
+  "description": "Discovers customer problems through interviews, jobs to be done, opportunity mapping, prototypes and assumption tests, and works in a product trio with design and engineering.",
+  "evidence": "Runs interviews and assumption tests that change a product decision."
+ },
+ {
+  "slug": "product-strategy-roadmapping",
+  "name": "Product strategy and roadmapping",
+  "school": "technology-product-management",
+  "description": "Sets product vision and strategy, prioritises with explicit frameworks, builds outcome-based roadmaps and aligns stakeholders, business models and launches.",
+  "evidence": "Writes a product strategy and an outcome-based roadmap with justified priorities."
+ },
+ {
+  "slug": "product-metrics-experimentation",
+  "name": "Product metrics and experimentation",
+  "school": "technology-product-management",
+  "description": "Defines north star and supporting metrics, analyses funnels and retention, and designs and interprets A/B tests to improve outcomes responsibly.",
+  "evidence": "Designs a metric framework and a correctly powered experiment, and interprets the results."
  }
 ]

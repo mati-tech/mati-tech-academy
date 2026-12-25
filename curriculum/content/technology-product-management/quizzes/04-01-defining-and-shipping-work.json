@@ -1,0 +1,7 @@
+{"title":"Check yourself: defining work","pass_mark":70,"questions":[
+{"type":"single","prompt":"A user story should express:","options":["A database task","A need from the user's point of view with its purpose","A deadline","A design mock-up"],"correct":1,"explanation":"As a…, I want…, so that…"},
+{"type":"single","prompt":"Given–When–Then is used for:","options":["Estimates","Acceptance criteria","Budgets","Roadmaps"],"correct":1,"explanation":"Behaviour scenarios."},
+{"type":"single","prompt":"The 'S' in INVEST means:","options":["Secure","Small","Simple","Scalable"],"correct":1,"explanation":"Small enough to finish quickly."},
+{"type":"single","prompt":"A story map helps to:","options":["Track bugs","Lay out the user journey and choose end-to-end release slices","Calculate pricing","Hire engineers"],"correct":1,"explanation":"Patton."},
+{"type":"single","prompt":"Analytics instrumentation should be planned:","options":["After release","Before launch, as part of the work","Never","Only by marketing"],"correct":1,"explanation":"Measure from day one."},
+{"type":"truefalse","prompt":"Problem statements should include what's out of scope.","correct":true,"explanation":"Boundaries."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: assumption tests","pass_mark":70,"questions":[
+{"type":"single","prompt":"To check whether people can use a design, use:","options":["A pricing page","A usability test with a clickable prototype","An A/B test","A survey of opinions"],"correct":1,"explanation":"Watch tasks."},
+{"type":"single","prompt":"A fake door test measures:","options":["Server speed","Interest through clicks on a not-yet-built feature","Usability","Revenue"],"correct":1,"explanation":"Demand signal."},
+{"type":"single","prompt":"Why set success criteria before the test?","options":["It's quicker","To avoid reinterpreting results afterwards","It's required by law","To impress users"],"correct":1,"explanation":"Honest decisions."},
+{"type":"single","prompt":"In the example, why was 9/60 'inconclusive'?","options":["The rate was zero","The interval was too wide to say whether it was above 10%","Too many clicks","Wrong threshold"],"correct":1,"explanation":"Small sample."},
+{"type":"single","prompt":"Delivering a service manually to a few customers to learn is a:","options":["Concierge test","Load test","Fake door","Penetration test"],"correct":0,"explanation":"Manual value delivery."},
+{"type":"truefalse","prompt":"About five users per round finds most major usability problems.","correct":true,"explanation":"Run several small rounds."}]}

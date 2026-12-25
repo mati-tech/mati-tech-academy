@@ -1,0 +1,7 @@
+{"title":"Check yourself: customer interviews","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which question follows the Mom Test?","options":["Would you use an app for this?","Tell me about the last time you did this. What happened?","Do you like my idea?","How much would you pay?"],"correct":1,"explanation":"Past specifics."},
+{"type":"single","prompt":"A job-to-be-done statement has the form:","options":["As a user I want a button","When [situation], I want to [motivation], so I can [outcome]","Feature X by date Y","Given, when, then"],"correct":1,"explanation":"JTBD format."},
+{"type":"single","prompt":"Jobs to be done help reveal:","options":["Only competitor apps","Real competition such as spreadsheets, people or doing nothing","Server costs","Code quality"],"correct":1,"explanation":"Broader alternatives."},
+{"type":"single","prompt":"In the synthesis example, which problems were most widespread?","options":["Staff password sharing","Profit per product and reorder guessing","Price changes only","None"],"correct":1,"explanation":"4/6 people each."},
+{"type":"single","prompt":"Customer interviews are best done:","options":["Once a year in a big batch","Continuously, for example weekly, with the trio","Only by sales","Never"],"correct":1,"explanation":"Continuous discovery."},
+{"type":"truefalse","prompt":"Six interviews give statistically reliable percentages.","correct":false,"explanation":"Patterns, not statistics; check with data."}]}
