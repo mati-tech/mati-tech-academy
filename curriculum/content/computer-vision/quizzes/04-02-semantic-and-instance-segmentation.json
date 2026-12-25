@@ -1,0 +1,7 @@
+{"title":"Check yourself: segmentation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Instance segmentation differs from semantic segmentation by:","options":["Giving each object its own mask","Using only boxes","Ignoring classes","Working only on video"],"correct":0,"explanation":"Separate objects."},
+{"type":"single","prompt":"Dice compared with IoU for the same masks is:","options":["Always smaller","At least as large","Unrelated","Always 1"],"correct":1,"explanation":"Dice = 2 IoU / (1 + IoU)."},
+{"type":"single","prompt":"In the example, a 2 px shift of a small object:","options":["Barely changed IoU","Reduced IoU much more than a 5 px shift of a large object","Increased IoU","Had no effect on Dice"],"correct":1,"explanation":"Small objects are punished harshly."},
+{"type":"single","prompt":"Segment Anything (SAM) is especially useful for:","options":["Speeding up annotation with prompts","Knowing your class names automatically","Replacing review","Compression"],"correct":0,"explanation":"Promptable masks."},
+{"type":"single","prompt":"When background dominates, pixel accuracy:","options":["Is the best metric","Can hide poor performance on the important class","Equals IoU","Is impossible to compute"],"correct":1,"explanation":"Use per-class IoU."},
+{"type":"truefalse","prompt":"U-Net is widely used in medical image segmentation.","correct":true,"explanation":"Works well with little data."}]}

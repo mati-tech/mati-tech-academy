@@ -1,0 +1,7 @@
+{"title":"Check yourself: images as arrays","pass_mark":70,"questions":[
+{"type":"single","prompt":"A colour image in NumPy usually has shape:","options":["(width, height)","(height, width, channels)","(channels,)","(pixels, 1)"],"correct":1,"explanation":"Rows first."},
+{"type":"single","prompt":"In uint8 arithmetic, 250 + 60 gives:","options":["255","310","54","0"],"correct":2,"explanation":"Wraps around modulo 256."},
+{"type":"single","prompt":"OpenCV stores colour images in which channel order by default?","options":["RGB","BGR","HSV","CMYK"],"correct":1,"explanation":"Convert at boundaries."},
+{"type":"single","prompt":"Which interpolation should you use when resizing a label mask?","options":["Cubic","Nearest neighbour","Area","Lanczos"],"correct":1,"explanation":"Don't invent label values."},
+{"type":"single","prompt":"img[100, 200] refers to:","options":["x=100, y=200","Row 100, column 200","Width 100","Channel 200"],"correct":1,"explanation":"Row, column."},
+{"type":"truefalse","prompt":"The image origin in NumPy/OpenCV is the top-left corner.","correct":true,"explanation":"Rows increase downwards."}]}

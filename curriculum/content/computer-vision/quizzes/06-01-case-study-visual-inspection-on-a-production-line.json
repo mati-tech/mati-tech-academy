@@ -1,0 +1,7 @@
+{"title":"Check yourself: inspection case study","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why start with anomaly detection rather than a supervised defect classifier?","options":["Defects are rare and varied, so train on good parts","It is always more accurate","No data is needed","It needs no threshold"],"correct":0,"explanation":"Few defect examples."},
+{"type":"single","prompt":"The cost-minimising threshold in the example was about:","options":["0.35","0.455","0.60","0.65"],"correct":1,"explanation":"Balances misses and false rejects."},
+{"type":"single","prompt":"Compared with manual inspection, the automatic system alone:","options":["Was far cheaper","Had similar recall and cost more once false rejects were counted","Caught every defect","Had no false rejects"],"correct":1,"explanation":"10,862 vs 8,000 RUB (excluding wages)."},
+{"type":"single","prompt":"A review station for borderline parts mainly:","options":["Removes most of the cost of false rejects","Increases scrap","Replaces the camera","Removes the need for thresholds"],"correct":0,"explanation":"Humans check the uncertain band."},
+{"type":"single","prompt":"Shadow mode means:","options":["Running without lighting","Running alongside the current process without acting on decisions","Night shifts","Hiding results"],"correct":1,"explanation":"Measure before trusting."},
+{"type":"truefalse","prompt":"Better lighting can improve inspection more than changing the model.","correct":true,"explanation":"Imaging first."}]}

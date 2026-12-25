@@ -1615,5 +1615,26 @@
   "school": "cybersecurity",
   "description": "Builds detection, response and recovery into designs, uses frameworks and patterns, runs security design reviews and communicates architecture risk.",
   "evidence": "Reviews a design, records decisions and presents a security roadmap."
+ },
+ {
+  "slug": "image-processing",
+  "name": "Image processing",
+  "school": "computer-vision",
+  "description": "Processes images with colour spaces, filtering, edges, features, segmentation, morphology and geometric transforms using OpenCV and NumPy.",
+  "evidence": "Builds a classical pipeline that measures objects in images."
+ },
+ {
+  "slug": "visual-recognition-models",
+  "name": "Visual recognition models",
+  "school": "computer-vision",
+  "description": "Trains and fine-tunes image classifiers, object detectors and segmentation models, and evaluates them with appropriate metrics.",
+  "evidence": "Fine-tunes and evaluates a detector or classifier on a custom dataset."
+ },
+ {
+  "slug": "vision-systems-deployment",
+  "name": "Vision systems deployment",
+  "school": "computer-vision",
+  "description": "Calibrates cameras, tracks objects in video, deploys optimised vision models and addresses privacy and bias risks.",
+  "evidence": "Deploys a measured, responsible vision application."
  }
 ]

@@ -1,0 +1,7 @@
+{"title":"Check yourself: colour and histograms","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why is HSV useful for colour segmentation?","options":["It is smaller","Hue and saturation change little with brightness","It is required by OpenCV","It removes noise"],"correct":1,"explanation":"Brightness is separated into value."},
+{"type":"single","prompt":"In OpenCV 8-bit HSV, hue ranges over:","options":["0-360","0-179","0-255","0-1"],"correct":1,"explanation":"Degrees divided by 2."},
+{"type":"single","prompt":"Red needs two hue ranges because:","options":["It is rare","Hue wraps around near 0 and 179","OpenCV has a bug","Red is not a colour"],"correct":1,"explanation":"Circular hue."},
+{"type":"single","prompt":"What happened to the RGB red rule when the image was darkened?","options":["It found more pixels","It found far fewer pixels","Nothing changed","It crashed"],"correct":1,"explanation":"Fixed RGB thresholds are brightness-sensitive."},
+{"type":"single","prompt":"CLAHE differs from global equalisation by:","options":["Working locally with limited contrast amplification","Working only on colour","Making images darker","Removing histograms"],"correct":0,"explanation":"Adaptive and limited."},
+{"type":"truefalse","prompt":"Greyscale conversion weights green most heavily.","correct":true,"explanation":"0.587 for green in BT.601."}]}

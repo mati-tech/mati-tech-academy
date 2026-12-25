@@ -310,6 +310,9 @@ def test_real_content_is_valid():
     secarchcourse = contents["security-architecture"]
     assert len(secarchcourse.lessons) == 18 and all(l.quiz for l in secarchcourse.lessons) and secarchcourse.capstone
     assert sum(1 for l in secarchcourse.lessons if l.practice) == 6
+    cvcourse = contents["computer-vision"]
+    assert len(cvcourse.lessons) == 18 and all(l.quiz for l in cvcourse.lessons) and cvcourse.capstone
+    assert sum(1 for l in cvcourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

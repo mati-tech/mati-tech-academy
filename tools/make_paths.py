@@ -47,6 +47,7 @@ EXISTING = {
     "lead": "technical-leadership",
     "tpm": "technology-product-management",
     "sec-arch": "security-architecture",
+    "cv": "computer-vision",
 }
 
 PLANNED = {

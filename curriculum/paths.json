@@ -1949,9 +1949,7 @@
      "optional": true
     },
     {
-     "title": "Computer vision",
-     "division": "computer-vision",
-     "note": "Coming soon.",
+     "course": "computer-vision",
      "optional": true
     }
    ]
@@ -2036,9 +2034,7 @@
      "course": "deep-learning"
     },
     {
-     "title": "Computer vision",
-     "division": "computer-vision",
-     "note": "Coming soon."
+     "course": "computer-vision"
     },
     {
      "title": "Robotics fundamentals with ROS 2",
@@ -2752,9 +2748,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Computer vision",
-     "division": "computer-vision",
-     "note": "Coming soon.",
+     "course": "computer-vision",
      "optional": true
     }
    ]

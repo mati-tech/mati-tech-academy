@@ -1,0 +1,7 @@
+{"title":"Check yourself: responsible vision","pass_mark":70,"questions":[
+{"type":"single","prompt":"The Gender Shades study found:","options":["Equal error rates for all groups","Much higher error rates for darker-skinned women","No errors","Errors only for men"],"correct":1,"explanation":"Unequal performance."},
+{"type":"single","prompt":"Face templates are generally treated in data protection law as:","options":["Anonymous data","Biometric (special) personal data","Public data","Not data"],"correct":1,"explanation":"GDPR and 152-FZ."},
+{"type":"single","prompt":"In the illustrative example, group B's false match rate was about:","options":["The same as group A","4.8x group A","Half of group A","Zero"],"correct":1,"explanation":"One threshold, different error rates."},
+{"type":"single","prompt":"Function creep means:","options":["Systems getting slower","Use expanding beyond the original purpose","Better accuracy","Smaller models"],"correct":1,"explanation":"Safety cameras used for monitoring."},
+{"type":"single","prompt":"A privacy-preserving way to count shoppers is:","options":["Face recognition of each person","An overhead camera counting heads without storing images","Storing all video forever","Selling footage"],"correct":1,"explanation":"Minimise."},
+{"type":"truefalse","prompt":"The EU AI Act bans emotion recognition in workplaces and schools (with narrow exceptions).","correct":true,"explanation":"Prohibited practice."}]}

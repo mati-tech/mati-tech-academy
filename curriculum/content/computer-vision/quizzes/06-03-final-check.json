@@ -1,0 +1,16 @@
+{"title":"Final quiz: computer vision","pass_mark":70,"questions":[
+{"type":"single","prompt":"A colour image array in NumPy has shape:","options":["(W, H)","(H, W, C)","(C,)","(H*W,)"],"correct":1,"explanation":"Rows first."},
+{"type":"single","prompt":"OpenCV's default colour order is:","options":["RGB","BGR","HSV","Lab"],"correct":1,"explanation":"Convert at boundaries."},
+{"type":"single","prompt":"Colour segmentation robust to brightness is easiest in:","options":["RGB","HSV","Raw Bayer","Greyscale"],"correct":1,"explanation":"Hue and saturation."},
+{"type":"single","prompt":"Salt-and-pepper noise is best removed with:","options":["Box blur","Median filter","Sharpening","Equalisation"],"correct":1,"explanation":"Median ignores extremes."},
+{"type":"single","prompt":"ORB descriptors are compared with:","options":["Hamming distance","Euclidean distance","PSNR","IoU"],"correct":0,"explanation":"Binary."},
+{"type":"single","prompt":"Opening is:","options":["Dilation then erosion","Erosion then dilation","Thresholding","Blurring"],"correct":1,"explanation":"Removes small specks."},
+{"type":"single","prompt":"A homography needs at least how many point pairs?","options":["2","3","4","8"],"correct":2,"explanation":"8 DoF, 2 equations each."},
+{"type":"single","prompt":"RANSAC is used to:","options":["Blur images","Fit models robustly despite outliers","Train CNNs","Compress video"],"correct":1,"explanation":"Random sample consensus."},
+{"type":"single","prompt":"Parameters of a 3x3 conv from 3 to 16 channels with bias:","options":["448","432","144","16"],"correct":0,"explanation":"(27 + 1) * 16."},
+{"type":"single","prompt":"Fine-tuning a pretrained model usually uses:","options":["A large learning rate","A small learning rate","No data","Random weights"],"correct":1,"explanation":"Preserve features."},
+{"type":"single","prompt":"Non-maximum suppression removes:","options":["Duplicate overlapping detections","All low-resolution images","Background pixels","Labels"],"correct":0,"explanation":"Keeps the best box."},
+{"type":"single","prompt":"Dice for two masks equals:","options":["|A∩B| / |A∪B|","2|A∩B| / (|A| + |B|)","|A| - |B|","1 - IoU"],"correct":1,"explanation":"Common in medical imaging."},
+{"type":"single","prompt":"Stereo depth is computed as:","options":["Z = f·B / d","Z = d / f","Z = B·d","Z = f + B"],"correct":0,"explanation":"Disparity d."},
+{"type":"single","prompt":"Recall is:","options":["TP / (TP + FP)","TP / (TP + FN)","FP / FN","TN / TP"],"correct":1,"explanation":"Share of objects found."},
+{"type":"single","prompt":"Face templates under GDPR and 152-FZ are:","options":["Anonymous","Biometric personal data needing strict handling","Public domain","Not regulated"],"correct":1,"explanation":"Special category."}]}

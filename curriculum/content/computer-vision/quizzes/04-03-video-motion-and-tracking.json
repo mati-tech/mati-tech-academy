@@ -1,0 +1,8 @@
+{"title":"Check yourself: video and tracking","pass_mark":70,"questions":[
+{"type":"single","prompt":"Optical flow estimates:","options":["Object classes","Apparent motion of pixels between frames","Colour histograms","Camera price"],"correct":1,"explanation":"Motion field."},
+{"type":"single","prompt":"In the flow example, the moving patch's median flow was about:","options":["(0, 0)","(6, 3)","(-6, -3)","(20, 20)"],"correct":1,"explanation":"6 right, 3 down."},
+{"type":"single","prompt":"In tracking by detection, the Hungarian algorithm is used to:","options":["Detect objects","Assign detections to tracks optimally","Blur frames","Compress video"],"correct":1,"explanation":"Assignment."},
+{"type":"single","prompt":"Why count tracks rather than detections?","options":["Tracks are faster","Otherwise the same person is counted every frame","Detections are illegal","No reason"],"correct":1,"explanation":"Identity over time."},
+{"type":"single","prompt":"ByteTrack's key idea is:","options":["Ignoring low-confidence detections","Also matching low-confidence detections to existing tracks","Using no detector","Only optical flow"],"correct":1,"explanation":"Helps with occlusion."},
+{"type":"single","prompt":"Why did the example tracker create 4 IDs for 3 people?","options":["A detector bug","A new track was missed before its velocity was known, so the next detection did not match","Three people crossed the line","The Hungarian algorithm failed"],"correct":1,"explanation":"Track fragmentation."},
+{"type":"truefalse","prompt":"A constant-velocity prediction helps bridge missed detections.","correct":true,"explanation":"Tracks survive gaps."}]}

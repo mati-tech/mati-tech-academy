@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "computer-vision",
+ "title": "Computer Vision",
+ "division": "computer-vision",
+ "level": "intermediate",
+ "summary": "Teach computers to see: images as arrays, colour, filtering, edges and features, segmentation, geometry, CNN classification and transfer learning, object detection, segmentation metrics, video tracking, camera calibration, evaluation, deployment and responsible use.",
+ "audience": "Programmers who know Python and basic linear algebra and want to build systems that understand images and video.",
+ "outcomes": [
+  "Process images with filters, colour spaces and morphology",
+  "Detect features and estimate geometric transforms",
+  "Train and fine-tune image classifiers",
+  "Build and evaluate object detection and segmentation pipelines",
+  "Track objects in video and reason about cameras",
+  "Deploy vision models responsibly and measure them honestly"
+ ],
+ "tools": [
+  "Python 3 with NumPy, OpenCV (opencv-python) and scikit-image",
+  "scikit-learn",
+  "PyTorch and torchvision (optional, for modules 3–4; a free GPU notebook helps)"
+ ],
+ "tags": [
+  "computer vision",
+  "opencv",
+  "image processing",
+  "cnn",
+  "object detection",
+  "segmentation"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "linear-algebra-for-computing",
+  "programming-fundamentals-python"
+ ],
+ "sources": [
+  {
+   "title": "Richard Szeliski: Computer Vision: Algorithms and Applications (2nd ed.)",
+   "url": "https://szeliski.org/Book/"
+  },
+  {
+   "title": "OpenCV documentation",
+   "url": "https://docs.opencv.org/4.x/"
+  },
+  {
+   "title": "Stanford CS231n: Deep learning for computer vision",
+   "url": "https://cs231n.github.io/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Images and pixels",
+   "lessons": [
+    {
+     "title": "Images as arrays",
+     "objectives": [
+      "Represent images as NumPy arrays",
+      "Load, crop, resize and save images",
+      "Explain resolution, bit depth and channels"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Colour spaces and histograms",
+     "objectives": [
+      "Convert between RGB, HSV and greyscale",
+      "Use histograms to analyse and adjust images",
+      "Segment by colour"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Filtering and convolution",
+     "objectives": [
+      "Apply convolution with kernels",
+      "Blur, sharpen and denoise images",
+      "Explain why convolution matters for CNNs"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Classical vision",
+   "lessons": [
+    {
+     "title": "Edges, corners and features",
+     "objectives": [
+      "Detect edges with gradients and Canny",
+      "Find corners and keypoints",
+      "Match features between images"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Thresholding, segmentation and morphology",
+     "objectives": [
+      "Threshold images automatically",
+      "Clean masks with morphology",
+      "Find and measure connected objects"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Geometric transforms and homographies",
+     "objectives": [
+      "Apply affine and perspective transforms",
+      "Estimate a homography robustly with RANSAC",
+      "Rectify and stitch images"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Learning to see",
+   "lessons": [
+    {
+     "title": "Image classification with machine learning",
+     "objectives": [
+      "Frame classification problems",
+      "Train a classifier on image features",
+      "Read a confusion matrix"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Convolutional neural networks",
+     "objectives": [
+      "Explain convolution, pooling and receptive fields",
+      "Compute output shapes and parameter counts",
+      "Describe how a CNN is trained"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Transfer learning and data augmentation",
+     "objectives": [
+      "Fine-tune a pretrained network",
+      "Augment images without changing labels",
+      "Avoid leakage between splits"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Detection, segmentation and video",
+   "lessons": [
+    {
+     "title": "Object detection",
+     "objectives": [
+      "Explain bounding boxes and anchors",
+      "Compute IoU and apply non-maximum suppression",
+      "Compare one-stage and two-stage detectors"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Semantic and instance segmentation",
+     "objectives": [
+      "Distinguish semantic, instance and panoptic segmentation",
+      "Measure masks with IoU and Dice",
+      "Choose segmentation models"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Video, motion and tracking",
+     "objectives": [
+      "Compute optical flow",
+      "Track objects across frames",
+      "Count and measure motion"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Cameras, evaluation and deployment",
+   "lessons": [
+    {
+     "title": "Cameras and calibration",
+     "objectives": [
+      "Use the pinhole camera model",
+      "Calibrate a camera and remove distortion",
+      "Estimate depth from stereo"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Evaluating vision systems",
+     "objectives": [
+      "Compute precision, recall and average precision",
+      "Build representative test sets",
+      "Analyse errors by slice"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Deploying vision models",
+     "objectives": [
+      "Export models to ONNX",
+      "Speed up inference with resizing, batching and quantisation",
+      "Monitor models in production"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: visual inspection on a production line",
+     "objectives": [
+      "Design an inspection system end to end",
+      "Combine classical and learned methods",
+      "Set thresholds from business costs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Responsible computer vision",
+     "objectives": [
+      "Identify privacy and bias risks",
+      "Apply laws and policies to face and person analysis",
+      "Design for consent and minimisation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a vision project from a brief",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

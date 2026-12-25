@@ -1,0 +1,7 @@
+{"title":"Check yourself: evaluation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Precision is:","options":["TP / (TP + FN)","TP / (TP + FP)","FP / TP","TN / total"],"correct":1,"explanation":"Share of alarms that are real."},
+{"type":"single","prompt":"In the example, lowering the threshold from 0.5 to 0.3:","options":["Raised recall and lowered precision","Raised both","Lowered recall","Changed nothing"],"correct":0,"explanation":"0.64→0.71 recall, 0.75→0.62 precision."},
+{"type":"single","prompt":"COCO's main AP metric averages over:","options":["One IoU threshold of 0.5","IoU thresholds from 0.5 to 0.95","Image sizes only","Random seeds"],"correct":1,"explanation":"Rewards precise boxes."},
+{"type":"single","prompt":"Why did overall recall (0.85) hide problems?","options":["It was computed wrongly","Daylight images dominated the test set while night and small objects were much worse","There were no slices","Precision was low"],"correct":1,"explanation":"Slice analysis."},
+{"type":"single","prompt":"A safety system that must not miss people should choose a threshold giving:","options":["High recall, accepting more false alarms","High precision only","The highest mAP","No threshold"],"correct":0,"explanation":"Missing is costly."},
+{"type":"truefalse","prompt":"A model can't be evaluated more accurately than its test labels.","correct":true,"explanation":"Measure label quality."}]}

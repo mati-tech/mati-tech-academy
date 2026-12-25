@@ -1,0 +1,7 @@
+{"title":"Check yourself: transforms","pass_mark":70,"questions":[
+{"type":"single","prompt":"How many degrees of freedom does a homography have?","options":["4","6","8","9"],"correct":2,"explanation":"9 entries up to scale."},
+{"type":"single","prompt":"An affine transform preserves:","options":["Only straight lines","Parallel lines","Lengths","Nothing"],"correct":1,"explanation":"Parallelism."},
+{"type":"single","prompt":"After multiplying by a homography, you must:","options":["Add 1","Divide by the third coordinate","Take the square root","Invert"],"correct":1,"explanation":"Normalise homogeneous coordinates."},
+{"type":"single","prompt":"In the example with 30% wrong matches, which estimate was accurate?","options":["Least squares","RANSAC","Neither","Both equally"],"correct":1,"explanation":"Outliers ruin least squares."},
+{"type":"single","prompt":"Homographies align images exactly when:","options":["The scene is planar or the camera only rotates","Always","Objects are close","There is parallax"],"correct":0,"explanation":"Otherwise parallax."},
+{"type":"truefalse","prompt":"RANSAC repeatedly fits models to minimal random samples and keeps the one with most inliers.","correct":true,"explanation":"Random sample consensus."}]}

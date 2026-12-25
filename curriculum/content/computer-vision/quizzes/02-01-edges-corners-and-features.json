@@ -1,0 +1,7 @@
+{"title":"Check yourself: edges and features","pass_mark":70,"questions":[
+{"type":"single","prompt":"Hysteresis in Canny means:","options":["Pixels between thresholds count as edges only if connected to strong edges","All pixels above the low threshold are edges","No thresholds are used","Edges are blurred"],"correct":0,"explanation":"Keeps connected weak edges."},
+{"type":"single","prompt":"Raising Canny thresholds generally:","options":["Adds more edge pixels","Keeps only stronger edges","Adds colour","Does nothing"],"correct":1,"explanation":"Fewer edges."},
+{"type":"single","prompt":"ORB descriptors are matched with:","options":["Euclidean distance","Hamming distance","Cosine of hue","PSNR"],"correct":1,"explanation":"Binary descriptors."},
+{"type":"single","prompt":"Lowe's ratio test keeps a match when:","options":["The best match is clearly better than the second best","Any match exists","Distance is zero","Keypoints are corners"],"correct":0,"explanation":"Rejects ambiguous matches."},
+{"type":"single","prompt":"Corners are easier to localise than edge points because:","options":["They are brighter","Moving in any direction changes the patch","They are rarer","They have colour"],"correct":1,"explanation":"Aperture problem along edges."},
+{"type":"truefalse","prompt":"Even after the ratio test, some matches can be wrong.","correct":true,"explanation":"Verify geometrically."}]}

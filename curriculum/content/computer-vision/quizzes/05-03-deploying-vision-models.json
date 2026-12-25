@@ -1,0 +1,7 @@
+{"title":"Check yourself: deployment","pass_mark":70,"questions":[
+{"type":"single","prompt":"Halving image width and height reduces compute roughly by:","options":["2x","4x","No change","10x"],"correct":1,"explanation":"Compute scales with pixel count."},
+{"type":"single","prompt":"int8 weights compared with float32 are:","options":["Twice as large","About 4x smaller","The same size","8x larger"],"correct":1,"explanation":"1 byte versus 4."},
+{"type":"single","prompt":"After quantising a model you should:","options":["Assume accuracy is unchanged","Re-measure the task metric on representative data","Delete the original","Skip testing"],"correct":1,"explanation":"Errors accumulate."},
+{"type":"single","prompt":"A common cause of deployment failures is:","options":["Preprocessing mismatch between training and deployment","Too much monitoring","Versioning","ONNX existing"],"correct":0,"explanation":"Resize, normalisation, channel order."},
+{"type":"single","prompt":"Input drift monitoring might track:","options":["Image brightness, blur and colour statistics","Only CPU temperature","Developer salaries","Nothing"],"correct":0,"explanation":"Compare with training data."},
+{"type":"truefalse","prompt":"Benchmarks should be run on the target hardware.","correct":true,"explanation":"Laptops differ."}]}

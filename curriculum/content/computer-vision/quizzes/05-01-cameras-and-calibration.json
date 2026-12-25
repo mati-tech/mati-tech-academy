@@ -1,0 +1,7 @@
+{"title":"Check yourself: cameras","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the pinhole model, u equals:","options":["fx * X / Z + cx","X + Z","fx * Z / X","cx / Z"],"correct":0,"explanation":"Perspective projection."},
+{"type":"single","prompt":"A 4 mm lens with 2 µm pixels has fx of about:","options":["2 px","200 px","2000 px","8000 px"],"correct":2,"explanation":"4 / 0.002."},
+{"type":"single","prompt":"A good calibration typically has reprojection error:","options":["Well under 1 pixel","About 50 pixels","Exactly 0","Over 10 pixels"],"correct":0,"explanation":"Sub-pixel."},
+{"type":"single","prompt":"Stereo depth uncertainty grows with distance as:","options":["Linearly","With the square of distance","It shrinks","Not at all"],"correct":1,"explanation":"Z² Δd / (fB)."},
+{"type":"single","prompt":"After calibrating, changing the zoom:","options":["Has no effect","Changes the intrinsics, so recalibrate","Improves accuracy","Removes distortion"],"correct":1,"explanation":"K depends on focal length."},
+{"type":"truefalse","prompt":"Lens distortion matters most near image edges.","correct":true,"explanation":"Radial distortion grows with radius."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: classification","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which combination scored best on the digits test set?","options":["HOG + logistic regression","Raw pixels + SVM (RBF)","HOG + SVM","Raw pixels + logistic regression"],"correct":1,"explanation":"98.7%."},
+{"type":"single","prompt":"In a confusion matrix, recall for a class is:","options":["Diagonal / column sum","Diagonal / row sum","Total / diagonal","Off-diagonal sum"],"correct":1,"explanation":"Rows are true classes."},
+{"type":"single","prompt":"The most frequent errors in the example included:","options":["0 predicted as 6","8 predicted as 1, and 4 predicted as 8","7 predicted as 2","None"],"correct":1,"explanation":"Two each."},
+{"type":"single","prompt":"A model with 95% accuracy on a dataset that is 95% benign:","options":["Is clearly excellent","May be no better than always predicting benign","Must be perfect on malignant","Is overfitted"],"correct":1,"explanation":"Check per-class recall."},
+{"type":"single","prompt":"Frames from the same video should be split:","options":["Randomly frame by frame","By video, so a video is only in one split","Only into test","Duplicated in all splits"],"correct":1,"explanation":"Avoid leakage."},
+{"type":"truefalse","prompt":"Hand-designed features always beat raw pixels.","correct":false,"explanation":"Not on tiny centred digits here."}]}

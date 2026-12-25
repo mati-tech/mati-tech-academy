@@ -1,0 +1,7 @@
+{"title":"Check yourself: CNNs","pass_mark":70,"questions":[
+{"type":"single","prompt":"A 3x3 convolution from 32 to 64 channels (with bias) has how many parameters?","options":["18,496","9,216","2,048","64"],"correct":0,"explanation":"(3*3*32 + 1) * 64."},
+{"type":"single","prompt":"Output width for W=64, K=3, S=1, P=1 is:","options":["62","64","32","66"],"correct":1,"explanation":"(64 + 2 - 3)/1 + 1."},
+{"type":"single","prompt":"Weight sharing in CNNs means:","options":["Every layer has the same weights","The same kernel is applied at every position","Weights are shared across models","No weights"],"correct":1,"explanation":"Efficient and translation-equivariant."},
+{"type":"single","prompt":"Residual connections compute:","options":["F(x) * x","F(x) + x","x only","F(F(x))"],"correct":1,"explanation":"Made deep networks trainable."},
+{"type":"single","prompt":"In the example network, which layer had the most parameters?","options":["conv1","conv2","conv3","fc"],"correct":2,"explanation":"73,856 parameters."},
+{"type":"truefalse","prompt":"Receptive fields grow as you go deeper in a CNN.","correct":true,"explanation":"Deeper units see more of the image."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: transfer learning","pass_mark":70,"questions":[
+{"type":"single","prompt":"With very little data in a similar domain, a good first strategy is:","options":["Train from scratch","Freeze the pretrained backbone and train a new head","Use no model","Random weights only"],"correct":1,"explanation":"Feature extraction."},
+{"type":"single","prompt":"When fine-tuning, the learning rate is usually:","options":["Much larger","Smaller than training from scratch","Zero","Random"],"correct":1,"explanation":"Preserve pretrained features."},
+{"type":"single","prompt":"In the digit experiment, shift augmentation:","options":["Hurt clean accuracy badly","Recovered most of the accuracy on shifted test digits","Had no effect","Reduced training size"],"correct":1,"explanation":"Matches deployment variation."},
+{"type":"single","prompt":"Augmenting before splitting causes:","options":["Better generalisation","Leakage of test images into training","Smaller models","Nothing"],"correct":1,"explanation":"Split first."},
+{"type":"single","prompt":"Which augmentation can change a label?","options":["Small brightness change","Rotating a 6 by 180 degrees","Slight blur","Small crop"],"correct":1,"explanation":"It becomes a 9."},
+{"type":"truefalse","prompt":"A model may learn a hospital's scanner signature instead of the disease.","correct":true,"explanation":"Shortcut learning."}]}

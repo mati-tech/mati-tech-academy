@@ -1,0 +1,8 @@
+{"title":"Check yourself: segmentation and morphology","pass_mark":70,"questions":[
+{"type":"single","prompt":"Otsu's method:","options":["Chooses a threshold automatically from the histogram","Detects corners","Blurs images","Tracks objects"],"correct":0,"explanation":"Minimises within-class variance."},
+{"type":"single","prompt":"Opening (erosion then dilation) is used to:","options":["Fill holes","Remove small noise while keeping object size","Detect edges","Change colour"],"correct":1,"explanation":"Removes specks."},
+{"type":"single","prompt":"Under uneven lighting, a better choice than a global threshold is:","options":["Adaptive thresholding","No thresholding","A larger image","Hue rotation"],"correct":0,"explanation":"Local thresholds."},
+{"type":"single","prompt":"To separate touching objects you can use:","options":["Distance transform with watershed","Histogram equalisation","Resizing","RGB to BGR"],"correct":0,"explanation":"Markers at object centres."},
+{"type":"single","prompt":"Why filter connected components by area?","options":["To remove noise blobs counted as objects","To make it faster only","To change colour","It is required by OpenCV"],"correct":0,"explanation":"Small specks."},
+{"type":"single","prompt":"The pipeline found 21 objects but the image has 24 coins. The very large areas most likely are:","options":["Single huge coins","Neighbouring coins merged together","Background","Shadows only"],"correct":1,"explanation":"Watershed would split them."},
+{"type":"truefalse","prompt":"Pixel measurements need calibration to become real-world sizes.","correct":true,"explanation":"Reference objects or calibrated cameras."}]}

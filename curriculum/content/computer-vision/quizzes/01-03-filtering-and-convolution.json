@@ -1,0 +1,8 @@
+{"title":"Check yourself: filtering","pass_mark":70,"questions":[
+{"type":"single","prompt":"A 3x3 box blur kernel has all values equal to:","options":["1","1/9","9","0"],"correct":1,"explanation":"Average of 9 pixels."},
+{"type":"single","prompt":"The Sobel x kernel responds strongly to:","options":["Flat areas","Brightness changes from left to right","Colour only","Noise only"],"correct":1,"explanation":"Horizontal gradient."},
+{"type":"single","prompt":"Which filter performed best on salt-and-pepper noise?","options":["Box 5x5","Gaussian 5x5","Median 3x3","No filter"],"correct":2,"explanation":"Extreme values don't move the median."},
+{"type":"single","prompt":"PSNR higher means:","options":["More noise","Closer to the reference image","Darker image","Larger file"],"correct":1,"explanation":"Fidelity measure."},
+{"type":"single","prompt":"CNN convolutional layers differ from hand filtering because:","options":["They don't use kernels","They learn their kernels from data","They only blur","They use median"],"correct":1,"explanation":"Learned kernels."},
+{"type":"single","prompt":"Why did the bilateral filter barely help with salt-and-pepper noise?","options":["It is too slow","Extreme pixels aren't similar to their neighbours, so it leaves them alone","It only works on colour","It adds noise"],"correct":1,"explanation":"Intensity-similarity weighting."},
+{"type":"truefalse","prompt":"Downsampling without smoothing can cause aliasing.","correct":true,"explanation":"Blur first."}]}

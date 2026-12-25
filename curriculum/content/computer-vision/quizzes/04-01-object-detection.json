@@ -1,0 +1,7 @@
+{"title":"Check yourself: detection","pass_mark":70,"questions":[
+{"type":"single","prompt":"IoU of two identical boxes is:","options":["0","0.5","1","2"],"correct":2,"explanation":"Full overlap."},
+{"type":"single","prompt":"Non-maximum suppression:","options":["Removes duplicate overlapping boxes, keeping the highest score","Increases scores","Adds boxes","Resizes images"],"correct":0,"explanation":"Duplicate removal."},
+{"type":"single","prompt":"What happened with an NMS threshold of 0.15 in the example?","options":["Nothing changed","Person B was removed because they overlapped person A","More boxes were kept","The third object was removed"],"correct":1,"explanation":"Too aggressive in crowds."},
+{"type":"single","prompt":"Two-stage detectors like Faster R-CNN:","options":["Propose regions, then classify and refine them","Need no training","Never use backbones","Are always fastest"],"correct":0,"explanation":"Accurate, slower."},
+{"type":"single","prompt":"Open-vocabulary detectors:","options":["Detect classes described in text","Only detect faces","Need no images","Use only anchors"],"correct":0,"explanation":"Text-specified classes."},
+{"type":"truefalse","prompt":"Boxes (0,0,10,10) and (5,5,15,15) have an IoU of about 0.14.","correct":true,"explanation":"25 / 175."}]}
