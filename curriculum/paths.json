@@ -3249,9 +3249,7 @@
      "course": "sql-database-fundamentals"
     },
     {
-     "title": "Technology product management",
-     "division": "technology-product-management",
-     "note": "Coming soon."
+     "course": "technology-product-management"
     },
     {
      "course": "agile-and-scrum-in-practice"
@@ -3551,9 +3549,7 @@
      "optional": true
     },
     {
-     "title": "Technology product management",
-     "division": "technology-product-management",
-     "note": "Coming soon."
+     "course": "technology-product-management"
     },
     {
      "title": "Building a technology startup",

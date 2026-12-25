@@ -45,7 +45,7 @@ EXISTING = {
     "grc": "security-governance-risk-and-compliance",
     "solutions": "solutions-architecture",
     "lead": "technical-leadership",
-    "tpm": "technology-product-management",
+    "product": "technology-product-management",
     "sec-arch": "security-architecture",
     "cv": "computer-vision",
     "malware": "malware-analysis-in-a-safe-lab",
