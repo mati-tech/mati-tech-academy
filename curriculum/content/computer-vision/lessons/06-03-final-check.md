@@ -36,8 +36,7 @@ For any new brief, write down: the decision the system supports and the cost of 
 
 ## Where to go next
 
-- **Courses here:** Deep Learning, Machine Learning Foundations, Mathematics for Machine Learning, Embedded Systems Programming, IoT Systems and Edge Computing, Building Applications with LLMs (for vision-language models).
-- **Coming later:** Computer graphics and rendering, Parallel and high-performance computing.
+- **Courses here:** Deep Learning, Machine Learning Foundations, Mathematics for Machine Learning, Embedded Systems Programming, IoT Systems and Edge Computing, Building Applications with Large Language Models (for vision-language models), Computer Graphics and Rendering, Parallel and High-Performance Computing.
 - **Practice:** a Kaggle vision competition, the MVTec AD anomaly benchmark, or a small project with your phone camera.
 - **Reading:** Szeliski's *Computer Vision: Algorithms and Applications*, CS231n notes, Hartley and Zisserman's *Multiple View Geometry* for 3-D.
 

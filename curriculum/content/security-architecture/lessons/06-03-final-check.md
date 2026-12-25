@@ -39,8 +39,7 @@ You can now work as a security architect: explain the role and the architecture-
 
 ## Where to go next
 
-- **Courses here:** Identity and Access Management, Cloud Security, Network Security and Monitoring, Secure Coding and Application Security, Security Operations and Incident Response, Security Governance, Risk and Compliance, Solutions Architecture.
-- **Coming later:** Malware analysis in a safe lab and Digital forensics deepen the defender's view of what attackers do.
+- **Courses here:** Identity and Access Management, Cloud Security, Network Security and Monitoring, Secure Coding and Application Security, Security Operations and Incident Response, Security Governance, Risk and Compliance, Solutions Architecture, and Malware Analysis in a Safe Lab and Digital Forensics, which deepen the defender's view of what attackers do.
 - **Reading:** *Threat Modeling: Designing for Security* (Adam Shostack), *Security Engineering* (Ross Anderson), *Zero Trust Networks* (Gilman and Barth), NIST SP 800-207 and SP 800-160.
 
 ## Key terms

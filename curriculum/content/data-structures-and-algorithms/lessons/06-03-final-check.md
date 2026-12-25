@@ -45,8 +45,7 @@ You can now design programs that stay fast as data grows: state algorithms preci
 
 ## Where to go next
 
-- **Courses here:** Programming Fundamentals with Python, Object-Oriented Design, System Design, SQL and Database Fundamentals, Advanced Database Design and Performance, Parallel and High-Performance Computing.
-- **Coming later:** Database administration with PostgreSQL.
+- **Courses here:** Programming Fundamentals with Python, Object-Oriented Design, System Design, SQL and Database Fundamentals, Advanced Database Design and Performance, Parallel and High-Performance Computing, Database Administration with PostgreSQL.
 - **Practice:** solve problems regularly on an online judge (LeetCode, Codeforces, Timus, AtCoder), take part in contests or olympiad training, and revisit your own projects to replace slow code with better structures.
 - **Reading:** *Introduction to Algorithms* (Cormen et al.), *Algorithm Design* (Kleinberg and Tardos), *The Algorithm Design Manual* (Steven Skiena), *Grokking Algorithms* (Aditya Bhargava) for a gentle start.
 

@@ -36,8 +36,7 @@ For any brief, write down: the business question; requirements (metrics, percent
 
 ## Where to go next
 
-- **Courses here:** Monitoring and Observability, System Design, Advanced Database Design and Performance, Parallel and High-Performance Computing, Kubernetes Fundamentals, CI/CD Pipelines, Software Testing Fundamentals.
-- **Coming later:** Database administration with PostgreSQL.
+- **Courses here:** Monitoring and Observability, System Design, Advanced Database Design and Performance, Parallel and High-Performance Computing, Kubernetes Fundamentals, CI/CD Pipelines, Software Testing Fundamentals, Database Administration with PostgreSQL.
 - **Practice:** load test an open-source application you can run locally (for example a demo shop such as the OpenTelemetry Astronomy Shop demo), find its bottleneck and publish your analysis.
 - **Reading:** *Systems Performance* (Brendan Gregg), *The Art of Capacity Planning* (John Allspaw), *Performance Modeling and Design of Computer Systems* (Mor Harchol-Balter), *High Performance Browser Networking* (Ilya Grigorik).
 

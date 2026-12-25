@@ -44,7 +44,7 @@ Before the quiz, sketch a product plan for **campus food pre-ordering** at a lar
 
 ## Where to go next
 
-- **Courses here:** Agile and Scrum in Practice, IT Project Management, Data Visualisation and Dashboards, Statistics for Data Analysis, Web Foundations, Technical Leadership, Building Applications with LLMs.
+- **Courses here:** Agile and Scrum in Practice, IT Project Management, Data Visualisation and Dashboards, Statistics for Data Analysis, Web Foundations: HTML, CSS and JavaScript, Technical Leadership, Building Applications with Large Language Models.
 - **Certifications and programmes:** Pragmatic Institute, Product School, SVPG workshops, Scrum.org Professional Scrum Product Owner (PSPO).
 - **Practice:** run five customer interviews about a problem you care about this month and write the opportunity solution tree.
 

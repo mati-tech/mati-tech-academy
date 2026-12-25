@@ -36,8 +36,7 @@ For a program you want to speed up: What's the goal (time, throughput, problem s
 
 ## Where to go next
 
-- **Courses here:** Scientific Computing with Python, C Programming, C++ Programming, Computer Architecture and Assembly, Deep Learning, Linux Fundamentals, Containers with Docker.
-- **Coming later:** Performance testing and tuning, Computer graphics and rendering, Data structures and algorithms.
+- **Courses here:** Scientific Computing with Python, C Programming, C++ Programming, Computer Architecture and Assembly, Deep Learning, Linux Fundamentals, Containers with Docker, Performance Testing and Tuning, Computer Graphics and Rendering, Data Structures and Algorithms.
 - **Practice:** request a small allocation on a university or national HPC centre, take part in student cluster competitions, or contribute to an open-source scientific code.
 - **Reading:** Eijkhout's *Introduction to High Performance Scientific Computing* and *Parallel Programming in MPI and OpenMP*, *Structured Parallel Programming* (McCool et al.), *Programming Massively Parallel Processors* (Hwu, Kirk, El Hajj).
 
