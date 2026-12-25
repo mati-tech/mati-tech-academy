@@ -1,0 +1,7 @@
+{"title":"Check yourself: third parties","pass_mark":70,"questions":[
+{"type":"single","prompt":"SolarWinds and Kaseya are examples of:","options":["Phishing only","Supply chain attacks through trusted software or suppliers","Physical theft","DDoS"],"correct":1,"explanation":"Trusted third parties."},
+{"type":"single","prompt":"An SBOM helps you:","options":["Design logos","Know which components you run and find affected systems quickly","Encrypt data","Hire staff"],"correct":1,"explanation":"Inventory."},
+{"type":"single","prompt":"RMM tools with SYSTEM rights everywhere should be treated as:","options":["Low risk","Tier 0 assets","Optional","Public"],"correct":1,"explanation":"Very privileged."},
+{"type":"single","prompt":"Webhooks from partners should be:","options":["Trusted blindly","Signed and verified, and their content validated","Ignored","Logged only"],"correct":1,"explanation":"Untrusted input."},
+{"type":"single","prompt":"Supplier access should be:","options":["Permanent and broad","Least privilege, time-limited, with MFA and recording","Shared","Anonymous"],"correct":1,"explanation":"Limit blast radius."},
+{"type":"truefalse","prompt":"Users approving OAuth apps with mailbox-wide permissions can create risk.","correct":true,"explanation":"Consent phishing."}]}

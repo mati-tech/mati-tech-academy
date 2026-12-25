@@ -1,0 +1,7 @@
+{"title":"Check yourself: data protection","pass_mark":70,"questions":[
+{"type":"single","prompt":"In envelope encryption, the key encryption key (KEK):","options":["Is stored next to the data","Stays in the KMS/HSM and wraps data keys","Encrypts data directly in bulk","Is printed"],"correct":1,"explanation":"Key hierarchy."},
+{"type":"single","prompt":"Disk encryption alone does NOT protect against:","options":["Stolen hard drives","An attacker using the application's database access","Lost laptops","Discarded disks"],"correct":1,"explanation":"Data is decrypted for the app."},
+{"type":"single","prompt":"Why did decryption fail when the record was moved to customer C-2002?","options":["Wrong KMS","The customer ID was bound as associated data","The key expired","Network error"],"correct":1,"explanation":"AEAD context."},
+{"type":"single","prompt":"Crypto-shredding means:","options":["Physically shredding disks","Making data unrecoverable by destroying its keys","Compressing data","Backing up keys"],"correct":1,"explanation":"Delete the key."},
+{"type":"single","prompt":"Secrets such as API keys should be kept in:","options":["Source code","A secrets manager, ideally with short-lived credentials","Container images","Plain environment variables"],"correct":1,"explanation":"Managed secrets."},
+{"type":"truefalse","prompt":"Losing an encryption key without recovery can mean losing the data permanently.","correct":true,"explanation":"Plan key recovery."}]}

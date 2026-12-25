@@ -1,0 +1,7 @@
+{"title":"Check yourself: design reviews","pass_mark":70,"questions":[
+{"type":"single","prompt":"The first step to avoid reviews becoming a bottleneck is:","options":["Reviewing everything fully","Triage: deciding which changes need full reviews","Skipping reviews","Only automated scans"],"correct":1,"explanation":"Proportionate reviews."},
+{"type":"single","prompt":"Which finding scored highest in the example?","options":["Verbose error messages","Admin API reachable from the internet with password-only login","No alerting on backup jobs","Service-to-service calls without authentication"],"correct":1,"explanation":"3 × 3 × 4 = 36, critical."},
+{"type":"single","prompt":"A good finding is:","options":["Vague","Specific, with business risk and an actionable fix","Only a score","Hidden in an appendix"],"correct":1,"explanation":"Persuasive and useful."},
+{"type":"single","prompt":"An accepted exception should have:","options":["No owner","An owner, compensating controls and an expiry date","Unlimited duration","No documentation"],"correct":1,"explanation":"Managed residual risk."},
+{"type":"single","prompt":"Recurring finding categories suggest:","options":["Bad engineers","A missing paved road or reference architecture","No action needed","More reviews"],"correct":1,"explanation":"Fix systematically."},
+{"type":"truefalse","prompt":"CVSS was designed mainly for design-level findings.","correct":false,"explanation":"It targets vulnerabilities."}]}

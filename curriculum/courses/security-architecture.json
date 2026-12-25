@@ -1,0 +1,245 @@
+{
+ "schema": 1,
+ "slug": "security-architecture",
+ "title": "Security Architecture",
+ "division": "cybersecurity",
+ "level": "advanced",
+ "summary": "Design security into systems end to end: the security architect's role, principles, threat modelling, identity and zero trust, segmentation, data protection and key management, application, API and cloud security, detection and recovery, reference frameworks, patterns and design reviews.",
+ "audience": "Security engineers, solution architects and senior engineers who know security fundamentals and want to design secure systems and review others' designs.",
+ "outcomes": [
+  "Apply security principles and threat modelling to designs",
+  "Architect identity, zero trust and network segmentation",
+  "Design data protection with encryption and key management",
+  "Secure application, API and cloud architectures",
+  "Build detection, response and recovery into architectures",
+  "Use frameworks, patterns and reviews to guide secure design"
+ ],
+ "tools": [
+  "A diagramming tool (draw.io, Structurizr or OWASP Threat Dragon)",
+  "Python 3 with the cryptography package",
+  "Cloud provider documentation and free tiers"
+ ],
+ "tags": [
+  "security architecture",
+  "zero trust",
+  "threat modelling",
+  "cryptography",
+  "cloud security",
+  "design review"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [],
+ "sources": [
+  {
+   "title": "NIST SP 800-160 Vol. 1 Rev. 1: Engineering trustworthy secure systems",
+   "url": "https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final"
+  },
+  {
+   "title": "NIST SP 800-207: Zero Trust Architecture",
+   "url": "https://csrc.nist.gov/pubs/sp/800/207/final"
+  },
+  {
+   "title": "OWASP Threat Modeling",
+   "url": "https://owasp.org/www-community/Threat_Modeling"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "The security architect's role",
+     "objectives": [
+      "Describe what security architects do",
+      "Explain how security architecture relates to enterprise and solution architecture",
+      "Identify architecture-level security decisions"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Security design principles",
+     "objectives": [
+      "Apply defence in depth, least privilege and secure defaults",
+      "Design for failure and compromise",
+      "Recognise principle violations in designs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Threat modelling for architects",
+     "objectives": [
+      "Model systems with data flows and trust boundaries",
+      "Use STRIDE, attack trees and ATT&CK",
+      "Prioritise threats and mitigations"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Identity and networks",
+   "lessons": [
+    {
+     "title": "Identity and access architecture",
+     "objectives": [
+      "Design workforce, customer and workload identity",
+      "Choose federation and authorisation models",
+      "Protect privileged access"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Zero trust architecture",
+     "objectives": [
+      "Explain zero trust principles and components",
+      "Design policy enforcement around identity and device",
+      "Plan a zero trust migration"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Segmentation and network security architecture",
+     "objectives": [
+      "Design zones and conduits",
+      "Use micro-segmentation",
+      "Secure remote and partner connectivity"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Data and applications",
+   "lessons": [
+    {
+     "title": "Data protection and key management",
+     "objectives": [
+      "Classify data and choose protections",
+      "Design envelope encryption and key hierarchies",
+      "Manage keys and secrets at scale"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Application and API security architecture",
+     "objectives": [
+      "Secure application tiers and APIs",
+      "Design authentication and authorisation flows",
+      "Build security into delivery pipelines"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Cloud security architecture",
+     "objectives": [
+      "Apply the shared responsibility model",
+      "Design secure landing zones",
+      "Use guardrails and policy as code"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Detection and resilience",
+   "lessons": [
+    {
+     "title": "Detection and response architecture",
+     "objectives": [
+      "Design telemetry collection and a detection pipeline",
+      "Size logging and plan retention",
+      "Map detection coverage to attacker techniques"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Resilience and ransomware recovery",
+     "objectives": [
+      "Design backups that survive attackers",
+      "Plan recovery of identity and core services",
+      "Test recovery against realistic scenarios"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Third parties and integration security",
+     "objectives": [
+      "Architect secure integrations with partners and SaaS",
+      "Reduce software supply chain risk",
+      "Limit third-party blast radius"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Frameworks and practice",
+   "lessons": [
+    {
+     "title": "Frameworks and reference architectures",
+     "objectives": [
+      "Use SABSA, NIST CSF and control catalogues in architecture work",
+      "Build and maintain reference architectures",
+      "Trace business requirements to controls"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Security patterns and anti-patterns",
+     "objectives": [
+      "Apply common security architecture patterns",
+      "Recognise anti-patterns in designs",
+      "Choose patterns for given requirements"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Reviewing designs",
+     "objectives": [
+      "Run effective security design reviews",
+      "Score and prioritise findings",
+      "Handle exceptions and residual risk"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: securing a platform end to end",
+     "objectives": [
+      "Apply the course to a realistic platform",
+      "Prioritise controls by attack paths",
+      "Produce a target security architecture"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Security roadmaps and communicating risk",
+     "objectives": [
+      "Build a security architecture roadmap",
+      "Communicate risk to executives and engineers",
+      "Measure architecture progress"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan your growth as a security architect",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

@@ -1594,5 +1594,26 @@
   "school": "technology-product-management",
   "description": "Defines north star and supporting metrics, analyses funnels and retention, and designs and interprets A/B tests to improve outcomes responsibly.",
   "evidence": "Designs a metric framework and a correctly powered experiment, and interprets the results."
+ },
+ {
+  "slug": "security-architecture-design",
+  "name": "Security architecture design",
+  "school": "cybersecurity",
+  "description": "Applies security principles and threat modelling to design secure application, API, cloud and network architectures with segmentation and zero trust.",
+  "evidence": "Produces a threat-modelled security architecture for a system."
+ },
+ {
+  "slug": "identity-data-protection-architecture",
+  "name": "Identity and data protection architecture",
+  "school": "cybersecurity",
+  "description": "Designs identity and access, privileged access, encryption, key management and secrets architectures for workforce, customers and workloads.",
+  "evidence": "Designs identity and key management for a multi-component system."
+ },
+ {
+  "slug": "security-architecture-assurance",
+  "name": "Security architecture assurance",
+  "school": "cybersecurity",
+  "description": "Builds detection, response and recovery into designs, uses frameworks and patterns, runs security design reviews and communicates architecture risk.",
+  "evidence": "Reviews a design, records decisions and presents a security roadmap."
  }
 ]

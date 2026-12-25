@@ -1,0 +1,7 @@
+{"title":"Check yourself: detection architecture","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which telemetry is among the most valuable for detecting valid-account abuse?","options":["Printer logs","Identity provider and directory sign-in logs","CPU temperature","Marketing analytics"],"correct":1,"explanation":"Valid accounts are a top technique."},
+{"type":"single","prompt":"In the sizing example, which low-value-per-event sources made up 43% of daily volume?","options":["Identity provider and cloud audit","DNS resolvers and firewalls/proxies","Domain controllers and web apps","Linux servers"],"correct":1,"explanation":"High volume, low value per event."},
+{"type":"single","prompt":"Logs should be stored:","options":["Only on the host","Off-host, immutable, in a separate security system","In email","Nowhere"],"correct":1,"explanation":"Attackers delete logs."},
+{"type":"single","prompt":"Detection coverage is best measured by:","options":["Number of rules","Tested detections mapped to relevant ATT&CK techniques","GB per day","Number of dashboards"],"correct":1,"explanation":"Coverage, not volume."},
+{"type":"single","prompt":"An alert when a log source goes silent helps detect:","options":["Nothing","Attackers disabling logging or broken collection","Faster CPUs","Spam"],"correct":1,"explanation":"Protect the pipeline."},
+{"type":"truefalse","prompt":"PCI DSS requires at least a year of audit log retention.","correct":true,"explanation":"With three months immediately available."}]}

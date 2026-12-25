@@ -1,0 +1,7 @@
+{"title":"Check yourself: identity architecture","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which MFA is phishing-resistant?","options":["SMS codes","Push notifications","FIDO2 keys and passkeys","Email links"],"correct":2,"explanation":"Origin-bound."},
+{"type":"single","prompt":"Services should authenticate preferably with:","options":["Long-lived API keys in code","Workload identity with short-lived credentials","Shared passwords","No authentication"],"correct":1,"explanation":"No static secrets."},
+{"type":"single","prompt":"In a tiered admin model, domain admin credentials should:","options":["Be used on any workstation","Never be used on lower-tier systems such as workstations","Be shared","Be emailed"],"correct":1,"explanation":"Prevent credential theft paths."},
+{"type":"single","prompt":"Relationship-based access control (ReBAC) suits:","options":["Sharing and multi-tenant products","Only firewalls","Printers","Static websites"],"correct":0,"explanation":"Zanzibar-style."},
+{"type":"single","prompt":"Weak account recovery:","options":["Is harmless","Can undo strong MFA","Improves security","Is required"],"correct":1,"explanation":"Recovery is authentication."},
+{"type":"truefalse","prompt":"Access should be removed automatically when HR records a leaver.","correct":true,"explanation":"Lifecycle."}]}

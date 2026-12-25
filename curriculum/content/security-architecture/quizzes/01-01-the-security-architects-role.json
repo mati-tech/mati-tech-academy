@@ -1,0 +1,7 @@
+{"title":"Check yourself: the role","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is an architecture-level security decision?","options":["A variable name","Where trust boundaries are and how they're enforced","Code formatting","Button colours"],"correct":1,"explanation":"Hard to change later."},
+{"type":"single","prompt":"'Assume breach' means:","options":["Give up on prevention","Design so one compromised component doesn't mean total compromise","Ignore logging","Trust the internal network"],"correct":1,"explanation":"Containment."},
+{"type":"single","prompt":"Ransomware spreading quickly from a laptop to hundreds of servers suggests:","options":["Good segmentation","A flat network and over-privileged credentials","Too much logging","Strong backups"],"correct":1,"explanation":"Architectural weaknesses."},
+{"type":"single","prompt":"Security architects best enable teams with:","options":["Long prohibition lists","Reusable secure patterns and paved roads","Late reviews","More tools only"],"correct":1,"explanation":"Make secure easy."},
+{"type":"single","prompt":"Security reviews should happen:","options":["Only at the end","Early, while designs can still change","Never","After incidents only"],"correct":1,"explanation":"Cheap to change."},
+{"type":"truefalse","prompt":"Security architecture includes planning how systems recover after compromise.","correct":true,"explanation":"Resilience by design."}]}

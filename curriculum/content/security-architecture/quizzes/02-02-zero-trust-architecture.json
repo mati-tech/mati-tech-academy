@@ -1,0 +1,7 @@
+{"title":"Check yourself: zero trust","pass_mark":70,"questions":[
+{"type":"single","prompt":"The core idea of zero trust is:","options":["Trust the internal network","No implicit trust from location; verify every request","No authentication inside","Only firewalls"],"correct":1,"explanation":"Explicit verification."},
+{"type":"single","prompt":"In NIST SP 800-207, access is enforced at the:","options":["Policy enforcement point","Database","DNS server","Browser cache"],"correct":0,"explanation":"PEP."},
+{"type":"single","prompt":"Why was the SMS-code request to payroll denied?","options":["Wrong role","Phishing-resistant MFA required for high-sensitivity resources","Unmanaged device","High risk"],"correct":1,"explanation":"MFA strength policy."},
+{"type":"single","prompt":"What did the personal phone get for intranet news?","options":["Full access","Limited web-only access without downloads","Denied","Step-up"],"correct":1,"explanation":"Low sensitivity."},
+{"type":"single","prompt":"Replacing VPNs while keeping a flat internal network:","options":["Achieves zero trust","Leaves lateral movement risk unaddressed","Is best practice","Removes identity risk"],"correct":1,"explanation":"Segment too."},
+{"type":"truefalse","prompt":"Zero trust is mainly a product you buy.","correct":false,"explanation":"Architecture and journey."}]}

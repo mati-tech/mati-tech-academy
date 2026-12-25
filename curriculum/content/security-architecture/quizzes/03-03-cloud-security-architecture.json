@@ -1,0 +1,7 @@
+{"title":"Check yourself: cloud security architecture","pass_mark":70,"questions":[
+{"type":"single","prompt":"In every cloud model, the customer remains responsible for:","options":["Data centre power","Identity, configuration and data","Hypervisor patching","Physical security"],"correct":1,"explanation":"Shared responsibility."},
+{"type":"single","prompt":"A landing zone is:","options":["An airport","A pre-built secure foundation for cloud workloads","A backup","A firewall"],"correct":1,"explanation":"Foundation."},
+{"type":"single","prompt":"Audit logs should be stored:","options":["In each workload account only","In a separate, immutable log archive account","On laptops","Nowhere"],"correct":1,"explanation":"Out of attackers' reach."},
+{"type":"single","prompt":"Which resource failed for 'port 22 open to the internet'?","options":["db-sg","debug-sg","ci-deploy","prod-invoices"],"correct":1,"explanation":"SSH and RDP open."},
+{"type":"single","prompt":"Policy-as-code checks in CI are:","options":["Detective only","Preventive: they block bad changes before deployment","Useless","Manual"],"correct":1,"explanation":"Shift left."},
+{"type":"truefalse","prompt":"Wildcard '*' actions on '*' resources are acceptable for convenience.","correct":false,"explanation":"Least privilege."}]}

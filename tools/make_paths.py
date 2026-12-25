@@ -46,6 +46,7 @@ EXISTING = {
     "solutions": "solutions-architecture",
     "lead": "technical-leadership",
     "tpm": "technology-product-management",
+    "sec-arch": "security-architecture",
 }
 
 PLANNED = {

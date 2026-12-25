@@ -1,0 +1,7 @@
+{"title":"Check yourself: threat modelling","pass_mark":70,"questions":[
+{"type":"single","prompt":"The four threat modelling questions start with:","options":["How much will it cost?","What are we working on?","Who is to blame?","Which tool?"],"correct":1,"explanation":"Threat Modeling Manifesto."},
+{"type":"single","prompt":"In an attack tree, an AND node means:","options":["Any child succeeding is enough","All children must succeed","Nothing","The tree ends"],"correct":1,"explanation":"Required steps."},
+{"type":"single","prompt":"Which single path was most likely in the example attack tree?","options":["Exposed backup","The supplier with VPN access","Phishing alone","None"],"correct":1,"explanation":"About 14% a year."},
+{"type":"single","prompt":"MITRE ATT&CK helps by:","options":["Writing code","Describing real attacker tactics and techniques","Encrypting data","Pricing products"],"correct":1,"explanation":"Realistic techniques."},
+{"type":"single","prompt":"Threat models should be revisited:","options":["Never","When the design changes","Only after breaches","Every decade"],"correct":1,"explanation":"Living document."},
+{"type":"truefalse","prompt":"Business logic abuse such as refund fraud belongs in threat models.","correct":true,"explanation":"Not only technical threats."}]}

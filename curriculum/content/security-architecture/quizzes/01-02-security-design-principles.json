@@ -1,0 +1,7 @@
+{"title":"Check yourself: principles","pass_mark":70,"questions":[
+{"type":"single","prompt":"Approving payments when the fraud check times out violates:","options":["Open design","Fail securely","Economy of mechanism","Separation of duties"],"correct":1,"explanation":"Fail-safe defaults."},
+{"type":"single","prompt":"Checking authorisation on every API request is:","options":["Complete mediation","Open design","Least common mechanism","Obscurity"],"correct":0,"explanation":"Every access, every time."},
+{"type":"single","prompt":"What was wrong with the reporting job in the example?","options":["Nothing","Admin rights beyond its read-only needs and secrets in environment variables","It was internet facing","No permissions"],"correct":1,"explanation":"Least privilege, secrets."},
+{"type":"single","prompt":"'Security shouldn't depend on secret designs' is the principle of:","options":["Open design","Least privilege","Secure defaults","Defence in depth"],"correct":0,"explanation":"Kerckhoffs' idea."},
+{"type":"single","prompt":"Psychological acceptability means:","options":["Security must be usable or people bypass it","Users must like the logo","Passwords must be complex","Security is optional"],"correct":0,"explanation":"Usable security."},
+{"type":"truefalse","prompt":"Security principles sometimes conflict and trade-offs should be recorded.","correct":true,"explanation":"Explicit trade-offs."}]}

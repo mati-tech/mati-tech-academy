@@ -1,0 +1,7 @@
+{"title":"Check yourself: roadmaps and communication","pass_mark":70,"questions":[
+{"type":"single","prompt":"Roadmap initiatives are best framed as:","options":["Tool purchases","Outcomes, such as 'all admin access phishing-resistant'","Vendor names","Ticket counts"],"correct":1,"explanation":"Outcomes, not tools."},
+{"type":"single","prompt":"Executives most need:","options":["Protocol details","Business impact, costs, options and residual risk","Firewall rules","CVE lists"],"correct":1,"explanation":"Decision-making information."},
+{"type":"single","prompt":"Which is an outcome metric?","options":["Number of meetings","% of accounts with phishing-resistant MFA","Number of tools","Slides produced"],"correct":1,"explanation":"Measures results."},
+{"type":"single","prompt":"Why sequence identity before zero trust?","options":["Alphabetical order","Zero trust depends on strong identity","Identity is cheaper","No reason"],"correct":1,"explanation":"Dependencies."},
+{"type":"single","prompt":"Fear-based messaging tends to:","options":["Build lasting support","Lose credibility over time","Be required","Reduce risk"],"correct":1,"explanation":"Use honest ranges."},
+{"type":"truefalse","prompt":"Riding along with a business project such as a cloud migration can fund security improvements.","correct":true,"explanation":"Business timing."}]}

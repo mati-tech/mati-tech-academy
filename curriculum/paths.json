@@ -460,9 +460,7 @@
      "course": "cloud-architecture-and-design"
     },
     {
-     "title": "Security architecture",
-     "division": "cybersecurity",
-     "note": "Coming soon.",
+     "course": "security-architecture",
      "optional": true
     },
     {
@@ -1042,9 +1040,7 @@
      "course": "system-design"
     },
     {
-     "title": "Security architecture",
-     "division": "cybersecurity",
-     "note": "Coming soon.",
+     "course": "security-architecture",
      "optional": true
     },
     {
@@ -2339,9 +2335,7 @@
      "course": "cloud-security"
     },
     {
-     "title": "Security architecture",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "security-architecture"
     },
     {
      "course": "security-governance-risk-and-compliance"
@@ -3468,9 +3462,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Security architecture",
-     "division": "cybersecurity",
-     "note": "Coming soon.",
+     "course": "security-architecture",
      "optional": true
     },
     {

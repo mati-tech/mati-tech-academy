@@ -1,0 +1,7 @@
+{"title":"Check yourself: patterns","pass_mark":70,"questions":[
+{"type":"single","prompt":"A short-lived, scoped presigned URL for downloads is the:","options":["God account","Valet key pattern","Data diode","Bastion"],"correct":1,"explanation":"Limited direct access."},
+{"type":"single","prompt":"Hiding the admin menu in the app for normal users is:","options":["Sufficient","Client-side enforcement (an anti-pattern)","A gatekeeper","Zero trust"],"correct":1,"explanation":"Enforce on the server."},
+{"type":"single","prompt":"'Hard shell, soft centre' describes:","options":["Strong perimeter with a flat, trusted internal network","Strong segmentation","Encrypted disks","Good MFA"],"correct":0,"explanation":"Classic anti-pattern."},
+{"type":"single","prompt":"A one-way data flow from SCADA to the office network is:","options":["Secrets in code","A data diode / one-way transfer pattern","Client-side enforcement","God account"],"correct":1,"explanation":"Protect the critical network."},
+{"type":"single","prompt":"Firewall exceptions should have:","options":["No expiry","Expiry dates and reviews","Shared ownership","Hidden documentation"],"correct":1,"explanation":"Avoid exceptions forever."},
+{"type":"truefalse","prompt":"Presigned URLs valid for a week still fully meet the valet key pattern's intent.","correct":false,"explanation":"Short-lived is essential."}]}

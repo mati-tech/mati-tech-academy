@@ -1,0 +1,7 @@
+{"title":"Check yourself: segmentation","pass_mark":70,"questions":[
+{"type":"single","prompt":"The default rule between zones should be:","options":["Allow all","Deny, with specific allowed conduits","Allow internal only","No rules"],"correct":1,"explanation":"Default deny."},
+{"type":"single","prompt":"Which zone should be the only one allowed to SSH/RDP into servers?","options":["User","Management","Internet","Guest Wi-Fi"],"correct":1,"explanation":"Admin paths."},
+{"type":"single","prompt":"What did the flow check find for 10.1.0.77?","options":["Nothing","A workstation connecting directly to the database","An admin session","Internet traffic"],"correct":1,"explanation":"Policy violation."},
+{"type":"single","prompt":"Micro-segmentation means:","options":["Smaller cables","Fine-grained per-workload traffic control","More VLANs only","Turning off firewalls"],"correct":1,"explanation":"Workload level."},
+{"type":"single","prompt":"Supplier remote access should be:","options":["Full VPN to the whole network","Limited to specific systems, time-limited, through a bastion or ZTNA","Shared passwords","Unmonitored"],"correct":1,"explanation":"Least privilege."},
+{"type":"truefalse","prompt":"Segmentation should be combined with monitoring of actual flows.","correct":true,"explanation":"Find violations."}]}

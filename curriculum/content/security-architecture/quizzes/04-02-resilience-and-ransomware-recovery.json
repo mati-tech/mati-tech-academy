@@ -1,0 +1,7 @@
+{"title":"Check yourself: resilience","pass_mark":70,"questions":[
+{"type":"single","prompt":"The extra '1' in 3-2-1-1-0 stands for:","options":["One admin","One offline or immutable copy","One test per decade","One region"],"correct":1,"explanation":"Attacker-resistant copy."},
+{"type":"single","prompt":"Backup administration should use:","options":["Domain admin accounts","Separate identities with MFA, ideally outside the main domain","Shared passwords","No authentication"],"correct":1,"explanation":"Survive directory compromise."},
+{"type":"single","prompt":"What is usually restored first after a ransomware attack?","options":["Email archive","Identity services (directory, IdP)","Marketing site","File shares"],"correct":1,"explanation":"Everything depends on identity."},
+{"type":"single","prompt":"In the recovery estimate, which system finished last?","options":["Active Directory","The email archive","DNS","Order website"],"correct":1,"explanation":"Lowest priority, large data."},
+{"type":"single","prompt":"Why be careful restoring backups from just before an attack?","options":["They are slower","They may contain the attacker's persistence","They are encrypted","They are illegal"],"correct":1,"explanation":"Dwell time."},
+{"type":"truefalse","prompt":"Recovery runbooks should also exist offline.","correct":true,"explanation":"The wiki may be unavailable."}]}

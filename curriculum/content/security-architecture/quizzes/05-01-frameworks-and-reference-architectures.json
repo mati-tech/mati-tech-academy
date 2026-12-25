@@ -1,0 +1,7 @@
+{"title":"Check yourself: frameworks","pass_mark":70,"questions":[
+{"type":"single","prompt":"SABSA's core idea is:","options":["Buying tools","Tracing business attributes through layers to controls","Only cloud","Penetration testing"],"correct":1,"explanation":"Business-driven traceability."},
+{"type":"single","prompt":"NIST CSF 2.0 added which function to the original five?","options":["Govern","Encrypt","Audit","Patch"],"correct":0,"explanation":"Govern, Identify, Protect, Detect, Respond, Recover."},
+{"type":"single","prompt":"In the trace example, which attribute had the lowest coverage?","options":["Confidential customer data","Available order service (99.95%)","Auditable payments","Recoverable from ransomware"],"correct":3,"explanation":"33%: tested restores and tier-0 isolation missing."},
+{"type":"single","prompt":"An implemented control with no traced requirement should be:","options":["Ignored","Traced to a requirement or retired","Doubled","Hidden"],"correct":1,"explanation":"Orphan control."},
+{"type":"single","prompt":"Reference architectures work best when backed by:","options":["Long PDFs only","Templates, modules and pipelines (paved roads)","Nothing","Verbal advice"],"correct":1,"explanation":"Make secure easy."},
+{"type":"truefalse","prompt":"FSTEC orders define mandatory controls for certain Russian systems.","correct":true,"explanation":"For example Orders 17, 21, 239."}]}

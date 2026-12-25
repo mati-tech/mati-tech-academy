@@ -1,0 +1,7 @@
+{"title":"Check yourself: application and API security","pass_mark":70,"questions":[
+{"type":"single","prompt":"Broken object-level authorisation means:","options":["Weak TLS","Users can access other users' objects by changing IDs","Slow APIs","Missing logs"],"correct":1,"explanation":"Top API risk."},
+{"type":"single","prompt":"Fine-grained checks like 'does this user own this order?' belong in:","options":["The CDN","The service handling the request","The browser","DNS"],"correct":1,"explanation":"Gateway can't know ownership."},
+{"type":"single","prompt":"For browser apps, a safer token pattern is:","options":["Tokens in localStorage","A backend-for-frontend with HttpOnly cookies","Implicit flow","Long-lived tokens in URLs"],"correct":1,"explanation":"Keep tokens server-side."},
+{"type":"single","prompt":"RFC 9700 (OAuth security BCP) recommends:","options":["The implicit flow","Short-lived tokens and refresh token rotation","Sharing client secrets","No PKCE"],"correct":1,"explanation":"Modern best practice."},
+{"type":"single","prompt":"Signed artefacts and provenance in CI help ensure:","options":["Faster builds","Only trusted, CI-built artefacts run in production","More tests","Smaller images"],"correct":1,"explanation":"Supply chain integrity."},
+{"type":"truefalse","prompt":"Non-guessable IDs alone are a sufficient authorisation control.","correct":false,"explanation":"Defence in depth only."}]}
