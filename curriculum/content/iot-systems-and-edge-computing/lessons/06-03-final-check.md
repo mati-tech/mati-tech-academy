@@ -44,7 +44,7 @@ Before the quiz, sketch a cold-chain monitoring system for a food distributor wi
 
 ## Where to go next
 
-- **Courses here:** Embedded Systems Programming, Cloud Architecture and Design, Monitoring and Observability, Network Security and Monitoring, Deep Learning; coming later: Firmware Development, Computer Vision, Security Architecture, Robotics Fundamentals with ROS 2.
+- **Courses here:** Embedded Systems Programming, Cloud Architecture and Design, Monitoring and Observability, Network Security and Monitoring, Deep Learning, Computer Vision, Security Architecture, Robotics Fundamentals with ROS 2; coming later: Firmware Development.
 - **Certifications and programmes:** AWS Certified IoT topics within AWS specialty tracks, Microsoft Azure IoT Developer learning paths, ISA/IEC 62443 Cybersecurity Fundamentals Specialist, Edge Impulse and TinyML courses.
 - **Practice:** build a home or classroom system with an ESP32, Mosquitto, TimescaleDB and Grafana, then add certificates and signed OTA updates.
 

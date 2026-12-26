@@ -10,22 +10,22 @@
 >
 > The repository is **public**. Never write a password, connection string, API key, token or admin password in this file or anywhere in the repo.
 
-Last updated: 2026-12-25, by Claude (Anthropic), working for the owner, Mati.
+Last updated: 2026-12-26, by Claude (Anthropic), working for the owner, Mati.
 
 ---
 
 ## 1. Progress
 
 ```text
-Overall               [█████████▉░░░░░░░░░░]  50 %  done · 50 % left
+Overall               [██████████▉░░░░░░░░░]  54 %  done · 46 % left
 Platform (phases 0–10) [███████▎░░░░░░░░░░░░]  36 %  done · 64 % left
-Course catalogue      [████████████▊░░░░░░░]  64 %  done · 36 % left   (72 of 113 courses built)
+Course catalogue      [██████████████▌░░░░░]  73 %  done · 27 % left   (82 of 113 courses built)
 ```
 
 How the numbers are calculated (recalculate them whenever you change something):
 
 - **Platform** has 12 phases, each worth an equal share (section 3). Finished phases count 1. A partly finished phase counts its estimated fraction: Phase 3 counts 0.3. That gives (4 + 0.3) / 12 = 36 %.
-- **Course catalogue**: courses with full content in `curriculum/content/` divided by all courses the 77 learning paths need. That's 72 built plus 41 planned, so 72 / 113 = 64 %. `python tools/courses_to_build.py` prints both numbers.
+- **Course catalogue**: courses with full content in `curriculum/content/` divided by all courses the 77 learning paths need. That's 82 built plus 31 planned, so 82 / 113 = 73 %. `python tools/courses_to_build.py` prints both numbers.
 - **Overall** is the average of the two, at 50 % each.
 - **Bars**: 20 characters, each worth 5 %. Use █ for every full 5 %, one partial block (▏▎▍▌▋▊▉) for the remainder, and ░ for the rest.
 
@@ -125,9 +125,9 @@ Status key: ✅ done · 🟡 partly done · ⬜ not started. The plan comes from
 - [ ] Legal decision on where Russian students' personal data is stored (152-ФЗ; the data is currently in Frankfurt)
 - [ ] Backups and monitoring routine
 
-### Content track (runs alongside all phases): build every course 🟡 72 / 113
-- [x] 72 courses written in full (35 published; the 37 added from 2026-12-20 to 2026-12-25 wait for Mati to publish them). List in section 6
-- [ ] 41 planned courses still to write. `docs/COURSES_TO_BUILD.md` is the ordered list (regenerate it with the tools in section 4).
+### Content track (runs alongside all phases): build every course 🟡 82 / 113
+- [x] 82 courses written in full (35 published; the 47 added from 2026-12-20 to 2026-12-26 wait for Mati to publish them). List in section 6
+- [ ] 31 planned courses still to write. `docs/COURSES_TO_BUILD.md` is the ordered list (regenerate it with the tools in section 4).
 
 ## 4. How the repository is organised
 
@@ -174,7 +174,7 @@ agent.md                       this file
   Render deploys automatically only when CI is green. If CI fails, fix it straight away.
 - Database changes: add a new file in `app/migrations/` and append it to `MIGRATIONS` in `app/db.py`. Only add tables and columns.
 
-### Building a course (the routine used for all 72 so far)
+### Building a course (the routine used for all 82 so far)
 1. Pick the next course from the top of `docs/COURSES_TO_BUILD.md`. Mati usually asks for two at a time.
 2. Write the outline in `curriculum/courses/<slug>.json`. Fields: `schema` 1, slug, title, division, level, **summary of at most 300 characters**, audience, outcomes, tools, tags, `duration_hours` as `[min, max]`, prerequisites (existing course slugs), sources, and 6 modules of 3 lessons each `{title, objectives, minutes}`. Then `status: "outline"` and `language: "en"`. Copy an existing outline as a template.
 3. Add new skills to `curriculum/skills.json`: append, never reorder, `indent=1`, `ensure_ascii=False`, and a trailing newline. Then write `content/<slug>/skills.json`.
@@ -188,6 +188,7 @@ agent.md                       this file
    - `python tools/fill_outputs/javascript.py <lesson.md>` (runs through Node)
    - `python tools/fill_outputs/react.py <lesson.md>` (```jsx/```tsx blocks rendered with React 19 and react-dom/server through `tsx`; there is no DOM, so interactive behaviour is shown but not run). This filler and `javascript.py` print a note instead of failing when other @@RUN@@ blocks remain for another filler, so run several fillers on one file in turn.
    - `python tools/fill_outputs/c.py <lesson.md>`
+   - `python tools/fill_outputs/kotlin.py <lesson.md>` (```kotlin blocks with a `main`, compiled by the Kotlin compiler inside Gradle's lib folder; kotlinx-coroutines and JUnit 4 are on the classpath; Android-only snippets without @@RUN@@ are left alone)
    - `python tools/fill_outputs/files_and_shell.py <lesson.md>`
    - `python tools/fill_outputs/cpp.py <lesson.md>` (```cpp blocks, g++ -std=c++23 -Wall -Wextra; fails on any warning)
    - `python tools/fill_outputs/postgres.py <lesson.md>` (```sql blocks in a scratch database `lesson_scratch`, recreated per file; each block is a separate psql session; errors and NOTICEs are captured). Needs a local PostgreSQL: the sandbox has PostgreSQL 16 binaries; run `initdb`/`pg_ctl` as a non-root user (for example a `pgrun` user, socket dir under its home, port 5433, trust auth, `shared_preload_libraries='pg_stat_statements'`) and set `PGHOST`, `PGPORT`, `PGUSER` before calling the filler.
@@ -213,22 +214,22 @@ agent.md                       this file
 
 ## 6. What exists today
 
-### Courses built (72; 35 published)
+### Courses built (82; 35 published)
 
 | Area | Courses |
 | --- | --- |
 | Foundations | Computer Fundamentals; Programming Fundamentals with Python; Web Foundations; Networking Fundamentals; Linux Fundamentals; SQL and Database Fundamentals; Introduction to Cybersecurity; Git and Software Development Workflow |
-| Professional skills, testing, product | Communication and Teamwork for Engineers; Software Testing Fundamentals; Performance Testing and Tuning*; Technology Product Management* |
-| Programming | C Programming; C++ Programming*; Data Structures and Algorithms*; JavaScript in Depth; C# Programming; Shell Scripting and Automation; Web APIs with Python and FastAPI; Building Apps with React* |
-| Maths and AI | Linear Algebra for Computing; Mathematics for Machine Learning; Machine Learning Foundations; Deep Learning; Computer Vision*; AI Video Creation; Building Applications with LLMs* |
+| Professional skills, testing, product | Communication and Teamwork for Engineers; Software Testing Fundamentals; Test Automation*; Performance Testing and Tuning*; Technology Product Management* |
+| Programming and apps | C Programming; C++ Programming*; Data Structures and Algorithms*; JavaScript in Depth; C# Programming; Shell Scripting and Automation; Web APIs with Python and FastAPI; Building Apps with React*; Android Development* |
+| Maths and AI | Linear Algebra for Computing; Mathematics for Machine Learning; Artificial Intelligence Foundations*; Machine Learning Foundations; Deep Learning; Computer Vision*; Natural Language Processing*; MLOps: Deploying Machine Learning*; AI Video Creation; Building Applications with LLMs* |
 | Data, management, research | Data Visualisation and Dashboards*; Statistics for Data Analysis*; Data Analysis with pandas*; Scientific Computing with Python*; Agile and Scrum in Practice*; IT Project Management*; Research Methods and Scientific Writing* |
-| Software engineering, architecture, leadership | Object-Oriented Design*; Software Architecture*; Solutions Architecture*; Technical Leadership*; Game Development with a Game Engine*; Computer Graphics and Rendering*; Parallel and High-Performance Computing*; Advanced Database Design and Performance*; Database Administration with PostgreSQL* |
-| Hardware, embedded, IoT | Computer Architecture and Assembly; Embedded Systems Programming; PC Hardware and Troubleshooting; Digital Electronics*; IoT Systems and Edge Computing* |
-| Networking, security | Network Security and Monitoring; Routing and Switching; Network Services and Troubleshooting*; Cloud Security; Identity and Access Management*; Security Operations and Incident Response*; Reverse Engineering Fundamentals*; Secure Coding and Application Security*; Security Governance, Risk and Compliance*; Security Architecture*; Malware Analysis in a Safe Lab*; Digital Forensics* |
+| Software engineering, architecture, leadership | Object-Oriented Design*; Software Architecture*; Solutions Architecture*; Technical Leadership*; Game Development with a Game Engine*; Computer Graphics and Rendering*; AR and VR Development*; Parallel and High-Performance Computing*; Advanced Database Design and Performance*; Database Administration with PostgreSQL* |
+| Hardware, embedded, IoT, robotics, vehicles | Computer Architecture and Assembly; Embedded Systems Programming; PC Hardware and Troubleshooting; Digital Electronics*; IoT Systems and Edge Computing*; Robotics Fundamentals with ROS 2*; Automotive Software Systems* |
+| Networking, security | Network Security and Monitoring; Routing and Switching; Network Services and Troubleshooting*; Cloud Security; Identity and Access Management*; Security Operations and Incident Response*; Reverse Engineering Fundamentals*; Secure Coding and Application Security*; Security Governance, Risk and Compliance*; Security Architecture*; Malware Analysis in a Safe Lab*; Digital Forensics*; Ethical Hacking in Authorised Labs* |
 | Cloud, DevOps | Cloud Fundamentals; Cloud Architecture and Design; Containers with Docker; Kubernetes Fundamentals; Infrastructure as Code; CI/CD Pipelines; Monitoring and Observability; System Design |
-| IT administration | Windows and Active Directory Administration; Storage, Backup and Data Centres*; Help Desk Practice and ITSM*; Managing Devices and Endpoints* |
+| IT administration | Windows and Active Directory Administration; Virtualization Fundamentals*; Storage, Backup and Data Centres*; Help Desk Practice and ITSM*; Managing Devices and Endpoints* |
 
-\* Built between 2026-12-20 and 2026-12-25, not yet published in the app.
+\* Built between 2026-12-20 and 2026-12-26, not yet published in the app.
 
 Most have 18 lessons, 18 quizzes, 6 practice tasks and a capstone. A few early courses differ: Computer Fundamentals has 15 lessons, Git 13, Communication 16 and Linux 16.
 
@@ -238,14 +239,14 @@ Authoring with 11 block types; quizzes; homework with grading; gradebook; announ
 ## 7. Next tasks (in order)
 
 0. **Render is suspended** ("Free Tier Usage Exceeded" since 2026-12-17; 9 free services share the account's free hours). Nothing deploys until Mati frees hours, moves the service or upgrades. Then the import creates the new courses as outlines.
-1. **Ask Mati to publish** the 37 courses built from 2026-12-20 to 2026-12-25 (Teach → Publish course), then confirm on Neon that 72 are published.
+1. **Ask Mati to publish** the 47 courses built from 2026-12-20 to 2026-12-26 (Teach → Publish course), then confirm on Neon that 82 are published.
 2. **Speed**: fix the N+1 query patterns (`/api/catalog` about 148 queries, `/api/skills` about 168, a course page about 35, and the startup import about 1,650 queries even when nothing changed). Batch the queries and skip unchanged courses using a content hash. Also keep Render and Neon in the same region (Frankfurt).
 3. **Courses** (top of `docs/COURSES_TO_BUILD.md`), two at a time:
-   - Ethical hacking in authorised labs
-   - MLOps: deploying machine learning
-   - Natural language processing
-   - Robotics fundamentals with ROS 2
-   - then Test automation, Virtualization fundamentals, and the rest of the list
+   - Big data processing
+   - Blockchain and smart contracts
+   - Building a technology startup
+   - Building financial software
+   - then Building internal developer platforms, Business intelligence and data modelling, Cross-platform apps with Flutter, and the rest of the list
 4. **Phase 3**: in-app review workflow and content versioning, then new block types (math, table, code exercise and poll first).
 5. **Verify the C# course examples** with a real .NET SDK (`dotnet run`). They were written without a compiler and checked by hand only.
 6. Decide with Mati: a separate "Digital Media & Content Creation" school? (AI Video Creation is filed under Artificial Intelligence for now.)
@@ -282,6 +283,16 @@ Authoring with 11 block types; quizzes; homework with grading; gradebook; announ
   - Database Administration with PostgreSQL: real PostgreSQL 16 runs, including PITR and streaming replication on throwaway local clusters; pgaudit, PgBouncer, Patroni and pgBackRest weren't available, so their configuration follows the official docs.
   - Digital Forensics: no Sleuth Kit, Autopsy, Volatility, Wireshark or Windows artefacts; ext4 images (mkfs.ext4 -d, debugfs), carving, process memory via /proc, pcap parsing and log/SQLite analyses are real Python runs on synthetic evidence.
   - Data Structures and Algorithms: all examples ran; timings are noisy.
+  - Ethical Hacking in Authorised Labs: no nmap, Metasploit, Burp or real targets; port scans, service banners, injection and privilege-escalation checks ran in Python against local throwaway services only.
+  - MLOps: no MLflow, FastAPI, Docker daemon or cloud; scikit-learn pipelines, joblib artefacts, a Starlette serving app (TestClient), drift statistics and canary logic ran.
+  - Natural Language Processing: no torch, transformers or nltk; scikit-learn, BM25, BPE, word vectors (PPMI/SVD) and evaluation ran; transformer fine-tuning code is shown but not run.
+  - Robotics Fundamentals with ROS 2: no ROS 2 or Gazebo; ROS 2 Python nodes, launch files and URDF are shown but not run; kinematics, PID, Kalman and particle filters, A* and lidar processing ran in NumPy.
+  - Test Automation: Playwright with Chromium and pytest ran for real against local pages and a Starlette API; no Selenium Grid, Appium or CI runners.
+  - Virtualization Fundamentals: no KVM/QEMU (no nested VT-x), libvirt, VMware, Hyper-V or Proxmox; namespaces (unshare) and cgroup v1 memory and CPU limits ran for real; the rest are Python models and calculations.
+  - AR and VR Development: no headset, engine or WebXR runtime; ArUco detection and PnP pose (OpenCV), quaternions, projections, RANSAC, filters, frame-timing and fairness calculations ran; Unity/OpenXR/WebXR code is shown but not run.
+  - Android Development: no Android SDK, emulator or Compose; Kotlin examples compiled and ran with the Kotlin 2.0.21 compiler bundled with Gradle (new filler `tools/fill_outputs/kotlin.py`, with kotlinx-coroutines 1.6.4 and JUnit 4 on the classpath); Compose, Room, Retrofit and WorkManager code is shown but not run (their SQL and HTTP behaviour was run with SQLite and the JDK HTTP server).
+  - Artificial Intelligence Foundations: all examples ran (search, games, CSPs, logic, Bayes nets, scikit-learn, a NumPy network, Q-learning).
+  - Automotive Software Systems: no CAN hardware, SocketCAN vcan (no root module loading), AUTOSAR stack or HIL rig; CAN framing with CRC and stuffing, UDS/ISO-TP, SOME/IP headers, AES-CMAC SecOC, Ed25519 OTA, scheduling analysis, a gcc-compiled fixed-point controller and generated C code ran.
 - The Render service is suspended for exceeding free-tier hours (since 2026-12-17). See section 7.
 - `tests/test_curriculum.py` asserts the exact number of paths (77). Update it when you add or remove a path.
 
@@ -297,6 +308,23 @@ Newest first. Every agent adds an entry for every task.
 - Not verified or left open:
 - Next:
 ```
+
+### 2026-12-26: Claude: 10 more courses (fourth batch)
+- What I did: Mati asked for 10 more courses. Built the next 10 from `docs/COURSES_TO_BUILD.md`, each with 18 lessons, 18 quizzes (15 in the final one), 6 practice tasks, a capstone and 3 new skills:
+  - Ethical Hacking in Authorised Labs (`ethical-hacking-in-authorised-labs`, key `pentest`, 466f443)
+  - MLOps: Deploying Machine Learning (`mlops-deploying-machine-learning`, `mlops`, fb023ea)
+  - Natural Language Processing (`natural-language-processing`, `nlp`, 6d53f41)
+  - Robotics Fundamentals with ROS 2 (`robotics-fundamentals-with-ros-2`, `robotics`, 5194eb9)
+  - Test Automation (`test-automation`, `test-auto`, a9f34f5)
+  - Virtualization Fundamentals (`virtualization-fundamentals`, `virtualization`, 73a8069)
+  - AR and VR Development (`ar-and-vr-development`, `arvr`, ed34a24)
+  - Android Development (`android-development`, `android`, 1dc5b50), plus the new Kotlin output filler `tools/fill_outputs/kotlin.py`
+  - Artificial Intelligence Foundations (`artificial-intelligence-foundations`, `ai`, efbf2c5)
+  - Automotive Software Systems (`automotive-software-systems`, `auto`, 025c975)
+  - Updated two older "Where to go next" lines (IoT, Security GRC) that still called now-built courses "coming later". Updated progress, section 6, next tasks and section 8 in this commit.
+- Checked: validator and 22 tests after every course; CI green for every course commit checked so far (see the commit after this entry for the last ones). Every example ran here with real output (Python, C, Kotlin, real namespaces and cgroups, Playwright), and prose and quiz answers were corrected wherever outputs differed from the first draft. Current facts were checked on the web (Play target API 36 from 31 August 2026, the 12-tester closed test, EU AI Act timing kept general, Nair et al. VR identification figures, source URLs).
+- Not verified or left open: see section 8 (no ROS 2, torch/transformers, MLflow, nmap, KVM, Android SDK, headsets, CAN hardware). Render is still suspended, so nothing is imported yet; 47 unpublished courses wait for Mati after the next deploy.
+- Next: Big data processing, Blockchain and smart contracts, Building a technology startup, Building financial software; the N+1 query fix.
 
 ### 2026-12-25: Claude: 10 more courses (third batch)
 - What I did: Mati asked for 10 more courses. Built the next 10 from `docs/COURSES_TO_BUILD.md`, each with 18 lessons, 18 quizzes (15 in the final one), 6 practice tasks, a capstone and 3 new skills:

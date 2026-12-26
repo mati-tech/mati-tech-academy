@@ -43,7 +43,7 @@ Before the quiz, sketch a programme for a 1,000-person private clinic network in
 
 ## Where to go next
 
-- **Courses here:** Security Operations and Incident Response, Identity and Access Management, Cloud Security, Secure Coding and Application Security, IT Project Management, Communication and Teamwork for Engineers; coming later: Security Architecture.
+- **Courses here:** Security Operations and Incident Response, Identity and Access Management, Cloud Security, Secure Coding and Application Security, IT Project Management, Communication and Teamwork for Engineers, Security Architecture.
 - **Certifications:** ISO/IEC 27001 Lead Implementer or Lead Auditor, ISACA CISM, CRISC and CISA, (ISC)² CISSP and CGRC, IAPP CIPP/E and CIPM for privacy.
 - **Practice:** run a gap assessment of a club, small business or non-profit (with permission) against CIS IG1 and write them a one-year roadmap.
 
