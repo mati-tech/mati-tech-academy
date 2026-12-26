@@ -1,0 +1,7 @@
+{"title":"Check yourself: AR, VR and MR","pass_mark":70,"questions":[
+{"type":"single","prompt":"Virtual reality:","options":["Replaces the user's surroundings with a virtual environment","Adds labels to the real world only","Is a flat screen app","Needs no tracking"],"correct":0,"explanation":"Fully virtual end of the continuum."},
+{"type":"single","prompt":"6DoF tracking includes:","options":["Three position and three orientation axes","Only rotation","Only position","Eye colour"],"correct":0,"explanation":"Six degrees of freedom."},
+{"type":"single","prompt":"Video passthrough shows the real world:","options":["Through headset cameras","Through transparent lenses","Not at all","Only in audio"],"correct":0,"explanation":"Video see-through."},
+{"type":"single","prompt":"In the example, headsets had fewer pixels per degree than a phone because:","options":["They spread pixels over a much wider field of view","They have no pixels","Phones are curved","Lenses add pixels"],"correct":0,"explanation":"Wide FOV."},
+{"type":"single","prompt":"20/20 vision corresponds to roughly:","options":["60 pixels per degree","6 pixels per degree","600 pixels per degree","1 pixel per degree"],"correct":0,"explanation":"One arcminute."},
+{"type":"truefalse","prompt":"OpenXR is an open standard API for XR devices.","correct":true,"explanation":"From Khronos."}]}

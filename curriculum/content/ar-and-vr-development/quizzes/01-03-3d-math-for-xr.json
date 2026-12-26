@@ -1,0 +1,7 @@
+{"title":"Check yourself: 3D math for XR","pass_mark":70,"questions":[
+{"type":"single","prompt":"A pose consists of:","options":["A position and an orientation","Only a position","A colour and a size","A frame rate"],"correct":0,"explanation":"Rigid transform."},
+{"type":"single","prompt":"world_from_controller equals:","options":["world_from_rig x rig_from_controller","rig_from_controller x world_from_rig","controller_from_world x world_from_rig","world_from_rig + controller_from_rig"],"correct":0,"explanation":"Inner names match."},
+{"type":"single","prompt":"Quaternions are preferred over Euler angles because they:","options":["Avoid gimbal lock and interpolate smoothly","Use fewer numbers than any other method","Are always left-handed","Need no normalisation"],"correct":0,"explanation":"Slerp, no gimbal lock."},
+{"type":"single","prompt":"In the example, swapping two rotations:","options":["Gave a different forward vector","Gave the same result","Caused an error","Removed the rotation"],"correct":0,"explanation":"Rotations don't commute."},
+{"type":"single","prompt":"Which uses a left-handed, Y-up coordinate system?","options":["Unity","OpenXR","WebXR","All of these"],"correct":0,"explanation":"OpenXR and WebXR are right-handed."},
+{"type":"truefalse","prompt":"The quaternions q and -q represent the same rotation.","correct":true,"explanation":"Double cover."}]}

@@ -2825,9 +2825,7 @@
      "course": "game-development-with-a-game-engine"
     },
     {
-     "title": "AR and VR development",
-     "division": "ar-vr-spatial-computing",
-     "note": "Coming soon."
+     "course": "ar-and-vr-development"
     }
    ]
   },

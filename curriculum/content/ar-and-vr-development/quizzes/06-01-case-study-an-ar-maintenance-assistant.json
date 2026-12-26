@@ -1,0 +1,7 @@
+{"title":"Check yourself: AR maintenance case study","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why was a head-worn device chosen over tablets?","options":["Technicians need both hands for tools","Tablets have no cameras","Headsets are cheaper","Tablets can't run apps"],"correct":0,"explanation":"Hands-free work."},
+{"type":"single","prompt":"Model tracking registers content using:","options":["The machine's CAD model","GPS","The user's voice","Room temperature"],"correct":0,"explanation":"Precise over a large object."},
+{"type":"single","prompt":"In the example, the largest benefit was for:","options":["New technicians","Experienced technicians","Managers","No one"],"correct":0,"explanation":"AR closes the experience gap."},
+{"type":"single","prompt":"Why report a bootstrap confidence interval?","options":["To show the uncertainty of the saving with a small sample","To make numbers larger","Because it's required by OpenXR","To hide errors"],"correct":0,"explanation":"Honest results."},
+{"type":"single","prompt":"Voice commands failed in loud areas, so the team:","options":["Added a wrist-tap gesture","Removed all input","Raised the volume","Used head-locked text"],"correct":0,"explanation":"Alternative input."},
+{"type":"truefalse","prompt":"Counterbalancing the order of paper and AR conditions reduces learning effects.","correct":true,"explanation":"Order effects cancel out."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: passthrough, occlusion and lighting","pass_mark":70,"questions":[
+{"type":"single","prompt":"Optical see-through displays:","options":["Can only add light to the real view","Can draw solid black","Show camera images","Have no field of view limits"],"correct":0,"explanation":"Dark content looks transparent."},
+{"type":"single","prompt":"Depth-based occlusion hides a virtual pixel when:","options":["The real surface is closer than the virtual one","The virtual surface is closer","The pixel is bright","Always"],"correct":0,"explanation":"Depth comparison."},
+{"type":"single","prompt":"In the example, with depth most remaining errors were:","options":["At the edges of the person","In the middle of the wall","Everywhere equally","Outside the box"],"correct":0,"explanation":"Depth is unreliable at edges."},
+{"type":"single","prompt":"Soft blending at edges:","options":["Reduces visible edge errors by fading opacity over a depth range","Removes occlusion","Increases flicker","Changes the box's colour"],"correct":0,"explanation":"Trade crispness for stability."},
+{"type":"single","prompt":"What most helps a virtual object look grounded?","options":["A contact shadow on the real floor","A brighter material","A larger size","A lower frame rate"],"correct":0,"explanation":"Shadows anchor objects."},
+{"type":"truefalse","prompt":"Runtimes can estimate ambient light and environment reflections from the camera.","correct":true,"explanation":"ARCore and ARKit provide this."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: tracking and pose","pass_mark":70,"questions":[
+{"type":"single","prompt":"Inside-out tracking uses:","options":["Cameras on the device looking at the world","External base stations only","GPS only","Manual input"],"correct":0,"explanation":"Standard on standalone headsets and phones."},
+{"type":"single","prompt":"PnP needs:","options":["Known 3D points, their image positions and camera intrinsics","Only a colour image","An IMU only","A depth map only"],"correct":0,"explanation":"2D-3D correspondences."},
+{"type":"single","prompt":"In the example, as the marker moved farther away:","options":["Pose errors grew","Pose errors fell","Errors stayed the same","The marker got bigger"],"correct":0,"explanation":"Fewer pixels."},
+{"type":"single","prompt":"The IMU in visual-inertial tracking provides:","options":["Fast motion prediction between camera frames","Absolute position without drift","Colour images","Lighting estimates"],"correct":0,"explanation":"Cameras correct drift."},
+{"type":"single","prompt":"Tracking tends to fail on:","options":["Blank white walls in low light","Textured, well-lit rooms","Slow movement","Bright posters"],"correct":0,"explanation":"Few features."},
+{"type":"truefalse","prompt":"Runtimes predict the pose for the moment the frame will be displayed.","correct":true,"explanation":"Reduces apparent latency."}]}

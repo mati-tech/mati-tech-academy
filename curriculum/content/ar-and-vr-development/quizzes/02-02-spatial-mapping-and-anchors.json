@@ -1,0 +1,7 @@
+{"title":"Check yourself: mapping and anchors","pass_mark":70,"questions":[
+{"type":"single","prompt":"RANSAC finds a plane by:","options":["Repeatedly fitting planes to random point samples and keeping the one with most inliers","Averaging all points","Using only the first three points","Asking the user"],"correct":0,"explanation":"Robust to outliers."},
+{"type":"single","prompt":"In the example, the table plane was recognised as horizontal because:","options":["Its normal pointed almost straight up","It had the most points","It was at height 0","It was vertical"],"correct":0,"explanation":"Normal classification."},
+{"type":"single","prompt":"An anchor:","options":["Keeps a pose attached to a real place as tracking corrects","Is a 3D model format","Is a controller button","Stops the camera"],"correct":0,"explanation":"Maintained by the runtime."},
+{"type":"single","prompt":"Content far from its anchor:","options":["Drifts more because rotation errors grow with distance","Never drifts","Is always hidden","Loads faster"],"correct":0,"explanation":"Keep content near anchors."},
+{"type":"single","prompt":"Before showing persistent content in a new session, the app should:","options":["Wait for relocalisation to succeed","Show it at the origin","Delete the map","Ask for a password"],"correct":0,"explanation":"Otherwise it appears in the wrong place."},
+{"type":"truefalse","prompt":"Room meshes and maps can be privacy-sensitive.","correct":true,"explanation":"They reveal the user's home."}]}

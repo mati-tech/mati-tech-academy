@@ -1,0 +1,7 @@
+{"title":"Check yourself: stereo rendering","pass_mark":70,"questions":[
+{"type":"single","prompt":"Headset per-eye fields of view are usually:","options":["Asymmetric","Exactly symmetric","Identical to a monitor's","90 degrees in all directions"],"correct":0,"explanation":"More to the outside than toward the nose."},
+{"type":"single","prompt":"In the example, disparity was largest for:","options":["Near points and wider IPDs","Distant points","Narrow IPDs","Points behind the user"],"correct":0,"explanation":"Depth cue."},
+{"type":"single","prompt":"Using too small an IPD makes the world look:","options":["Bigger and farther","Like miniatures","Flat","Darker"],"correct":0,"explanation":"Scale perception."},
+{"type":"single","prompt":"Lens distortion is usually corrected by:","options":["The runtime's compositor applying inverse distortion","The user's glasses","Lower frame rates","The app's audio"],"correct":0,"explanation":"After frame submission."},
+{"type":"single","prompt":"Multiview or single-pass instanced rendering:","options":["Renders both eyes with one submission of draw calls","Renders only one eye","Disables stereo","Doubles CPU work"],"correct":0,"explanation":"Efficiency."},
+{"type":"truefalse","prompt":"Showing the same image to both eyes gives correct stereo depth.","correct":false,"explanation":"No disparity."}]}

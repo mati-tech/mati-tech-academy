@@ -61,6 +61,7 @@ EXISTING = {
     "robotics": "robotics-fundamentals-with-ros-2",
     "test-auto": "test-automation",
     "virtualization": "virtualization-fundamentals",
+    "arvr": "ar-and-vr-development",
 }
 
 PLANNED = {

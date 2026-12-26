@@ -1,0 +1,7 @@
+{"title":"Check yourself: input and interaction","pass_mark":70,"questions":[
+{"type":"single","prompt":"The 1€ filter:","options":["Smooths strongly when input is slow and lightly when it's fast","Adds noise","Always uses fixed heavy smoothing","Only works for audio"],"correct":0,"explanation":"Speed-adaptive cutoff."},
+{"type":"single","prompt":"In the example, a single pinch threshold:","options":["Toggled many times as noise crossed it","Was perfect","Never triggered","Needed hysteresis to toggle"],"correct":0,"explanation":"Hysteresis reduces false clicks."},
+{"type":"single","prompt":"The 'Midas touch' problem affects:","options":["Eye gaze selection","Controllers with buttons","Voice in quiet rooms","Direct grabbing"],"correct":0,"explanation":"Everything you look at gets selected."},
+{"type":"single","prompt":"Distant targets for ray interaction should be:","options":["Large, with snapping or assistance","Tiny","Moving","Invisible"],"correct":0,"explanation":"Jitter is magnified with distance."},
+{"type":"single","prompt":"Frequent UI should be placed:","options":["Low and close to avoid arm fatigue","High above the head","Behind the user","Far away"],"correct":0,"explanation":"Gorilla arm."},
+{"type":"truefalse","prompt":"Hand tracking provides haptic feedback like controllers.","correct":false,"explanation":"Use sound and visuals instead."}]}

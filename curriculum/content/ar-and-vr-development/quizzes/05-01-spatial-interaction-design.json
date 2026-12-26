@@ -1,0 +1,7 @@
+{"title":"Check yourself: spatial interaction design","pass_mark":70,"questions":[
+{"type":"single","prompt":"In XR, target size should be designed in terms of:","options":["Angular size at the viewing distance","Pixels on a monitor","Centimetres only","File size"],"correct":0,"explanation":"Distance matters."},
+{"type":"single","prompt":"In the example, a phone-sized 44 mm button at 2 m covered:","options":["About 1.3 degrees","About 15 degrees","About 0.01 degrees","About 45 degrees"],"correct":0,"explanation":"Too small for a jittery ray."},
+{"type":"single","prompt":"Fitts' law says selection time grows with:","options":["The logarithm of distance divided by width","Target colour","Frame rate","Battery level"],"correct":0,"explanation":"Bigger targets are faster."},
+{"type":"single","prompt":"Head-locked UI should be used:","options":["Rarely, for brief notifications","For all menus","For reading long text","For direct-touch panels"],"correct":0,"explanation":"Uncomfortable."},
+{"type":"single","prompt":"A comfortable reading distance for panels is about:","options":["1-2 m","10 cm","10 m","Behind the user"],"correct":0,"explanation":"Vergence comfort."},
+{"type":"truefalse","prompt":"Hover feedback helps users know what they're targeting.","correct":true,"explanation":"Essential with rays and gaze."}]}

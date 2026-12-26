@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "slug": "ar-and-vr-development",
+ "title": "AR and VR Development",
+ "division": "ar-vr-spatial-computing",
+ "level": "intermediate",
+ "summary": "Build augmented and virtual reality applications: perception and comfort, 3D math, tracking and pose estimation, spatial mapping, stereo rendering and frame timing, OpenXR and game engines, interaction design, accessibility, testing, privacy and safety.",
+ "audience": "Developers who know a programming language and some linear algebra, and want to design and build comfortable, performant AR and VR experiences for headsets and phones.",
+ "outcomes": [
+  "Explain how AR, VR and mixed reality systems track, render and display",
+  "Apply 3D transforms, quaternions and projections in XR code",
+  "Estimate pose from camera images and use spatial anchors",
+  "Meet frame-time budgets and avoid discomfort",
+  "Build XR applications with OpenXR, a game engine or WebXR",
+  "Design accessible, safe and privacy-respecting XR experiences"
+ ],
+ "tools": [
+  "Unity or Unreal Engine with OpenXR, or a WebXR-capable browser",
+  "A headset or an ARCore/ARKit phone (optional; simulators work)",
+  "Python with NumPy and OpenCV for the exercises"
+ ],
+ "tags": [
+  "xr",
+  "augmented-reality",
+  "virtual-reality",
+  "openxr",
+  "webxr",
+  "3d"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "csharp-programming",
+  "linear-algebra-for-computing",
+  "game-development-with-a-game-engine"
+ ],
+ "sources": [
+  {
+   "title": "Khronos: OpenXR specification",
+   "url": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html"
+  },
+  {
+   "title": "W3C: WebXR Device API",
+   "url": "https://www.w3.org/TR/webxr/"
+  },
+  {
+   "title": "LaValle: Virtual Reality (free online book)",
+   "url": "https://lavalle.pl/vr/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What AR, VR and mixed reality are",
+     "objectives": [
+      "Distinguish AR, VR and mixed reality",
+      "Describe the parts of an XR system",
+      "Recognise current devices and uses"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Human perception and comfort",
+     "objectives": [
+      "Explain depth cues and field of view",
+      "Describe causes of simulator sickness",
+      "Apply comfort guidelines"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "3D math for XR",
+     "objectives": [
+      "Use transforms between coordinate spaces",
+      "Rotate with quaternions",
+      "Compose head and controller poses"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Tracking and sensing",
+   "lessons": [
+    {
+     "title": "Tracking and pose estimation",
+     "objectives": [
+      "Compare inside-out and outside-in tracking",
+      "Estimate pose from a marker with PnP",
+      "Explain sensor fusion with IMUs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Spatial mapping and anchors",
+     "objectives": [
+      "Detect planes in point clouds",
+      "Use anchors to keep content in place",
+      "Explain relocalisation and drift"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Input and interaction",
+     "objectives": [
+      "Use controllers, hands, gaze and voice",
+      "Implement ray and direct interaction",
+      "Filter noisy input"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Rendering for XR",
+   "lessons": [
+    {
+     "title": "Stereo rendering and lenses",
+     "objectives": [
+      "Build per-eye view and projection matrices",
+      "Explain lens distortion correction",
+      "Handle interpupillary distance"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Performance and frame timing",
+     "objectives": [
+      "Budget frame time at headset refresh rates",
+      "Explain reprojection and foveated rendering",
+      "Profile and reduce rendering cost"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Passthrough, occlusion and lighting",
+     "objectives": [
+      "Composite virtual content with the real world",
+      "Use depth for occlusion",
+      "Match virtual lighting to the scene"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Building XR applications",
+   "lessons": [
+    {
+     "title": "OpenXR and game engines",
+     "objectives": [
+      "Explain the OpenXR application lifecycle",
+      "Set up an XR project in an engine",
+      "Use actions for portable input"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Building a VR experience",
+     "objectives": [
+      "Implement comfortable locomotion",
+      "Build grabbable objects and physics",
+      "Structure a VR scene"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Building an AR experience",
+     "objectives": [
+      "Place content with hit tests",
+      "Build AR on phones and the web",
+      "Handle tracking loss"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Design and quality",
+   "lessons": [
+    {
+     "title": "Spatial interaction design",
+     "objectives": [
+      "Size targets in angular units",
+      "Place UI comfortably",
+      "Give clear feedback"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Accessibility and inclusive XR",
+     "objectives": [
+      "Support seated, one-handed and low-vision use",
+      "Offer comfort options",
+      "Test with diverse users"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Testing, profiling and deployment",
+     "objectives": [
+      "Test XR apps with simulators and devices",
+      "Profile performance on target hardware",
+      "Publish to stores and the web"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: an AR maintenance assistant",
+     "objectives": [
+      "Plan an AR work-instruction app",
+      "Choose tracking and devices",
+      "Measure the results"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Privacy, safety and ethics in XR",
+     "objectives": [
+      "Identify sensitive XR data",
+      "Protect bystanders and users",
+      "Design for physical safety"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan an XR project",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

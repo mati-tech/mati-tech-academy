@@ -352,6 +352,9 @@ def test_real_content_is_valid():
     virtcourse = contents["virtualization-fundamentals"]
     assert len(virtcourse.lessons) == 18 and all(l.quiz for l in virtcourse.lessons) and virtcourse.capstone
     assert sum(1 for l in virtcourse.lessons if l.practice) == 6
+    arvrcourse = contents["ar-and-vr-development"]
+    assert len(arvrcourse.lessons) == 18 and all(l.quiz for l in arvrcourse.lessons) and arvrcourse.capstone
+    assert sum(1 for l in arvrcourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

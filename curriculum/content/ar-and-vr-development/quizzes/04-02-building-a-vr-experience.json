@@ -1,0 +1,7 @@
+{"title":"Check yourself: building VR","pass_mark":70,"questions":[
+{"type":"single","prompt":"The most comfortable artificial locomotion for most users is:","options":["Teleport","Smooth turning","Forced camera motion","Acceleration-based movement"],"correct":0,"explanation":"No visual motion."},
+{"type":"single","prompt":"In the example, teleport arcs landed farthest at about:","options":["45 degrees of pitch","-20 degrees","70 degrees","0 degrees"],"correct":0,"explanation":"Projectile range."},
+{"type":"single","prompt":"Throw velocity from a single frame difference:","options":["Amplifies tracking noise","Is the most accurate","Needs no tracking","Removes spin"],"correct":0,"explanation":"Fit over several frames."},
+{"type":"single","prompt":"Locomotion should move:","options":["The XR rig, not the camera directly","The camera directly","The world origin each frame","The controllers only"],"correct":0,"explanation":"Tracking drives the camera."},
+{"type":"single","prompt":"Valid teleport targets should be:","options":["Walkable surfaces within a maximum distance","Any surface including walls","Only the starting point","Random"],"correct":0,"explanation":"Navigation meshes."},
+{"type":"truefalse","prompt":"In VR, 1 unit should usually equal 1 metre.","correct":true,"explanation":"Real-world scale."}]}

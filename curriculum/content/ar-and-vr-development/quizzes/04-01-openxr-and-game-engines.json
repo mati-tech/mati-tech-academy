@@ -1,0 +1,7 @@
+{"title":"Check yourself: OpenXR and engines","pass_mark":70,"questions":[
+{"type":"single","prompt":"OpenXR is:","options":["A cross-vendor XR API standard from Khronos","A headset brand","A game engine","A 3D model format"],"correct":0,"explanation":"Released 2019."},
+{"type":"single","prompt":"An app should process gameplay input only when the session is:","options":["FOCUSED","IDLE","STOPPING","READY"],"correct":0,"explanation":"VISIBLE means render but no input focus."},
+{"type":"single","prompt":"In the example, opening the system menu changed the state from:","options":["FOCUSED to VISIBLE","VISIBLE to EXITING","IDLE to READY","STOPPING to IDLE"],"correct":0,"explanation":"Input goes to the runtime."},
+{"type":"single","prompt":"Actions with suggested bindings let:","options":["The same code work across controller types","Apps skip rendering","Runtimes ignore input","Only one controller work"],"correct":0,"explanation":"Portable input."},
+{"type":"single","prompt":"Optional features such as hand tracking are enabled through:","options":["OpenXR extensions","Swapchain formats","Texture compression","Audio settings"],"correct":0,"explanation":"Check support and degrade gracefully."},
+{"type":"truefalse","prompt":"xrWaitFrame provides the predicted display time for the frame.","correct":true,"explanation":"Used for pose prediction."}]}

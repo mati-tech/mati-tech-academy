@@ -1,0 +1,7 @@
+{"title":"Check yourself: accessible XR","pass_mark":70,"questions":[
+{"type":"single","prompt":"Seated mode should:","options":["Recalibrate heights so content and UI are reachable","Disable all interaction","Only change colours","Lower the frame rate"],"correct":0,"explanation":"Mobility support."},
+{"type":"single","prompt":"In the example, which item was out of reach for both users?","options":["The floor crate handle","The start button","The side panel","None"],"correct":0,"explanation":"Below 0.35 m."},
+{"type":"single","prompt":"White text over a sunlit wall in passthrough:","options":["Fails the contrast minimum","Always meets it","Has infinite contrast","Doesn't matter"],"correct":0,"explanation":"Use a backplate."},
+{"type":"single","prompt":"Captions in XR should ideally:","options":["Appear in the scene and show the speaker's direction","Be absent","Be head-locked and tiny","Only appear in menus"],"correct":0,"explanation":"Spatial captions."},
+{"type":"single","prompt":"A good alternative to physical crouching is:","options":["A height-adjust or crouch action","Making users kneel","Removing the task","Smaller text"],"correct":0,"explanation":"Mobility alternative."},
+{"type":"truefalse","prompt":"Colour alone is sufficient to show status in XR UI.","correct":false,"explanation":"Add shape, text or sound."}]}

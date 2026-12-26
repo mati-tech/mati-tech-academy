@@ -1909,5 +1909,26 @@
   "school": "virtualization-containers",
   "description": "Operates virtual platforms with high availability, live migration, capacity planning, security, backups and containers.",
   "evidence": "Plans capacity, HA and backups for a virtual cluster."
+ },
+ {
+  "slug": "xr-spatial-foundations",
+  "name": "XR spatial foundations",
+  "school": "ar-vr-spatial-computing",
+  "description": "Applies 3D transforms, quaternions and perception and comfort principles to augmented and virtual reality.",
+  "evidence": "Computes poses and designs comfortable XR scenes."
+ },
+ {
+  "slug": "xr-tracking-rendering",
+  "name": "XR tracking and rendering",
+  "school": "ar-vr-spatial-computing",
+  "description": "Estimates pose, maps spaces, renders stereo views within frame budgets and composites virtual content with the real world.",
+  "evidence": "Estimates pose from images and profiles XR rendering."
+ },
+ {
+  "slug": "xr-application-development",
+  "name": "XR application development",
+  "school": "ar-vr-spatial-computing",
+  "description": "Builds accessible, safe AR and VR applications with OpenXR, game engines or WebXR, and tests and deploys them.",
+  "evidence": "Builds and tests an AR or VR application."
  }
 ]

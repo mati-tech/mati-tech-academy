@@ -1,0 +1,7 @@
+{"title":"Check yourself: testing and deployment","pass_mark":70,"questions":[
+{"type":"single","prompt":"Recorded input replay lets you:","options":["Re-run real interactions as automated tests","Skip all testing","Increase frame rate","Publish to stores"],"correct":0,"explanation":"Repeatable scenarios."},
+{"type":"single","prompt":"In the example, release candidate 1 failed because:","options":["Spikes pushed p99 and missed frames over the limits","Its median was too high","The replay test failed","It was too small"],"correct":0,"explanation":"Median looked fine."},
+{"type":"single","prompt":"WebXR requires the site to be served over:","options":["HTTPS","FTP","Plain HTTP only","Bluetooth"],"correct":0,"explanation":"Secure context."},
+{"type":"single","prompt":"Performance tests for a standalone headset app should run:","options":["On the target device","Only in the editor","On a phone emulator","Not at all"],"correct":0,"explanation":"Real hardware."},
+{"type":"single","prompt":"A comfort questionnaire used in play-testing is:","options":["The Simulator Sickness Questionnaire","WCAG","OpenXR","glTF"],"correct":0,"explanation":"Measures discomfort."},
+{"type":"truefalse","prompt":"Store technical requirements are best read only after the app is finished.","correct":false,"explanation":"Read them early."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: perception and comfort","pass_mark":70,"questions":[
+{"type":"single","prompt":"A main cause of VR sickness is:","options":["Conflict between visual motion and the inner ear","Bright colours","Spatial audio","Large text"],"correct":0,"explanation":"Visual-vestibular conflict."},
+{"type":"single","prompt":"In the example, at 20 ms latency a 200 deg/s head turn gives an image error of about:","options":["4 degrees","0.4 degrees","40 degrees","No error"],"correct":0,"explanation":"200 x 0.02."},
+{"type":"single","prompt":"Vergence-accommodation conflict is worst for content that is:","options":["Very close to the user","At the focal distance","Far away","Behind the user"],"correct":0,"explanation":"Large diopter mismatch."},
+{"type":"single","prompt":"A comfort option for locomotion is:","options":["Teleport and snap turning","Automatic camera rotation","Camera shake","Lower frame rate"],"correct":0,"explanation":"User-controlled, discrete motion."},
+{"type":"single","prompt":"A vignette during smooth motion:","options":["Narrows the peripheral view to reduce vection","Adds colour","Increases latency","Removes the floor"],"correct":0,"explanation":"Less peripheral motion."},
+{"type":"truefalse","prompt":"Dropped frames are acceptable in VR as long as the average frame rate is high.","correct":false,"explanation":"Keep a stable rate at the refresh rate."}]}

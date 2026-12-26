@@ -1,0 +1,7 @@
+{"title":"Check yourself: privacy, safety and ethics","pass_mark":70,"questions":[
+{"type":"single","prompt":"Nair et al. identified VR users from:","options":["Head and hand motion data","Their usernames","Room lighting","Store purchases"],"correct":0,"explanation":"94.33% of 55,541 users from 100 s."},
+{"type":"single","prompt":"In the example, coarsening features:","options":["Reduced re-identification but also usefulness","Increased re-identification","Had no effect","Made data identical"],"correct":0,"explanation":"Privacy trade-off."},
+{"type":"single","prompt":"A privacy-preserving way to compute workout statistics is to:","options":["Process on the device and upload aggregates with consent","Upload raw motion streams","Share data with advertisers","Store everything forever"],"correct":0,"explanation":"Minimise and aggregate."},
+{"type":"single","prompt":"Bystander privacy in AR can be protected by:","options":["Recording indicators and blurring faces","Hiding the recording light","Uploading all video","Disabling consent"],"correct":0,"explanation":"Visible indicators."},
+{"type":"single","prompt":"Social VR safety features include:","options":["Personal space bubbles, mute, block and reporting","Higher frame rates","Larger text","Teleport arcs"],"correct":0,"explanation":"Harassment protection."},
+{"type":"truefalse","prompt":"Eye-tracking data is harmless and needs no consent.","correct":false,"explanation":"It reveals attention and possibly health."}]}

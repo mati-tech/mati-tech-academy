@@ -1,0 +1,7 @@
+{"title":"Check yourself: building AR","pass_mark":70,"questions":[
+{"type":"single","prompt":"A hit test returns:","options":["Where a ray meets detected real-world geometry","The phone's battery level","A 3D model","The user's identity"],"correct":0,"explanation":"Used for placement."},
+{"type":"single","prompt":"In the example, a tap near the top of the screen:","options":["Did not reach the table plane","Hit the table centre","Hit the floor","Crashed the app"],"correct":0,"explanation":"Ray at or above the plane."},
+{"type":"single","prompt":"Why check the plane's polygon?","options":["The infinite plane extends beyond the detected surface","Polygons are faster","To change colour","It's optional decoration"],"correct":0,"explanation":"Avoid mid-air placement."},
+{"type":"single","prompt":"When tracking is limited, the app should:","options":["Freeze or hide content and tell users why","Keep placing content","Increase the frame rate","Delete anchors"],"correct":0,"explanation":"Graceful handling."},
+{"type":"single","prompt":"In WebXR, AR content placed on select is kept in place by:","options":["Creating an anchor from the hit result","Storing screen coordinates","Using localStorage","Reloading the page"],"correct":0,"explanation":"Anchors module."},
+{"type":"truefalse","prompt":"A coaching overlay helps users scan surfaces before placement.","correct":true,"explanation":"Initialising state."}]}

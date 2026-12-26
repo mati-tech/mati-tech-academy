@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance and frame timing","pass_mark":70,"questions":[
+{"type":"single","prompt":"The frame budget at 90 Hz is about:","options":["11.1 ms","16.7 ms","8.3 ms","33 ms"],"correct":0,"explanation":"1000 / 90."},
+{"type":"single","prompt":"Reprojection corrects well for:","options":["Head rotation","Moving objects","Animations","Close geometry under head translation"],"correct":0,"explanation":"Rotation only, largely."},
+{"type":"single","prompt":"In the example, foveated rendering:","options":["Reduced pixel-shading cost and missed frames at 90 Hz","Made frames slower","Had no effect","Removed spikes completely"],"correct":0,"explanation":"High foveation brought 90 Hz to about 2% missed frames."},
+{"type":"single","prompt":"Why watch p99 frame times?","options":["Rare spikes cause the judder users notice","Averages are always enough","p99 is the median","It measures battery"],"correct":0,"explanation":"Missed frames."},
+{"type":"single","prompt":"Judder after 20 minutes on a standalone headset suggests:","options":["Thermal throttling","Wrong IPD","Network lag","Too few anchors"],"correct":0,"explanation":"Clocks drop when hot."},
+{"type":"truefalse","prompt":"Profiling in the editor on a powerful PC is enough for a standalone headset app.","correct":false,"explanation":"Profile on the device."}]}
