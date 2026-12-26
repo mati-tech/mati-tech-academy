@@ -1,0 +1,16 @@
+{"title":"Final quiz: Test Automation","pass_mark":70,"questions":[
+{"type":"single","prompt":"The test pyramid recommends having the most tests at:","options":["The unit level","The UI level","The manual level","The production level"],"correct":0,"explanation":"Lesson 1.1."},
+{"type":"single","prompt":"Automation pays off fastest for checks that are:","options":["Frequent and high-risk","One-off","Low-risk and rarely run","Visual judgements"],"correct":0,"explanation":"Lesson 1.2."},
+{"type":"single","prompt":"pytest fixtures provide:","options":["Reusable setup and teardown injected by name","Test reports","Browser automation","Mutation scores"],"correct":0,"explanation":"Lesson 1.3."},
+{"type":"single","prompt":"An API test for another user's resource should expect:","options":["403 or 404, not the data","200 with the data","500","A redirect"],"correct":0,"explanation":"Lesson 2.1."},
+{"type":"single","prompt":"Tests that pass together but fail alone usually:","options":["Depend on shared state from other tests","Have a syntax error","Are too fast","Are mutation tests"],"correct":0,"explanation":"Lesson 2.2."},
+{"type":"single","prompt":"Consumer-driven contracts are verified:","options":["In the provider's pipeline against its real implementation","Only in production","By the UI team","Manually once a year"],"correct":0,"explanation":"Lesson 2.3."},
+{"type":"single","prompt":"The most resilient Playwright locators use:","options":["Roles, labels and accessible names","CSS paths","XPath positions","Generated classes"],"correct":0,"explanation":"Lesson 3.1."},
+{"type":"single","prompt":"Page objects mainly:","options":["Put locators and actions in one place per page","Store test data","Run tests in parallel","Generate reports"],"correct":0,"explanation":"Lesson 3.2."},
+{"type":"single","prompt":"The best fix for timing-related flakiness is:","options":["Condition-based waiting instead of fixed sleeps","Longer sleeps","Automatic retries only","Deleting assertions"],"correct":0,"explanation":"Lesson 3.3."},
+{"type":"single","prompt":"Shrinking in property-based testing:","options":["Reduces a failing input to a minimal example","Speeds up CI","Removes tests","Compresses logs"],"correct":0,"explanation":"Lesson 4.1."},
+{"type":"single","prompt":"A surviving mutant indicates:","options":["Behaviour no test checks","A flaky test","Full coverage","A passing build"],"correct":0,"explanation":"Lesson 4.2."},
+{"type":"single","prompt":"An input with only a placeholder fails accessibility because:","options":["Placeholders aren't labels","It's too small","It has no colour","It's an email field"],"correct":0,"explanation":"Lesson 4.3."},
+{"type":"single","prompt":"Sharding by recorded duration:","options":["Balances shards so wall time approaches total/shards","Always doubles time","Requires shared accounts","Ignores slow tests"],"correct":0,"explanation":"Lesson 5.1."},
+{"type":"single","prompt":"Feature flags with hashed user buckets ensure:","options":["Stable experiences as rollout percentages grow","Random experiences per request","No monitoring is needed","Faster tests"],"correct":0,"explanation":"Lesson 5.3."},
+{"type":"truefalse","prompt":"A suite with frequent flaky failures can cost more than it saves.","correct":true,"explanation":"Lesson 6.2."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: leading test automation","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the model, why did the neglected (10% flaky) suite never pay off?","options":["Investigating false alarms ate the savings","It was cheaper to build","It ran faster","It had more tests"],"correct":0,"explanation":"Flakiness has a real cost."},
+{"type":"single","prompt":"Who should usually own unit and API tests?","options":["The team that owns the code","A separate automation team","External contractors only","Nobody"],"correct":0,"explanation":"Ownership with the code."},
+{"type":"single","prompt":"A common automation failure pattern is:","options":["Automating the manual checklist one-to-one through the UI","Using bug history","Measuring escaped defects","Reviewing test code"],"correct":0,"explanation":"Rethink levels."},
+{"type":"single","prompt":"A business case should include:","options":["Build, maintenance, compute and investigation costs","Only build costs","Only benefits","Tool prices only"],"correct":0,"explanation":"Honest costs."},
+{"type":"single","prompt":"After automation, testers' work should shift towards:","options":["Strategy, exploratory testing, tooling and coaching","Doing nothing","Only manual regression","Only writing reports"],"correct":0,"explanation":"Higher-value work."},
+{"type":"truefalse","prompt":"Automation removes the need for exploratory testing.","correct":false,"explanation":"Humans still explore."}]}

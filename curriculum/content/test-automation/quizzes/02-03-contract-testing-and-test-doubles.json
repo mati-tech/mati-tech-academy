@@ -1,0 +1,7 @@
+{"title":"Check yourself: contracts and test doubles","pass_mark":70,"questions":[
+{"type":"single","prompt":"A fake is:","options":["A simplified working implementation, such as an in-memory repository","A canned answer only","A call recorder","Production code"],"correct":0,"explanation":"Works, but simpler."},
+{"type":"single","prompt":"In the example, provider v2 broke the contract because:","options":["The 'available' field moved and became a string","The status code was 500","The path changed","It added a field"],"correct":0,"explanation":"Consumer relied on it."},
+{"type":"single","prompt":"Where does the provider run consumer contracts?","options":["In its own CI, against its real implementation","Only in production","In the consumer's browser","Nowhere"],"correct":0,"explanation":"Catch breaks before release."},
+{"type":"single","prompt":"Mocks are best used to verify:","options":["Important interactions, such as sending a notification","Every internal method call","Database schemas","Page layouts"],"correct":0,"explanation":"Avoid over-specifying."},
+{"type":"single","prompt":"A contract should list:","options":["Only the fields and behaviour the consumer relies on","Every field the provider returns","The provider's source code","Nothing"],"correct":0,"explanation":"Leave freedom to change."},
+{"type":"truefalse","prompt":"Over-mocking can make tests pass even when the system is broken.","correct":true,"explanation":"Doubles can lie."}]}

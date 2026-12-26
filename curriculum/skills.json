@@ -1867,5 +1867,26 @@
   "school": "robotics-embedded-systems",
   "description": "Estimates robot state with odometry and Kalman filters, processes lidar, builds maps, plans paths and localises robots.",
   "evidence": "Makes a simulated robot map, localise and navigate to goals."
+ },
+ {
+  "slug": "test-automation-frameworks",
+  "name": "Test automation frameworks and strategy",
+  "school": "software-engineering",
+  "description": "Designs risk-based automation strategies and builds maintainable pytest frameworks with fixtures, data and test doubles.",
+  "evidence": "Builds a structured, maintainable automated test suite."
+ },
+ {
+  "slug": "ui-api-test-automation",
+  "name": "API and UI test automation",
+  "school": "software-engineering",
+  "description": "Automates API, contract and Playwright browser tests with resilient locators and page objects, and fixes flaky tests.",
+  "evidence": "Automates reliable API and browser tests for an application."
+ },
+ {
+  "slug": "test-pipeline-quality",
+  "name": "Test pipelines and quality engineering",
+  "school": "software-engineering",
+  "description": "Strengthens suites with property-based, mutation, visual and accessibility testing and runs, reports and scales them in CI and production.",
+  "evidence": "Runs a parallel test pipeline with quality gates and reports."
  }
 ]

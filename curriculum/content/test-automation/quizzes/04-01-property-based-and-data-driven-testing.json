@@ -1,0 +1,7 @@
+{"title":"Check yourself: property-based testing","pass_mark":70,"questions":[
+{"type":"single","prompt":"A property-based test states:","options":["A rule that must hold for all inputs","One specific example","The implementation again","A UI flow"],"correct":0,"explanation":"Tools generate inputs."},
+{"type":"single","prompt":"In the example, the property found that:","options":["Fixed discounts larger than the total made it negative","Percent discounts never work","Totals were always correct","The formatter was wrong"],"correct":0,"explanation":"Missing clamp."},
+{"type":"single","prompt":"Shrinking:","options":["Simplifies a failing input to a minimal example","Makes tests faster","Removes tests","Compresses reports"],"correct":0,"explanation":"Easy to understand."},
+{"type":"single","prompt":"decode(encode(x)) == x is an example of:","options":["A round-trip property","A mock","A flaky test","Mutation testing"],"correct":0,"explanation":"Common property type."},
+{"type":"single","prompt":"Which Python library provides property-based testing?","options":["Hypothesis","Playwright","Pact","Locust"],"correct":0,"explanation":"With generators and shrinking."},
+{"type":"truefalse","prompt":"Failing examples found by property tests should be kept as regression tests.","correct":true,"explanation":"Hypothesis stores them automatically."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: API test automation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Compared with UI tests, API tests are usually:","options":["Faster and more stable","Slower and more brittle","Identical","Impossible to automate"],"correct":0,"explanation":"No browser or locators."},
+{"type":"single","prompt":"Paying for an already paid order should return:","options":["409 Conflict","200 OK","401 Unauthorized","500"],"correct":0,"explanation":"State rule in the example."},
+{"type":"single","prompt":"Requesting another user's order returned 404 because:","options":["The API hides resources the user doesn't own","The order didn't exist","The server crashed","Authentication failed"],"correct":0,"explanation":"Authorisation check."},
+{"type":"single","prompt":"Why check the exact set of fields in a response?","options":["To catch accidental leaks of internal fields","To make tests slower","It's required by HTTP","To test the network"],"correct":0,"explanation":"Data exposure."},
+{"type":"single","prompt":"Schema validation checks:","options":["Required fields and types in responses","Server CPU","UI layout","Password strength"],"correct":0,"explanation":"Structure of data."},
+{"type":"truefalse","prompt":"Testing only the happy path is enough for APIs.","correct":false,"explanation":"Errors, auth and edge cases matter."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: Playwright","pass_mark":70,"questions":[
+{"type":"single","prompt":"The most resilient locator is usually:","options":["get_by_role with an accessible name","A long CSS path","XPath with positions","A generated class name"],"correct":0,"explanation":"User-facing locators."},
+{"type":"single","prompt":"expect(locator).to_have_text('...'):","options":["Retries until the text matches or a timeout","Checks once immediately","Sleeps 3 seconds","Changes the text"],"correct":0,"explanation":"Web-first assertion."},
+{"type":"single","prompt":"In the example, why did the test pass despite random delays?","options":["Auto-waiting actions and retrying assertions","Fixed sleeps","The delays were zero","Retries of the whole test"],"correct":0,"explanation":"No sleeps needed."},
+{"type":"single","prompt":"Playwright traces help by:","options":["Recording screenshots, DOM and network for failed tests","Making tests faster","Replacing assertions","Generating test data"],"correct":0,"explanation":"Debug CI failures."},
+{"type":"single","prompt":"Before clicking, Playwright waits for the element to be:","options":["Visible, stable, enabled and able to receive events","Red","Off-screen","Removed"],"correct":0,"explanation":"Actionability checks."},
+{"type":"truefalse","prompt":"Fixed sleeps are the recommended way to handle slow pages in Playwright.","correct":false,"explanation":"Use auto-waiting assertions."}]}

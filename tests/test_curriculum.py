@@ -346,6 +346,9 @@ def test_real_content_is_valid():
     roscourse = contents["robotics-fundamentals-with-ros-2"]
     assert len(roscourse.lessons) == 18 and all(l.quiz for l in roscourse.lessons) and roscourse.capstone
     assert sum(1 for l in roscourse.lessons if l.practice) == 6
+    testautocourse = contents["test-automation"]
+    assert len(testautocourse.lessons) == 18 and all(l.quiz for l in testautocourse.lessons) and testautocourse.capstone
+    assert sum(1 for l in testautocourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

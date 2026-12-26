@@ -1,0 +1,7 @@
+{"title":"Check yourself: page objects","pass_mark":70,"questions":[
+{"type":"single","prompt":"Page objects put which things in one place?","options":["A page's locators and user actions","All assertions","Test data only","CI configuration"],"correct":0,"explanation":"Encapsulation."},
+{"type":"single","prompt":"In the example, renaming the 'Sign in' button required changing:","options":["One line in LoginPage","Every test","The browser","The CI pipeline"],"correct":0,"explanation":"Single point of change."},
+{"type":"single","prompt":"Assertions should mostly live:","options":["In the tests","In page object constructors","In conftest.py only","Nowhere"],"correct":0,"explanation":"Tests decide what's expected."},
+{"type":"single","prompt":"To save time, UI tests should set up state:","options":["Through the API where possible","Always through the UI","Manually","Through database dumps from production"],"correct":0,"explanation":"Test only the screens under test."},
+{"type":"single","prompt":"Playwright's storage_state lets tests:","options":["Reuse a logged-in session","Record videos","Run on mobile","Mock APIs"],"correct":0,"explanation":"Skip repeated logins."},
+{"type":"truefalse","prompt":"Every discount rule variation should be tested through the UI.","correct":false,"explanation":"Push variations to lower levels."}]}

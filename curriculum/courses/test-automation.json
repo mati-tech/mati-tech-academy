@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "test-automation",
+ "title": "Test Automation",
+ "division": "software-engineering",
+ "level": "intermediate",
+ "summary": "Build fast, reliable automated tests: automation strategy, pytest frameworks, API and contract tests, test data, Playwright browser tests, page objects, flaky tests, property-based and mutation testing, visual and accessibility checks, CI pipelines, reporting and testing in production.",
+ "audience": "Testers, QA engineers and developers who know basic testing and Python and want to design, build and run automated test suites that teams trust.",
+ "outcomes": [
+  "Design a test automation strategy based on risk and value",
+  "Build maintainable test frameworks with pytest",
+  "Automate API, contract and browser tests",
+  "Find and fix flaky tests",
+  "Strengthen suites with property-based, mutation, visual and accessibility testing",
+  "Run, report and scale tests in CI and production"
+ ],
+ "tools": [
+  "Python 3 with pytest",
+  "Playwright for Python",
+  "A CI service such as GitHub Actions or GitLab CI"
+ ],
+ "tags": [
+  "test-automation",
+  "qa",
+  "pytest",
+  "playwright",
+  "ci",
+  "api-testing"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python",
+  "software-testing-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "pytest documentation",
+   "url": "https://docs.pytest.org/en/stable/"
+  },
+  {
+   "title": "Playwright for Python documentation",
+   "url": "https://playwright.dev/python/docs/intro"
+  },
+  {
+   "title": "Martin Fowler: The practical test pyramid (Ham Vocke)",
+   "url": "https://martinfowler.com/articles/practical-test-pyramid.html"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What test automation is",
+     "objectives": [
+      "Explain what automated tests are for",
+      "Describe the test pyramid and its variants",
+      "Recognise the costs of automation"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Designing an automation strategy",
+     "objectives": [
+      "Decide what to automate",
+      "Prioritise by risk and value",
+      "Set goals and measures"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Building a test framework with pytest",
+     "objectives": [
+      "Structure a test project",
+      "Use fixtures and parametrisation",
+      "Keep tests readable and fast"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "API and integration testing",
+   "lessons": [
+    {
+     "title": "API test automation",
+     "objectives": [
+      "Test HTTP APIs systematically",
+      "Check status codes, schemas and errors",
+      "Test authentication and edge cases"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Test data and environments",
+     "objectives": [
+      "Create test data with factories",
+      "Isolate tests from each other",
+      "Manage environments and dependencies"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Contract testing and test doubles",
+     "objectives": [
+      "Use mocks, stubs and fakes appropriately",
+      "Write consumer-driven contract tests",
+      "Avoid over-mocking"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Browser and UI automation",
+   "lessons": [
+    {
+     "title": "Browser automation with Playwright",
+     "objectives": [
+      "Automate browsers with Playwright",
+      "Use resilient locators",
+      "Rely on auto-waiting assertions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Page objects and maintainable UI tests",
+     "objectives": [
+      "Structure UI tests with page objects",
+      "Reduce duplication",
+      "Balance UI and lower-level tests"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Flaky tests and how to fix them",
+     "objectives": [
+      "Recognise causes of flakiness",
+      "Measure flakiness",
+      "Fix and prevent flaky tests"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Stronger tests",
+   "lessons": [
+    {
+     "title": "Property-based and data-driven testing",
+     "objectives": [
+      "Write data-driven tests",
+      "Test properties with generated inputs",
+      "Shrink failing cases"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Mutation testing",
+     "objectives": [
+      "Measure test suite strength with mutants",
+      "Interpret mutation scores",
+      "Use mutation testing selectively"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Visual, accessibility and performance checks",
+     "objectives": [
+      "Add visual regression tests",
+      "Automate accessibility checks",
+      "Guard performance budgets in tests"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Pipelines and operations",
+   "lessons": [
+    {
+     "title": "Running tests in CI pipelines",
+     "objectives": [
+      "Organise test stages in CI",
+      "Parallelise and shard suites",
+      "Gate merges and releases"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Test reporting and metrics",
+     "objectives": [
+      "Produce useful test reports",
+      "Track suite health metrics",
+      "Communicate quality to the team"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Testing in production",
+     "objectives": [
+      "Use synthetic monitoring",
+      "Release safely with feature flags and canaries",
+      "Learn from production signals"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: automating a checkout flow",
+     "objectives": [
+      "Plan automation for a critical flow",
+      "Combine test levels",
+      "Measure the effect"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Leading a test automation effort",
+     "objectives": [
+      "Estimate return on investment",
+      "Organise teams and ownership",
+      "Avoid common automation failures"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan test automation for a product",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

@@ -59,6 +59,7 @@ EXISTING = {
     "mlops": "mlops-deploying-machine-learning",
     "nlp": "natural-language-processing",
     "robotics": "robotics-fundamentals-with-ros-2",
+    "test-auto": "test-automation",
 }
 
 PLANNED = {

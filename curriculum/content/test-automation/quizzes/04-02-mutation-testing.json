@@ -1,0 +1,7 @@
+{"title":"Check yourself: mutation testing","pass_mark":70,"questions":[
+{"type":"single","prompt":"A mutant 'survives' when:","options":["All tests still pass with the deliberate bug","A test fails","The code doesn't compile","Coverage drops"],"correct":0,"explanation":"Unchecked behaviour."},
+{"type":"single","prompt":"In the example, the coverage-only suite:","options":["Killed no mutants despite running every line","Killed all mutants","Had low coverage","Crashed"],"correct":0,"explanation":"Coverage isn't protection."},
+{"type":"single","prompt":"Which test kills the >= to > mutant?","options":["A test with a total of exactly 50","A test with total 100","A test with total 10","Any test"],"correct":0,"explanation":"Boundary value."},
+{"type":"single","prompt":"An equivalent mutant:","options":["Behaves the same as the original and can't be killed","Always crashes","Is the original code","Is killed by every test"],"correct":0,"explanation":"Needs human judgement."},
+{"type":"single","prompt":"A practical way to use mutation testing is:","options":["On critical modules or changed lines","On every line at every commit","Never","Only in production"],"correct":0,"explanation":"It's expensive."},
+{"type":"truefalse","prompt":"100% line coverage guarantees tests would catch bugs in those lines.","correct":false,"explanation":"Mutation testing shows otherwise."}]}

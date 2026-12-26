@@ -1,0 +1,7 @@
+{"title":"Check yourself: tests in CI","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which tests belong in the first CI stage?","options":["Lint, unit and fast API tests","Full cross-browser UI runs","Mutation tests","Load tests"],"correct":0,"explanation":"Fail fast and cheap."},
+{"type":"single","prompt":"In the example, duration-based sharding:","options":["Brought wall time close to total/shards","Was slower than by count","Didn't change anything","Needed more tests"],"correct":0,"explanation":"Balanced shards."},
+{"type":"single","prompt":"The pipeline's wall time is determined by:","options":["The slowest shard","The fastest shard","The average shard","The number of tests"],"correct":0,"explanation":"Everyone waits for it."},
+{"type":"single","prompt":"pytest-xdist is used to:","options":["Run tests in parallel on several CPU cores","Generate reports","Mock APIs","Take screenshots"],"correct":0,"explanation":"-n auto."},
+{"type":"single","prompt":"Parallel test execution requires:","options":["Isolated tests without shared data","Shared accounts","A specific order","Long sleeps"],"correct":0,"explanation":"Lesson 2.2."},
+{"type":"truefalse","prompt":"A quality gate that people routinely bypass still provides strong protection.","correct":false,"explanation":"Keep gates meaningful."}]}

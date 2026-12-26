@@ -1312,9 +1312,7 @@
      "course": "software-testing-fundamentals"
     },
     {
-     "title": "Test automation",
-     "division": "software-engineering",
-     "note": "Coming soon.",
+     "course": "test-automation",
      "optional": true
     }
    ]
@@ -1356,9 +1354,7 @@
      "course": "software-testing-fundamentals"
     },
     {
-     "title": "Test automation",
-     "division": "software-engineering",
-     "note": "Coming soon."
+     "course": "test-automation"
     },
     {
      "course": "ci-cd-pipelines"

@@ -1,0 +1,7 @@
+{"title":"Check yourself: pytest frameworks","pass_mark":70,"questions":[
+{"type":"single","prompt":"In pytest, a test receives a fixture by:","options":["Naming it as a function parameter","Importing it globally","Calling setUp()","Using a decorator on the test only"],"correct":0,"explanation":"Dependency injection by name."},
+{"type":"single","prompt":"Code after 'yield' in a fixture runs:","options":["After the test, as teardown","Before the test","Never","Only on failure"],"correct":0,"explanation":"Teardown."},
+{"type":"single","prompt":"In the example, '-m \"not slow\"' ran:","options":["Only tests without the slow marker","Only slow tests","No tests","All tests twice"],"correct":0,"explanation":"Marker selection."},
+{"type":"single","prompt":"pytest.param(..., id='rounding') makes failure reports:","options":["Show a readable case name","Faster","Silent","Skip the case"],"correct":0,"explanation":"Readable IDs."},
+{"type":"single","prompt":"Shared fixtures for a folder belong in:","options":["conftest.py","setup.py","__init__.py only","pytest.ini"],"correct":0,"explanation":"Discovered automatically."},
+{"type":"truefalse","prompt":"Tests that depend on running in a particular order are a good practice.","correct":false,"explanation":"Tests should be independent."}]}

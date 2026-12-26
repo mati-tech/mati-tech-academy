@@ -1,0 +1,7 @@
+{"title":"Check yourself: visual, accessibility and performance checks","pass_mark":70,"questions":[
+{"type":"single","prompt":"Visual regression tests compare:","options":["Screenshots with approved baselines","API responses","Database rows","Log files"],"correct":0,"explanation":"Pixel diffs."},
+{"type":"single","prompt":"In the example, which was flagged as an accessibility issue?","options":["An email input with only a placeholder","The 'Buy now' button","The heading","The price"],"correct":0,"explanation":"Placeholders aren't labels."},
+{"type":"single","prompt":"A button showing only a star icon needs:","options":["An accessible name, e.g. aria-label","A bigger font","A different colour","Nothing"],"correct":0,"explanation":"Screen readers announce names."},
+{"type":"single","prompt":"Automated accessibility tools:","options":["Find many but not all WCAG issues","Find every issue","Replace manual testing","Only check colours"],"correct":0,"explanation":"Manual checks remain."},
+{"type":"single","prompt":"To reduce false alarms in visual tests you should:","options":["Fix viewport and fonts, disable animations, mask dynamic content","Lower the threshold to zero","Take screenshots on random devices","Skip baselines"],"correct":0,"explanation":"Stable rendering."},
+{"type":"truefalse","prompt":"Performance budgets can fail a build when page weight or load time exceed limits.","correct":true,"explanation":"Catch regressions early."}]}

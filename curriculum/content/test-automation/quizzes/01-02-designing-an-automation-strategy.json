@@ -1,0 +1,7 @@
+{"title":"Check yourself: automation strategy","pass_mark":70,"questions":[
+{"type":"single","prompt":"Which is a good automation candidate?","options":["A high-risk check run on every commit","A one-off migration check","A judgement of visual appeal","A prototype changing daily"],"correct":0,"explanation":"Frequent and risky."},
+{"type":"single","prompt":"Risk in the example was computed as:","options":["Likelihood × impact","Changes per month only","Number of tests","Lines of code"],"correct":0,"explanation":"Simple scoring."},
+{"type":"single","prompt":"Why did automation pay off within the first month in the example?","options":["The regression pass runs 40 times a month","It was free to build","It needs no maintenance","Manual testing is impossible"],"correct":0,"explanation":"Frequency drives ROI."},
+{"type":"single","prompt":"A better goal than '80% line coverage' is:","options":["Every high-risk scenario has an automated check","1,000 tests","No manual testing","Longer test names"],"correct":0,"explanation":"Cover risk, not lines."},
+{"type":"single","prompt":"Low-risk, rarely changing UI features are best left to:","options":["Exploratory or manual spot checks","Exhaustive UI automation","Mutation testing","Load testing"],"correct":0,"explanation":"Not worth the maintenance."},
+{"type":"truefalse","prompt":"An automation strategy should be revisited as the product and risks change.","correct":true,"explanation":"It's a living document."}]}

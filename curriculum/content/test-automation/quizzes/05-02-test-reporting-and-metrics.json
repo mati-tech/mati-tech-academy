@@ -1,0 +1,7 @@
+{"title":"Check yourself: reporting and metrics","pass_mark":70,"questions":[
+{"type":"single","prompt":"JUnit XML is useful because:","options":["Almost every CI system understands it","It's human poetry","It replaces tests","It's encrypted"],"correct":0,"explanation":"Standard result format."},
+{"type":"single","prompt":"In the history analysis, test_search was classified as:","options":["A regression failing consistently since run 28","Flaky","Stable","Skipped"],"correct":0,"explanation":"Three consecutive failures."},
+{"type":"single","prompt":"Flaky tests show:","options":["Intermittent failures with many pass/fail flips","Consistent failures","No failures","Only skips"],"correct":0,"explanation":"Flip rate."},
+{"type":"single","prompt":"Apart from the regression, what caused the red runs in the example?","options":["Flaky tests","Stable tests","Skipped tests","The slowest tests"],"correct":0,"explanation":"Failures unrelated to the changes."},
+{"type":"single","prompt":"A vanity metric is:","options":["Raw test count without context","Escaped defects","Pipeline duration","Flaky rate"],"correct":0,"explanation":"Doesn't reflect value."},
+{"type":"truefalse","prompt":"Failure reports should include context such as logs, screenshots or traces.","correct":true,"explanation":"Speeds up diagnosis."}]}

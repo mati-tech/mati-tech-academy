@@ -1,0 +1,7 @@
+{"title":"Check yourself: test data and environments","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the example, why did test_b fail when run alone?","options":["It silently depended on data created by test_a","It had a syntax error","SQLite was missing","It was too slow"],"correct":0,"explanation":"Shared state."},
+{"type":"single","prompt":"Factories help by:","options":["Creating valid data with defaults, overridden where a test cares","Sharing one dataset for all tests","Removing assertions","Running tests in parallel"],"correct":0,"explanation":"Clear, minimal data."},
+{"type":"single","prompt":"Isolated tests can safely:","options":["Run in any order and in parallel","Share mutable state","Skip setup","Depend on each other"],"correct":0,"explanation":"Determinism."},
+{"type":"single","prompt":"Date-dependent tests should:","options":["Use an injected or frozen clock","Use today's date","Use hard-coded future dates","Skip on weekends"],"correct":0,"explanation":"Control time."},
+{"type":"single","prompt":"Testcontainers is used to:","options":["Start real services like PostgreSQL in containers for tests","Mock HTTP calls","Generate reports","Write UI tests"],"correct":0,"explanation":"Realistic dependencies."},
+{"type":"truefalse","prompt":"Copying real customer data into test environments is fine if the environment is internal.","correct":false,"explanation":"Mask or anonymise; check legal basis."}]}

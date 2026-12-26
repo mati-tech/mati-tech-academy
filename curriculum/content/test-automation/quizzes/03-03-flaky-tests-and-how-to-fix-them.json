@@ -1,0 +1,7 @@
+{"title":"Check yourself: flaky tests","pass_mark":70,"questions":[
+{"type":"single","prompt":"A flaky test is one that:","options":["Passes and fails on the same code","Always fails","Always passes","Is very slow"],"correct":0,"explanation":"Non-deterministic."},
+{"type":"single","prompt":"In the example, the sleep-based test failed because:","options":["The fixed waits were sometimes shorter than the random server delay","Playwright was broken","The page had no buttons","The password was wrong"],"correct":0,"explanation":"Timing assumptions."},
+{"type":"single","prompt":"The auto-waiting version:","options":["Passed every run by waiting for the actual conditions","Failed more often","Needed longer sleeps","Skipped the cart check"],"correct":0,"explanation":"Condition-based waiting."},
+{"type":"single","prompt":"The first step with a newly detected flaky test is usually to:","options":["Quarantine it from the blocking suite and open a ticket","Delete the whole suite","Ignore it","Increase all sleeps"],"correct":0,"explanation":"Stop it blocking others; then fix."},
+{"type":"single","prompt":"Blind automatic retries are risky because they:","options":["Hide flakiness and real race conditions","Make tests faster","Improve coverage","Fix bugs"],"correct":0,"explanation":"Always report retried tests."},
+{"type":"truefalse","prompt":"Some flaky tests reveal real race conditions in the product.","correct":true,"explanation":"Then fix the product."}]}

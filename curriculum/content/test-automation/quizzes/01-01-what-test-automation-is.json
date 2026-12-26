@@ -1,0 +1,7 @@
+{"title":"Check yourself: what test automation is","pass_mark":70,"questions":[
+{"type":"single","prompt":"The main value of automated tests is:","options":["Fast, repeatable feedback on changes","Replacing all human testing","Increasing test counts","Making code longer"],"correct":0,"explanation":"Regression safety."},
+{"type":"single","prompt":"In the example, which test caught the bug?","options":["The boundary case of exactly 50.00","The US case","The 120 case","None"],"correct":0,"explanation":">= became >."},
+{"type":"single","prompt":"The test pyramid recommends:","options":["Many unit tests and few end-to-end tests","Mostly UI tests","No unit tests","Equal numbers at every level"],"correct":0,"explanation":"Fast tests at the base."},
+{"type":"single","prompt":"A suite that fails randomly often:","options":["Teaches people to ignore failures","Is more thorough","Is fine","Runs faster"],"correct":0,"explanation":"Flakiness erodes trust."},
+{"type":"single","prompt":"Exploratory testing:","options":["Remains human work that automation complements","Is fully replaced by automation","Is only for unit tests","Is obsolete"],"correct":0,"explanation":"Different purposes."},
+{"type":"truefalse","prompt":"The best measure of an automation effort is the number of tests written.","correct":false,"explanation":"Measure trusted feedback value."}]}

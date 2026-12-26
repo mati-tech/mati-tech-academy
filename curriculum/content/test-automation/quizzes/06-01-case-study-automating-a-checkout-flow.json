@@ -1,0 +1,7 @@
+{"title":"Check yourself: checkout case study","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the case study, the largest group of escaped bugs could have been caught at:","options":["Unit and API levels","Only the UI level","Only in production","No automated level"],"correct":0,"explanation":"Pricing rules and API behaviour."},
+{"type":"single","prompt":"The plan's distribution of tests was based on:","options":["The team's escaped bug history","A textbook ratio","The number of developers","Random choice"],"correct":0,"explanation":"Evidence-based."},
+{"type":"single","prompt":"Which bug needed a browser test?","options":["Pay button hidden on small screens after a CSS change","Coupon accepted after expiry","Negative quantity accepted","Tax rounding"],"correct":0,"explanation":"Layout issue."},
+{"type":"single","prompt":"Payment flows in tests should use:","options":["The provider's sandbox and test cards","Real customer cards","No payment step ever","Production keys"],"correct":0,"explanation":"Safe testing."},
+{"type":"single","prompt":"After automation, manual regression became:","options":["A short exploratory session per release","Longer","Eliminated along with all human testing","Daily full checklists"],"correct":0,"explanation":"Humans focus on exploration."},
+{"type":"truefalse","prompt":"Re-implementing the old UI suite in a new tool is the best first step.","correct":false,"explanation":"Rethink levels first."}]}

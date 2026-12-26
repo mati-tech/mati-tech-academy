@@ -1,0 +1,7 @@
+{"title":"Check yourself: testing in production","pass_mark":70,"questions":[
+{"type":"single","prompt":"Synthetic monitoring means:","options":["Scripted journeys run continuously against production","Mocking production","Testing only in staging","Manual checks once a month"],"correct":0,"explanation":"Early detection."},
+{"type":"single","prompt":"Hashing user IDs for feature flags ensures:","options":["Each user gets a stable experience as the rollout grows","Random experiences per request","Faster pages","No users get the feature"],"correct":0,"explanation":"Deterministic buckets."},
+{"type":"single","prompt":"In the example, the bad canary was:","options":["Rolled back because its error rate was far outside normal variation","Promoted","Ignored","Slower but kept"],"correct":0,"explanation":"z far above 3."},
+{"type":"single","prompt":"Synthetic transactions should:","options":["Use test accounts and be marked to avoid real side effects","Use real customers' accounts","Send real emails","Ship real orders"],"correct":0,"explanation":"Safety."},
+{"type":"single","prompt":"Feature flags left in code forever become:","options":["Technical debt","Tests","Monitoring","Documentation"],"correct":0,"explanation":"Remove them after rollout."},
+{"type":"truefalse","prompt":"Testing in production replaces testing before release.","correct":false,"explanation":"It adds to earlier testing."}]}
