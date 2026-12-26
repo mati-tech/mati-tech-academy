@@ -1,0 +1,7 @@
+{"title":"Check yourself: authentication and access control","pass_mark":70,"questions":[
+{"type":"single","prompt":"The vulnerable invoice endpoint checked:","options":["That the user was logged in, but not ownership","Ownership only","Nothing","The invoice total"],"correct":0,"explanation":"Classic IDOR."},
+{"type":"single","prompt":"Which invoices could Ana read through the vulnerable endpoint?","options":["102 and 104, belonging to Ben and Chen","Only her own","None","All except 101"],"correct":0,"explanation":"Changing the ID was enough."},
+{"type":"single","prompt":"Is switching to random UUIDs a fix for IDOR?","options":["No, authorisation checks are the fix","Yes, completely","Only for admins","Only on mobile"],"correct":0,"explanation":"IDs leak."},
+{"type":"single","prompt":"To test horizontal access control you need:","options":["At least two accounts of the same role","Only an admin account","No accounts","A scanner"],"correct":0,"explanation":"Compare users."},
+{"type":"single","prompt":"Adding \"role\": \"admin\" to a profile update tests for:","options":["Mass assignment","SQL injection","XSS","Session fixation"],"correct":0,"explanation":"Extra fields."},
+{"type":"truefalse","prompt":"Hiding admin buttons in the UI is enough to protect admin functions.","correct":false,"explanation":"Check on the server."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: building a safe lab","pass_mark":70,"questions":[
+{"type":"single","prompt":"Vulnerable target VMs should use:","options":["An internal or host-only network","Bridged networking","Port forwarding to the internet","The office VPN"],"correct":0,"explanation":"Isolation."},
+{"type":"single","prompt":"In the example, which plan was safe?","options":["Plan C, 10.66.0.0/24","Plan A","Plan B","None"],"correct":0,"explanation":"No overlaps."},
+{"type":"single","prompt":"Why take snapshots?","options":["To restore a clean state quickly","To speed up the VM","To encrypt data","To share VMs online"],"correct":0,"explanation":"Resettable labs."},
+{"type":"single","prompt":"A legal place to practise attacks is:","options":["Your own lab or platforms that invite you","Any website without a login","A neighbour's Wi-Fi","Your employer's servers without permission"],"correct":0,"explanation":"Authorisation."},
+{"type":"single","prompt":"To check isolation from inside a target VM:","options":["Confirm pings to the home gateway and internet fail","Browse the web","Install updates","Open email"],"correct":0,"explanation":"No route out."},
+{"type":"truefalse","prompt":"Lab VMs are a good place to keep your password manager.","correct":false,"explanation":"Keep real data out."}]}

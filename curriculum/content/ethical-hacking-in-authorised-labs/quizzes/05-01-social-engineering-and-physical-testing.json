@@ -1,0 +1,7 @@
+{"title":"Check yourself: social engineering","pass_mark":70,"questions":[
+{"type":"single","prompt":"The most useful phishing metric is often:","options":["Report rate and time to first report","Only the click rate","The number of emails sent","Open rate"],"correct":0,"explanation":"Fast reports allow fast blocking."},
+{"type":"single","prompt":"In the example, which department never reported?","options":["Warehouse","IT","Finance","Sales"],"correct":0,"explanation":"Suggests a process gap."},
+{"type":"single","prompt":"Landing pages in simulations should:","options":["Record that a submission happened, not the password","Store the passwords","Forward passwords to IT","Show the user's password"],"correct":0,"explanation":"Never collect real credentials."},
+{"type":"single","prompt":"During a physical test you must carry:","options":["The signed authorisation letter and emergency contacts","Lock-picking tools always","Fake police ID","Nothing"],"correct":0,"explanation":"Proof of authorisation."},
+{"type":"single","prompt":"People who click in a simulation should receive:","options":["Immediate, supportive training","Public naming","Disciplinary action","Nothing"],"correct":0,"explanation":"Improve, don't shame."},
+{"type":"truefalse","prompt":"Salary-increase themes are a good, harmless phishing pretext.","correct":false,"explanation":"They cause distress and damage trust."}]}

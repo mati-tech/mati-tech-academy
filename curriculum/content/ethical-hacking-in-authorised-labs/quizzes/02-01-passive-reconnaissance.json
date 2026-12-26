@@ -1,0 +1,7 @@
+{"title":"Check yourself: passive reconnaissance","pass_mark":70,"questions":[
+{"type":"single","prompt":"Passive reconnaissance means:","options":["Using public sources without interacting with target systems","Scanning all ports slowly","Phishing employees","Guessing passwords"],"correct":0,"explanation":"No packets to the target."},
+{"type":"single","prompt":"Certificate Transparency logs help find:","options":["Subdomains with public TLS certificates","Passwords","Open ports","Employees' salaries"],"correct":0,"explanation":"Every public cert is logged."},
+{"type":"single","prompt":"In the example, old-crm was flagged because:","options":["Its last certificate was from 2021, so it may be forgotten","It was a wildcard","It used DigiCert","It was the main site"],"correct":0,"explanation":"Possibly unpatched or retired."},
+{"type":"single","prompt":"Before actively testing a discovered host you should:","options":["Confirm ownership and scope with the client","Attack it at once","Publish it","Ignore it"],"correct":0,"explanation":"Stay in scope."},
+{"type":"single","prompt":"A leaked production password in a public repository should be:","options":["Reported immediately as a critical finding","Used to log in","Kept for the final report","Shared with colleagues"],"correct":0,"explanation":"Live exposure."},
+{"type":"truefalse","prompt":"A wildcard certificate suggests more hosts may exist under that name.","correct":true,"explanation":"*.shop covers many."}]}

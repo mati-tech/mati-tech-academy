@@ -2220,9 +2220,7 @@
      "course": "secure-coding-and-application-security"
     },
     {
-     "title": "Ethical hacking in authorised labs",
-     "division": "cybersecurity",
-     "note": "Coming soon.",
+     "course": "ethical-hacking-in-authorised-labs",
      "optional": true
     }
    ]
@@ -2273,9 +2271,7 @@
      "course": "secure-coding-and-application-security"
     },
     {
-     "title": "Ethical hacking in authorised labs",
-     "division": "cybersecurity",
-     "note": "Coming soon."
+     "course": "ethical-hacking-in-authorised-labs"
     }
    ]
   },

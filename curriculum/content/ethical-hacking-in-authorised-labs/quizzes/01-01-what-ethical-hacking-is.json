@@ -1,0 +1,7 @@
+{"title":"Check yourself: what ethical hacking is","pass_mark":70,"questions":[
+{"type":"single","prompt":"What makes hacking 'ethical'?","options":["Written authorisation, a clear scope and the aim of improving security","Using open-source tools","Not causing much damage","Working at night"],"correct":0,"explanation":"Without authorisation it's a crime."},
+{"type":"single","prompt":"A red team exercise mainly tests:","options":["Detection and response against realistic goals","Every system broadly and quickly","Code quality","Password policy only"],"correct":0,"explanation":"Narrow and stealthy."},
+{"type":"single","prompt":"A grey box test gives the tester:","options":["Some information, such as a user account","Nothing at all","Full source code and diagrams","Physical keys"],"correct":0,"explanation":"Partial knowledge."},
+{"type":"single","prompt":"In the example, a service bound to 127.0.0.1 is:","options":["Reachable only from the same machine","Reachable from the internet","Always vulnerable","Not running"],"correct":0,"explanation":"Loopback only."},
+{"type":"single","prompt":"Permission to test a website should come from:","options":["The person or organisation that legally controls it","Any employee","A friend of the owner","Nobody, if it's public"],"correct":0,"explanation":"Authority matters."},
+{"type":"truefalse","prompt":"A vulnerability scan report is the same as a penetration test.","correct":false,"explanation":"A test validates and goes deeper manually."}]}

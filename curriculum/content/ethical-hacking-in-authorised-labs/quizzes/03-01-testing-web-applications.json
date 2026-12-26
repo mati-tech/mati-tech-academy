@@ -1,0 +1,7 @@
+{"title":"Check yourself: testing web applications","pass_mark":70,"questions":[
+{"type":"single","prompt":"An intercepting proxy lets you:","options":["See and modify every request and response","Encrypt the application","Patch the server","Speed up the site"],"correct":0,"explanation":"Burp, ZAP, Caido."},
+{"type":"single","prompt":"In the example, robots.txt revealed:","options":["A hidden /backup/ path","The admin password","The database","Nothing"],"correct":0,"explanation":"Disallow entries can point to sensitive areas."},
+{"type":"single","prompt":"The session cookie in the example lacked:","options":["HttpOnly, Secure and SameSite flags","A value","A path","A name"],"correct":0,"explanation":"Protective flags missing."},
+{"type":"single","prompt":"Which flaw do automated scanners usually miss?","options":["Business logic and access control flaws","Missing headers","Old server banners","Open ports"],"correct":0,"explanation":"They need understanding."},
+{"type":"single","prompt":"The top item in the OWASP Top 10 (2021) is:","options":["Broken access control","Injection","XSS","Logging failures"],"correct":0,"explanation":"A01:2021."},
+{"type":"truefalse","prompt":"Testing only unauthenticated pages covers most of an application.","correct":false,"explanation":"Most functions sit behind login."}]}

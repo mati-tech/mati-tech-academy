@@ -1,0 +1,16 @@
+{"title":"Final quiz: Ethical Hacking in Authorised Labs","pass_mark":70,"questions":[
+{"type":"single","prompt":"Before any active testing you need:","options":["Written authorisation and an agreed scope","A fast laptop","A public exploit","The SOC's passwords"],"correct":0,"explanation":"Lesson 1.1."},
+{"type":"single","prompt":"A stop word in the rules of engagement is used to:","options":["Halt testing immediately","Encrypt reports","Start a scan","Unlock accounts"],"correct":0,"explanation":"Lesson 1.2."},
+{"type":"single","prompt":"Vulnerable lab VMs should be on:","options":["An isolated internal or host-only network","A bridged network","The office LAN","The internet"],"correct":0,"explanation":"Lesson 1.3."},
+{"type":"single","prompt":"Certificate Transparency logs help with:","options":["Finding subdomains passively","Cracking passwords","Scanning ports","Phishing"],"correct":0,"explanation":"Lesson 2.1."},
+{"type":"single","prompt":"Service banners should be treated as:","options":["Leads to verify","Proof of vulnerability","Encrypted data","Irrelevant"],"correct":0,"explanation":"Lesson 2.2."},
+{"type":"single","prompt":"CVSS rates:","options":["Technical severity","Business risk directly","Attacker skill","Patch cost"],"correct":0,"explanation":"Lesson 2.3."},
+{"type":"single","prompt":"The correct fix for SQL injection is:","options":["Parameterised queries","Blocking quotes","Hiding errors only","Longer URLs"],"correct":0,"explanation":"Lesson 3.2."},
+{"type":"single","prompt":"Changing an ID in a request to read another user's data is:","options":["An IDOR / BOLA","XSS","CSRF","Clickjacking"],"correct":0,"explanation":"Lesson 3.3."},
+{"type":"single","prompt":"Passwords should be stored with:","options":["Argon2id, scrypt or bcrypt","MD5","SHA-1 without salt","Base64"],"correct":0,"explanation":"Lesson 4.1."},
+{"type":"single","prompt":"A sudo rule allowing an editor as root is dangerous because:","options":["Editors can spawn a root shell","Editors are slow","It logs too much","It breaks sudo"],"correct":0,"explanation":"Lesson 4.2."},
+{"type":"single","prompt":"BloodHound is used to:","options":["Find attack paths in Active Directory","Crack hashes","Scan websites","Send phishing emails"],"correct":0,"explanation":"Lesson 4.3."},
+{"type":"single","prompt":"The best phishing simulation metric is often:","options":["Report rate and time to first report","Click rate only","Emails sent","Bounce rate"],"correct":0,"explanation":"Lesson 5.1."},
+{"type":"single","prompt":"In cloud tests you may test:","options":["The client's own resources within provider policy","The provider's infrastructure","Other tenants","Anything reachable"],"correct":0,"explanation":"Lesson 5.2."},
+{"type":"single","prompt":"In purple teaming, a technique that is logged but not alerted is:","options":["A detection gap","Detected","Out of scope","A false positive"],"correct":0,"explanation":"Lesson 5.3."},
+{"type":"truefalse","prompt":"Remediation should prioritise fixes that break the most steps of attack chains.","correct":true,"explanation":"Lesson 6.1."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: scoping and rules of engagement","pass_mark":70,"questions":[
+{"type":"single","prompt":"Scope should start from:","options":["The client's objectives","The tester's favourite tools","The cheapest option","Whatever DNS returns"],"correct":0,"explanation":"Focus on what needs knowing."},
+{"type":"single","prompt":"In the example, mail.example.com was:","options":["Out of scope until ownership is confirmed","In scope","Excluded as fragile","The router"],"correct":0,"explanation":"Its IP was outside the ranges."},
+{"type":"single","prompt":"A good way to prove access to a patient database is:","options":["A screenshot of a record count","Downloading the full table","Emailing records to yourself","Changing a record"],"correct":0,"explanation":"Minimise data."},
+{"type":"single","prompt":"Rules of engagement usually prohibit:","options":["Denial of service and data deletion","Port scanning in scope","Writing a report","Daily status calls"],"correct":0,"explanation":"Avoid harm."},
+{"type":"single","prompt":"A critical finding, such as signs of a real attacker, should be:","options":["Reported immediately","Saved for the final report","Ignored","Exploited further"],"correct":0,"explanation":"Agreed in the RoE."},
+{"type":"truefalse","prompt":"Cloud providers all allow any kind of testing without conditions.","correct":false,"explanation":"Check their policies."}]}

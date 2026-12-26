@@ -1,0 +1,7 @@
+{"title":"Check yourself: Active Directory attack paths","pass_mark":70,"questions":[
+{"type":"single","prompt":"Kerberoasting targets:","options":["Service account passwords via crackable service tickets","Domain controller hardware","Email filters","DNS records"],"correct":0,"explanation":"Any user can request tickets."},
+{"type":"single","prompt":"In the example, ana reached Domain Admins through:","options":["Group rights and logged-on sessions, with no software vulnerability","A kernel exploit","Phishing","SQL injection"],"correct":0,"explanation":"Seven relationship steps."},
+{"type":"single","prompt":"BloodHound models AD as:","options":["A graph of users, groups, computers and rights","A spreadsheet","A firewall rule set","A log file"],"correct":0,"explanation":"Shortest paths."},
+{"type":"single","prompt":"Tiering means Domain Admin accounts should log on:","options":["Only to Tier 0 systems such as domain controllers","To any workstation","Only to servers","Through the web"],"correct":0,"explanation":"Prevents credential theft."},
+{"type":"single","prompt":"LAPS provides:","options":["Unique local administrator passwords per machine","Kerberos tickets","Antivirus","Email encryption"],"correct":0,"explanation":"Stops lateral movement with one password."},
+{"type":"truefalse","prompt":"Fixing the edges that connect many paths is more effective than fixing isolated findings.","correct":true,"explanation":"Cut shared edges."}]}

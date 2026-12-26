@@ -1,0 +1,7 @@
+{"title":"Check yourself: cloud and API testing","pass_mark":70,"questions":[
+{"type":"single","prompt":"Most damaging cloud incidents come from:","options":["Customer misconfigurations","Hacking the provider's hardware","Solar flares","Provider employees"],"correct":0,"explanation":"Shared responsibility."},
+{"type":"single","prompt":"In the example, the profile API exposed:","options":["Email, password hash and last login IP not shown in the UI","Only the name","Nothing extra","The server's source code"],"correct":0,"explanation":"Excessive data exposure."},
+{"type":"single","prompt":"iam:PassRole on * combined with ec2:RunInstances allows:","options":["Launching instances with any role, a privilege escalation","Only reading images","Nothing","Deleting the account"],"correct":0,"explanation":"Known escalation path."},
+{"type":"single","prompt":"Under provider policies, testers may test:","options":["The client's own resources only","The provider's infrastructure","Other tenants","Anything in the region"],"correct":0,"explanation":"Never others' resources."},
+{"type":"single","prompt":"Old API versions matter because:","options":["They may lack newer security fixes but still run","They are faster","They are always offline","They use HTTPS"],"correct":0,"explanation":"Improper inventory management."},
+{"type":"truefalse","prompt":"Denial of service testing is generally allowed on cloud providers without approval.","correct":false,"explanation":"Usually prohibited."}]}

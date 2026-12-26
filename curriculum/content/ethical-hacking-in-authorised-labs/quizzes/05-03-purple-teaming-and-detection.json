@@ -1,0 +1,7 @@
+{"title":"Check yourself: purple teaming","pass_mark":70,"questions":[
+{"type":"single","prompt":"Purple teaming means:","options":["Testers and defenders working together to improve detection","A stealthy red team","Only patching","Automated scanning"],"correct":0,"explanation":"Red plus blue."},
+{"type":"single","prompt":"In the example, what share of techniques were detected?","options":["5 of 8 (62%)","All of them","None","2 of 8"],"correct":0,"explanation":"Three gaps remained."},
+{"type":"single","prompt":"Kerberoasting was:","options":["Logged but not alerted","Not logged","Detected in 1 minute","Not tested"],"correct":0,"explanation":"Needs a rule on event 4769."},
+{"type":"single","prompt":"DNS exfiltration needed:","options":["Logging enabled first, then a rule","Only a rule","Nothing","A new firewall"],"correct":0,"explanation":"It wasn't logged at all."},
+{"type":"single","prompt":"Sigma rules are:","options":["Vendor-neutral detection rules converted to SIEM queries","Firewall rules","Exploits","Password lists"],"correct":0,"explanation":"Portable detections."},
+{"type":"truefalse","prompt":"An event that is logged but raises no alert counts as detected.","correct":false,"explanation":"Logged is not detected."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: Linux privilege escalation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why is a sudo rule allowing vim dangerous?","options":["vim can spawn a shell, which runs as root","vim is slow","vim edits files","It isn't dangerous"],"correct":0,"explanation":"Editor shell escape."},
+{"type":"single","prompt":"In the example, which file gave root through cron?","options":["/opt/backup/run.sh, world-writable and run by root","/usr/bin/passwd","/etc/crontab itself","/var/www/app/.env"],"correct":0,"explanation":"Anyone could edit it."},
+{"type":"single","prompt":"Why wasn't /usr/bin/passwd flagged?","options":["It's an expected SUID program","It has no SUID bit","It's world-writable","It's a script"],"correct":0,"explanation":"Baseline comparison."},
+{"type":"single","prompt":"Membership of the docker group should be treated as:","options":["Root-equivalent","Harmless","Read-only access","Network access only"],"correct":0,"explanation":"Containers can mount the host."},
+{"type":"single","prompt":"Before trying kernel exploits, a tester should:","options":["Check misconfigurations, which are safer and common","Always run them first","Reboot the host","Disable logging"],"correct":0,"explanation":"Kernel exploits risk crashes."},
+{"type":"truefalse","prompt":"A report should list all escalation paths found, not just the one demonstrated.","correct":true,"explanation":"So all can be fixed."}]}

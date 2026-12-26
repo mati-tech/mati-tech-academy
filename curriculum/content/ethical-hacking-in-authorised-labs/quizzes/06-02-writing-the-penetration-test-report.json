@@ -1,0 +1,7 @@
+{"title":"Check yourself: penetration test reports","pass_mark":70,"questions":[
+{"type":"single","prompt":"The executive summary should focus on:","options":["Business impact and top recommendations","Tool names and commands","Raw scanner output","Packet captures"],"correct":0,"explanation":"Non-technical readers."},
+{"type":"single","prompt":"In the example, F-02 and F-03 were rated Critical because:","options":["They led directly to domain compromise in this environment","Their CVSS scores were 10","They were easy to fix","Scanners said so"],"correct":0,"explanation":"Contextual rating, justified."},
+{"type":"single","prompt":"Reproduction steps let engineers:","options":["Confirm the issue and verify the fix","Skip patching","Hide the issue","Rate CVSS"],"correct":0,"explanation":"Reproducibility."},
+{"type":"single","prompt":"Passwords captured during the test should appear in the report:","options":["Redacted","In full","In the title","On the cover"],"correct":0,"explanation":"Protect client data."},
+{"type":"single","prompt":"Before delivery, every report should be:","options":["Peer reviewed","Published","Shortened to one page","Sent to all staff"],"correct":0,"explanation":"Catches errors."},
+{"type":"truefalse","prompt":"Raw scanner output is an acceptable substitute for written findings.","correct":false,"explanation":"Verify and explain."}]}

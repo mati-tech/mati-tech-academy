@@ -1,0 +1,7 @@
+{"title":"Check yourself: internal penetration test","pass_mark":70,"questions":[
+{"type":"single","prompt":"How did the test gain its first extra credentials?","options":["LLMNR/NBT-NS poisoning captured a hash, cracked offline","A kernel exploit","SQL injection","Phishing the CEO"],"correct":0,"explanation":"Legacy name resolution."},
+{"type":"single","prompt":"The objective was proven by:","options":["Reading a record count from the customer database","Downloading all records","Deleting a table","Changing prices"],"correct":0,"explanation":"Least harmful proof."},
+{"type":"single","prompt":"In the ranking, which fixes came first?","options":["Those breaking more than one chain step","The cheapest ones only","SMB signing","Alphabetical order"],"correct":0,"explanation":"Breaks most paths."},
+{"type":"single","prompt":"The LSASS alert on day 5:","options":["Fired but was closed as a false positive","Never fired","Stopped the test","Was not configured"],"correct":0,"explanation":"Detection worked, response didn't."},
+{"type":"single","prompt":"A readable passwords.xlsx found during the test should be:","options":["Reported immediately as a critical finding","Used to log in to firewalls","Copied to the tester's laptop","Ignored"],"correct":0,"explanation":"Live exposure."},
+{"type":"truefalse","prompt":"Serious compromises often chain several moderate weaknesses.","correct":true,"explanation":"No software vulnerability was needed here."}]}

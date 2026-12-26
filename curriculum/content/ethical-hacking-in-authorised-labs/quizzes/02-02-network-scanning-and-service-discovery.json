@@ -1,0 +1,7 @@
+{"title":"Check yourself: scanning","pass_mark":70,"questions":[
+{"type":"single","prompt":"In a TCP scan, a closed port typically responds with:","options":["RST","SYN-ACK","Nothing","A banner"],"correct":0,"explanation":"Open answers SYN-ACK."},
+{"type":"single","prompt":"Which banner did the example's port 2121 return?","options":["vsFTPd 2.3.4","OpenSSH 7.2p2","Apache/2.4.29","MySQL"],"correct":0,"explanation":"The fake FTP service."},
+{"type":"single","prompt":"Why are banners only leads?","options":["They can be changed and may not show patch levels","They are always encrypted","They're random","Scanners invent them"],"correct":0,"explanation":"Verify versions."},
+{"type":"single","prompt":"On networks with fragile devices you should:","options":["Use lower scan rates and coordinate","Scan as fast as possible","Use UDP floods","Skip saving output"],"correct":0,"explanation":"Avoid harm."},
+{"type":"single","prompt":"Open ports 102 and 502 suggest:","options":["Industrial control equipment","A web server","A mail server","A printer queue"],"correct":0,"explanation":"S7comm and Modbus."},
+{"type":"truefalse","prompt":"Scanning only the top 1,000 TCP ports finds every service.","correct":false,"explanation":"Use -p- for all ports."}]}

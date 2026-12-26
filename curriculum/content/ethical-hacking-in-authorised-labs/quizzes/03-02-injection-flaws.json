@@ -1,0 +1,7 @@
+{"title":"Check yourself: injection flaws","pass_mark":70,"questions":[
+{"type":"single","prompt":"Injection happens when input is treated as:","options":["Code rather than data","A number","A file","A cookie"],"correct":0,"explanation":"Mixing input into commands."},
+{"type":"single","prompt":"In the example, 'admin' --' logged in because:","options":["The comment removed the password check","The password was empty","SQLite has no passwords","The fixed function was used"],"correct":0,"explanation":"-- comments out the rest."},
+{"type":"single","prompt":"The correct fix for SQL injection is:","options":["Parameterised queries","Blocking single quotes","Hiding the login page","Longer passwords"],"correct":0,"explanation":"Input stays data."},
+{"type":"single","prompt":"The best fix for reflected XSS is:","options":["Context-aware output encoding","Blocking the word script","Disabling JavaScript for users","Using POST only"],"correct":0,"explanation":"Plus CSP."},
+{"type":"single","prompt":"To prove SQL injection in a test, prefer:","options":["The least harmful convincing evidence, such as a version string","Dumping all customer data","Dropping a table","Changing prices"],"correct":0,"explanation":"Minimise harm."},
+{"type":"truefalse","prompt":"Second-order injection uses input stored earlier and used unsafely later.","correct":true,"explanation":"Test stored data paths too."}]}

@@ -55,6 +55,7 @@ EXISTING = {
     "dsa": "data-structures-and-algorithms",
     "dba": "database-administration-with-postgresql",
     "forensics": "digital-forensics",
+    "pentest": "ethical-hacking-in-authorised-labs",
 }
 
 PLANNED = {

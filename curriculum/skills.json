@@ -1783,5 +1783,26 @@
   "school": "cybersecurity",
   "description": "Builds timelines across evidence sources and writes defensible reports separating facts from interpretation.",
   "evidence": "Produces a timeline and report for a forensic case."
+ },
+ {
+  "slug": "pentest-planning",
+  "name": "Penetration test planning",
+  "school": "cybersecurity",
+  "description": "Scopes authorised security tests, writes rules of engagement and builds safe, isolated labs.",
+  "evidence": "Writes a scope and rules of engagement for a test."
+ },
+ {
+  "slug": "pentest-discovery-exploitation",
+  "name": "Vulnerability discovery and validation",
+  "school": "cybersecurity",
+  "description": "Performs reconnaissance, scanning and vulnerability assessment and validates web, credential, privilege and directory weaknesses in authorised environments.",
+  "evidence": "Finds and validates vulnerabilities in a lab target."
+ },
+ {
+  "slug": "pentest-reporting",
+  "name": "Penetration test reporting and remediation",
+  "school": "cybersecurity",
+  "description": "Rates and reports findings with CVSS, works with defenders on detections, and guides remediation and retesting.",
+  "evidence": "Writes a penetration test report with prioritised fixes."
  }
 ]

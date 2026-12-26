@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "slug": "ethical-hacking-in-authorised-labs",
+ "title": "Ethical Hacking in Authorised Labs",
+ "division": "cybersecurity",
+ "level": "intermediate",
+ "summary": "Learn how penetration testers work, legally and safely: authorisation and rules of engagement, lab building, reconnaissance, scanning, vulnerability assessment, web, password, Linux and Active Directory weaknesses, cloud and API testing, purple teaming and professional reporting.",
+ "audience": "Students, administrators and developers who know networking, Linux and security basics and want to test systems they are authorised to test, and fix what they find.",
+ "outcomes": [
+  "Plan an authorised test with clear scope and rules of engagement",
+  "Build an isolated practice lab",
+  "Discover hosts, services and vulnerabilities methodically",
+  "Find and explain common web, password, privilege and directory weaknesses",
+  "Work with defenders to detect and fix findings",
+  "Write a professional penetration test report"
+ ],
+ "tools": [
+  "A lab with virtual machines you own (VirtualBox, VMware or Proxmox)",
+  "Kali Linux or Parrot OS in the lab",
+  "Python 3",
+  "Deliberately vulnerable targets such as OWASP Juice Shop, DVWA or Metasploitable"
+ ],
+ "tags": [
+  "penetration-testing",
+  "ethical-hacking",
+  "red-team",
+  "vulnerability-assessment",
+  "security"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "introduction-to-cybersecurity",
+  "networking-fundamentals",
+  "linux-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "NIST SP 800-115: Technical guide to information security testing and assessment",
+   "url": "https://csrc.nist.gov/pubs/sp/800/115/final"
+  },
+  {
+   "title": "OWASP Web Security Testing Guide",
+   "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+   "title": "Penetration Testing Execution Standard (PTES)",
+   "url": "https://www.pentest-standard.org/index.php/Main_Page"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What ethical hacking is",
+     "objectives": [
+      "Describe the role of penetration testing",
+      "Explain the law and authorisation",
+      "Distinguish test types"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Scoping and rules of engagement",
+     "objectives": [
+      "Define scope and objectives",
+      "Write rules of engagement",
+      "Handle sensitive data safely"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Building a safe lab",
+     "objectives": [
+      "Isolate a practice network",
+      "Choose vulnerable targets",
+      "Snapshot and reset safely"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Reconnaissance and scanning",
+   "lessons": [
+    {
+     "title": "Passive reconnaissance",
+     "objectives": [
+      "Gather information without touching targets",
+      "Use DNS and certificate transparency",
+      "Respect privacy limits"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Network scanning and service discovery",
+     "objectives": [
+      "Find live hosts and open ports",
+      "Identify services and versions",
+      "Scan without causing harm"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Vulnerability assessment",
+     "objectives": [
+      "Match services to known vulnerabilities",
+      "Rate findings with CVSS",
+      "Verify and remove false positives"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Web application testing",
+   "lessons": [
+    {
+     "title": "Testing web applications",
+     "objectives": [
+      "Map an application",
+      "Use an intercepting proxy",
+      "Follow the OWASP testing guide"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Injection flaws",
+     "objectives": [
+      "Find and explain SQL injection",
+      "Recognise other injection types",
+      "Recommend the right fix"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Authentication and access control flaws",
+     "objectives": [
+      "Test login and session handling",
+      "Find broken access control",
+      "Explain fixes to developers"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Systems and networks",
+   "lessons": [
+    {
+     "title": "Password attacks and credential hygiene",
+     "objectives": [
+      "Explain how password hashes are attacked",
+      "Compare hash algorithms",
+      "Recommend credential controls"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Privilege escalation on Linux",
+     "objectives": [
+      "Enumerate a Linux host for weaknesses",
+      "Explain common escalation paths",
+      "Recommend hardening"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Active Directory attack paths",
+     "objectives": [
+      "Describe common AD weaknesses",
+      "Analyse attack paths as graphs",
+      "Recommend tiering and fixes"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Wider attack surfaces",
+   "lessons": [
+    {
+     "title": "Social engineering and physical testing",
+     "objectives": [
+      "Plan ethical phishing simulations",
+      "Describe physical testing safely",
+      "Measure and improve awareness"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Cloud and API testing",
+     "objectives": [
+      "Test APIs for common flaws",
+      "Review cloud configurations",
+      "Respect provider testing policies"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Purple teaming and detection",
+     "objectives": [
+      "Work with defenders during tests",
+      "Map tests to MITRE ATT&CK",
+      "Turn findings into detections"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: an internal penetration test",
+     "objectives": [
+      "Follow a test from kickoff to debrief",
+      "Chain findings into an attack path",
+      "Prioritise remediation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Writing the penetration test report",
+     "objectives": [
+      "Write an executive summary",
+      "Document findings reproducibly",
+      "Support remediation and retesting"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan an authorised test",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

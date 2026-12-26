@@ -334,6 +334,9 @@ def test_real_content_is_valid():
     forensicscourse = contents["digital-forensics"]
     assert len(forensicscourse.lessons) == 18 and all(l.quiz for l in forensicscourse.lessons) and forensicscourse.capstone
     assert sum(1 for l in forensicscourse.lessons if l.practice) == 6
+    pentestcourse = contents["ethical-hacking-in-authorised-labs"]
+    assert len(pentestcourse.lessons) == 18 and all(l.quiz for l in pentestcourse.lessons) and pentestcourse.capstone
+    assert sum(1 for l in pentestcourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):
