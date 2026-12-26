@@ -1,0 +1,7 @@
+{"title":"Check yourself: batch and streaming inference","pass_mark":70,"questions":[
+{"type":"single","prompt":"A weekly churn campaign is best served by:","options":["Batch scoring","A 24/7 real-time API","Streaming from sensors","Manual scoring"],"correct":0,"explanation":"No real-time need."},
+{"type":"single","prompt":"The example scored data in chunks to:","options":["Bound memory use","Change the model","Encrypt the output","Slow the job"],"correct":0,"explanation":"Large tables."},
+{"type":"single","prompt":"In a shadow deployment, the new model's predictions are:","options":["Logged but not used","Used for all users","Discarded without logging","Used for 50% of users"],"correct":0,"explanation":"Safe comparison."},
+{"type":"single","prompt":"A canary release sends:","options":["A small share of traffic to the new model","All traffic at once","No traffic","Only test traffic"],"correct":0,"explanation":"Then increase gradually."},
+{"type":"single","prompt":"A sudden jump in the share of high-risk scores usually indicates:","options":["A data problem worth checking","A real churn crisis certainly","Better accuracy","Nothing"],"correct":0,"explanation":"Check inputs first."},
+{"type":"truefalse","prompt":"Every model should be deployed as a real-time API.","correct":false,"explanation":"Batch is often cheaper and simpler."}]}

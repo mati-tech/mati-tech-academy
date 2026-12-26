@@ -1,0 +1,7 @@
+{"title":"Check yourself: scaling and cost","pass_mark":70,"questions":[
+{"type":"single","prompt":"For small models, most serving latency usually comes from:","options":["Overhead such as parsing and framework dispatch","The model maths","The GPU","Disk space"],"correct":0,"explanation":"Measure first."},
+{"type":"single","prompt":"In the example, batching reduced cost per prediction because:","options":["Fixed per-call costs were shared across many rows","The model changed","Accuracy dropped","It used a GPU"],"correct":0,"explanation":"Amortised overhead."},
+{"type":"single","prompt":"Capacity estimates should be based on:","options":["Measured throughput at the required latency","Guesses","The model's AUC","Training time"],"correct":0,"explanation":"Load tests."},
+{"type":"single","prompt":"Autoscaling saves money by:","options":["Not paying for peak capacity all the time","Making models smaller","Removing monitoring","Training less"],"correct":0,"explanation":"Match load."},
+{"type":"single","prompt":"Quantisation means:","options":["Using lower-precision weights","Adding more trees","Collecting more data","Encrypting the model"],"correct":0,"explanation":"Smaller, faster models."},
+{"type":"truefalse","prompt":"The most accurate model is always the right choice regardless of cost.","correct":false,"explanation":"Compare value per cost."}]}

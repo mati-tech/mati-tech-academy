@@ -1,0 +1,7 @@
+{"title":"Check yourself: training pipelines","pass_mark":70,"questions":[
+{"type":"single","prompt":"Training-serving skew means:","options":["Data is processed differently in training and serving","The model is too large","Serving is slow","Training uses GPUs"],"correct":0,"explanation":"A common production bug."},
+{"type":"single","prompt":"In the example, the hand-written serving code failed on a single request because:","options":["Its preprocessing depended on the batch, breaking one-hot columns and scaling","The model was missing","The API was down","The pipeline had a bug"],"correct":0,"explanation":"Statistics from one row."},
+{"type":"single","prompt":"What should be saved and deployed?","options":["The whole pipeline including preprocessing","Only the final estimator","Only the training data","Only the notebook"],"correct":0,"explanation":"Carries learned parameters."},
+{"type":"single","prompt":"OneHotEncoder(handle_unknown='ignore') lets the pipeline:","options":["Handle categories not seen in training","Train faster","Impute numbers","Scale features"],"correct":0,"explanation":"'enterprise' worked."},
+{"type":"single","prompt":"Fitting a scaler on all data before splitting causes:","options":["Data leakage","Faster inference","Better generalisation","Nothing"],"correct":0,"explanation":"Test information leaks."},
+{"type":"truefalse","prompt":"Orchestrators such as Airflow or Kubeflow can schedule, retry and cache pipeline stages.","correct":true,"explanation":"Automation of training."}]}

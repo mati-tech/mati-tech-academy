@@ -1,0 +1,16 @@
+{"title":"Final quiz: MLOps","pass_mark":70,"questions":[
+{"type":"single","prompt":"ML systems often fail:","options":["Silently, with worse predictions and no errors","Always with crashes","Never","Only during training"],"correct":0,"explanation":"Lesson 1.1."},
+{"type":"single","prompt":"A training manifest links a model to:","options":["Its data version, code, environment, parameters and seed","Only its accuracy","The developer's laptop","The API URL"],"correct":0,"explanation":"Lesson 1.2."},
+{"type":"single","prompt":"To judge whether a small metric difference is real, compare it with:","options":["Run-to-run variation","The model size","The number of features","Nothing"],"correct":0,"explanation":"Lesson 1.3."},
+{"type":"single","prompt":"Data validation failures should:","options":["Block training and alert an owner","Be ignored","Trigger deployment","Delete data"],"correct":0,"explanation":"Lesson 2.1."},
+{"type":"single","prompt":"Training-serving skew is prevented by:","options":["Deploying the whole preprocessing pipeline with the model","Retraining daily","Bigger servers","Removing features"],"correct":0,"explanation":"Lesson 2.2."},
+{"type":"single","prompt":"Slice rules in promotion catch:","options":["Segments that regress while the average improves","Server errors","Slow APIs","Missing files"],"correct":0,"explanation":"Lesson 2.3."},
+{"type":"single","prompt":"Before loading a pickle/joblib model you should:","options":["Verify it comes from a trusted source, e.g. by hash","Rename it","Compress it","Email it"],"correct":0,"explanation":"Lesson 3.1."},
+{"type":"single","prompt":"A prediction API should return invalid input errors as:","options":["422 with details","500 with a stack trace","200 with a guess","Nothing"],"correct":0,"explanation":"Lesson 3.2."},
+{"type":"single","prompt":"A canary release sends:","options":["A small share of traffic to the new model first","All traffic at once","No traffic","Only internal traffic forever"],"correct":0,"explanation":"Lesson 3.3."},
+{"type":"single","prompt":"With delayed labels, early warnings come from:","options":["Input and prediction monitoring","Accuracy only","Training logs","The model file"],"correct":0,"explanation":"Lesson 4.1."},
+{"type":"single","prompt":"Concept drift is detected mainly through:","options":["Performance on fresh labels","Input PSI","File sizes","Latency"],"correct":0,"explanation":"Lesson 4.2."},
+{"type":"single","prompt":"A feedback loop is mitigated by:","options":["Keeping an exploration or random holdout share","Retraining more often","Removing logs","Bigger models"],"correct":0,"explanation":"Lesson 4.3."},
+{"type":"single","prompt":"Point-in-time joins prevent:","options":["Leakage of future information into training data","Slow queries","Data loss","Overfitting to noise"],"correct":0,"explanation":"Lesson 5.2."},
+{"type":"single","prompt":"Removing a sensitive attribute from features:","options":["Doesn't guarantee fairness because proxies remain","Guarantees fairness","Is illegal","Improves accuracy always"],"correct":0,"explanation":"Lesson 5.3."},
+{"type":"truefalse","prompt":"Business impact is best measured with controlled experiments such as A/B tests.","correct":true,"explanation":"Lesson 6.1."}]}

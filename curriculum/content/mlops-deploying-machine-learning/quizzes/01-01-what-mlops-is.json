@@ -1,0 +1,7 @@
+{"title":"Check yourself: what MLOps is","pass_mark":70,"questions":[
+{"type":"single","prompt":"Unlike ordinary software, an ML system's behaviour depends on:","options":["Code and data","Code only","Hardware only","The user interface"],"correct":0,"explanation":"Data defines behaviour too."},
+{"type":"single","prompt":"In the example, what happened as customer behaviour shifted?","options":["Accuracy fell while no errors were raised","The service crashed","Accuracy improved","Predictions stopped"],"correct":0,"explanation":"Silent failure."},
+{"type":"single","prompt":"MLOps maturity level 1 typically adds:","options":["Automated training pipelines and tracking","Only notebooks","Nothing","Manual copying of models"],"correct":0,"explanation":"Automated training."},
+{"type":"single","prompt":"Server uptime alone tells you:","options":["Nothing about prediction quality","That the model is accurate","That data is clean","That the model is fair"],"correct":0,"explanation":"Monitor model metrics."},
+{"type":"single","prompt":"The 2015 'hidden technical debt' paper argues that:","options":["Model code is a small part of real ML systems","ML has no debt","Models never change","Notebooks are enough"],"correct":0,"explanation":"Infrastructure dominates."},
+{"type":"truefalse","prompt":"Every model needs the highest MLOps maturity level.","correct":false,"explanation":"Match investment to value and risk."}]}

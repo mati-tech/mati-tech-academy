@@ -1,0 +1,7 @@
+{"title":"Check yourself: serving models as APIs","pass_mark":70,"questions":[
+{"type":"single","prompt":"The model should be loaded:","options":["Once at start-up","On every request","Only on errors","Never"],"correct":0,"explanation":"Loading is slow."},
+{"type":"single","prompt":"In the example, an invalid request returned:","options":["422 with a list of problems","A prediction anyway","500 with a stack trace","200 with zeros"],"correct":0,"explanation":"Validation with Pydantic."},
+{"type":"single","prompt":"Why include the model version in responses?","options":["To trace which model produced each prediction","To make responses longer","For billing","It isn't useful"],"correct":0,"explanation":"Debugging and audits."},
+{"type":"single","prompt":"Latency should be reported as:","options":["Percentiles such as p95 and p99","Only the average","Only the fastest request","Requests per day"],"correct":0,"explanation":"Slow requests matter."},
+{"type":"single","prompt":"Most latency for a single-row prediction in the example came from:","options":["Framework and pandas overhead","The logistic regression maths","The network","The disk"],"correct":0,"explanation":"Optimise the wrapper."},
+{"type":"truefalse","prompt":"A readiness endpoint tells orchestrators when the model is loaded and the service can take traffic.","correct":true,"explanation":"Different from liveness."}]}

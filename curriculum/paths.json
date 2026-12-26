@@ -1740,9 +1740,7 @@
      "course": "containers-with-docker"
     },
     {
-     "title": "MLOps: deploying machine learning",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon."
+     "course": "mlops-deploying-machine-learning"
     }
    ]
   },
@@ -1795,9 +1793,7 @@
      "course": "building-applications-with-llms"
     },
     {
-     "title": "MLOps: deploying machine learning",
-     "division": "machine-learning-deep-learning",
-     "note": "Coming soon.",
+     "course": "mlops-deploying-machine-learning",
      "optional": true
     }
    ]

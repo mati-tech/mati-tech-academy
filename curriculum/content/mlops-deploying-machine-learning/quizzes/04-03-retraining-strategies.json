@@ -1,0 +1,7 @@
+{"title":"Check yourself: retraining strategies","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the simulation, which strategy matched monthly retraining with fewer retrains?","options":["Triggered","Never","Quarterly","None"],"correct":0,"explanation":"Retrain only when performance drops."},
+{"type":"single","prompt":"Why was the worst month similar for all retraining strategies?","options":["A sudden shift can only be reacted to after it happens","Retraining was broken","The data was identical","Accuracy can't drop"],"correct":0,"explanation":"Unpredictable change."},
+{"type":"single","prompt":"Retrained models should:","options":["Pass the same validation and promotion gates","Go straight to production","Skip evaluation","Replace the champion automatically"],"correct":0,"explanation":"Avoid overnight incidents."},
+{"type":"single","prompt":"A feedback loop occurs when:","options":["A model's decisions influence the data it learns from","The server restarts","Labels are delayed","Features are scaled"],"correct":0,"explanation":"Self-reinforcing bias."},
+{"type":"single","prompt":"A mitigation for feedback loops is:","options":["Keeping a random holdout or exploration share","Retraining more often","Removing monitoring","Using bigger models"],"correct":0,"explanation":"Unbiased data."},
+{"type":"truefalse","prompt":"Sliding training windows adapt faster but may forget rare patterns.","correct":true,"explanation":"Trade-off."}]}

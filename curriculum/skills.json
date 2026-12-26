@@ -1804,5 +1804,26 @@
   "school": "cybersecurity",
   "description": "Rates and reports findings with CVSS, works with defenders on detections, and guides remediation and retesting.",
   "evidence": "Writes a penetration test report with prioritised fixes."
+ },
+ {
+  "slug": "ml-reproducibility-pipelines",
+  "name": "Reproducible ML pipelines",
+  "school": "machine-learning-deep-learning",
+  "description": "Builds reproducible, tracked and validated data and training pipelines with versioned data, code and models.",
+  "evidence": "Builds a reproducible training pipeline with experiment tracking."
+ },
+ {
+  "slug": "ml-model-deployment",
+  "name": "Model deployment and serving",
+  "school": "machine-learning-deep-learning",
+  "description": "Packages models and serves them through APIs, batch and streaming jobs with safe rollouts and CI/CD.",
+  "evidence": "Deploys a model as a tested prediction API."
+ },
+ {
+  "slug": "ml-monitoring-governance",
+  "name": "Model monitoring and governance",
+  "school": "machine-learning-deep-learning",
+  "description": "Monitors models, detects drift, plans retraining and documents models with fairness and governance checks.",
+  "evidence": "Sets up drift monitoring and a model card for a deployed model."
  }
 ]

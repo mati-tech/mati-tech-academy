@@ -337,6 +337,9 @@ def test_real_content_is_valid():
     pentestcourse = contents["ethical-hacking-in-authorised-labs"]
     assert len(pentestcourse.lessons) == 18 and all(l.quiz for l in pentestcourse.lessons) and pentestcourse.capstone
     assert sum(1 for l in pentestcourse.lessons if l.practice) == 6
+    mlopscourse = contents["mlops-deploying-machine-learning"]
+    assert len(mlopscourse.lessons) == 18 and all(l.quiz for l in mlopscourse.lessons) and mlopscourse.capstone
+    assert sum(1 for l in mlopscourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

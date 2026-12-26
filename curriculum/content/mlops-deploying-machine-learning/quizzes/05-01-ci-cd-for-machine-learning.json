@@ -1,0 +1,7 @@
+{"title":"Check yourself: CI/CD for ML","pass_mark":70,"questions":[
+{"type":"single","prompt":"CI/CD for ML adds tests for:","options":["Data and models as well as code","Only code","Only infrastructure","Only documentation"],"correct":0,"explanation":"Three things can break."},
+{"type":"single","prompt":"A directional test checks that:","options":["A prediction moves the expected way when an input changes","The model is large","Columns are sorted","Data is encrypted"],"correct":0,"explanation":"More calls, more risk."},
+{"type":"single","prompt":"Quality gates should use:","options":["A fixed evaluation set","The training data","Random new data each run","No data"],"correct":0,"explanation":"Stable, fair comparison."},
+{"type":"single","prompt":"In the example, how many tests passed?","options":["All five","Three","None","Two"],"correct":0,"explanation":"5 passed."},
+{"type":"single","prompt":"A data change (new snapshot) should normally trigger:","options":["The training pipeline","A code review only","Nothing","Deleting the model"],"correct":0,"explanation":"Different triggers per artefact."},
+{"type":"truefalse","prompt":"CI should retrain on the full dataset for every commit, even if it takes hours.","correct":false,"explanation":"Use small samples in CI."}]}

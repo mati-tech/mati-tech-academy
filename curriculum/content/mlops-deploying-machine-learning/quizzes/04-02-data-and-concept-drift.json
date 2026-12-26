@@ -1,0 +1,7 @@
+{"title":"Check yourself: drift","pass_mark":70,"questions":[
+{"type":"single","prompt":"Concept drift means:","options":["The relationship between inputs and the target changes","Only inputs change","The server changes","The model file changes"],"correct":0,"explanation":"P(y|X) changes."},
+{"type":"single","prompt":"In the example, concept drift showed in:","options":["Performance and churn rate, not input PSI","Large PSI values","KS tests on age","Nothing"],"correct":0,"explanation":"Inputs looked identical."},
+{"type":"single","prompt":"A PSI above 0.25 usually indicates:","options":["Significant drift","No change","Perfect accuracy","Missing data"],"correct":0,"explanation":"Rule of thumb."},
+{"type":"single","prompt":"With very large samples, statistical tests:","options":["Flag tiny, harmless differences as significant","Never detect drift","Are always right","Need no thresholds"],"correct":0,"explanation":"Use effect sizes."},
+{"type":"single","prompt":"If drift comes from a pipeline bug, you should:","options":["Fix the pipeline rather than retrain on broken data","Retrain immediately","Ignore it","Delete the model"],"correct":0,"explanation":"Investigate causes."},
+{"type":"truefalse","prompt":"No input drift guarantees the model is still accurate.","correct":false,"explanation":"Concept drift."}]}

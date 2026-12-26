@@ -1,0 +1,7 @@
+{"title":"Check yourself: responsible ML","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the example, the model trained on past approvals was biased because:","options":["It learned the pattern through a postcode proxy","It used the group attribute directly","It had too little data","It was a neural network"],"correct":0,"explanation":"Proxies carry bias."},
+{"type":"single","prompt":"A disparate impact ratio below 0.8 is:","options":["A warning sign under the four-fifths rule","Perfect fairness","Required by law everywhere","Irrelevant"],"correct":0,"explanation":"Common threshold."},
+{"type":"single","prompt":"A model card records:","options":["Purpose, data, metrics by group, limitations and owner","Only accuracy","Source code","Passwords"],"correct":0,"explanation":"Mitchell et al. 2019."},
+{"type":"single","prompt":"Which fairness metric to prioritise is:","options":["A policy decision with legal and domain experts","Always calibration","Always selection rate","Chosen randomly"],"correct":0,"explanation":"Criteria can conflict."},
+{"type":"single","prompt":"Under the EU AI Act, AI used in recruitment is:","options":["High-risk, with obligations such as human oversight","Unregulated","Banned completely","Low-risk"],"correct":0,"explanation":"Annex III."},
+{"type":"truefalse","prompt":"Removing the sensitive attribute guarantees a fair model.","correct":false,"explanation":"Proxies remain."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: data validation","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the example, the switch from euros to cents was caught by:","options":["Range and distribution checks","The schema check","The uniqueness check","Nothing"],"correct":0,"explanation":"Values 100 times larger."},
+{"type":"single","prompt":"When validation fails, the pipeline should:","options":["Block training and alert the data owner","Train anyway","Delete the data","Lower all thresholds"],"correct":0,"explanation":"Gate on quality."},
+{"type":"single","prompt":"A 40% drop in rows with all other checks passing suggests:","options":["An upstream failure worth investigating","Normal variation","Better data","Nothing"],"correct":0,"explanation":"Volume checks matter."},
+{"type":"single","prompt":"Silently dropping bad rows can:","options":["Change the data distribution","Never cause problems","Fix the source","Improve fairness automatically"],"correct":0,"explanation":"Hidden bias."},
+{"type":"single","prompt":"Training data should be versioned as:","options":["Immutable snapshots referenced by version or hash","A file overwritten each night","Screenshots","Emails"],"correct":0,"explanation":"Reproducibility."},
+{"type":"truefalse","prompt":"Serving-time inputs should be validated against the same schema as training data.","correct":true,"explanation":"Validate at serving too."}]}

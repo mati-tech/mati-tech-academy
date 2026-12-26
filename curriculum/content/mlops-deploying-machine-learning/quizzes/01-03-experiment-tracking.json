@@ -1,0 +1,7 @@
+{"title":"Check yourself: experiment tracking","pass_mark":70,"questions":[
+{"type":"single","prompt":"Experiment tracking should record:","options":["Parameters, metrics, lineage and artefacts","Only the best accuracy","Only the model file","Only the author"],"correct":0,"explanation":"Everything needed to reproduce and compare."},
+{"type":"single","prompt":"Why does the example compare the gap with the standard deviations?","options":["To tell real improvements from noise","To speed up training","To encrypt logs","It's required by MLflow"],"correct":0,"explanation":"Variance matters."},
+{"type":"single","prompt":"The final test set should be used:","options":["Once, at the end","For every tuning step","Never","As training data"],"correct":0,"explanation":"Avoid tuning to it."},
+{"type":"single","prompt":"Why include a simple baseline?","options":["So complexity must earn its place","Because it's always best","To slow down experiments","For logging only"],"correct":0,"explanation":"Reference point."},
+{"type":"single","prompt":"In MLflow, parameters are logged with:","options":["mlflow.log_params","mlflow.deploy","mlflow.serve","mlflow.delete_run"],"correct":0,"explanation":"Inside start_run."},
+{"type":"truefalse","prompt":"Failed experiments aren't worth logging.","correct":false,"explanation":"They prevent repeated work."}]}

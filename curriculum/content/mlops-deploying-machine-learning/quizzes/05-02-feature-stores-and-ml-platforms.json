@@ -1,0 +1,7 @@
+{"title":"Check yourself: feature stores","pass_mark":70,"questions":[
+{"type":"single","prompt":"A point-in-time join takes, for each example:","options":["The latest feature value at or before the prediction time","The current feature value","The average over all time","A random value"],"correct":0,"explanation":"No future information."},
+{"type":"single","prompt":"In the example, the naive join's high offline AUC came from:","options":["Calls made after the prediction date","A better model","More data","Feature scaling"],"correct":0,"explanation":"Leakage."},
+{"type":"single","prompt":"A feature store's online store is used for:","options":["Low-latency serving of the latest values","Historical training sets only","Model training","Logging"],"correct":0,"explanation":"Redis, DynamoDB."},
+{"type":"single","prompt":"Feature stores help avoid:","options":["Training-serving skew and duplicated feature logic","All data quality problems","The need for models","Monitoring"],"correct":0,"explanation":"Define once."},
+{"type":"single","prompt":"For a small team with two models, a good start is:","options":["A minimal stack or managed platform, adding components when needed","Building a Michelangelo-scale platform","No versioning","Manual copying"],"correct":0,"explanation":"Avoid over-engineering."},
+{"type":"truefalse","prompt":"pandas merge_asof with direction='backward' can build point-in-time correct features.","correct":true,"explanation":"As in the example."}]}

@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "slug": "mlops-deploying-machine-learning",
+ "title": "MLOps: Deploying Machine Learning",
+ "division": "machine-learning-deep-learning",
+ "level": "intermediate",
+ "summary": "Take machine learning from notebook to production: reproducible projects, experiment tracking, data validation, training pipelines, model registries, packaging, API and batch serving, monitoring, drift, retraining, CI/CD for ML, feature stores and responsible governance.",
+ "audience": "Data scientists, ML engineers and software engineers who can train models in Python and want to deploy, monitor and maintain them reliably.",
+ "outcomes": [
+  "Make ML projects reproducible and track experiments",
+  "Build validated, automated training pipelines",
+  "Package and serve models as APIs and batch jobs",
+  "Monitor models and detect drift",
+  "Automate testing, deployment and retraining",
+  "Govern models responsibly with documentation and checks"
+ ],
+ "tools": [
+  "Python 3 with scikit-learn, pandas and joblib",
+  "Starlette or FastAPI for serving",
+  "Docker",
+  "Optional: MLflow, DVC, Evidently, a cloud ML platform"
+ ],
+ "tags": [
+  "mlops",
+  "machine-learning",
+  "deployment",
+  "monitoring",
+  "pipelines"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python",
+  "machine-learning-foundations",
+  "containers-with-docker"
+ ],
+ "sources": [
+  {
+   "title": "Google Cloud: MLOps, continuous delivery and automation pipelines in machine learning",
+   "url": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning"
+  },
+  {
+   "title": "Sculley et al.: Hidden technical debt in machine learning systems (NeurIPS 2015)",
+   "url": "https://papers.nips.cc/paper_files/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+  },
+  {
+   "title": "Chip Huyen: Designing Machine Learning Systems",
+   "url": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What MLOps is",
+     "objectives": [
+      "Describe the ML lifecycle in production",
+      "Explain why ML systems need special operations",
+      "Recognise MLOps maturity levels"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Reproducible ML projects",
+     "objectives": [
+      "Pin environments and seeds",
+      "Version code, data and models together",
+      "Structure an ML project"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Experiment tracking",
+     "objectives": [
+      "Record parameters, metrics and artefacts",
+      "Compare runs fairly",
+      "Use tracking tools such as MLflow"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Data and training pipelines",
+   "lessons": [
+    {
+     "title": "Data versioning and validation",
+     "objectives": [
+      "Version datasets",
+      "Validate schemas and distributions",
+      "Stop bad data before training"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Training pipelines",
+     "objectives": [
+      "Build end-to-end preprocessing and training pipelines",
+      "Avoid training-serving skew",
+      "Automate pipeline runs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Model evaluation and registries",
+     "objectives": [
+      "Evaluate candidates against a champion",
+      "Define promotion rules",
+      "Manage model versions in a registry"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Deployment",
+   "lessons": [
+    {
+     "title": "Packaging models",
+     "objectives": [
+      "Serialise models safely",
+      "Bundle metadata and dependencies",
+      "Build container images for models"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Serving models as APIs",
+     "objectives": [
+      "Build a prediction API",
+      "Validate inputs and outputs",
+      "Measure latency and throughput"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Batch and streaming inference",
+     "objectives": [
+      "Choose between online, batch and streaming",
+      "Run batch scoring jobs",
+      "Roll out models safely"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Monitoring and maintenance",
+   "lessons": [
+    {
+     "title": "Monitoring models in production",
+     "objectives": [
+      "Monitor service and model health",
+      "Log predictions responsibly",
+      "Set alerts on model metrics"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Data and concept drift",
+     "objectives": [
+      "Detect data drift statistically",
+      "Distinguish data and concept drift",
+      "Decide when drift matters"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Retraining strategies",
+     "objectives": [
+      "Choose scheduled or triggered retraining",
+      "Validate retrained models",
+      "Avoid feedback loops"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Platforms and governance",
+   "lessons": [
+    {
+     "title": "CI/CD for machine learning",
+     "objectives": [
+      "Test data, code and models",
+      "Gate deployments on quality",
+      "Automate the release pipeline"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Feature stores and ML platforms",
+     "objectives": [
+      "Explain feature stores",
+      "Build point-in-time correct features",
+      "Compare ML platforms"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Responsible and governed ML",
+     "objectives": [
+      "Document models with model cards",
+      "Check fairness and explainability",
+      "Meet regulatory expectations"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: a churn model from notebook to production",
+     "objectives": [
+      "Plan a production ML system",
+      "Apply the full MLOps lifecycle",
+      "Measure business impact"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Scaling and cost",
+     "objectives": [
+      "Optimise inference cost and latency",
+      "Scale training and serving",
+      "Estimate ML infrastructure costs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Design an MLOps setup",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

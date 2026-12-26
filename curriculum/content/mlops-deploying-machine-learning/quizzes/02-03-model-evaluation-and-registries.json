@@ -1,0 +1,7 @@
+{"title":"Check yourself: evaluation and registries","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why evaluate per segment (slices)?","options":["To catch regressions hidden in the average","To train faster","To reduce model size","It's not useful"],"correct":0,"explanation":"Averages hide problems."},
+{"type":"single","prompt":"Why was the gradient boosting challenger rejected?","options":["It got worse in the north and overall despite gains in the east","It was too slow","It had no metrics","It was the champion"],"correct":0,"explanation":"Slice and overall rules."},
+{"type":"single","prompt":"Champion and challenger must be compared on:","options":["The same holdout data","Different datasets","Training data","Random data"],"correct":0,"explanation":"Fair comparison."},
+{"type":"single","prompt":"A registry alias such as 'champion' makes:","options":["Promotion and rollback a metadata change","Training faster","Data validation unnecessary","Monitoring automatic"],"correct":0,"explanation":"No redeploy."},
+{"type":"single","prompt":"The example promoted the challenger to:","options":["Staging, before shadow or canary tests","Production directly","The archive","Deletion"],"correct":0,"explanation":"Safe rollout next."},
+{"type":"truefalse","prompt":"A model that improves the overall metric should always be promoted.","correct":false,"explanation":"Check slices and other rules."}]}

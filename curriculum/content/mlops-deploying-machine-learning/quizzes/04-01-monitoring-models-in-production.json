@@ -1,0 +1,7 @@
+{"title":"Check yourself: monitoring models","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why monitor inputs and predictions, not only accuracy?","options":["Labels often arrive late, so inputs and outputs give early warnings","Accuracy can't be measured","It's cheaper to ignore accuracy","Inputs never change"],"correct":0,"explanation":"Delayed labels."},
+{"type":"single","prompt":"In the example, what went wrong from day 9?","options":["A third of one feature went missing and was filled with 0","The server crashed","Latency doubled","The model was retrained"],"correct":0,"explanation":"Upstream bug."},
+{"type":"single","prompt":"Which alert fired first for that problem?","options":["Data quality on missing 'calls', on day 9","Latency on day 12","None","Accuracy on day 14"],"correct":0,"explanation":"Together with prediction drift."},
+{"type":"single","prompt":"Responsible prediction logging means:","options":["Minimising and protecting personal data with retention limits","Logging everything forever","Logging nothing","Publishing logs"],"correct":0,"explanation":"Privacy laws apply."},
+{"type":"single","prompt":"For a loan model with 12-month labels, an early proxy is:","options":["Missed first payments","Server CPU","Number of developers","Model file size"],"correct":0,"explanation":"Early outcome signal."},
+{"type":"truefalse","prompt":"Silently filling missing inputs without counting them is good practice.","correct":false,"explanation":"Count and alert on them."}]}

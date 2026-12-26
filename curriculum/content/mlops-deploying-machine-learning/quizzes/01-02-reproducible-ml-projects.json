@@ -1,0 +1,7 @@
+{"title":"Check yourself: reproducible ML projects","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the example, training twice with seed 7 gave:","options":["Identical accuracy","Different accuracy","An error","No model"],"correct":0,"explanation":"Controlled randomness."},
+{"type":"single","prompt":"Why record the data hash in the manifest?","options":["To identify the exact data snapshot used","To encrypt the data","To compress it","It isn't needed"],"correct":0,"explanation":"Data defines behaviour."},
+{"type":"single","prompt":"Dependencies for reproducible training should be:","options":["Pinned to exact versions","Always the latest","Unspecified","Installed by hand"],"correct":0,"explanation":"Defaults change."},
+{"type":"single","prompt":"Comparing two models on a single random split risks:","options":["Mistaking luck for improvement","Nothing","Overfitting the server","Data loss"],"correct":0,"explanation":"Average over seeds or use CV."},
+{"type":"single","prompt":"Datasets used for training should be stored:","options":["As immutable, versioned snapshots","As latest.csv overwritten daily","Only in notebooks","In Git as large files"],"correct":0,"explanation":"DVC, object storage paths."},
+{"type":"truefalse","prompt":"GPU training is always bit-for-bit reproducible across machines.","correct":false,"explanation":"Hardware and libraries can differ."}]}

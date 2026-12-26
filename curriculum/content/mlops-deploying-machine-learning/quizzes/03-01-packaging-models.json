@@ -1,0 +1,7 @@
+{"title":"Check yourself: packaging models","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why must you only load pickle files you trust?","options":["Loading can execute arbitrary code","They are large","They are slow","They lose precision"],"correct":0,"explanation":"Python documentation warning."},
+{"type":"single","prompt":"In the example, the tampered model was rejected because:","options":["Its hash didn't match the expected hash","Its name changed","It was too big","scikit-learn was missing"],"correct":0,"explanation":"Verify before loading."},
+{"type":"single","prompt":"Model metadata should include:","options":["Version, feature schema, metrics and library versions","Only the file name","The training data itself","Nothing"],"correct":0,"explanation":"Know what it is."},
+{"type":"single","prompt":"ONNX is useful for:","options":["Running models portably across runtimes and languages","Storing raw data","Training only","Logging"],"correct":0,"explanation":"Open exchange format."},
+{"type":"single","prompt":"Production containers should:","options":["Run as non-root and exclude training-only tools","Include Jupyter","Run as root","Use unpinned dependencies"],"correct":0,"explanation":"Small and safe."},
+{"type":"truefalse","prompt":"The expected model hash should come from the registry rather than a file next to the model.","correct":true,"explanation":"An attacker could change both files."}]}

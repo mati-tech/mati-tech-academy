@@ -56,6 +56,7 @@ EXISTING = {
     "dba": "database-administration-with-postgresql",
     "forensics": "digital-forensics",
     "pentest": "ethical-hacking-in-authorised-labs",
+    "mlops": "mlops-deploying-machine-learning",
 }
 
 PLANNED = {
