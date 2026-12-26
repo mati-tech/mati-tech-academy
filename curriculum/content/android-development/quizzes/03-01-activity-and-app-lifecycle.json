@@ -1,0 +1,7 @@
+{"title":"Check yourself: lifecycle","pass_mark":70,"questions":[
+{"type":"single","prompt":"By default, rotating the screen:","options":["Destroys and recreates the activity","Kills the process","Does nothing","Uninstalls the app"],"correct":0,"explanation":"Configuration change."},
+{"type":"single","prompt":"In the example, after process death the ViewModel's list:","options":["Had to be reloaded from the repository","Was still loaded","Was in the bundle","Crashed the app"],"correct":0,"explanation":"ViewModels die with the process."},
+{"type":"single","prompt":"Small essential UI state that must survive process death belongs in:","options":["SavedStateHandle or rememberSaveable","remember","A static variable","The Activity class field"],"correct":0,"explanation":"Saved instance state."},
+{"type":"single","prompt":"To test process death you can:","options":["Use 'Don't keep activities' or adb shell am kill","Rotate the screen only","Restart Android Studio","Clear the cache"],"correct":0,"explanation":"Deliberate testing."},
+{"type":"single","prompt":"collectAsStateWithLifecycle:","options":["Stops collecting when the app isn't visible","Collects forever","Saves to disk","Replaces the database"],"correct":0,"explanation":"Battery friendly."},
+{"type":"truefalse","prompt":"onDestroy is always called before the system kills a background process.","correct":false,"explanation":"Process death skips it."}]}

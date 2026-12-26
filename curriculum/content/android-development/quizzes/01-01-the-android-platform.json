@@ -1,0 +1,7 @@
+{"title":"Check yourself: the Android platform","pass_mark":70,"questions":[
+{"type":"single","prompt":"Each Android app runs:","options":["In its own sandbox as a separate Linux user","With full access to other apps","Without a kernel","Only in the browser"],"correct":0,"explanation":"App sandbox."},
+{"type":"single","prompt":"targetSdk tells the system:","options":["Which version's behaviour changes to apply to your app","The oldest supported device","Your app's version name","The screen size"],"correct":0,"explanation":"Tested-against version."},
+{"type":"single","prompt":"From 31 August 2026, most new apps and updates on Google Play must target:","options":["API 36 (Android 16)","API 24","API 30","Any API level"],"correct":0,"explanation":"Play's requirement."},
+{"type":"single","prompt":"In the example, raising minSdk from 24 to 26:","options":["Lost only a couple of percent of devices","Lost half the devices","Gained devices","Had no effect on features"],"correct":0,"explanation":"Small loss."},
+{"type":"single","prompt":"To use a newer API while supporting older devices you:","options":["Check Build.VERSION.SDK_INT or use AndroidX","Raise minSdk always","Ignore crashes","Lower compileSdk"],"correct":0,"explanation":"Version checks."},
+{"type":"truefalse","prompt":"Google Play builds optimised APKs from Android App Bundles.","correct":true,"explanation":"AAB publishing format."}]}

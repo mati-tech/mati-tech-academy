@@ -1,0 +1,7 @@
+{"title":"Check yourself: ViewModels and repositories","pass_mark":70,"questions":[
+{"type":"single","prompt":"The single source of truth for data is usually:","options":["The repository","The composable","The Activity","The manifest"],"correct":0,"explanation":"Data layer."},
+{"type":"single","prompt":"A ViewModel should expose UI state as:","options":["A read-only StateFlow","A MutableStateFlow","A global variable","An Activity field"],"correct":0,"explanation":"Encapsulation."},
+{"type":"single","prompt":"In the example, the first refresh showed:","options":["An error with a retry message","The full list","Nothing","The filtered list"],"correct":0,"explanation":"The fake failed once."},
+{"type":"single","prompt":"Passing the data source into the repository's constructor:","options":["Lets tests use fakes","Slows the app","Is required by Compose","Prevents caching"],"correct":0,"explanation":"Testability."},
+{"type":"single","prompt":"A ViewModel must not hold:","options":["An Activity or View reference","A StateFlow","A repository","A coroutine scope"],"correct":0,"explanation":"Memory leaks."},
+{"type":"truefalse","prompt":"Hilt generates dependency injection wiring from annotations.","correct":true,"explanation":"Built on Dagger."}]}

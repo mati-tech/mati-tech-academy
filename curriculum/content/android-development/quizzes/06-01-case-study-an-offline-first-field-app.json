@@ -1,0 +1,7 @@
+{"title":"Check yourself: offline-first case study","pass_mark":70,"questions":[
+{"type":"single","prompt":"In an offline-first app, the source of truth for screens is:","options":["The local database","The network","The ViewModel's memory","The server logs"],"correct":0,"explanation":"Room."},
+{"type":"single","prompt":"In the example, whole-record last-write-wins:","options":["Lost Ben's fire-exit finding","Kept both inspectors' changes","Flagged a conflict","Crashed"],"correct":0,"explanation":"Silent data loss."},
+{"type":"single","prompt":"Per-field merging flagged for review:","options":["The notes field both inspectors changed","The roof field","Nothing","All fields"],"correct":0,"explanation":"Real conflict."},
+{"type":"single","prompt":"The outbox delivered each operation exactly once because:","options":["The server deduplicates with idempotency keys","The network never failed","Operations were deleted","It used last-write-wins"],"correct":0,"explanation":"Retries are safe."},
+{"type":"single","prompt":"Sync should run in:","options":["A WorkManager worker","A composable","A ViewModel only","onCreate"],"correct":0,"explanation":"Survives leaving the screen."},
+{"type":"truefalse","prompt":"Showing sync status helps users trust an offline-first app.","correct":true,"explanation":"Saved on this device."}]}

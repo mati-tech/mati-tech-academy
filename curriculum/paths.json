@@ -1123,9 +1123,7 @@
      "note": "Coming soon."
     },
     {
-     "title": "Android development",
-     "division": "mobile-engineering",
-     "note": "Coming soon."
+     "course": "android-development"
     },
     {
      "course": "software-testing-fundamentals",

@@ -1,0 +1,7 @@
+{"title":"Check yourself: publishing","pass_mark":70,"questions":[
+{"type":"single","prompt":"New personal developer accounts must run a closed test with at least:","options":["12 testers for 14 days","1 tester for 1 day","100 testers for 90 days","No testers"],"correct":0,"explanation":"Before production access."},
+{"type":"single","prompt":"With Play App Signing, a lost upload key:","options":["Can be reset","Means the app can never be updated","Deletes the app","Is irrelevant"],"correct":0,"explanation":"Google holds the app signing key."},
+{"type":"single","prompt":"In the example, the rollout halted at:","options":["The first stage (1%)","50%","100%","It never halted"],"correct":0,"explanation":"Crash rate more than doubled."},
+{"type":"single","prompt":"The Data safety form declares:","options":["What data the app collects and shares, and why","The app's colours","The versionCode","Test results"],"correct":0,"explanation":"Accuracy matters."},
+{"type":"single","prompt":"Every upload to Play needs:","options":["A higher versionCode","A new package name","A new signing key","A new store listing"],"correct":0,"explanation":"Monotonic version codes."},
+{"type":"truefalse","prompt":"Releasing an update to 100% of users at once is the safest approach.","correct":false,"explanation":"Use staged rollouts."}]}

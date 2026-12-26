@@ -1,0 +1,7 @@
+{"title":"Check yourself: coroutines and Flow","pass_mark":70,"questions":[
+{"type":"single","prompt":"Running two independent loads with async takes about:","options":["As long as the slower one","The sum of both","Zero time","Twice the slower one"],"correct":0,"explanation":"Parallel."},
+{"type":"single","prompt":"Cancellation in coroutines is:","options":["Cooperative, checked at suspension points","Impossible","Immediate at any instruction","Only for Flow"],"correct":0,"explanation":"finally blocks still run."},
+{"type":"single","prompt":"With a SupervisorJob, a failing child:","options":["Doesn't cancel its siblings","Cancels the whole scope","Is ignored silently always","Restarts automatically"],"correct":0,"explanation":"Used by viewModelScope."},
+{"type":"single","prompt":"In the search example, debounce:","options":["Waited for pauses in typing before searching","Searched on every keystroke","Removed results","Retried failures"],"correct":0,"explanation":"Fewer network calls."},
+{"type":"single","prompt":"flatMapLatest:","options":["Cancels the previous search when a new query arrives","Runs all searches in parallel","Sorts results","Caches results"],"correct":0,"explanation":"Avoids out-of-order results."},
+{"type":"truefalse","prompt":"GlobalScope is the recommended scope for screen work.","correct":false,"explanation":"Use viewModelScope."}]}

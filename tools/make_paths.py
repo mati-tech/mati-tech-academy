@@ -62,6 +62,7 @@ EXISTING = {
     "test-auto": "test-automation",
     "virtualization": "virtualization-fundamentals",
     "arvr": "ar-and-vr-development",
+    "android": "android-development",
 }
 
 PLANNED = {

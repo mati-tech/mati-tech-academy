@@ -1,0 +1,7 @@
+{"title":"Check yourself: Studio and Gradle","pass_mark":70,"questions":[
+{"type":"single","prompt":"Instrumented tests live in:","options":["src/androidTest","src/test","res/","gradle/"],"correct":0,"explanation":"They run on a device or emulator."},
+{"type":"single","prompt":"versionCode must:","options":["Increase with every Play upload","Match the API level","Stay at 1","Equal versionName"],"correct":0,"explanation":"Play rejects lower codes."},
+{"type":"single","prompt":"In the example, `2.+` was flagged because:","options":["Dynamic versions make builds non-reproducible","It's too old","It's a duplicate","It uses version.ref"],"correct":0,"explanation":"Pin versions."},
+{"type":"single","prompt":"A release-only ClassNotFoundException often comes from:","options":["R8 removing classes used by reflection","The emulator","Logcat","versionName"],"correct":0,"explanation":"Add keep rules."},
+{"type":"single","prompt":"The Compose BOM:","options":["Keeps Compose library versions compatible","Signs the app","Runs tests","Is a layout"],"correct":0,"explanation":"Bill of materials."},
+{"type":"truefalse","prompt":"local.properties should be committed to version control.","correct":false,"explanation":"Machine-specific paths."}]}

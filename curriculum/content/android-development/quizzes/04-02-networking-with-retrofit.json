@@ -1,0 +1,7 @@
+{"title":"Check yourself: networking","pass_mark":70,"questions":[
+{"type":"single","prompt":"An HTTP 400 response should usually:","options":["Not be retried","Be retried immediately","Be retried forever","Crash the app"],"correct":0,"explanation":"Client error."},
+{"type":"single","prompt":"In the example, the products request succeeded on:","options":["The third attempt","The first attempt","The tenth attempt","No attempt"],"correct":0,"explanation":"Two 503s first."},
+{"type":"single","prompt":"Tapping Pay twice with the same idempotency key:","options":["Created only one order","Created two orders","Created none","Crashed the server"],"correct":0,"explanation":"Server recognises the key."},
+{"type":"single","prompt":"Jitter in retry delays:","options":["Prevents many clients retrying at the same moment","Makes delays shorter","Disables retries","Encrypts traffic"],"correct":0,"explanation":"Avoids thundering herds."},
+{"type":"single","prompt":"ignoreUnknownKeys = true:","options":["Tolerates new fields the server adds","Deletes fields","Ignores all JSON","Renames fields"],"correct":0,"explanation":"Forward compatibility."},
+{"type":"truefalse","prompt":"DTOs should be used directly as UI models.","correct":false,"explanation":"Map them in the repository."}]}

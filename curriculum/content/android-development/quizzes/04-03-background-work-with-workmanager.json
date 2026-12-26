@@ -1,0 +1,7 @@
+{"title":"Check yourself: background work","pass_mark":70,"questions":[
+{"type":"single","prompt":"Syncing offline changes that must eventually complete fits:","options":["WorkManager","viewModelScope","An exact alarm","A composable"],"correct":0,"explanation":"Deferrable, guaranteed work."},
+{"type":"single","prompt":"In the example, while the server was down the job:","options":["Retried with growing delays","Retried continuously","Gave up immediately","Used mobile data"],"correct":0,"explanation":"Exponential backoff."},
+{"type":"single","prompt":"The minimum interval for periodic work is:","options":["15 minutes","1 second","1 day","1 minute"],"correct":0,"explanation":"WorkManager limit."},
+{"type":"single","prompt":"enqueueUniquePeriodicWork with KEEP:","options":["Prevents duplicate periodic jobs","Runs the job twice","Deletes the job","Ignores constraints"],"correct":0,"explanation":"Unique work."},
+{"type":"single","prompt":"Since Android 14, foreground services must:","options":["Declare a service type with matching permission","Run without a notification","Be avoided completely","Use exact alarms"],"correct":0,"explanation":"Typed foreground services."},
+{"type":"truefalse","prompt":"Apps should try to bypass Doze to sync more often.","correct":false,"explanation":"Respect system limits."}]}

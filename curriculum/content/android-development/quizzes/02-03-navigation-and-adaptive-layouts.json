@@ -1,0 +1,7 @@
+{"title":"Check yourself: navigation and adaptive layouts","pass_mark":70,"questions":[
+{"type":"single","prompt":"Navigation arguments should usually be:","options":["IDs, with the destination loading data","Whole objects","Bitmaps","Database connections"],"correct":0,"explanation":"Keep arguments small."},
+{"type":"single","prompt":"In the example, tapping tabs without single-top handling:","options":["Piled up destinations on the back stack","Kept one entry per tab","Closed the app","Removed Home"],"correct":0,"explanation":"Use popUpTo and launchSingleTop."},
+{"type":"single","prompt":"A deep link from a notification should:","options":["Build a back stack so back goes to a sensible parent","Clear all history and exit on back","Open the app's settings","Ignore the ID"],"correct":0,"explanation":"Synthetic back stack."},
+{"type":"single","prompt":"A window 892 dp wide is classified as:","options":["Expanded","Compact","Medium","Not classified"],"correct":0,"explanation":"Phone in landscape."},
+{"type":"single","prompt":"Layout decisions should be based on:","options":["Window size classes","Device model names","Android version","Battery level"],"correct":0,"explanation":"Windows can change size."},
+{"type":"truefalse","prompt":"Apps targeting API 36 can rely on locked orientation on large screens.","correct":false,"explanation":"Large screens ignore those restrictions."}]}

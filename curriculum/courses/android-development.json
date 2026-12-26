@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "slug": "android-development",
+ "title": "Android Development",
+ "division": "mobile-engineering",
+ "level": "intermediate",
+ "summary": "Build modern Android apps with Kotlin: Jetpack Compose UIs, state and navigation, lifecycles, ViewModels, coroutines and Flow, Room and DataStore, networking, WorkManager, testing, performance, security and permissions, and publishing on Google Play.",
+ "audience": "Programmers who know one language and basic object-oriented design and want to build, test and publish production-quality Android apps.",
+ "outcomes": [
+  "Write idiomatic Kotlin for Android",
+  "Build adaptive user interfaces with Jetpack Compose",
+  "Structure apps with lifecycle-aware ViewModels, repositories, coroutines and Flow",
+  "Store data locally and sync with web APIs reliably",
+  "Test, profile and secure Android apps",
+  "Prepare and publish an app on Google Play"
+ ],
+ "tools": [
+  "Android Studio",
+  "An Android phone or the Android Emulator",
+  "Kotlin, Gradle and Jetpack libraries"
+ ],
+ "tags": [
+  "android",
+  "kotlin",
+  "jetpack-compose",
+  "mobile",
+  "room",
+  "coroutines"
+ ],
+ "duration_hours": [
+  40,
+  50
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python",
+  "object-oriented-design",
+  "sql-database-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "Android Developers: Guide to app architecture",
+   "url": "https://developer.android.com/topic/architecture"
+  },
+  {
+   "title": "Android Developers: Jetpack Compose",
+   "url": "https://developer.android.com/develop/ui/compose"
+  },
+  {
+   "title": "Kotlin documentation",
+   "url": "https://kotlinlang.org/docs/home.html"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "The Android platform",
+     "objectives": [
+      "Describe Android's architecture",
+      "Explain API levels and fragmentation",
+      "Choose minimum and target SDK versions"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Kotlin essentials for Android",
+     "objectives": [
+      "Use null safety, data classes and sealed types",
+      "Write idiomatic collection code",
+      "Use lambdas and extension functions"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Android Studio, Gradle and project structure",
+     "objectives": [
+      "Navigate an Android project",
+      "Configure Gradle builds and dependencies",
+      "Run and debug on devices"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "User interfaces",
+   "lessons": [
+    {
+     "title": "Building UIs with Jetpack Compose",
+     "objectives": [
+      "Write composable functions",
+      "Lay out screens with Material components",
+      "Preview and theme UIs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "State and recomposition",
+     "objectives": [
+      "Hoist state correctly",
+      "Understand recomposition",
+      "Avoid unnecessary work"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Navigation and adaptive layouts",
+     "objectives": [
+      "Navigate between screens",
+      "Pass arguments safely",
+      "Adapt layouts to screen sizes"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "App architecture",
+   "lessons": [
+    {
+     "title": "Activity and app lifecycle",
+     "objectives": [
+      "Explain lifecycle states",
+      "Survive configuration changes and process death",
+      "Use lifecycle-aware components"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "ViewModels and repositories",
+     "objectives": [
+      "Structure apps in layers",
+      "Expose UI state from ViewModels",
+      "Use dependency injection"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Coroutines and Flow",
+     "objectives": [
+      "Run asynchronous work with coroutines",
+      "Choose dispatchers and scopes",
+      "Stream data with Flow"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Data and connectivity",
+   "lessons": [
+    {
+     "title": "Local data with Room and DataStore",
+     "objectives": [
+      "Model data with Room entities and DAOs",
+      "Migrate schemas safely",
+      "Store preferences with DataStore"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Networking with Retrofit",
+     "objectives": [
+      "Call REST APIs",
+      "Parse JSON with Kotlin serialization",
+      "Handle errors and retries"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Background work with WorkManager",
+     "objectives": [
+      "Choose the right background API",
+      "Schedule reliable work",
+      "Respect battery and system limits"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Quality",
+   "lessons": [
+    {
+     "title": "Testing Android apps",
+     "objectives": [
+      "Write unit tests for ViewModels",
+      "Test Compose UIs",
+      "Use fakes and test doubles"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Performance and app quality",
+     "objectives": [
+      "Measure startup and jank",
+      "Use baseline profiles",
+      "Find memory leaks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Security and permissions",
+     "objectives": [
+      "Request runtime permissions well",
+      "Protect data and network traffic",
+      "Avoid common vulnerabilities"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: an offline-first field app",
+     "objectives": [
+      "Design an offline-first app",
+      "Sync data reliably",
+      "Measure the results"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Publishing on Google Play",
+     "objectives": [
+      "Prepare a release build",
+      "Use testing tracks and staged rollouts",
+      "Meet store policies"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan an Android app",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

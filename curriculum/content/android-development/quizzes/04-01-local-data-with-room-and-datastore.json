@@ -1,0 +1,7 @@
+{"title":"Check yourself: Room and DataStore","pass_mark":70,"questions":[
+{"type":"single","prompt":"A Room DAO method returning Flow<List<T>>:","options":["Emits again when the table changes","Runs once only","Blocks the main thread","Deletes rows"],"correct":0,"explanation":"Observable queries."},
+{"type":"single","prompt":"In the example, adding the column with a default:","options":["Kept all 50,000 rows with a valid status","Deleted the data","Failed the migration","Required reinstalling"],"correct":0,"explanation":"Safe migration."},
+{"type":"single","prompt":"The composite index on (status, updatedAt):","options":["Let SQLite avoid a table scan and temporary sort","Slowed the query","Changed the data","Was ignored"],"correct":0,"explanation":"Index matches the query."},
+{"type":"single","prompt":"fallbackToDestructiveMigration is acceptable for:","options":["Caches that can be rebuilt","Users' orders","Payments","Notes"],"correct":0,"explanation":"Never for user data."},
+{"type":"single","prompt":"For a dark-mode setting, prefer:","options":["DataStore","A Room table with one row","A static variable","The manifest"],"correct":0,"explanation":"Small settings."},
+{"type":"truefalse","prompt":"exportSchema = true helps test and review migrations.","correct":true,"explanation":"Schema JSON per version."}]}

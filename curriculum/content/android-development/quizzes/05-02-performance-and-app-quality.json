@@ -1,0 +1,7 @@
+{"title":"Check yourself: performance and quality","pass_mark":70,"questions":[
+{"type":"single","prompt":"Performance should be measured on:","options":["Release builds on real devices","Debug builds in the emulator","The build server","Screenshots"],"correct":0,"explanation":"Debug builds are slower."},
+{"type":"single","prompt":"In the frame example, jank was caused mainly by:","options":["Regular spikes from main-thread image decoding","A slow median","The refresh rate","Too few frames"],"correct":0,"explanation":"Percentiles reveal spikes."},
+{"type":"single","prompt":"Baseline Profiles speed up start-up by:","options":["Compiling key code paths ahead of time","Removing features","Lowering the refresh rate","Using more memory"],"correct":0,"explanation":"Avoids interpretation and JIT."},
+{"type":"single","prompt":"In the leak example, screens stayed in memory because:","options":["A singleton still referenced listeners that captured them","They were too small","GC was disabled","They used weak references"],"correct":0,"explanation":"Unregister listeners."},
+{"type":"single","prompt":"An ANR occurs when:","options":["The main thread is blocked for about 5 seconds handling input","The app uses the network","The screen rotates","A test fails"],"correct":0,"explanation":"Keep the main thread free."},
+{"type":"truefalse","prompt":"LeakCanary helps detect memory leaks in debug builds.","correct":true,"explanation":"Shows the reference chain."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: state and recomposition","pass_mark":70,"questions":[
+{"type":"single","prompt":"`remember { mutableStateOf(...) }` survives:","options":["Recomposition, but not rotation or process death","Process death","App reinstall","Everything"],"correct":0,"explanation":"Use rememberSaveable or a ViewModel."},
+{"type":"single","prompt":"A stateless component receives:","options":["A value and a callback to change it","A ViewModel","A database","Nothing"],"correct":0,"explanation":"State hoisting."},
+{"type":"single","prompt":"In the example, mutating an object in place:","options":["Made no row look changed, so the UI would show stale data","Recomposed all rows","Recomposed only the changed row","Crashed"],"correct":0,"explanation":"Classic bug."},
+{"type":"single","prompt":"With immutable data classes updated by copy, after one change:","options":["Only the changed row recomposed","All rows recomposed","No rows recomposed","The list was cleared"],"correct":0,"explanation":"Equality-based skipping."},
+{"type":"single","prompt":"Without stable keys, reordering a list:","options":["Makes shifted rows look changed","Has no effect","Removes items","Speeds things up"],"correct":0,"explanation":"Position-based identity."},
+{"type":"truefalse","prompt":"derivedStateOf is useful when a state changes more often than the UI needs to react.","correct":true,"explanation":"For example scroll position thresholds."}]}

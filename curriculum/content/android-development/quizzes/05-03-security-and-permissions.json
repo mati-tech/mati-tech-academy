@@ -1,0 +1,7 @@
+{"title":"Check yourself: security and permissions","pass_mark":70,"questions":[
+{"type":"single","prompt":"Runtime permissions should be requested:","options":["In context, when the user starts the feature","All at first launch","Never","Only in settings"],"correct":0,"explanation":"Explain and degrade gracefully."},
+{"type":"single","prompt":"In the audit, the content provider was flagged because it was:","options":["Exported without a permission","Not exported","Named incorrectly","Using HTTPS"],"correct":0,"explanation":"Any app could query it."},
+{"type":"single","prompt":"AES-GCM in the example:","options":["Rejected tampered data","Accepted tampered data","Stored plain text","Needed no key"],"correct":0,"explanation":"Authenticated encryption."},
+{"type":"single","prompt":"API secrets should be:","options":["Kept on the server, not in the APK","Stored in BuildConfig","Hard-coded in Kotlin","Logged for debugging"],"correct":0,"explanation":"Anything in the APK can be extracted."},
+{"type":"single","prompt":"A permission-free alternative to storage permissions for choosing images is:","options":["The photo picker","READ_CONTACTS","Exact alarms","A foreground service"],"correct":0,"explanation":"No permission needed."},
+{"type":"truefalse","prompt":"Cleartext HTTP is blocked by default for apps targeting API 28 and above.","correct":true,"explanation":"Use HTTPS."}]}

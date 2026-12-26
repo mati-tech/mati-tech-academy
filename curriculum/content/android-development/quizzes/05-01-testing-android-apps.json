@@ -1,0 +1,7 @@
+{"title":"Check yourself: testing","pass_mark":70,"questions":[
+{"type":"single","prompt":"Most tests in an Android app should be:","options":["Fast local unit tests","End-to-end tests on devices","Manual tests","Screenshot tests only"],"correct":0,"explanation":"Testing pyramid."},
+{"type":"single","prompt":"A fake is:","options":["A simple working implementation of an interface","A recorded list of calls","A production server","A UI test"],"correct":0,"explanation":"Prefer fakes over mocks."},
+{"type":"single","prompt":"In the example, the buggy discount failed because it:","options":["Divided by 100 before multiplying","Ignored the coupon code","Used the wrong repository","Had no tests"],"correct":0,"explanation":"Integer division too early."},
+{"type":"single","prompt":"runTest provides:","options":["Virtual time for coroutine tests","A real network","A device","Compose previews"],"correct":0,"explanation":"delay takes no real time."},
+{"type":"single","prompt":"Compose UI tests find elements through:","options":["The semantics tree","Pixel coordinates only","Logcat","The manifest"],"correct":0,"explanation":"Same tree as accessibility."},
+{"type":"truefalse","prompt":"Hard-coding Dispatchers.IO in ViewModels makes them easier to test.","correct":false,"explanation":"Inject dispatchers."}]}

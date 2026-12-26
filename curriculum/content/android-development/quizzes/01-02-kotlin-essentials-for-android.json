@@ -1,0 +1,7 @@
+{"title":"Check yourself: Kotlin essentials","pass_mark":70,"questions":[
+{"type":"single","prompt":"`maybeNote?.length ?: 0` returns, when maybeNote is null:","options":["0","null","A crash","An empty string"],"correct":0,"explanation":"Safe call then Elvis."},
+{"type":"single","prompt":"A `when` over a sealed interface without `else`:","options":["Fails to compile if a case is missing","Always crashes","Ignores missing cases","Needs !!"],"correct":0,"explanation":"Exhaustiveness."},
+{"type":"single","prompt":"In the example, `items[0].copy(quantity = 3)`:","options":["Created a new object and left the original unchanged","Changed the original","Deleted the item","Failed to compile"],"correct":0,"explanation":"Immutable updates."},
+{"type":"single","prompt":"`fun Int.asMoney()` is:","options":["An extension function","A data class","A sealed type","A lambda parameter"],"correct":0,"explanation":"Adds a function to Int."},
+{"type":"single","prompt":"Instead of several nullable flags for loading, error and data, prefer:","options":["A sealed state type","More booleans","Global variables","lateinit"],"correct":0,"explanation":"One state at a time."},
+{"type":"truefalse","prompt":"Using `!!` is a good way to deal with nullable values.","correct":false,"explanation":"It reintroduces crashes."}]}

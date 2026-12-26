@@ -1930,5 +1930,26 @@
   "school": "ar-vr-spatial-computing",
   "description": "Builds accessible, safe AR and VR applications with OpenXR, game engines or WebXR, and tests and deploys them.",
   "evidence": "Builds and tests an AR or VR application."
+ },
+ {
+  "slug": "android-ui-development",
+  "name": "Android UI development",
+  "school": "mobile-engineering",
+  "description": "Builds adaptive Android user interfaces with Kotlin and Jetpack Compose, with correct state handling and navigation.",
+  "evidence": "Builds Compose screens with hoisted state and navigation."
+ },
+ {
+  "slug": "android-app-architecture",
+  "name": "Android app architecture",
+  "school": "mobile-engineering",
+  "description": "Structures Android apps with lifecycle-aware ViewModels, repositories, coroutines, Flow, local storage and networking.",
+  "evidence": "Implements a layered app with offline data and sync."
+ },
+ {
+  "slug": "android-data-quality-release",
+  "name": "Android quality and release",
+  "school": "mobile-engineering",
+  "description": "Tests, profiles, secures and publishes Android apps with background work, permissions and Google Play releases.",
+  "evidence": "Tests, profiles and releases an Android app."
  }
 ]

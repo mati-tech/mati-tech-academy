@@ -1,0 +1,16 @@
+{"title":"Final quiz: Android Development","pass_mark":70,"questions":[
+{"type":"single","prompt":"minSdk determines:","options":["The oldest Android version the app installs on","The version the app is tested against","The compile version","The app's version name"],"correct":0,"explanation":"Lesson 1.1."},
+{"type":"single","prompt":"A `when` over a sealed type without `else`:","options":["Must handle every subtype or it doesn't compile","Is a runtime error","Ignores subtypes","Requires !!"],"correct":0,"explanation":"Lesson 1.2."},
+{"type":"single","prompt":"Dynamic dependency versions like 2.+ are risky because:","options":["Builds aren't reproducible","They're slower","They're always older","Gradle forbids them"],"correct":0,"explanation":"Lesson 1.3."},
+{"type":"single","prompt":"Composables should:","options":["Describe UI from state without side effects","Make network calls","Hold database connections","Mutate global state"],"correct":0,"explanation":"Lesson 2.1."},
+{"type":"single","prompt":"Mutating a list item in place in Compose state:","options":["Can leave the UI showing stale data","Always recomposes correctly","Is required","Speeds up the UI"],"correct":0,"explanation":"Lesson 2.2."},
+{"type":"single","prompt":"Layouts should adapt based on:","options":["Window size classes","Device brand","Android version","Battery level"],"correct":0,"explanation":"Lesson 2.3."},
+{"type":"single","prompt":"After process death, a ViewModel:","options":["Is recreated and must reload data","Keeps all its data","Prevents the restart","Saves the database"],"correct":0,"explanation":"Lesson 3.1."},
+{"type":"single","prompt":"ViewModels should expose UI state as:","options":["A read-only StateFlow","A MutableStateFlow","A public var","An Activity field"],"correct":0,"explanation":"Lesson 3.2."},
+{"type":"single","prompt":"flatMapLatest in a search flow:","options":["Cancels the previous search when a new query arrives","Runs all searches","Sorts results","Retries errors"],"correct":0,"explanation":"Lesson 3.3."},
+{"type":"single","prompt":"Every Room schema change needs:","options":["A tested migration","A new app","Destructive migration","A new package name"],"correct":0,"explanation":"Lesson 4.1."},
+{"type":"single","prompt":"State-changing requests that may be retried should include:","options":["An idempotency key","A random URL","No headers","A debug flag"],"correct":0,"explanation":"Lesson 4.2."},
+{"type":"single","prompt":"Guaranteed, deferrable sync work belongs in:","options":["WorkManager","viewModelScope","A composable","An exact alarm"],"correct":0,"explanation":"Lesson 4.3."},
+{"type":"single","prompt":"Most automated tests should be:","options":["Fast local unit tests with fakes","End-to-end device tests","Manual tests","Screenshots only"],"correct":0,"explanation":"Lesson 5.1."},
+{"type":"single","prompt":"An exported content provider without a permission:","options":["Lets other apps access its data","Is always safe","Is impossible","Improves performance"],"correct":0,"explanation":"Lesson 5.3."},
+{"type":"single","prompt":"A staged rollout lets you:","options":["Halt an update after a small share of users get it","Skip testing","Avoid versionCode changes","Remove the Data safety form"],"correct":0,"explanation":"Lesson 6.2."}]}
