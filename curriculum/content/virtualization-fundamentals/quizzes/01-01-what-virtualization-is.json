@@ -1,0 +1,7 @@
+{"title":"Check yourself: what virtualization is","pass_mark":70,"questions":[
+{"type":"single","prompt":"A hypervisor:","options":["Shares physical hardware among isolated virtual machines","Is a type of container image","Replaces the CPU","Is a network cable"],"correct":0,"explanation":"Virtual machine monitor."},
+{"type":"single","prompt":"In the example, what did the 'hypervisor' CPU flag indicate?","options":["The code runs inside a virtual machine","Hardware virtualization is enabled for nesting","The CPU is AMD","Nothing"],"correct":0,"explanation":"Set by the hypervisor."},
+{"type":"single","prompt":"A key risk of consolidation is:","options":["One host failure can affect many VMs","Higher power use","More physical servers","Slower provisioning"],"correct":0,"explanation":"Use HA."},
+{"type":"single","prompt":"VM sprawl means:","options":["Uncontrolled growth of forgotten VMs","Fast VMs","Large disks","Live migration"],"correct":0,"explanation":"Wastes resources, creates risk."},
+{"type":"single","prompt":"Intel's hardware virtualization extension is called:","options":["VT-x","SSE","AVX","Hyper-Threading"],"correct":0,"explanation":"AMD's is AMD-V."},
+{"type":"truefalse","prompt":"Containers and virtual machines both run their own kernel.","correct":false,"explanation":"Containers share the host kernel."}]}

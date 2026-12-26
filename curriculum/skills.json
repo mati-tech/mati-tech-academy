@@ -1888,5 +1888,26 @@
   "school": "software-engineering",
   "description": "Strengthens suites with property-based, mutation, visual and accessibility testing and runs, reports and scales them in CI and production.",
   "evidence": "Runs a parallel test pipeline with quality gates and reports."
+ },
+ {
+  "slug": "hypervisor-vm-management",
+  "name": "Hypervisors and VM management",
+  "school": "virtualization-containers",
+  "description": "Explains hypervisor architectures and manages virtual CPUs, memory, devices, snapshots, templates and clones on KVM, VMware, Hyper-V or Proxmox.",
+  "evidence": "Builds and manages VMs on a hypervisor."
+ },
+ {
+  "slug": "virtual-storage-networking",
+  "name": "Virtual storage and networking",
+  "school": "virtualization-containers",
+  "description": "Configures virtual disks, thin provisioning, shared storage, bridges, NAT, VLANs and virtual switches.",
+  "evidence": "Designs storage and networks for a virtual environment."
+ },
+ {
+  "slug": "virtual-infrastructure-operations",
+  "name": "Virtual infrastructure operations",
+  "school": "virtualization-containers",
+  "description": "Operates virtual platforms with high availability, live migration, capacity planning, security, backups and containers.",
+  "evidence": "Plans capacity, HA and backups for a virtual cluster."
  }
 ]

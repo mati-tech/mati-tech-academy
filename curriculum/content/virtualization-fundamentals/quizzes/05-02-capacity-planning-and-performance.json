@@ -1,0 +1,7 @@
+{"title":"Check yourself: capacity planning","pass_mark":70,"questions":[
+{"type":"single","prompt":"Capacity plans should be based on:","options":["Measured peak demand with growth and failure tolerance","Average use only","Vendor marketing","Configured sizes only"],"correct":0,"explanation":"Peaks matter."},
+{"type":"single","prompt":"In the example, the limiting resource for both host models was:","options":["CPU","Memory","Network","Storage"],"correct":0,"explanation":"Peak cores with growth and a 75% target."},
+{"type":"single","prompt":"Why compare total cost rather than server prices?","options":["Per-core licences, power and space differ between designs","Servers are free","Licences never matter","CPU is always the limit"],"correct":0,"explanation":"Licence planning."},
+{"type":"single","prompt":"A sign of CPU contention is:","options":["High CPU ready or steal time","Low disk latency","Free memory","Few VMs"],"correct":0,"explanation":"vCPUs waiting."},
+{"type":"single","prompt":"Before buying hardware, it's worth:","options":["Right-sizing oversized VMs","Adding more vCPUs everywhere","Disabling monitoring","Removing N+1"],"correct":0,"explanation":"Free capacity."},
+{"type":"truefalse","prompt":"A 35% average CPU use proves there are no CPU problems at peak times.","correct":false,"explanation":"Averages hide peaks."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: virtual disks and storage","pass_mark":70,"questions":[
+{"type":"single","prompt":"A thin-provisioned disk:","options":["Allocates space only when the guest writes","Allocates all space at creation","Can't be resized","Is always slower than SSD"],"correct":0,"explanation":"Like a sparse file."},
+{"type":"single","prompt":"In the example, the 20 GiB disk initially used:","options":["Almost no real space","20 GiB","10 GiB","It failed"],"correct":0,"explanation":"Sparse allocation."},
+{"type":"single","prompt":"The main danger of thin overcommitment is:","options":["The datastore filling up and many VMs failing writes at once","Slower CPUs","Network loops","Licensing"],"correct":0,"explanation":"Monitor and plan."},
+{"type":"single","prompt":"qcow2 supports:","options":["Thin allocation, snapshots and backing files","Only raw blocks","Only Windows guests","Nothing special"],"correct":0,"explanation":"KVM's feature-rich format."},
+{"type":"single","prompt":"Live migration between hosts generally needs:","options":["Shared storage or storage migration","No network","Thick disks only","Passthrough devices"],"correct":0,"explanation":"Both hosts must access the disk."},
+{"type":"truefalse","prompt":"Deleting files inside a guest always shrinks its thin disk automatically.","correct":false,"explanation":"Needs TRIM/UNMAP support."}]}

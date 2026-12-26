@@ -1,0 +1,7 @@
+{"title":"Check yourself: containers versus VMs","pass_mark":70,"questions":[
+{"type":"single","prompt":"Containers share:","options":["The host kernel","Nothing with the host","A hypervisor per container","Their own kernel"],"correct":0,"explanation":"Only one kernel."},
+{"type":"single","prompt":"In the example, inside a new PID namespace the shell saw itself as:","options":["PID 1","The same PID as on the host","PID 0","No PID"],"correct":0,"explanation":"Its own process tree."},
+{"type":"single","prompt":"A new network namespace starts with:","options":["Only a loopback interface","All host interfaces","Internet access","No interfaces at all"],"correct":0,"explanation":"Runtimes connect veth pairs."},
+{"type":"single","prompt":"Which namespace gives a container its own hostname?","options":["uts","net","pid","ipc"],"correct":0,"explanation":"UNIX Time-sharing System."},
+{"type":"single","prompt":"For strong isolation of untrusted tenants, prefer:","options":["VMs or lightweight VMs","Plain containers running as root","Shared processes","No isolation"],"correct":0,"explanation":"Hardware-level boundary."},
+{"type":"truefalse","prompt":"A Linux container can run a Windows kernel.","correct":false,"explanation":"It uses the host kernel."}]}

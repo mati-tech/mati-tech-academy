@@ -1,0 +1,7 @@
+{"title":"Check yourself: lightweight VMs","pass_mark":70,"questions":[
+{"type":"single","prompt":"Firecracker is:","options":["A minimal KVM-based VMM for microVMs","A container image format","A firewall","A GPU driver"],"correct":0,"explanation":"Used by AWS Lambda."},
+{"type":"single","prompt":"gVisor isolates containers by:","options":["Intercepting system calls in a user-space application kernel","Running each container on separate hardware","Disabling the kernel","Using VT-x only"],"correct":0,"explanation":"Sentry."},
+{"type":"single","prompt":"In the example, microVMs compared with plain containers:","options":["Kept almost the same density with their own kernels","Fit far fewer workloads","Needed 512 MiB overhead","Took minutes to start"],"correct":0,"explanation":"Small overhead."},
+{"type":"single","prompt":"Untrusted code from the public should run in:","options":["MicroVMs, VMs or strong sandboxes","Plain root containers","The host OS","Shared processes"],"correct":0,"explanation":"Threat model."},
+{"type":"single","prompt":"Kata Containers:","options":["Runs containers or pods inside lightweight VMs","Is a Windows hypervisor","Replaces Kubernetes","Is a storage system"],"correct":0,"explanation":"OCI runtime with VM isolation."},
+{"type":"truefalse","prompt":"Cold start time matters little for bursty serverless traffic.","correct":false,"explanation":"Users wait during cold starts."}]}

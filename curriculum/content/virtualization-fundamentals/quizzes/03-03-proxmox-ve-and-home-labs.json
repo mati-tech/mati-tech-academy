@@ -1,0 +1,7 @@
+{"title":"Check yourself: Proxmox and quorum","pass_mark":70,"questions":[
+{"type":"single","prompt":"Quorum in a cluster requires:","options":["More than half of all votes","Exactly half of the votes","All votes","One vote"],"correct":0,"explanation":"Majority."},
+{"type":"single","prompt":"A two-node cluster without a QDevice tolerates how many node failures for HA?","options":["None","One","Two","Unlimited"],"correct":0,"explanation":"One survivor has half the votes."},
+{"type":"single","prompt":"In a 4-node cluster split 2+2:","options":["Neither half has quorum","Both halves continue","The first half wins","The cluster doubles"],"correct":0,"explanation":"Even splits stall."},
+{"type":"single","prompt":"Proxmox runs containers with:","options":["LXC","Hyper-V","ESXi","Xen"],"correct":0,"explanation":"pct manages them."},
+{"type":"single","prompt":"Corosync traffic should run on:","options":["A reliable network not congested by storage traffic","The busiest network","Wi-Fi","The internet"],"correct":0,"explanation":"Avoid false failures."},
+{"type":"truefalse","prompt":"Odd numbers of votes give clusters the best resilience per node.","correct":true,"explanation":"See the quorum table."}]}

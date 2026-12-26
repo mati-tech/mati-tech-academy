@@ -349,6 +349,9 @@ def test_real_content_is_valid():
     testautocourse = contents["test-automation"]
     assert len(testautocourse.lessons) == 18 and all(l.quiz for l in testautocourse.lessons) and testautocourse.capstone
     assert sum(1 for l in testautocourse.lessons if l.practice) == 6
+    virtcourse = contents["virtualization-fundamentals"]
+    assert len(virtcourse.lessons) == 18 and all(l.quiz for l in virtcourse.lessons) and virtcourse.capstone
+    assert sum(1 for l in virtcourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

@@ -1,0 +1,8 @@
+{"title":"Check yourself: virtualization in the cloud","pass_mark":70,"questions":[
+{"type":"single","prompt":"AWS Nitro moves networking and storage processing to:","options":["Dedicated Nitro cards","Customers' VMs","Containers","The internet"],"correct":0,"explanation":"Hardware offload."},
+{"type":"single","prompt":"A cloud vCPU is usually:","options":["One hardware thread","Four physical cores","A whole server","A GPU"],"correct":0,"explanation":"Half a core with SMT."},
+{"type":"single","prompt":"In the example, which made the biggest reduction to cloud compute costs for dev/test?","options":["Running them only in office hours","Buying more storage","Using egress","Adding admin time"],"correct":0,"explanation":"Pay for what you use."},
+{"type":"single","prompt":"Local NVMe instance storage:","options":["Disappears when the instance stops","Is replicated across regions","Is the same as EBS","Is backed up automatically"],"correct":0,"explanation":"Ephemeral."},
+{"type":"single","prompt":"Rehosting means:","options":["Moving VMs without changing them","Redesigning as serverless","Retiring them","Buying new hardware"],"correct":0,"explanation":"Lift and shift."},
+{"type":"single","prompt":"In the example, the on-premises cost was dominated by:","options":["Fixed costs: hardware and staff time","Egress","Storage per GB","CPU credits"],"correct":0,"explanation":"Small fleet."},
+{"type":"truefalse","prompt":"Cloud providers automatically back up the data inside your VMs.","correct":false,"explanation":"Shared responsibility."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: cgroups","pass_mark":70,"questions":[
+{"type":"single","prompt":"Exceeding a cgroup memory limit typically leads to:","options":["The OOM killer killing a process in the group","Faster swapping only","Nothing","More memory being added"],"correct":0,"explanation":"As in the example."},
+{"type":"single","prompt":"cpu.max set to '25000 100000' means:","options":["25% of one CPU per period","25 CPUs","25 GB","25 processes"],"correct":0,"explanation":"Quota per period."},
+{"type":"single","prompt":"In the example, the CPU-limited loop did:","options":["Roughly a quarter of the unlimited loop's work","The same work","Twice the work","No work"],"correct":0,"explanation":"Throttled to 25%."},
+{"type":"single","prompt":"Exit code 137 usually means:","options":["The process was killed with SIGKILL, often by the OOM killer","A syntax error","Success","A network error"],"correct":0,"explanation":"128 + 9."},
+{"type":"single","prompt":"Hard CPU limits can hurt latency-sensitive services because they:","options":["Throttle even when the host has idle CPU","Increase memory","Disable networking","Remove namespaces"],"correct":0,"explanation":"Prefer weights/requests."},
+{"type":"truefalse","prompt":"Docker's --memory and Kubernetes memory limits use cgroups underneath.","correct":true,"explanation":"Same kernel feature."}]}

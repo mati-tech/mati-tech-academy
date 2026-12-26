@@ -1,0 +1,7 @@
+{"title":"Check yourself: hypervisors","pass_mark":70,"questions":[
+{"type":"single","prompt":"VMware ESXi is a:","options":["Type 1 (bare-metal) hypervisor","Type 2 hypervisor","Container runtime","Emulator only"],"correct":0,"explanation":"Runs directly on hardware."},
+{"type":"single","prompt":"In trap-and-emulate, privileged guest instructions:","options":["Trap to the hypervisor, which emulates their effect","Run directly on real hardware","Are ignored","Crash the guest"],"correct":0,"explanation":"Keeps the hypervisor in control."},
+{"type":"single","prompt":"In the example, what dominated overhead?","options":["The expensive VM exits for a tiny share of operations","Ordinary compute instructions","Memory reads","Nothing"],"correct":0,"explanation":"Exits cost thousands of cycles."},
+{"type":"single","prompt":"EPT/NPT reduce overhead by:","options":["Translating guest memory addresses in hardware","Adding more CPUs","Compressing disks","Batching network packets"],"correct":0,"explanation":"Fewer page table exits."},
+{"type":"single","prompt":"virtio drivers are an example of:","options":["Paravirtual devices","Emulated legacy devices","Type 2 hypervisors","Firmware"],"correct":0,"explanation":"Batched, efficient I/O."},
+{"type":"truefalse","prompt":"Classic x86 met the Popek–Goldberg conditions, so it was easy to virtualize efficiently.","correct":false,"explanation":"Some sensitive instructions didn't trap."}]}

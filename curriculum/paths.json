@@ -217,9 +217,7 @@
      "course": "storage-backup-and-data-centres"
     },
     {
-     "title": "Virtualization fundamentals",
-     "division": "virtualization-containers",
-     "note": "Coming soon.",
+     "course": "virtualization-fundamentals",
      "optional": true
     }
    ]
@@ -761,9 +759,7 @@
      "course": "networking-fundamentals"
     },
     {
-     "title": "Virtualization fundamentals",
-     "division": "virtualization-containers",
-     "note": "Coming soon."
+     "course": "virtualization-fundamentals"
     },
     {
      "course": "storage-backup-and-data-centres"

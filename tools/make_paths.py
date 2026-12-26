@@ -60,6 +60,7 @@ EXISTING = {
     "nlp": "natural-language-processing",
     "robotics": "robotics-fundamentals-with-ros-2",
     "test-auto": "test-automation",
+    "virtualization": "virtualization-fundamentals",
 }
 
 PLANNED = {

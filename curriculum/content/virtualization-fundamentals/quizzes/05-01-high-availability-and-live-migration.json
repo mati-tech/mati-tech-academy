@@ -1,0 +1,7 @@
+{"title":"Check yourself: HA and live migration","pass_mark":70,"questions":[
+{"type":"single","prompt":"Pre-copy live migration:","options":["Copies memory in rounds while the VM runs, then pauses briefly","Stops the VM for the whole copy","Copies only the disk","Restarts the VM"],"correct":0,"explanation":"Stop-and-copy at the end."},
+{"type":"single","prompt":"In the example, the in-memory database on 10 Gbit/s:","options":["Did not converge because it dirtied memory faster than the link copied it","Migrated in one round","Had zero downtime","Was not tested"],"correct":0,"explanation":"Needs faster links or throttling."},
+{"type":"single","prompt":"HA after a host failure:","options":["Restarts VMs on other hosts, with minutes of downtime","Moves VMs with no interruption","Restores from backup","Does nothing"],"correct":0,"explanation":"It's a restart."},
+{"type":"single","prompt":"Fencing ensures that:","options":["A failed host is really off before its VMs restart elsewhere","VMs get more memory","Backups are encrypted","Networks are segmented"],"correct":0,"explanation":"Prevents double running."},
+{"type":"single","prompt":"Before patching hosts one at a time you need:","options":["Enough capacity to run all VMs on the remaining hosts","Thin disks","Passthrough devices","Snapshots of every VM"],"correct":0,"explanation":"N+1."},
+{"type":"truefalse","prompt":"Post-copy migration switches the VM first and fetches memory pages on demand.","correct":true,"explanation":"Alternative to pre-copy."}]}

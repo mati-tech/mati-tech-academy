@@ -1,0 +1,7 @@
+{"title":"Check yourself: virtual networking","pass_mark":70,"questions":[
+{"type":"single","prompt":"In bridged mode, a VM:","options":["Appears on the physical LAN with its own MAC and IP","Shares the host's IP","Can only talk to the host","Has no network"],"correct":0,"explanation":"Reachable by others."},
+{"type":"single","prompt":"In the example, web-01's broadcast reached:","options":["Only VLAN 20 ports and the trunk","All ports","Only db-01","No ports"],"correct":0,"explanation":"VLANs separate broadcast domains."},
+{"type":"single","prompt":"Why couldn't web-01 reach db-01 at layer 2?","options":["They were in different VLANs","The switch was broken","db-01 was off","MAC addresses were equal"],"correct":0,"explanation":"Needs a router or firewall."},
+{"type":"single","prompt":"A virtual switch learns:","options":["Which MAC address is on which port","IP routes","DNS names","Passwords"],"correct":0,"explanation":"From source MACs."},
+{"type":"single","prompt":"Good practice is to separate:","options":["Management, storage, migration and VM traffic","Nothing","Only DNS","Only backups"],"correct":0,"explanation":"Performance and security."},
+{"type":"truefalse","prompt":"A VLAN mismatch between the virtual and physical switch can leave a VM without connectivity.","correct":true,"explanation":"Check trunk allowed lists."}]}

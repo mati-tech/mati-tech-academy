@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "slug": "virtualization-fundamentals",
+ "title": "Virtualization Fundamentals",
+ "division": "virtualization-containers",
+ "level": "beginner",
+ "summary": "Understand and run virtual infrastructure: hypervisors and hardware support, virtual CPUs, memory and devices, virtual disks and networks, snapshots and templates, KVM, VMware, Hyper-V and Proxmox, containers and namespaces, high availability, live migration, capacity, security and the cloud.",
+ "audience": "IT students, system administrators and developers who know Linux and networking basics and want to design, run and troubleshoot virtual machines and virtual infrastructure.",
+ "outcomes": [
+  "Explain how hypervisors and hardware virtualization work",
+  "Configure virtual CPUs, memory, disks and networks",
+  "Manage VM lifecycles with templates, snapshots and clones",
+  "Compare KVM, VMware, Hyper-V and Proxmox platforms",
+  "Explain containers and lightweight VMs and when to use each",
+  "Operate virtual infrastructure with HA, capacity planning, security and backups"
+ ],
+ "tools": [
+  "A computer with hardware virtualization enabled",
+  "KVM with libvirt/virt-manager, VirtualBox or Proxmox VE",
+  "Linux command line"
+ ],
+ "tags": [
+  "virtualization",
+  "hypervisor",
+  "kvm",
+  "vmware",
+  "proxmox",
+  "containers"
+ ],
+ "duration_hours": [
+  30,
+  40
+ ],
+ "prerequisites": [
+  "computer-fundamentals",
+  "linux-fundamentals",
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "Popek and Goldberg: Formal requirements for virtualizable third generation architectures (1974)",
+   "url": "https://dl.acm.org/doi/10.1145/361011.361073"
+  },
+  {
+   "title": "libvirt documentation",
+   "url": "https://libvirt.org/docs.html"
+  },
+  {
+   "title": "Proxmox VE administration guide",
+   "url": "https://pve.proxmox.com/pve-docs/pve-admin-guide.html"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What virtualization is",
+     "objectives": [
+      "Explain what virtualization does",
+      "Describe its benefits and costs",
+      "Recognise virtualized environments"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Hypervisors and hardware support",
+     "objectives": [
+      "Compare type 1 and type 2 hypervisors",
+      "Explain trap-and-emulate and hardware extensions",
+      "Describe paravirtualization"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Virtual CPUs, memory and devices",
+     "objectives": [
+      "Size virtual CPUs and memory",
+      "Explain overcommitment and ballooning",
+      "Choose emulated or paravirtual devices"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Storage and networking",
+   "lessons": [
+    {
+     "title": "Virtual disks and storage",
+     "objectives": [
+      "Compare virtual disk formats",
+      "Use thin provisioning safely",
+      "Choose shared storage for clusters"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Virtual networking",
+     "objectives": [
+      "Connect VMs with bridges, NAT and internal networks",
+      "Separate traffic with VLANs",
+      "Explain virtual switches"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Snapshots, templates and clones",
+     "objectives": [
+      "Use snapshots correctly",
+      "Create templates and clones",
+      "Avoid snapshot pitfalls"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Virtualization platforms",
+   "lessons": [
+    {
+     "title": "KVM and libvirt",
+     "objectives": [
+      "Run VMs with KVM and QEMU",
+      "Manage them with libvirt and virsh",
+      "Describe a VM in XML"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "VMware vSphere and Hyper-V",
+     "objectives": [
+      "Describe vSphere and Hyper-V architectures",
+      "Explain clusters, HA and load balancing",
+      "Compare licensing and ecosystems"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Proxmox VE and home labs",
+     "objectives": [
+      "Build a Proxmox cluster",
+      "Understand quorum",
+      "Plan a home or small-business lab"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Containers and lightweight virtualization",
+   "lessons": [
+    {
+     "title": "Containers versus virtual machines",
+     "objectives": [
+      "Explain namespaces",
+      "Compare containers and VMs",
+      "Choose the right isolation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Control groups and resource limits",
+     "objectives": [
+      "Limit CPU and memory with cgroups",
+      "Observe resource usage",
+      "Avoid noisy neighbours"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Lightweight VMs and sandboxes",
+     "objectives": [
+      "Describe microVMs such as Firecracker",
+      "Explain sandboxed runtimes",
+      "Match isolation to workloads"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Operations",
+   "lessons": [
+    {
+     "title": "High availability and live migration",
+     "objectives": [
+      "Explain live migration",
+      "Configure high availability",
+      "Plan maintenance without downtime"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Capacity planning and performance",
+     "objectives": [
+      "Plan host capacity",
+      "Recognise CPU ready and memory pressure",
+      "Right-size virtual machines"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Security and backup of virtual environments",
+     "objectives": [
+      "Secure hypervisors and management",
+      "Back up virtual machines",
+      "Isolate workloads"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: consolidating a server room",
+     "objectives": [
+      "Assess physical servers for virtualization",
+      "Design a consolidated cluster",
+      "Plan and measure a migration"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Virtualization in the cloud",
+     "objectives": [
+      "Explain how clouds use virtualization",
+      "Compare instance types and pricing",
+      "Decide between on-premises and cloud"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a virtualization project",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

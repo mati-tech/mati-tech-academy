@@ -1,0 +1,7 @@
+{"title":"Check yourself: KVM and libvirt","pass_mark":70,"questions":[
+{"type":"single","prompt":"KVM is:","options":["The hypervisor built into the Linux kernel","A Windows tool","A storage format","A container runtime"],"correct":0,"explanation":"Kernel module."},
+{"type":"single","prompt":"In the KVM stack, QEMU provides:","options":["Each VM's device model and user-space process","The Linux kernel","The management GUI only","Networking hardware"],"correct":0,"explanation":"Devices and machine model."},
+{"type":"single","prompt":"In the example, the audit flagged:","options":["A SATA disk and an e1000 NIC instead of virtio","The vCPU count","The VM name","The guest agent"],"correct":0,"explanation":"Emulated devices."},
+{"type":"single","prompt":"The QEMU guest agent enables:","options":["Clean shutdowns, consistent snapshots and IP reporting","Faster CPUs","Bigger disks","GPU passthrough"],"correct":0,"explanation":"Guest cooperation."},
+{"type":"single","prompt":"To change a VM's definition safely, use:","options":["virsh edit","A text editor on running files","rm","dd"],"correct":0,"explanation":"Validated changes."},
+{"type":"truefalse","prompt":"virsh destroy shuts a VM down gracefully.","correct":false,"explanation":"It forces it off like pulling the plug."}]}

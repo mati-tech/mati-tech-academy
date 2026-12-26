@@ -1,0 +1,7 @@
+{"title":"Check yourself: security and backup","pass_mark":70,"questions":[
+{"type":"single","prompt":"The ESXiArgs campaign exploited:","options":["Internet-exposed, unpatched ESXi servers","Phishing emails only","Container escapes","Weak Wi-Fi"],"correct":0,"explanation":"CISA AA23-039A."},
+{"type":"single","prompt":"Management interfaces should be:","options":["On a dedicated network reachable only from admin systems, with MFA","Exposed to the internet","On the VM network","Unauthenticated"],"correct":0,"explanation":"Isolate the management plane."},
+{"type":"single","prompt":"Changed block tracking lets backups:","options":["Copy only blocks changed since the last backup","Skip encryption","Restore faster than the network allows","Avoid quiescing"],"correct":0,"explanation":"Efficient incrementals."},
+{"type":"single","prompt":"In the example, restoring all 40 TB would take:","options":["More than half a day over the same link","A few minutes","Exactly the backup window","No time"],"correct":0,"explanation":"Plan restore priorities."},
+{"type":"single","prompt":"The immutable backup copy matters because attackers often:","options":["Delete backups before encrypting systems","Ignore backups","Add more backups","Patch servers"],"correct":0,"explanation":"Standard ransomware step."},
+{"type":"truefalse","prompt":"Backups protected only by the same domain admin accounts attackers target are sufficient.","correct":false,"explanation":"Use separate credentials and immutability."}]}

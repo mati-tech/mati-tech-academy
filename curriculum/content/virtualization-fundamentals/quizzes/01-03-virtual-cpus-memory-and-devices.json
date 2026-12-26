@@ -1,0 +1,7 @@
+{"title":"Check yourself: vCPUs, memory and devices","pass_mark":70,"questions":[
+{"type":"single","prompt":"High CPU ready or steal time means:","options":["vCPUs are waiting for physical cores","The VM has too much memory","Disks are slow","The network is down"],"correct":0,"explanation":"Contention."},
+{"type":"single","prompt":"Why is a 16-vCPU VM at 20% load a problem?","options":["Wide VMs wait longer to be scheduled, increasing CPU ready","It uses too little memory","It can't run Linux","It needs passthrough"],"correct":0,"explanation":"Right-size it."},
+{"type":"single","prompt":"In the example, which happened only at the highest demand?","options":["Host swapping","Page sharing","Ballooning","Nothing"],"correct":0,"explanation":"Last resort, very slow."},
+{"type":"single","prompt":"Ballooning works by:","options":["A guest driver freeing memory the guest isn't really using","Compressing disks","Adding RAM chips","Swapping to the guest disk only"],"correct":0,"explanation":"Cooperative reclamation."},
+{"type":"single","prompt":"PCI passthrough's main drawback is:","options":["It usually prevents live migration","It's slow","It needs no drivers","It increases memory"],"correct":0,"explanation":"Ties the VM to hardware."},
+{"type":"truefalse","prompt":"Memory overcommitment is generally riskier than CPU overcommitment.","correct":true,"explanation":"Memory can't be time-shared."}]}

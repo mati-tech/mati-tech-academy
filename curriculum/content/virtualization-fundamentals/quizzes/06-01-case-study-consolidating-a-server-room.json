@@ -1,0 +1,7 @@
+{"title":"Check yourself: consolidation case study","pass_mark":70,"questions":[
+{"type":"single","prompt":"Sizing should be based on:","options":["Measured use over several weeks, with growth and N+1","Installed cores and RAM","A guess","The oldest server"],"correct":0,"explanation":"Measure first."},
+{"type":"single","prompt":"In the example, why build three hosts when capacity needed only one?","options":["Failover, maintenance and Ceph quorum","The servers were very busy","Licences require three","Networking needs three"],"correct":0,"explanation":"N+1 and quorum."},
+{"type":"single","prompt":"A 'scream test' means:","options":["Switching a server off to see whether anyone relies on it","Load testing","Testing alarms","A security scan"],"correct":0,"explanation":"Used before retirement."},
+{"type":"single","prompt":"Why keep old servers intact for a month after migration?","options":["As a rollback option","For extra performance","For licensing","To save power"],"correct":0,"explanation":"Rollback plan."},
+{"type":"single","prompt":"After a host failure in the new cluster, VMs:","options":["Restarted automatically on other hosts within minutes","Were lost","Needed days to restore","Kept running without interruption"],"correct":0,"explanation":"HA restart."},
+{"type":"truefalse","prompt":"Domain controllers should be placed on different hosts with anti-affinity rules.","correct":true,"explanation":"Avoid a single point of failure."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: vSphere and Hyper-V","pass_mark":70,"questions":[
+{"type":"single","prompt":"vSphere HA:","options":["Restarts VMs on surviving hosts after a host failure","Balances load continuously","Backs up VMs","Encrypts disks"],"correct":0,"explanation":"DRS balances; HA restarts."},
+{"type":"single","prompt":"Admission control ensures:","options":["Enough spare capacity to restart VMs from a failed host","Every VM has a backup","Users can log in","Disks are thin"],"correct":0,"explanation":"N+1 capacity."},
+{"type":"single","prompt":"Anti-affinity rules:","options":["Keep redundant VMs on different hosts","Put VMs together","Increase memory","Disable HA"],"correct":0,"explanation":"Avoid shared failure."},
+{"type":"single","prompt":"Three hosts at 80% memory each can't absorb a host failure because:","options":["The two survivors have only 40% of a host free between them","HA is disabled","Memory is thin","VMs can't migrate"],"correct":0,"explanation":"Keep below ~66%."},
+{"type":"single","prompt":"In Hyper-V, the management OS runs as:","options":["The parent partition","A container","A child VM","Firmware"],"correct":0,"explanation":"Hyper-V architecture."},
+{"type":"truefalse","prompt":"Mixing CPU generations can block live migration unless compatibility features are used.","correct":true,"explanation":"EVC or processor compatibility mode."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: snapshots, templates and clones","pass_mark":70,"questions":[
+{"type":"single","prompt":"After a snapshot, new writes go to:","options":["A delta file using copy-on-write","The base disk directly","Memory only","A backup server"],"correct":0,"explanation":"Base stays frozen."},
+{"type":"single","prompt":"In the example, reads after four snapshots:","options":["Searched through several layers, often all five","Always read the base only","Failed","Were faster"],"correct":0,"explanation":"Chains slow reads."},
+{"type":"single","prompt":"Why is a snapshot not a backup?","options":["It lives on the same storage and depends on the base disk","It's too small","It can't be restored","It's encrypted"],"correct":0,"explanation":"Lose storage, lose both."},
+{"type":"single","prompt":"Before turning a Windows VM into a template you should:","options":["Generalise it with Sysprep","Take ten snapshots","Remove all drivers","Join it to the domain"],"correct":0,"explanation":"Unique SIDs for clones."},
+{"type":"single","prompt":"A linked clone:","options":["Shares the template's disk as a read-only base","Copies the whole disk","Has no disk","Can't boot"],"correct":0,"explanation":"Fast, but dependent."},
+{"type":"truefalse","prompt":"Keeping snapshots for months is a good long-term safety net.","correct":false,"explanation":"Deltas grow and slow VMs."}]}
