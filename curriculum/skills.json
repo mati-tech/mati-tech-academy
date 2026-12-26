@@ -1825,5 +1825,26 @@
   "school": "machine-learning-deep-learning",
   "description": "Monitors models, detects drift, plans retraining and documents models with fairness and governance checks.",
   "evidence": "Sets up drift monitoring and a model card for a deployed model."
+ },
+ {
+  "slug": "nlp-text-processing",
+  "name": "Text processing and representation",
+  "school": "artificial-intelligence",
+  "description": "Normalises and tokenises text, builds subword vocabularies and represents documents with bag-of-words, TF-IDF and embeddings.",
+  "evidence": "Builds a tokeniser and TF-IDF representation for a text collection."
+ },
+ {
+  "slug": "nlp-models",
+  "name": "NLP models from n-grams to transformers",
+  "school": "artificial-intelligence",
+  "description": "Builds and explains classifiers, language models, sequence labellers, attention and pretrained transformer models.",
+  "evidence": "Trains and evaluates a text classifier and explains a transformer's attention."
+ },
+ {
+  "slug": "nlp-applications",
+  "name": "NLP applications and evaluation",
+  "school": "artificial-intelligence",
+  "description": "Builds search, retrieval-augmented generation and LLM-based applications and evaluates them with suitable metrics and human review.",
+  "evidence": "Builds and evaluates a search or RAG application."
  }
 ]

@@ -1,0 +1,7 @@
+{"title":"Check yourself: sequence labelling","pass_mark":70,"questions":[
+{"type":"single","prompt":"In BIO tagging, 'I-ORG' means:","options":["Inside an organisation entity","Beginning of a person","Outside any entity","An error"],"correct":0,"explanation":"Continuation token."},
+{"type":"single","prompt":"Why test on names not seen in training?","options":["To measure generalisation rather than memorisation","To make the test easier","It's faster","It isn't useful"],"correct":0,"explanation":"Real text has new names."},
+{"type":"single","prompt":"Token-level accuracy can be misleading because:","options":["Many easy 'O' tokens inflate it","It ignores 'O' tokens","It's always zero","It counts characters"],"correct":0,"explanation":"Use entity-level scores."},
+{"type":"single","prompt":"Which feature helped the example tagger recognise unseen names?","options":["Capitalisation and surrounding words","The word's position in the vocabulary","The sentence length","Random noise"],"correct":0,"explanation":"Shape and context."},
+{"type":"single","prompt":"Entity-level evaluation counts a prediction correct when:","options":["Both span boundaries and type match","Any token overlaps","The type matches only","The first token matches"],"correct":0,"explanation":"Strict matching."},
+{"type":"truefalse","prompt":"Clear annotation guidelines matter for consistent NER labels.","correct":true,"explanation":"Otherwise labels conflict."}]}

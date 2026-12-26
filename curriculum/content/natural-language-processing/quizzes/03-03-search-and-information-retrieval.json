@@ -1,0 +1,7 @@
+{"title":"Check yourself: search","pass_mark":70,"questions":[
+{"type":"single","prompt":"An inverted index maps:","options":["Terms to the documents containing them","Documents to their authors","Queries to users","Numbers to words"],"correct":0,"explanation":"Postings lists."},
+{"type":"single","prompt":"BM25's length normalisation prevents:","options":["Long documents winning just by being long","Short queries","Rare terms counting","Indexing"],"correct":0,"explanation":"Parameter b."},
+{"type":"single","prompt":"In the example, 'money back for broken item' failed because of:","options":["Vocabulary mismatch with 'refund' and 'damaged'","A bug in BM25","Too many documents","Long documents"],"correct":0,"explanation":"No shared words."},
+{"type":"single","prompt":"Hybrid search combines:","options":["Lexical (BM25) and dense (embedding) retrieval","Two databases","Images and text","Search and translation"],"correct":0,"explanation":"Best of both."},
+{"type":"single","prompt":"MRR measures:","options":["How high the first relevant result ranks on average","The number of documents","Index size","Query length"],"correct":0,"explanation":"Mean reciprocal rank."},
+{"type":"truefalse","prompt":"Dense retrieval is always better than BM25 for product codes and exact names.","correct":false,"explanation":"BM25 handles exact terms well."}]}

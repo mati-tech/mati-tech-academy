@@ -1,0 +1,7 @@
+{"title":"Check yourself: neural networks for text","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the example, the unigram bag-of-words model scored about:","options":["Chance level, 50%","100%","80%","0%"],"correct":0,"explanation":"Same words in both classes."},
+{"type":"single","prompt":"Bigrams helped because they capture:","options":["Pairs like 'not late' versus 'not great'","Synonyms","Long documents","Spelling"],"correct":0,"explanation":"Local order."},
+{"type":"single","prompt":"An RNN's hidden state:","options":["Depends on word order","Ignores order","Is fixed","Is the vocabulary"],"correct":0,"explanation":"Read left to right."},
+{"type":"single","prompt":"LSTMs improve on simple RNNs by:","options":["Using gates to keep information longer","Removing embeddings","Being order-free","Using TF-IDF"],"correct":0,"explanation":"Better long-range memory."},
+{"type":"single","prompt":"A limit of RNNs that transformers address is:","options":["Sequential processing that's hard to parallelise","Using embeddings","Needing labels","Handling short texts"],"correct":0,"explanation":"Attention sees all positions."},
+{"type":"truefalse","prompt":"Neural models always beat TF-IDF baselines by a large margin.","correct":false,"explanation":"Often within a few points."}]}

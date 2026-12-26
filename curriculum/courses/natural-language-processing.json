@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "slug": "natural-language-processing",
+ "title": "Natural Language Processing",
+ "division": "artificial-intelligence",
+ "level": "intermediate",
+ "summary": "Learn how computers process human language: tokenisation and subwords, bag-of-words and TF-IDF, text classification, n-gram language models, embeddings, sequence labelling, search with BM25, neural networks, attention and transformers, LLMs, retrieval-augmented generation and evaluation.",
+ "audience": "Programmers and data analysts who know Python and machine learning basics and want to understand and build language technology, from classic methods to transformers.",
+ "outcomes": [
+  "Prepare and tokenise text in several languages",
+  "Build and evaluate text classifiers and search systems",
+  "Explain language models from n-grams to transformers",
+  "Use embeddings and sequence labelling",
+  "Apply pretrained models, LLMs and retrieval-augmented generation",
+  "Evaluate NLP systems and their risks"
+ ],
+ "tools": [
+  "Python 3 with NumPy, scikit-learn and pandas",
+  "Optional: Hugging Face Transformers, spaCy, sentence-transformers"
+ ],
+ "tags": [
+  "nlp",
+  "text",
+  "transformers",
+  "llm",
+  "embeddings",
+  "search"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python",
+  "machine-learning-foundations"
+ ],
+ "sources": [
+  {
+   "title": "Jurafsky and Martin: Speech and Language Processing (3rd ed. draft)",
+   "url": "https://web.stanford.edu/~jurafsky/slp3/"
+  },
+  {
+   "title": "Hugging Face NLP course",
+   "url": "https://huggingface.co/learn/llm-course/chapter1/1"
+  },
+  {
+   "title": "Vaswani et al.: Attention is all you need (2017)",
+   "url": "https://arxiv.org/abs/1706.03762"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What natural language processing is",
+     "objectives": [
+      "Describe common NLP tasks",
+      "Explain why language is hard for computers",
+      "Trace the history from rules to transformers"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Text preprocessing and tokenisation",
+     "objectives": [
+      "Normalise and clean text",
+      "Tokenise words and sentences",
+      "Handle different scripts and languages"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Subword tokenisation",
+     "objectives": [
+      "Explain why subwords are used",
+      "Build a byte-pair encoding tokeniser",
+      "Understand token counts and costs"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Classic methods",
+   "lessons": [
+    {
+     "title": "Bag of words and TF-IDF",
+     "objectives": [
+      "Represent documents as vectors",
+      "Weight terms with TF-IDF",
+      "Measure document similarity"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Text classification",
+     "objectives": [
+      "Train text classifiers",
+      "Evaluate them properly",
+      "Interpret what they learn"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "N-gram language models",
+     "objectives": [
+      "Estimate word probabilities from text",
+      "Handle unseen words with smoothing",
+      "Measure perplexity and generate text"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Meaning and structure",
+   "lessons": [
+    {
+     "title": "Word embeddings",
+     "objectives": [
+      "Explain distributional meaning",
+      "Build embeddings from co-occurrence",
+      "Use embeddings for similarity and analogies"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Sequence labelling and named entities",
+     "objectives": [
+      "Tag tokens with BIO labels",
+      "Build a simple entity recogniser",
+      "Evaluate at entity level"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Search and information retrieval",
+     "objectives": [
+      "Build an inverted index",
+      "Rank documents with BM25",
+      "Evaluate search results"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Neural NLP",
+   "lessons": [
+    {
+     "title": "Neural networks for text",
+     "objectives": [
+      "Feed text into neural networks",
+      "Compare neural and classic classifiers",
+      "Understand recurrent networks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Attention and transformers",
+     "objectives": [
+      "Explain self-attention step by step",
+      "Describe the transformer architecture",
+      "Explain positional information and masking"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Pretrained models and fine-tuning",
+     "objectives": [
+      "Explain pretraining objectives",
+      "Fine-tune models for tasks",
+      "Choose between encoder and decoder models"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Large language models",
+   "lessons": [
+    {
+     "title": "Large language models and prompting",
+     "objectives": [
+      "Explain how LLMs generate text",
+      "Control generation with sampling settings",
+      "Write effective prompts"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Retrieval-augmented generation",
+     "objectives": [
+      "Ground answers in documents",
+      "Build the retrieval part of RAG",
+      "Reduce hallucination risks"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Evaluating NLP systems",
+     "objectives": [
+      "Choose metrics for NLP tasks",
+      "Compute BLEU, ROUGE and agreement",
+      "Combine automatic and human evaluation"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: routing support tickets",
+     "objectives": [
+      "Design an NLP solution for a business problem",
+      "Compare approaches on real constraints",
+      "Deploy and monitor a text model"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Multilingual NLP and ethics",
+     "objectives": [
+      "Handle multilingual text",
+      "Recognise bias in language models",
+      "Use NLP responsibly"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan an NLP project",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

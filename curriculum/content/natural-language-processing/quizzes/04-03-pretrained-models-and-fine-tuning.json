@@ -1,0 +1,7 @@
+{"title":"Check yourself: pretrained models","pass_mark":70,"questions":[
+{"type":"single","prompt":"BERT is pretrained with:","options":["Masked language modelling","Next-token prediction only","Supervised labels","Reinforcement learning"],"correct":0,"explanation":"Predict hidden tokens."},
+{"type":"single","prompt":"In the example, why did pretrained embeddings classify 'plov' correctly?","options":["Pretraining placed it near other food words","It was in the labelled set","TF-IDF knew it","By chance"],"correct":0,"explanation":"Transfer of knowledge."},
+{"type":"single","prompt":"LoRA fine-tuning:","options":["Trains small low-rank adapters instead of all weights","Retrains from scratch","Removes layers","Only changes the tokenizer"],"correct":0,"explanation":"Parameter-efficient."},
+{"type":"single","prompt":"For fast, high-volume classification on CPUs, a good choice is:","options":["A small fine-tuned encoder","The largest available LLM","An n-gram model only","Manual rules only"],"correct":0,"explanation":"Low latency and cost."},
+{"type":"single","prompt":"A learning rate that's too high during fine-tuning can cause:","options":["Catastrophic forgetting of pretrained knowledge","Faster convergence always","Smaller models","Better tokenisation"],"correct":0,"explanation":"Use small learning rates."},
+{"type":"truefalse","prompt":"Decoder-only models are trained to predict the next token.","correct":true,"explanation":"GPT-style."}]}

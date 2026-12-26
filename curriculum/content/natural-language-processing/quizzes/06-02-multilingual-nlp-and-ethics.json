@@ -1,0 +1,7 @@
+{"title":"Check yourself: multilingual NLP and ethics","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the example, the embeddings' gender associations came from:","options":["The statistics of the training corpus","A bug in SVD","Random noise","The method being sexist by design"],"correct":0,"explanation":"Models learn data patterns."},
+{"type":"single","prompt":"Multilingual systems should be evaluated:","options":["Separately for each language served","Only on English","Only on the total","Never"],"correct":0,"explanation":"Aggregates hide gaps."},
+{"type":"single","prompt":"Cross-lingual transfer means:","options":["Training in one language helps performance in others","Translating all text to English","Using one tokenizer per language","Removing languages"],"correct":0,"explanation":"Shared multilingual models."},
+{"type":"single","prompt":"A moderation model flagging a dialect three times more often may have:","options":["Too few dialect examples in training, causing false positives","Perfect fairness","No bias","Better recall for everyone"],"correct":0,"explanation":"Measure per dialect."},
+{"type":"single","prompt":"Debiasing embeddings alone is often insufficient because:","options":["It can hide rather than remove bias; outcomes must be measured","It's illegal","It changes vocabulary","It's too slow"],"correct":0,"explanation":"Measure outcomes by group."},
+{"type":"truefalse","prompt":"Uzbek can be written in both Latin and Cyrillic scripts, which affects preprocessing.","correct":true,"explanation":"Handle script variants."}]}

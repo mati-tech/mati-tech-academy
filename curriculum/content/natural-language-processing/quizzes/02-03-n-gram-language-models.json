@@ -1,0 +1,7 @@
+{"title":"Check yourself: n-gram language models","pass_mark":70,"questions":[
+{"type":"single","prompt":"A bigram model estimates P(word | previous word) as:","options":["count(previous word, word) / count(previous word)","count(word) / total words","Always 0.5","A random number"],"correct":0,"explanation":"Relative frequency."},
+{"type":"single","prompt":"Without smoothing, a sentence with an unseen bigram gets probability:","options":["0","1","0.5","Undefined but positive"],"correct":0,"explanation":"Sparsity problem."},
+{"type":"single","prompt":"In the example, which sentence had the highest perplexity under every model?","options":["The scrambled sentence","'the parcel was late .'","'my parcel arrived on time .'","All equal"],"correct":0,"explanation":"The model learned word order."},
+{"type":"single","prompt":"Lower perplexity means:","options":["The model predicts the text better","The text is longer","The model is bigger","The vocabulary is smaller"],"correct":0,"explanation":"Less surprise."},
+{"type":"single","prompt":"Why did generated text wander?","options":["A bigram model remembers only one previous word","Smoothing was wrong","The corpus was too large","Random seeds"],"correct":0,"explanation":"Short context."},
+{"type":"truefalse","prompt":"Perplexities from models with different tokenisations can be compared directly.","correct":false,"explanation":"Not comparable."}]}

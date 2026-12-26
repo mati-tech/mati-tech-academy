@@ -1,0 +1,7 @@
+{"title":"Check yourself: routing support tickets","pass_mark":70,"questions":[
+{"type":"single","prompt":"Raising the confidence threshold usually:","options":["Increases accuracy of auto-routed tickets but lowers coverage","Increases both","Lowers both","Has no effect"],"correct":0,"explanation":"Trade-off."},
+{"type":"single","prompt":"In the simulation, what happened to the targets of 80% coverage and 95% accuracy?","options":["No single threshold met both","Every threshold met both","Only 0.5 met both","Coverage was always 100%"],"correct":0,"explanation":"The model needs improving or targets revisiting."},
+{"type":"single","prompt":"Why was an LLM rejected as the main approach in the case study?","options":["Cost at volume and data residency","It can't read text","It's too accurate","No API exists"],"correct":0,"explanation":"Constraints matter."},
+{"type":"single","prompt":"Agent corrections are valuable because they:","options":["Provide new labels for retraining","Slow down routing","Replace monitoring","Reduce languages"],"correct":0,"explanation":"Feedback loop."},
+{"type":"single","prompt":"Calibrated probabilities help because:","options":["Thresholds then correspond to real accuracy","Models become smaller","Training is faster","Languages are detected"],"correct":0,"explanation":"Trustworthy confidence."},
+{"type":"truefalse","prompt":"A result showing the model can't meet targets yet is useful information.","correct":true,"explanation":"It guides next steps."}]}

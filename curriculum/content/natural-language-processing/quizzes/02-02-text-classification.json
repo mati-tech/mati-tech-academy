@@ -1,0 +1,7 @@
+{"title":"Check yourself: text classification","pass_mark":70,"questions":[
+{"type":"single","prompt":"A strong classic baseline for text classification is:","options":["TF-IDF with logistic regression","Counting characters only","A random guess","Sorting by length"],"correct":0,"explanation":"Fast and accurate."},
+{"type":"single","prompt":"Why inspect a classifier's top words per class?","options":["To check it learned sensible signals","To make it faster","To encrypt it","They're required by scikit-learn"],"correct":0,"explanation":"Catch spurious correlations."},
+{"type":"single","prompt":"With a rare but important class, you should focus on:","options":["Per-class recall and precision","Overall accuracy only","Training time","Vocabulary size"],"correct":0,"explanation":"Accuracy hides rare classes."},
+{"type":"single","prompt":"In the example, why report the runner-up class?","options":["Ambiguous tickets can be routed to a human","It's always correct","To double the output","It improves accuracy"],"correct":0,"explanation":"Confidence-aware routing."},
+{"type":"single","prompt":"In the example, why did accuracy fall from 100% to 65%?","options":["Whole phrasings were held out, so the test had no near-copies of training data","The model was changed","There was less data","A bug in scikit-learn"],"correct":0,"explanation":"Random splits leaked near-duplicates."},
+{"type":"truefalse","prompt":"Reading misclassified examples is a waste of time once metrics are computed.","correct":false,"explanation":"Error analysis finds fixes."}]}

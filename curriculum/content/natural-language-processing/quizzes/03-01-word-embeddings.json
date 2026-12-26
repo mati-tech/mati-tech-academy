@@ -1,0 +1,7 @@
+{"title":"Check yourself: word embeddings","pass_mark":70,"questions":[
+{"type":"single","prompt":"The distributional hypothesis says:","options":["Words in similar contexts have similar meanings","Words are independent","Long words are rare","Grammar defines meaning"],"correct":0,"explanation":"Firth, 1957."},
+{"type":"single","prompt":"In the example, 'kazan' ended up nearest to:","options":["Other cities","Foods","Colours","Vehicles"],"correct":0,"explanation":"Shared contexts."},
+{"type":"single","prompt":"PPMI measures:","options":["How much more often two words co-occur than by chance","Word length","Sentence count","Document frequency only"],"correct":0,"explanation":"Positive PMI."},
+{"type":"single","prompt":"fastText handles rare and misspelled words because it:","options":["Uses subword pieces","Ignores rare words","Uses a dictionary","Is contextual"],"correct":0,"explanation":"Character n-grams."},
+{"type":"single","prompt":"Static embeddings struggle with:","options":["Words with several meanings, like 'bank'","Frequent words","Short words","Numbers"],"correct":0,"explanation":"One vector per word."},
+{"type":"truefalse","prompt":"Embeddings learned from text are free of social bias.","correct":false,"explanation":"They absorb biases from data."}]}

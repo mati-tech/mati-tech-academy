@@ -1925,9 +1925,7 @@
      "course": "research-methods-and-scientific-writing"
     },
     {
-     "title": "Natural language processing",
-     "division": "artificial-intelligence",
-     "note": "Coming soon.",
+     "course": "natural-language-processing",
      "optional": true
     },
     {
@@ -1970,9 +1968,7 @@
      "course": "deep-learning"
     },
     {
-     "title": "Natural language processing",
-     "division": "artificial-intelligence",
-     "note": "Coming soon."
+     "course": "natural-language-processing"
     },
     {
      "course": "building-applications-with-llms"

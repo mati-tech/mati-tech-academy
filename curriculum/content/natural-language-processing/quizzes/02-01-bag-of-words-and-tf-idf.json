@@ -1,0 +1,7 @@
+{"title":"Check yourself: bag of words and TF-IDF","pass_mark":70,"questions":[
+{"type":"single","prompt":"IDF gives higher weight to terms that are:","options":["Rare across documents","Common across documents","Long","At the start of documents"],"correct":0,"explanation":"Distinctive terms."},
+{"type":"single","prompt":"In the example, the query about a double charge matched best with:","options":["The billing messages","The delivery messages","The password message","None"],"correct":0,"explanation":"Shared distinctive words."},
+{"type":"single","prompt":"Why did 'double' contribute nothing to the match?","options":["It wasn't in the vocabulary learned from the documents","It's a stop word","It has high idf","It's a number"],"correct":0,"explanation":"TF-IDF matches seen words."},
+{"type":"single","prompt":"Adding bigrams such as 'not good' helps capture:","options":["Some word order and negation","Synonyms","Images","Spelling"],"correct":0,"explanation":"Local order."},
+{"type":"single","prompt":"Fitting the vectoriser on test data causes:","options":["Leakage of vocabulary and idf statistics","Better generalisation","Smaller vectors","Faster training"],"correct":0,"explanation":"Fit on training data only."},
+{"type":"truefalse","prompt":"TF-IDF understands that 'parcel' and 'package' mean the same.","correct":false,"explanation":"No synonyms."}]}

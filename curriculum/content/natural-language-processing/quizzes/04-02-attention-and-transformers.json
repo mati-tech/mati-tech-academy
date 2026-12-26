@@ -1,0 +1,7 @@
+{"title":"Check yourself: attention and transformers","pass_mark":70,"questions":[
+{"type":"single","prompt":"Attention scores are computed from:","options":["Queries and keys","Values only","Labels","Positional encodings only"],"correct":0,"explanation":"QKᵀ / √d_k."},
+{"type":"single","prompt":"In the example, 'it' attended most to:","options":["'parcel' (and itself)","'the'","'but'","'was'"],"correct":0,"explanation":"Similar query and key directions."},
+{"type":"single","prompt":"A causal mask ensures that:","options":["Tokens can't attend to later positions","All tokens see each other","Padding is attended","Values are ignored"],"correct":0,"explanation":"For generation."},
+{"type":"single","prompt":"Why do transformers need positional information?","options":["Attention by itself ignores order","To reduce memory","To tokenise","To mask padding"],"correct":0,"explanation":"Permutation-invariant."},
+{"type":"single","prompt":"BERT is an example of:","options":["An encoder-only transformer","A decoder-only transformer","An RNN","An n-gram model"],"correct":0,"explanation":"Bidirectional."},
+{"type":"truefalse","prompt":"The cost of full self-attention grows with the square of the sequence length.","correct":true,"explanation":"Every pair is scored."}]}

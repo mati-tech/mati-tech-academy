@@ -340,6 +340,9 @@ def test_real_content_is_valid():
     mlopscourse = contents["mlops-deploying-machine-learning"]
     assert len(mlopscourse.lessons) == 18 and all(l.quiz for l in mlopscourse.lessons) and mlopscourse.capstone
     assert sum(1 for l in mlopscourse.lessons if l.practice) == 6
+    nlpcourse = contents["natural-language-processing"]
+    assert len(nlpcourse.lessons) == 18 and all(l.quiz for l in nlpcourse.lessons) and nlpcourse.capstone
+    assert sum(1 for l in nlpcourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

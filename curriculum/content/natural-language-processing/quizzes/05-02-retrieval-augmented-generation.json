@@ -1,0 +1,7 @@
+{"title":"Check yourself: RAG","pass_mark":70,"questions":[
+{"type":"single","prompt":"RAG keeps answers current by:","options":["Retrieving from updatable documents at question time","Retraining the model daily","Using higher temperature","Longer prompts only"],"correct":0,"explanation":"Update documents, not the model."},
+{"type":"single","prompt":"In the example, the question about Kazakhstan:","options":["Retrieved nothing above the threshold, so the system should say it doesn't know","Got a confident answer","Retrieved the refunds section","Crashed"],"correct":0,"explanation":"Don't let the model guess."},
+{"type":"single","prompt":"Most RAG failures are:","options":["Retrieval failures","Tokenizer failures","GPU failures","Spelling errors"],"correct":0,"explanation":"Wrong or missing chunks."},
+{"type":"single","prompt":"Access control in RAG means:","options":["Retrieving only documents the user is allowed to see","Encrypting prompts","Rate limiting","Removing citations"],"correct":0,"explanation":"Filter before generation."},
+{"type":"single","prompt":"Instructions hidden in retrieved documents are a form of:","options":["Prompt injection","Reranking","Chunking","Fine-tuning"],"correct":0,"explanation":"Treat as data."},
+{"type":"truefalse","prompt":"RAG completely eliminates hallucination.","correct":false,"explanation":"It reduces but doesn't remove it."}]}

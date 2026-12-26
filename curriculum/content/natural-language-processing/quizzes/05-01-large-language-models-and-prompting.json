@@ -1,0 +1,7 @@
+{"title":"Check yourself: LLMs and prompting","pass_mark":70,"questions":[
+{"type":"single","prompt":"Lowering the temperature makes outputs:","options":["More predictable","More random","Longer","In another language"],"correct":0,"explanation":"Sharper distribution."},
+{"type":"single","prompt":"In the example, top-p 0.9 excluded:","options":["Unlikely tokens such as 'banana'","'tomorrow'","All tokens","Only 'today'"],"correct":0,"explanation":"Cuts the long tail."},
+{"type":"single","prompt":"For factual extraction tasks, you should usually use:","options":["Low temperature","High temperature","Maximum top-k","No prompt"],"correct":0,"explanation":"Predictability."},
+{"type":"single","prompt":"Few-shot prompting means:","options":["Including a few input/output examples in the prompt","Fine-tuning on few examples","Using few tokens","Asking several times"],"correct":0,"explanation":"Examples in context."},
+{"type":"single","prompt":"Prompt injection is:","options":["Malicious instructions hidden in input text","A sampling method","A tokenizer bug","A training technique"],"correct":0,"explanation":"Treat input as untrusted."},
+{"type":"truefalse","prompt":"LLM outputs can be trusted without checks for numbers and citations.","correct":false,"explanation":"Hallucination risk."}]}

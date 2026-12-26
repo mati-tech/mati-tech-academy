@@ -1,0 +1,7 @@
+{"title":"Check yourself: preprocessing and tokenisation","pass_mark":70,"questions":[
+{"type":"single","prompt":"Why can two identical-looking words fail to match?","options":["Different Unicode encodings of the same characters","Different fonts","Screen resolution","Spaces"],"correct":0,"explanation":"Normalise with NFC/NFKC."},
+{"type":"single","prompt":"casefold() helps match:","options":["'Straße' and 'STRASSE'","URLs","Emojis","Numbers"],"correct":0,"explanation":"Aggressive lowercasing."},
+{"type":"single","prompt":"In the example, the Japanese sentence became one token because:","options":["Japanese doesn't use spaces between words","It had emojis","It was too short","Regex can't read Japanese"],"correct":0,"explanation":"Needs a segmenter or subwords."},
+{"type":"single","prompt":"Removing stop words can hurt sentiment analysis because:","options":["It removes negations such as 'not'","It slows training","It adds noise","It changes Unicode"],"correct":0,"explanation":"Negation flips meaning."},
+{"type":"single","prompt":"NFKC normalisation turns the ligature 'ﬁ' into:","options":["'fi'","'f'","Nothing","An error"],"correct":0,"explanation":"Compatibility mapping."},
+{"type":"truefalse","prompt":"Preprocessing in serving can safely differ from training.","correct":false,"explanation":"It must be identical."}]}

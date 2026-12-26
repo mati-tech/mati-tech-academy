@@ -1,0 +1,7 @@
+{"title":"Check yourself: what NLP is","pass_mark":70,"questions":[
+{"type":"single","prompt":"Routing a support ticket to the billing team is an example of:","options":["Text classification","Named entity recognition","Machine translation","Speech synthesis"],"correct":0,"explanation":"Assigning a label to text."},
+{"type":"single","prompt":"'I saw her duck' illustrates:","options":["Ambiguity","Tokenisation","Perplexity","Stemming"],"correct":0,"explanation":"Two meanings."},
+{"type":"single","prompt":"In the example, what can't the word-list sentiment score handle?","options":["Negation such as 'not great' and new words","Counting words","Lowercase text","Short reviews"],"correct":0,"explanation":"No context."},
+{"type":"single","prompt":"Transformers were introduced in:","options":["2017","1957","1995","2023"],"correct":0,"explanation":"'Attention is all you need'."},
+{"type":"single","prompt":"Why might TF-IDF plus logistic regression be preferred over a large model?","options":["It's fast, cheap and often good enough","It's always more accurate","It understands sarcasm","It needs no data"],"correct":0,"explanation":"Choose the simplest tool that works."},
+{"type":"truefalse","prompt":"All languages separate words with spaces.","correct":false,"explanation":"Chinese and Japanese don't."}]}

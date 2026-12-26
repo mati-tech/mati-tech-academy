@@ -1,0 +1,7 @@
+{"title":"Check yourself: subword tokenisation","pass_mark":70,"questions":[
+{"type":"single","prompt":"BPE builds its vocabulary by:","options":["Repeatedly merging the most frequent adjacent symbol pairs","Choosing random words","Using a dictionary","Splitting on spaces only"],"correct":0,"explanation":"Greedy merges."},
+{"type":"single","prompt":"In the example, how was 'xyz' tokenised?","options":["Into individual characters","As an unknown token","As one token","It caused an error"],"correct":0,"explanation":"Fallback to characters."},
+{"type":"single","prompt":"Byte-level BPE avoids unknown tokens because:","options":["Any text can be represented as bytes","It has no vocabulary","It uses words","It removes rare characters"],"correct":0,"explanation":"Bytes cover everything."},
+{"type":"single","prompt":"Why can the same sentence cost more tokens in some languages?","options":["The tokenizer learned fewer merges for under-represented languages","Those languages have more letters always","APIs charge by language","Spaces cost more"],"correct":0,"explanation":"Training corpus balance."},
+{"type":"single","prompt":"Which model family uses WordPiece?","options":["BERT","GPT-2","T5 only","Word2vec"],"correct":0,"explanation":"BERT's tokenizer."},
+{"type":"truefalse","prompt":"One token always equals one word.","correct":false,"explanation":"Words often split into several tokens."}]}

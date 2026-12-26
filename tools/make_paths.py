@@ -57,6 +57,7 @@ EXISTING = {
     "forensics": "digital-forensics",
     "pentest": "ethical-hacking-in-authorised-labs",
     "mlops": "mlops-deploying-machine-learning",
+    "nlp": "natural-language-processing",
 }
 
 PLANNED = {

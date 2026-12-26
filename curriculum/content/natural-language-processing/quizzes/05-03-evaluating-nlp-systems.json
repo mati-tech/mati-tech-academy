@@ -1,0 +1,7 @@
+{"title":"Check yourself: evaluating NLP","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the example, which candidate got the higher BLEU score?","options":["The wrong answer with similar words","The correct paraphrase","They were equal","Neither scored"],"correct":0,"explanation":"Overlap, not meaning."},
+{"type":"single","prompt":"Cohen's kappa measures:","options":["Agreement between annotators corrected for chance","Translation quality","Model size","Search ranking"],"correct":0,"explanation":"Chance-corrected agreement."},
+{"type":"single","prompt":"BLEU and ROUGE are best used to:","options":["Compare systems on the same fixed test set","Prove an individual output is correct","Measure faithfulness","Replace human evaluation entirely"],"correct":0,"explanation":"Relative tracking."},
+{"type":"single","prompt":"A known bias of LLM-as-judge is:","options":["Preferring longer answers or the first option","Always rating 0","Ignoring rubrics completely","Being too slow"],"correct":0,"explanation":"Validate and randomise order."},
+{"type":"single","prompt":"For RAG systems, an important metric is:","options":["Answer faithfulness to the retrieved sources","BLEU only","Vocabulary size","Token count"],"correct":0,"explanation":"Grounding."},
+{"type":"truefalse","prompt":"A regression suite of tricky cases should be run on every change.","correct":true,"explanation":"Catches regressions."}]}
