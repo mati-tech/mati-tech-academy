@@ -1,0 +1,7 @@
+{"title":"Check yourself: E/E architecture","pass_mark":70,"questions":[
+{"type":"single","prompt":"In a zonal architecture, devices connect to:","options":["The nearest zone controller","Their function's ECU anywhere in the car","The infotainment unit only","The cloud"],"correct":0,"explanation":"Location-based."},
+{"type":"single","prompt":"In the example, the zonal architecture:","options":["Needed noticeably less cable","Needed more cable","Needed the same cable","Had more ECUs"],"correct":0,"explanation":"Shorter runs."},
+{"type":"single","prompt":"A trade-off of centralising software is:","options":["Latency, timing and isolation become central questions","No more software is needed","Sensors become unnecessary","Wiring increases"],"correct":0,"explanation":"Functions run far from sensors."},
+{"type":"single","prompt":"LIN is typically used for:","options":["Cheap low-speed devices such as switches","Camera video","Backbone traffic","Satellite links"],"correct":0,"explanation":"Low cost."},
+{"type":"single","prompt":"The central gateway:","options":["Routes and filters traffic between networks","Stores music","Charges the battery","Replaces all ECUs"],"correct":0,"explanation":"Also a security control."},
+{"type":"truefalse","prompt":"High-performance vehicle computers may use hypervisors to separate safety-critical and non-critical software.","correct":true,"explanation":"Mixed criticality."}]}

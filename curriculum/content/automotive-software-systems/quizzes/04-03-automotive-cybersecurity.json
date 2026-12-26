@@ -1,0 +1,7 @@
+{"title":"Check yourself: automotive cybersecurity","pass_mark":70,"questions":[
+{"type":"single","prompt":"UN R155 requires:","options":["A certified cybersecurity management system for type approval","Faster CAN buses","AUTOSAR Adaptive","Electric drivetrains"],"correct":0,"explanation":"CSMS."},
+{"type":"single","prompt":"In the example, the replayed frame was rejected because:","options":["Its freshness value was old","Its payload changed","It had no CAN ID","The key changed"],"correct":0,"explanation":"Replay protection."},
+{"type":"single","prompt":"The tampered frame failed because:","options":["The MAC no longer matched the payload","The counter was too high","CAN rejects all changes","The receiver was off"],"correct":0,"explanation":"Integrity protection."},
+{"type":"single","prompt":"Keys for SecOC should be stored in:","options":["A hardware security module","The infotainment app","Plain flash shared by all cars","A DBC file"],"correct":0,"explanation":"Protected per ECU."},
+{"type":"single","prompt":"TARA is part of:","options":["ISO/SAE 21434","ISO 11898","MISRA C","SAE J3016"],"correct":0,"explanation":"Threat analysis and risk assessment."},
+{"type":"truefalse","prompt":"Vehicle cybersecurity work ends at the start of production.","correct":false,"explanation":"Vulnerability management continues for the vehicle's life."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: automotive Ethernet","pass_mark":70,"questions":[
+{"type":"single","prompt":"10BASE-T1S is notable because it:","options":["Supports several nodes on one pair (multidrop)","Runs at 10 Gbit/s","Needs four pairs","Is wireless"],"correct":0,"explanation":"Bus-like edge networks."},
+{"type":"single","prompt":"In SOME/IP, an event's ID has:","options":["The top bit of the method ID set","No service ID","A 64-bit header","No payload"],"correct":0,"explanation":"0x8000 and above."},
+{"type":"single","prompt":"In the example, the camera streams:","options":["Needed gigabit-class links","Fit easily on 10 Mbit/s","Needed no network","Fit on classic CAN"],"correct":0,"explanation":"Hundreds of Mbit/s."},
+{"type":"single","prompt":"Store-and-forward delay per switch hop is smaller at:","options":["Higher link rates","Lower link rates","Longer cables only","Larger frames"],"correct":0,"explanation":"About 12 us per hop at 1 Gbit/s."},
+{"type":"single","prompt":"TSN provides:","options":["Time synchronisation and bounded-latency traffic shaping","Encryption only","Wireless roaming","Bit stuffing"],"correct":0,"explanation":"802.1AS, 802.1Qbv and more."},
+{"type":"truefalse","prompt":"Service discovery lets software move between ECUs without reconfiguring every peer.","correct":true,"explanation":"SOME/IP-SD."}]}

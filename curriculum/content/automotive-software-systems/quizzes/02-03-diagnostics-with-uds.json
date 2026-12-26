@@ -1,0 +1,7 @@
+{"title":"Check yourself: UDS diagnostics","pass_mark":70,"questions":[
+{"type":"single","prompt":"A positive response to service 0x22 starts with:","options":["0x62","0x7F","0x22","0x40"],"correct":0,"explanation":"SID + 0x40."},
+{"type":"single","prompt":"In the example, writing the setting first failed with:","options":["securityAccessDenied","invalidKey","requestOutOfRange","No error"],"correct":0,"explanation":"Not unlocked yet."},
+{"type":"single","prompt":"The VIN is commonly read from DID:","options":["0xF190","0x0001","0x7F00","0x3E80"],"correct":0,"explanation":"Standard VIN identifier."},
+{"type":"single","prompt":"ISO-TP is needed because:","options":["Long diagnostic messages don't fit in one CAN frame","CAN has no IDs","UDS needs encryption","Ethernet is too slow"],"correct":0,"explanation":"First and consecutive frames."},
+{"type":"single","prompt":"Modern ECUs replace weak seed-key schemes with:","options":["Certificate-based authentication (service 0x29)","Longer seeds only","No security","TesterPresent"],"correct":0,"explanation":"ISO 14229-1:2020."},
+{"type":"truefalse","prompt":"NRC 0x78 means the ECU needs more time and will respond later.","correct":true,"explanation":"Response pending."}]}

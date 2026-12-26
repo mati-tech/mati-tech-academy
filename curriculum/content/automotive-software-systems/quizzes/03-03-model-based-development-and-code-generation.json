@@ -1,0 +1,7 @@
+{"title":"Check yourself: model-based development","pass_mark":70,"questions":[
+{"type":"single","prompt":"Back-to-back testing compares:","options":["Model and generated code on the same inputs","Two different requirements","Two cars","Coverage and timing"],"correct":0,"explanation":"Verifies code generation."},
+{"type":"single","prompt":"Back-to-back tests between a float64 model and float32 code use a tolerance because:","options":["Precision differences can cause tiny output differences","gcc is unreliable","Inputs are random","The rate limiter is nondeterministic"],"correct":0,"explanation":"Here the difference happened to be zero."},
+{"type":"single","prompt":"Generated code should:","options":["Not be edited by hand","Be edited freely","Skip static analysis","Ignore the model"],"correct":0,"explanation":"Keep model and code linked."},
+{"type":"single","prompt":"MC/DC requires showing that:","options":["Each condition independently affects the decision's outcome","Every line runs once","Every function is called","The model compiles"],"correct":0,"explanation":"Highly recommended for ASIL D."},
+{"type":"single","prompt":"MISRA C:","options":["Restricts C to a safer subset","Is a code generator","Is a scheduling algorithm","Is a network protocol"],"correct":0,"explanation":"Coding guidelines."},
+{"type":"truefalse","prompt":"Model-in-the-loop testing runs the controller model against a plant model.","correct":true,"explanation":"Early verification."}]}

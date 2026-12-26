@@ -1972,5 +1972,26 @@
   "school": "artificial-intelligence",
   "description": "Evaluates AI systems with sound metrics and baselines and identifies and mitigates risks to fairness, safety and privacy.",
   "evidence": "Evaluates an AI system and writes a risk assessment."
+ },
+ {
+  "slug": "automotive-ee-communication",
+  "name": "Automotive E/E and communication",
+  "school": "automotive-mobility-technology",
+  "description": "Explains vehicle E/E architectures and works with CAN, CAN FD, automotive Ethernet and UDS diagnostics.",
+  "evidence": "Decodes and analyses vehicle network traffic and diagnostics."
+ },
+ {
+  "slug": "automotive-safety-security",
+  "name": "Automotive safety and security",
+  "school": "automotive-mobility-technology",
+  "description": "Applies ISO 26262, SOTIF and ISO/SAE 21434 to vehicle functions, including hazard and threat analysis.",
+  "evidence": "Performs a HARA and a TARA for a vehicle function."
+ },
+ {
+  "slug": "automotive-software-development",
+  "name": "Automotive software development",
+  "school": "automotive-mobility-technology",
+  "description": "Develops and verifies real-time vehicle software with AUTOSAR, timing analysis, model-based design, OTA updates and MIL/SIL/HIL testing.",
+  "evidence": "Implements and tests a vehicle feature with timing analysis."
  }
 ]

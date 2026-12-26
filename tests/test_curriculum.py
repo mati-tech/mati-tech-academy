@@ -361,6 +361,9 @@ def test_real_content_is_valid():
     aicourse = contents["artificial-intelligence-foundations"]
     assert len(aicourse.lessons) == 18 and all(l.quiz for l in aicourse.lessons) and aicourse.capstone
     assert sum(1 for l in aicourse.lessons if l.practice) == 6
+    autocourse = contents["automotive-software-systems"]
+    assert len(autocourse.lessons) == 18 and all(l.quiz for l in autocourse.lessons) and autocourse.capstone
+    assert sum(1 for l in autocourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

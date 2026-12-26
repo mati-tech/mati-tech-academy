@@ -1,0 +1,7 @@
+{"title":"Check yourself: embedded real-time systems","pass_mark":70,"questions":[
+{"type":"single","prompt":"In hard real-time systems, a late result is:","options":["A failure","Acceptable if correct","Always ignored","Faster"],"correct":0,"explanation":"Deadlines matter."},
+{"type":"single","prompt":"Q15 fixed-point represents 1.0 as about:","options":["32767","1","15","65535"],"correct":0,"explanation":"15 fractional bits."},
+{"type":"single","prompt":"In the example, the fixed-point and floating-point controllers:","options":["Behaved almost identically","Differed greatly","Both failed","Never reached the setpoint"],"correct":0,"explanation":"Rounding differences only."},
+{"type":"single","prompt":"Anti-windup:","options":["Stops the integrator growing while the output is saturated","Increases the gain","Removes the proportional term","Adds dynamic memory"],"correct":0,"explanation":"Prevents overshoot."},
+{"type":"single","prompt":"Safety-critical ECU code should avoid:","options":["Dynamic memory allocation after initialisation","Fixed-width integer types","Static arrays","Saturation"],"correct":0,"explanation":"Determinism."},
+{"type":"truefalse","prompt":"Worst-case execution time should be measured on the target microcontroller.","correct":true,"explanation":"Not on a PC."}]}

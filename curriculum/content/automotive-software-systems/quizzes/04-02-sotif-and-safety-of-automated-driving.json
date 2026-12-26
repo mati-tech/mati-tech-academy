@@ -1,0 +1,7 @@
+{"title":"Check yourself: SOTIF","pass_mark":70,"questions":[
+{"type":"single","prompt":"SOTIF addresses hazards caused by:","options":["Performance limitations and foreseeable misuse without faults","Hardware failures only","Software bugs only","Manufacturing defects"],"correct":0,"explanation":"ISO 21448."},
+{"type":"single","prompt":"In the example, which conditions caused a disproportionate share of misses?","options":["Low sun glare and unlit rural roads","Dry daytime","All conditions equally","Lit streets"],"correct":0,"explanation":"Triggering conditions."},
+{"type":"single","prompt":"Demonstrating very low failure rates by road testing alone needs:","options":["Hundreds of millions to billions of kilometres","A few thousand kilometres","One test drive","No driving"],"correct":0,"explanation":"Rule of three."},
+{"type":"single","prompt":"The ODD describes:","options":["The conditions a function is designed to work in","The car's colour","The supplier list","The ECU memory"],"correct":0,"explanation":"Operational design domain."},
+{"type":"single","prompt":"ASAM OpenSCENARIO is used to:","options":["Describe test scenarios portably across simulators","Encode CAN frames","Schedule tasks","Sign software"],"correct":0,"explanation":"Scenario-based testing."},
+{"type":"truefalse","prompt":"High average detection rates prove a function is safe in all conditions.","correct":false,"explanation":"Rare conditions dominate misses."}]}

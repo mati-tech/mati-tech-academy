@@ -1,0 +1,7 @@
+{"title":"Check yourself: ISO 26262","pass_mark":70,"questions":[
+{"type":"single","prompt":"An ASIL is determined from:","options":["Severity, exposure and controllability","Cost and weight","Lines of code","The supplier's size"],"correct":0,"explanation":"HARA classification."},
+{"type":"single","prompt":"S3, E4, C3 gives:","options":["ASIL D","ASIL A","QM","ASIL B"],"correct":0,"explanation":"Sum 10."},
+{"type":"single","prompt":"In the example, the hardware design failed:","options":["The latent fault metric for ASIL D","The single-point fault metric for ASIL B","All metrics","No metric"],"correct":0,"explanation":"Faults in safety mechanisms undetected."},
+{"type":"single","prompt":"A safety goal takes:","options":["The highest ASIL among the situations for that hazard","The average ASIL","The lowest ASIL","Always QM"],"correct":0,"explanation":"Worst case."},
+{"type":"single","prompt":"Freedom from interference means:","options":["Lower-ASIL software can't corrupt higher-ASIL software","All software has the same ASIL","No communication between ECUs","No interrupts"],"correct":0,"explanation":"Memory, timing, communication protection."},
+{"type":"truefalse","prompt":"MC/DC coverage is highly recommended for ASIL D software unit testing.","correct":true,"explanation":"ISO 26262-6."}]}

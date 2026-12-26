@@ -1,0 +1,7 @@
+{"title":"Check yourself: battery management","pass_mark":70,"questions":[
+{"type":"single","prompt":"Coulomb counting drifts because:","options":["Small current-sensor offsets accumulate","Voltage is too high","Cells balance themselves","The model is too accurate"],"correct":0,"explanation":"Integration of errors."},
+{"type":"single","prompt":"In the example, the model-based estimator:","options":["Stayed close to the true SOC using voltage measurements","Drifted more than coulomb counting","Ignored voltage","Needed no current data"],"correct":0,"explanation":"EKF correction."},
+{"type":"single","prompt":"Voltage carries little SOC information when:","options":["The OCV curve is flat","The cell is hot","Current is zero","The pack is new"],"correct":0,"explanation":"For example LFP mid-range."},
+{"type":"single","prompt":"Cell balancing:","options":["Equalises cells so the weakest doesn't limit the pack","Increases capacity of all cells","Removes the need for a BMS","Cools the pack"],"correct":0,"explanation":"Bleeding or active balancing."},
+{"type":"single","prompt":"Charging current is limited at low temperatures to avoid:","options":["Lithium plating","Faster charging","Balancing","Isolation faults"],"correct":0,"explanation":"Ageing and safety."},
+{"type":"truefalse","prompt":"Battery protection functions can be safety goals with high ASILs.","correct":true,"explanation":"Overcharge and thermal events are hazardous."}]}

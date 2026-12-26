@@ -1,0 +1,7 @@
+{"title":"Check yourself: scheduling and timing","pass_mark":70,"questions":[
+{"type":"single","prompt":"Rate-monotonic scheduling gives the highest priority to:","options":["The task with the shortest period","The longest task","The newest task","The diagnostic task"],"correct":0,"explanation":"Liu and Layland."},
+{"type":"single","prompt":"Exceeding the Liu-Layland utilisation bound means:","options":["The test is inconclusive; response-time analysis may still show schedulability","The set is definitely unschedulable","Nothing can run","Priorities must be random"],"correct":0,"explanation":"Sufficient, not necessary."},
+{"type":"single","prompt":"In the example, adding LaneAssist without blocking:","options":["Was still schedulable","Caused deadline misses","Removed tasks","Lowered utilisation"],"correct":0,"explanation":"Response-time analysis passed."},
+{"type":"single","prompt":"What finally caused deadline misses?","options":["Blocking from a shared resource held by a lower-priority task","A shorter period","Fewer tasks","A faster CPU"],"correct":0,"explanation":"A 4 ms critical section in Diag."},
+{"type":"single","prompt":"The priority ceiling protocol:","options":["Bounds blocking from shared resources","Increases WCET","Removes interrupts","Sets all priorities equal"],"correct":0,"explanation":"Prevents unbounded priority inversion."},
+{"type":"truefalse","prompt":"End-to-end latency is simply the sum of execution times along a chain.","correct":false,"explanation":"Waiting for unsynchronised periods adds much more."}]}

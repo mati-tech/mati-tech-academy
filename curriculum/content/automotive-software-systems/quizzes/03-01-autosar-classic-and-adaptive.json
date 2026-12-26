@@ -1,0 +1,7 @@
+{"title":"Check yourself: AUTOSAR","pass_mark":70,"questions":[
+{"type":"single","prompt":"In AUTOSAR Classic, SWCs communicate through:","options":["Ports connected by the RTE","Direct function calls between suppliers","Shared global variables","HTTP"],"correct":0,"explanation":"Location transparency."},
+{"type":"single","prompt":"The MCAL:","options":["Abstracts microcontroller hardware drivers","Is an application component","Runs C++ services","Is the RTE generator"],"correct":0,"explanation":"Lowest BSW layer."},
+{"type":"single","prompt":"In the example, which problem would make the cluster display nonsense?","options":["A type mismatch between sender and receiver","Too few senders","The WCET budget","The OS priority"],"correct":0,"explanation":"Integer hundredths vs float km/h."},
+{"type":"single","prompt":"AUTOSAR Adaptive is designed for:","options":["High-performance computers with POSIX operating systems","8-bit microcontrollers","Airbag control units only","LIN slaves"],"correct":0,"explanation":"Central computers."},
+{"type":"single","prompt":"Two components sending the same signal to one receiver is:","options":["An ambiguous data source, a classic integration bug","Recommended redundancy always","Required by AUTOSAR","Harmless"],"correct":0,"explanation":"Which value wins?"},
+{"type":"truefalse","prompt":"AUTOSAR Classic configuration is mostly static and defined at build time.","correct":true,"explanation":"ARXML and code generation."}]}

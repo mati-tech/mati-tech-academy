@@ -1,0 +1,7 @@
+{"title":"Check yourself: ADAS and fusion","pass_mark":70,"questions":[
+{"type":"single","prompt":"Radar is strongest at measuring:","options":["Range and relative speed","Object class","Lane markings","Traffic sign text"],"correct":0,"explanation":"Doppler and range."},
+{"type":"single","prompt":"Fusing two measurements by inverse-variance weighting gives:","options":["An estimate at least as precise as the better sensor","The average of both always","The worse sensor's precision","No improvement"],"correct":0,"explanation":"Kalman update."},
+{"type":"single","prompt":"In the example, a 1.6 s braking threshold led to a collision because:","options":["TTC assumes constant speeds while the car ahead was decelerating","The radar failed","The camera saw nothing","The ego car accelerated"],"correct":0,"explanation":"Earlier braking avoided it."},
+{"type":"single","prompt":"TTC is computed as:","options":["Distance divided by closing speed","Speed times distance","Distance minus speed","Ego speed only"],"correct":0,"explanation":"Time to collision."},
+{"type":"single","prompt":"At SAE level 2:","options":["The driver supervises at all times","The system drives without supervision everywhere","No driver is needed in the ODD","There is no automation"],"correct":0,"explanation":"Driver support."},
+{"type":"truefalse","prompt":"Unnecessary hard braking is itself a hazard.","correct":true,"explanation":"Phantom braking can cause rear-end crashes."}]}

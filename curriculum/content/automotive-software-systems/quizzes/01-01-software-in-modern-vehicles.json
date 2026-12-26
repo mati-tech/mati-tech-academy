@@ -1,0 +1,7 @@
+{"title":"Check yourself: software in vehicles","pass_mark":70,"questions":[
+{"type":"single","prompt":"Electronic stability control belongs to the:","options":["Chassis domain","Infotainment domain","Body and comfort domain","Telematics domain"],"correct":0,"explanation":"Braking and stability."},
+{"type":"single","prompt":"The software-defined vehicle moves toward:","options":["Fewer, more powerful central computers and zone controllers","More separate ECUs per function","No software updates","Only mechanical control"],"correct":0,"explanation":"Centralisation."},
+{"type":"single","prompt":"In the example, compared with a workshop recall, OTA updates:","options":["Cost far less and fixed most of the fleet within weeks","Were more expensive","Took longer","Required customers to visit workshops"],"correct":0,"explanation":"Fast and cheap, but must be rigorous."},
+{"type":"single","prompt":"A key difference from phone software is that vehicle software must be:","options":["Safe and real-time for many functions","Written only in JavaScript","Updated daily","Free of networking"],"correct":0,"explanation":"Lives depend on it."},
+{"type":"single","prompt":"Vehicles typically need software support for:","options":["15 years or more","6 months","1 year","No time after sale"],"correct":0,"explanation":"Long lifetimes."},
+{"type":"truefalse","prompt":"Integration problems often appear when ECUs from different suppliers are combined.","correct":true,"explanation":"Integration is a major challenge."}]}

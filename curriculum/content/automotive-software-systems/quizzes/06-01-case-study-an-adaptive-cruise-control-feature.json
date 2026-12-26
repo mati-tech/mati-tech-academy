@@ -1,0 +1,7 @@
+{"title":"Check yourself: ACC case study","pass_mark":70,"questions":[
+{"type":"single","prompt":"The ACC time-gap policy sets the desired distance as:","options":["d0 + h times speed","A fixed 50 m","Speed squared","Zero"],"correct":0,"explanation":"Grows with speed."},
+{"type":"single","prompt":"When the lead vehicle braked harder than ACC may, the controller:","options":["Stayed within its limit and requested driver takeover","Braked at 9 m/s2","Accelerated","Ignored it"],"correct":0,"explanation":"AEB and driver handle beyond ACC authority."},
+{"type":"single","prompt":"Requirements in the case study were verified by:","options":["Automated checks on simulation results","Opinions of test drivers only","Reading the code","Marketing reviews"],"correct":0,"explanation":"Regression tests."},
+{"type":"single","prompt":"SG-01 (unintended acceleration) is verified on HIL with:","options":["Fault injection","Only road tests","Code reviews alone","Bus load measurements"],"correct":0,"explanation":"Corrupted requests must be detected."},
+{"type":"single","prompt":"Gateway rules in the design prevent:","options":["Infotainment from sending ACC commands","Radar from sending objects","Drivers from braking","OTA updates"],"correct":0,"explanation":"Security segmentation."},
+{"type":"truefalse","prompt":"Jerk limits matter for comfort and customer acceptance.","correct":true,"explanation":"ACC-04."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: OTA and the SDV","pass_mark":70,"questions":[
+{"type":"single","prompt":"A/B partitions let an ECU:","options":["Install to the inactive bank and roll back on failure","Run two versions at once in production","Skip signature checks","Update while driving at full load"],"correct":0,"explanation":"Robust updates."},
+{"type":"single","prompt":"In the example, the tampered image was:","options":["Rejected before anything was written","Installed and rolled back","Installed successfully","Ignored after boot"],"correct":0,"explanation":"Signature verification."},
+{"type":"single","prompt":"Installing version 1.4.0 after 1.5.0 was refused because of:","options":["Anti-rollback protection","A bad signature","Power loss","Low battery"],"correct":0,"explanation":"Older versions may be vulnerable."},
+{"type":"single","prompt":"UN R156 requires:","options":["A software update management system","AUTOSAR Adaptive","Electric drivetrains","A specific cloud provider"],"correct":0,"explanation":"SUMS."},
+{"type":"single","prompt":"Uptane separates repositories so that:","options":["A single server compromise isn't enough to push malicious updates","Updates are faster","No signatures are needed","Vehicles need no keys"],"correct":0,"explanation":"Compromise resilience."},
+{"type":"truefalse","prompt":"OTA updates can be installed safely while the vehicle is driven at any time.","correct":false,"explanation":"Install when parked or to an inactive bank and switch at start."}]}

@@ -64,6 +64,7 @@ EXISTING = {
     "arvr": "ar-and-vr-development",
     "android": "android-development",
     "ai": "artificial-intelligence-foundations",
+    "auto": "automotive-software-systems",
 }
 
 PLANNED = {

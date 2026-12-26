@@ -1,0 +1,7 @@
+{"title":"Check yourself: CAN and CAN FD","pass_mark":70,"questions":[
+{"type":"single","prompt":"During CAN arbitration, the winner is the frame with:","options":["The lowest identifier","The highest identifier","The most data","The oldest node"],"correct":0,"explanation":"Dominant 0 wins."},
+{"type":"single","prompt":"Classic CAN frames carry at most:","options":["8 data bytes","64 data bytes","1,500 bytes","2,048 bytes"],"correct":0,"explanation":"CAN FD allows 64."},
+{"type":"single","prompt":"In the example, halving the bit rate:","options":["Doubled the bus load","Halved the bus load","Had no effect","Removed stuff bits"],"correct":0,"explanation":"Same bits, half the capacity."},
+{"type":"single","prompt":"Bit stuffing inserts an opposite bit after:","options":["Five identical bits","Every byte","Each frame","Errors only"],"correct":0,"explanation":"Keeps receivers synchronised."},
+{"type":"single","prompt":"Message authentication on CAN is typically added with:","options":["AUTOSAR SecOC","Bit stuffing","Higher IDs","Termination resistors"],"correct":0,"explanation":"CAN has no built-in authentication."},
+{"type":"truefalse","prompt":"A faulty node with many errors eventually goes bus-off so it can't block the bus.","correct":true,"explanation":"Error confinement."}]}

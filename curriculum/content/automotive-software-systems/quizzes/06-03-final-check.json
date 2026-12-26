@@ -1,0 +1,16 @@
+{"title":"Final quiz: Automotive Software Systems","pass_mark":70,"questions":[
+{"type":"single","prompt":"The software-defined vehicle moves toward:","options":["Central computers and zones with updatable software","More single-function ECUs","No software updates","Mechanical controls only"],"correct":0,"explanation":"Lesson 1.1."},
+{"type":"single","prompt":"Zonal architectures mainly reduce:","options":["Wiring length and ECU count","Software size","Safety requirements","Network bandwidth needs"],"correct":0,"explanation":"Lesson 1.2."},
+{"type":"single","prompt":"Anti-windup prevents:","options":["The integrator growing while the output is saturated","Overflow in CAN frames","Bus-off","Task preemption"],"correct":0,"explanation":"Lesson 1.3."},
+{"type":"single","prompt":"In CAN arbitration, the winner has:","options":["The lowest identifier","The most data","The highest identifier","The longest cable"],"correct":0,"explanation":"Lesson 2.1."},
+{"type":"single","prompt":"SOME/IP provides:","options":["Service-oriented methods, events and fields over IP","Bit stuffing","ASIL determination","Battery balancing"],"correct":0,"explanation":"Lesson 2.2."},
+{"type":"single","prompt":"A UDS negative response starts with:","options":["0x7F","0x40","0x62","0x10"],"correct":0,"explanation":"Lesson 2.3."},
+{"type":"single","prompt":"The AUTOSAR RTE:","options":["Connects SWC ports to each other and to basic software","Is a CAN transceiver","Generates hardware","Is a safety standard"],"correct":0,"explanation":"Lesson 3.1."},
+{"type":"single","prompt":"Response-time analysis includes:","options":["Interference from higher-priority tasks and blocking","Only the task's own WCET","Network bandwidth","Model coverage"],"correct":0,"explanation":"Lesson 3.2."},
+{"type":"single","prompt":"Back-to-back testing compares:","options":["Model and generated code outputs","Two vehicles","Two requirements","Radar and camera"],"correct":0,"explanation":"Lesson 3.3."},
+{"type":"single","prompt":"S3, E4, C3 in a HARA gives:","options":["ASIL D","ASIL A","QM","ASIL B"],"correct":0,"explanation":"Lesson 4.1."},
+{"type":"single","prompt":"SOTIF addresses hazards from:","options":["Performance limitations and misuse without faults","Random hardware faults only","Software bugs only","Manufacturing errors"],"correct":0,"explanation":"Lesson 4.2."},
+{"type":"single","prompt":"SecOC protects CAN messages against:","options":["Forgery and replay using MACs and freshness values","Bit errors only","High bus load","Diagnostics"],"correct":0,"explanation":"Lesson 4.3."},
+{"type":"single","prompt":"Fusing radar and camera gives:","options":["Range as good as radar and lateral position as good as camera","The worse of both","Only classification","No benefit"],"correct":0,"explanation":"Lesson 5.1."},
+{"type":"single","prompt":"Coulomb counting alone:","options":["Drifts because of sensor offsets","Is perfectly accurate","Needs no current sensor","Measures temperature"],"correct":0,"explanation":"Lesson 5.2."},
+{"type":"single","prompt":"A/B partitions in OTA updates allow:","options":["Rollback when a new version fails","Skipping signatures","Updating while braking","Installing older versions freely"],"correct":0,"explanation":"Lesson 5.3."}]}

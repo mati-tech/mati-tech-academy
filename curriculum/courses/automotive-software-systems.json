@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "slug": "automotive-software-systems",
+ "title": "Automotive Software Systems",
+ "division": "automotive-mobility-technology",
+ "level": "intermediate",
+ "summary": "Build software for modern vehicles: E/E architectures and ECUs, real-time embedded systems, CAN and automotive Ethernet, UDS diagnostics, AUTOSAR, scheduling, model-based development, ISO 26262 and SOTIF, cybersecurity, ADAS, battery management, OTA updates and testing.",
+ "audience": "Embedded and software engineers who know C and basic networking and want to work on vehicle software: ECUs, communication, safety, security and the software-defined vehicle.",
+ "outcomes": [
+  "Describe vehicle E/E architectures and the role of ECUs and domain controllers",
+  "Encode, analyse and diagnose CAN, CAN FD and automotive Ethernet communication",
+  "Explain AUTOSAR and analyse real-time schedules",
+  "Apply ISO 26262, SOTIF and ISO/SAE 21434 concepts to vehicle functions",
+  "Explain ADAS sensor fusion, battery management and over-the-air updates",
+  "Plan verification with MIL, SIL and HIL testing"
+ ],
+ "tools": [
+  "Python 3 for analysis and simulation",
+  "A C compiler",
+  "Optional: a CAN interface, Linux SocketCAN or a CAN simulator"
+ ],
+ "tags": [
+  "automotive",
+  "embedded",
+  "can-bus",
+  "autosar",
+  "iso-26262",
+  "adas"
+ ],
+ "duration_hours": [
+  40,
+  50
+ ],
+ "prerequisites": [
+  "c-programming",
+  "embedded-systems-programming",
+  "networking-fundamentals"
+ ],
+ "sources": [
+  {
+   "title": "ISO 26262: Road vehicles, functional safety",
+   "url": "https://www.iso.org/standard/68383.html"
+  },
+  {
+   "title": "AUTOSAR standards",
+   "url": "https://www.autosar.org/standards"
+  },
+  {
+   "title": "UK Vehicle Certification Agency: Cyber security and software updating (UN R155 and R156)",
+   "url": "https://www.vehicle-certification-agency.gov.uk/connected-and-automated-vehicles/cyber-security-and-software-updating/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "Software in modern vehicles",
+     "objectives": [
+      "Describe the growth of vehicle software",
+      "Name the main vehicle domains",
+      "Explain the software-defined vehicle"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Vehicle electrical and electronic architecture",
+     "objectives": [
+      "Compare distributed, domain and zonal architectures",
+      "Describe ECUs and their roles",
+      "Estimate wiring and integration trade-offs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Embedded real-time systems in cars",
+     "objectives": [
+      "Explain real-time requirements",
+      "Write deterministic control loops",
+      "Handle resources on microcontrollers"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Vehicle communication",
+   "lessons": [
+    {
+     "title": "CAN and CAN FD",
+     "objectives": [
+      "Encode and decode CAN frames",
+      "Explain arbitration and error handling",
+      "Compare CAN, CAN FD and CAN XL"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Automotive Ethernet and service-oriented communication",
+     "objectives": [
+      "Describe automotive Ethernet variants",
+      "Explain SOME/IP and service discovery",
+      "Plan bandwidth and latency"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Diagnostics with UDS",
+     "objectives": [
+      "Use UDS services and responses",
+      "Read and clear trouble codes",
+      "Explain secure diagnostic access"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Software platforms",
+   "lessons": [
+    {
+     "title": "AUTOSAR Classic and Adaptive",
+     "objectives": [
+      "Describe the AUTOSAR Classic layered architecture",
+      "Explain AUTOSAR Adaptive",
+      "Choose between them"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Real-time scheduling and timing analysis",
+     "objectives": [
+      "Apply rate-monotonic scheduling",
+      "Compute worst-case response times",
+      "Measure end-to-end latency"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Model-based development and code generation",
+     "objectives": [
+      "Model control software",
+      "Generate and verify code",
+      "Apply coding standards such as MISRA C"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Safety and security",
+   "lessons": [
+    {
+     "title": "Functional safety with ISO 26262",
+     "objectives": [
+      "Perform hazard analysis and risk assessment",
+      "Determine ASILs",
+      "Derive safety requirements and mechanisms"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "SOTIF and safety of automated driving",
+     "objectives": [
+      "Explain SOTIF (ISO 21448)",
+      "Identify triggering conditions",
+      "Plan scenario-based validation"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Automotive cybersecurity",
+     "objectives": [
+      "Perform threat analysis with ISO/SAE 21434",
+      "Secure in-vehicle communication",
+      "Meet UN R155 requirements"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Vehicle systems",
+   "lessons": [
+    {
+     "title": "ADAS and sensor fusion",
+     "objectives": [
+      "Describe ADAS sensors",
+      "Fuse sensor data",
+      "Explain SAE automation levels"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Battery management in electric vehicles",
+     "objectives": [
+      "Explain BMS functions",
+      "Estimate state of charge",
+      "Protect battery cells"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Over-the-air updates and the software-defined vehicle",
+     "objectives": [
+      "Design reliable OTA updates",
+      "Meet UN R156 requirements",
+      "Explain central compute and services"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: an adaptive cruise control feature",
+     "objectives": [
+      "Develop a feature from requirements to tests",
+      "Apply safety and timing analysis",
+      "Measure the results"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Testing and validation: MIL, SIL and HIL",
+     "objectives": [
+      "Plan test levels",
+      "Run software-in-the-loop tests",
+      "Trace tests to requirements"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan an automotive software project",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

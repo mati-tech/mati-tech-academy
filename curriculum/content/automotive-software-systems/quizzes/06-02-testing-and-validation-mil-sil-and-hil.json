@@ -1,0 +1,7 @@
+{"title":"Check yourself: MIL, SIL and HIL","pass_mark":70,"questions":[
+{"type":"single","prompt":"HIL testing runs:","options":["A real ECU against a real-time simulated environment","Only models on a PC","A complete vehicle on a track","Code reviews"],"correct":0,"explanation":"Hardware in the loop."},
+{"type":"single","prompt":"In the example, the untested requirement was:","options":["BH-05, the cluster display","BH-01","BH-03","BH-04"],"correct":0,"explanation":"No test linked."},
+{"type":"single","prompt":"For four conditions, the MC/DC set needed:","options":["Far fewer tests than the 16 exhaustive combinations","All 16 combinations","One test","32 tests"],"correct":0,"explanation":"At least n + 1."},
+{"type":"single","prompt":"Residual bus simulation:","options":["Emulates traffic from ECUs that aren't present","Removes all traffic","Encrypts messages","Measures bus load only"],"correct":0,"explanation":"HIL integration."},
+{"type":"single","prompt":"SIL tests are best run:","options":["On every change in CI","Once before release","Only on HIL rigs","Only in vehicles"],"correct":0,"explanation":"Fast feedback."},
+{"type":"truefalse","prompt":"Fault injection tests whether safety mechanisms detect and handle faults.","correct":true,"explanation":"Open circuits, corrupted messages and more."}]}
