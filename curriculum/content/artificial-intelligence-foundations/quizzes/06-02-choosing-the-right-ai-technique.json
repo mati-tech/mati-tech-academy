@@ -1,0 +1,7 @@
+{"title":"Check yourself: choosing techniques","pass_mark":70,"questions":[
+{"type":"single","prompt":"Checking claims against explicit written conditions is best done with:","options":["Rules or decision tables","Deep learning from scratch","Reinforcement learning","Clustering"],"correct":0,"explanation":"Explainable and exact."},
+{"type":"single","prompt":"In the example, the learning curves:","options":["Rose with more data and then flattened","Fell with more data","Stayed at guessing level","Were identical for both models at all sizes"],"correct":0,"explanation":"Diminishing returns."},
+{"type":"single","prompt":"Monthly nurse scheduling fits:","options":["Constraint optimisation","A language model alone","Bayesian networks","Supervised classification"],"correct":0,"explanation":"Hard and soft constraints."},
+{"type":"single","prompt":"Hidden technical debt in ML systems refers to:","options":["Ongoing costs of data pipelines, dependencies and monitoring","Unpaid licence fees","Bugs in the UI only","Model accuracy"],"correct":0,"explanation":"Sculley et al."},
+{"type":"single","prompt":"A good first version of many products is:","options":["A simple heuristic that also serves as a baseline","The largest available model","A reinforcement learning agent","No version at all"],"correct":0,"explanation":"Rules of ML."},
+{"type":"truefalse","prompt":"An LLM is the best tool for exact arithmetic on database records.","correct":false,"explanation":"Use code or queries."}]}

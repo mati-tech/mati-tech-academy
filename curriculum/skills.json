@@ -1951,5 +1951,26 @@
   "school": "mobile-engineering",
   "description": "Tests, profiles, secures and publishes Android apps with background work, permissions and Google Play releases.",
   "evidence": "Tests, profiles and releases an Android app."
+ },
+ {
+  "slug": "ai-search-reasoning",
+  "name": "AI search and reasoning",
+  "school": "artificial-intelligence",
+  "description": "Solves problems with search, heuristics, game trees, constraint satisfaction, logic and probabilistic reasoning.",
+  "evidence": "Implements A*, minimax and Bayesian inference on small problems."
+ },
+ {
+  "slug": "ai-learning-methods",
+  "name": "AI learning methods",
+  "school": "artificial-intelligence",
+  "description": "Applies and explains machine learning, neural networks, reinforcement learning and large language models.",
+  "evidence": "Trains and compares learning methods on a task."
+ },
+ {
+  "slug": "ai-evaluation-responsible-use",
+  "name": "AI evaluation and responsible use",
+  "school": "artificial-intelligence",
+  "description": "Evaluates AI systems with sound metrics and baselines and identifies and mitigates risks to fairness, safety and privacy.",
+  "evidence": "Evaluates an AI system and writes a risk assessment."
  }
 ]

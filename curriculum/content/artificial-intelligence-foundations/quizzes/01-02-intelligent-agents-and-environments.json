@@ -1,0 +1,7 @@
+{"title":"Check yourself: agents and environments","pass_mark":70,"questions":[
+{"type":"single","prompt":"PEAS stands for:","options":["Performance, Environment, Actuators, Sensors","Planning, Execution, Action, Search","Perception, Evaluation, Agents, States","Probability, Estimation, Action, Sampling"],"correct":0,"explanation":"Task specification."},
+{"type":"single","prompt":"Driving is:","options":["Partially observable, stochastic and dynamic","Fully observable and deterministic","Episodic and static","Single-agent"],"correct":0,"explanation":"Hard environment."},
+{"type":"single","prompt":"In the example, the model-based agent scored best because it:","options":["Remembered which rooms had been neglected longest","Moved randomly","Never cleaned","Saw all rooms at once"],"correct":0,"explanation":"Memory helps under partial observability."},
+{"type":"single","prompt":"A simple reflex agent acts on:","options":["The current percept only","A full plan","A learned model","Other agents' goals"],"correct":0,"explanation":"Condition-action rules."},
+{"type":"single","prompt":"Chess without a clock is:","options":["Static","Dynamic","Continuous","Partially observable"],"correct":0,"explanation":"The world doesn't change while thinking."},
+{"type":"truefalse","prompt":"The performance measure should reflect what we actually want, not just what's easy to optimise.","correct":true,"explanation":"Safety, not just speed."}]}

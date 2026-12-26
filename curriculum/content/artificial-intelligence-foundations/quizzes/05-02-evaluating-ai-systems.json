@@ -1,0 +1,7 @@
+{"title":"Check yourself: evaluating AI","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the example, the 'never fails' baseline had:","options":["About 98% accuracy and zero recall","Low accuracy","Perfect recall","The best AUC"],"correct":0,"explanation":"Accuracy misleads on rare events."},
+{"type":"single","prompt":"The leaky model looked excellent because:","options":["The repair ticket is recorded after a failure","It had more data","It was regularised","It used a better algorithm"],"correct":0,"explanation":"Unavailable at prediction time."},
+{"type":"single","prompt":"For time-dependent data, the test set should be:","options":["From a later period than the training data","Randomly mixed with training data","The training data","Smaller than 10 cases"],"correct":0,"explanation":"No training on the future."},
+{"type":"single","prompt":"A wide bootstrap interval for recall indicates:","options":["The estimate is uncertain, often due to few positive cases","The model is perfect","Leakage","Overfitting is impossible"],"correct":0,"explanation":"Report intervals."},
+{"type":"single","prompt":"LLM-as-judge evaluations should be:","options":["Validated against human ratings","Trusted without checking","Used only for images","Avoided always"],"correct":0,"explanation":"Judges have biases."},
+{"type":"truefalse","prompt":"A high public benchmark score proves a model works well on your specific task.","correct":false,"explanation":"Evaluate on your own tasks."}]}

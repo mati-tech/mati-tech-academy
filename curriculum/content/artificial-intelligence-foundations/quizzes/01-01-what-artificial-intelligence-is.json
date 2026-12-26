@@ -1,0 +1,7 @@
+{"title":"Check yourself: what AI is","pass_mark":70,"questions":[
+{"type":"single","prompt":"Russell and Norvig define AI around:","options":["Rational agents that act to achieve goals","Robots only","Human brains","Databases"],"correct":0,"explanation":"Agents in environments."},
+{"type":"single","prompt":"Hand-written rules are:","options":["Transparent but miss unanticipated cases","Always more accurate than learning","Impossible to read","Learned from data"],"correct":0,"explanation":"Brittle."},
+{"type":"single","prompt":"In the example, the learned model:","options":["Generalised from word statistics but wasn't perfect","Was always right","Needed no data","Used the same rules"],"correct":0,"explanation":"Only ten training examples."},
+{"type":"single","prompt":"The name 'artificial intelligence' comes from:","options":["The 1956 Dartmouth workshop","ChatGPT","Deep Blue","The ImageNet competition"],"correct":0,"explanation":"McCarthy and colleagues."},
+{"type":"single","prompt":"AI winters were caused by:","options":["Promises outrunning results","Too much funding","Fast computers","Open-source software"],"correct":0,"explanation":"Funding fell."},
+{"type":"truefalse","prompt":"Modern AI systems often combine several techniques.","correct":true,"explanation":"For example search plus learned perception."}]}

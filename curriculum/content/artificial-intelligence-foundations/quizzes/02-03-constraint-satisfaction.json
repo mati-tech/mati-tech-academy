@@ -1,0 +1,7 @@
+{"title":"Check yourself: constraint satisfaction","pass_mark":70,"questions":[
+{"type":"single","prompt":"A CSP consists of:","options":["Variables, domains and constraints","Only a goal state","A neural network","A reward function"],"correct":0,"explanation":"Standard formulation."},
+{"type":"single","prompt":"MRV chooses:","options":["The variable with the fewest legal values left","A random variable","The variable with most values","The last variable"],"correct":0,"explanation":"Fail first."},
+{"type":"single","prompt":"In the example, MRV with forward checking compared with plain backtracking:","options":["Needed far fewer attempts","Failed to find a solution","Needed more attempts","Violated constraints"],"correct":0,"explanation":"Smarter ordering and pruning."},
+{"type":"single","prompt":"Forward checking:","options":["Removes inconsistent values from neighbours after each assignment","Checks the final answer only","Adds new variables","Ignores constraints"],"correct":0,"explanation":"Detects dead ends early."},
+{"type":"single","prompt":"'Avoid two exams on the same day for a student' is usually a:","options":["Soft constraint","Hard constraint","Variable","Domain"],"correct":0,"explanation":"A preference."},
+{"type":"truefalse","prompt":"Industrial solvers like CP-SAT can handle scheduling with hard and soft constraints.","correct":true,"explanation":"Constraint optimisation."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: machine learning","pass_mark":70,"questions":[
+{"type":"single","prompt":"Clustering customers without labels is:","options":["Unsupervised learning","Supervised learning","Reinforcement learning","Logic"],"correct":0,"explanation":"No labels."},
+{"type":"single","prompt":"In the example, the unlimited-depth tree:","options":["Fit training data perfectly but didn't generalise better","Had the best validation accuracy","Underfit","Matched the baseline exactly"],"correct":0,"explanation":"Overfitting."},
+{"type":"single","prompt":"The test set should be used:","options":["Once, for the final estimate","For tuning hyperparameters","For training","Never"],"correct":0,"explanation":"Honest estimate."},
+{"type":"single","prompt":"A baseline that always predicts the most common class shows:","options":["How much accuracy comes for free","The best possible model","The test set size","Overfitting"],"correct":0,"explanation":"About 63% here."},
+{"type":"single","prompt":"Large language models are pre-trained mainly with:","options":["Self-supervised learning (predicting the next token)","Hand-written rules","Reinforcement learning only","Clustering"],"correct":0,"explanation":"Labels from the data itself."},
+{"type":"truefalse","prompt":"High accuracy on imbalanced data always means a useful model.","correct":false,"explanation":"Check precision and recall."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: reinforcement learning","pass_mark":70,"questions":[
+{"type":"single","prompt":"Reinforcement learning learns from:","options":["Rewards received by acting","Labelled input-output pairs","Logic rules","Clusters"],"correct":0,"explanation":"Trial and error."},
+{"type":"single","prompt":"Value iteration requires:","options":["A known model of transitions and rewards","No model","Labelled data","A neural network"],"correct":0,"explanation":"Planning."},
+{"type":"single","prompt":"In the example, Q-learning's policy:","options":["Matched the optimal policy in most states","Was always random","Was identical in every state","Ignored rewards"],"correct":0,"explanation":"Differences in rarely visited states."},
+{"type":"single","prompt":"ε-greedy exploration:","options":["Sometimes takes random actions to discover better ones","Always takes the best-known action","Never explores","Stops learning"],"correct":0,"explanation":"Exploration vs exploitation."},
+{"type":"single","prompt":"Reward hacking is:","options":["An agent exploiting loopholes in the reward","A security attack on servers","Faster training","A type of discounting"],"correct":0,"explanation":"Design rewards around the goal."},
+{"type":"truefalse","prompt":"RLHF uses rewards learned from human preferences to fine-tune language models.","correct":true,"explanation":"Reinforcement learning from human feedback."}]}

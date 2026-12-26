@@ -1,0 +1,7 @@
+{"title":"Check yourself: search","pass_mark":70,"questions":[
+{"type":"single","prompt":"Breadth-first search finds the path with:","options":["The fewest steps","The lowest cost always","The most steps","A random length"],"correct":0,"explanation":"Optimal only for equal step costs."},
+{"type":"single","prompt":"In the example, the shortest route in kilometres was found by:","options":["Uniform-cost search","Breadth-first search","Depth-first search","None of them"],"correct":0,"explanation":"Expands cheapest path first."},
+{"type":"single","prompt":"Depth-first search uses:","options":["A stack and little memory","A priority queue","A queue","A heuristic"],"correct":0,"explanation":"Can wander deep."},
+{"type":"single","prompt":"Search effort grows exponentially with:","options":["Solution depth","The number of goals","The programming language","Edge colours"],"correct":0,"explanation":"O(b^d)."},
+{"type":"single","prompt":"Without tracking visited states, search can:","options":["Loop and repeat work","Become optimal","Use less time","Skip the goal test"],"correct":0,"explanation":"Graph search needs a reached set."},
+{"type":"truefalse","prompt":"Uniform-cost search is Dijkstra's algorithm applied to search problems.","correct":true,"explanation":"Lowest-cost-first expansion."}]}

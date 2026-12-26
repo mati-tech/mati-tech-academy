@@ -63,6 +63,7 @@ EXISTING = {
     "virtualization": "virtualization-fundamentals",
     "arvr": "ar-and-vr-development",
     "android": "android-development",
+    "ai": "artificial-intelligence-foundations",
 }
 
 PLANNED = {

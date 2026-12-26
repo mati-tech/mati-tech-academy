@@ -1,0 +1,7 @@
+{"title":"Check yourself: informed search","pass_mark":70,"questions":[
+{"type":"single","prompt":"A* expands the state with the lowest:","options":["g(n) + h(n)","h(n) only","g(n) only","Depth"],"correct":0,"explanation":"Cost so far plus estimate."},
+{"type":"single","prompt":"An admissible heuristic:","options":["Never overestimates the remaining cost","Always overestimates","Is always zero","Must be exact"],"correct":0,"explanation":"Guarantees optimal A*."},
+{"type":"single","prompt":"In the Romania example, greedy search:","options":["Found a longer route through Fagaras","Found the optimal route","Expanded every city","Failed to find a route"],"correct":0,"explanation":"Not optimal."},
+{"type":"single","prompt":"In the 8-puzzle example, Manhattan distance compared with misplaced tiles:","options":["Expanded far fewer states with the same solution lengths","Found shorter solutions","Was inadmissible","Expanded more states"],"correct":0,"explanation":"It dominates."},
+{"type":"single","prompt":"A good source of admissible heuristics is:","options":["The exact cost of a relaxed version of the problem","Random numbers","The depth of the search tree","The branching factor"],"correct":0,"explanation":"Relaxation."},
+{"type":"truefalse","prompt":"A* with h = 0 behaves like uniform-cost search.","correct":true,"explanation":"No guidance."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: adversarial search","pass_mark":70,"questions":[
+{"type":"single","prompt":"Minimax assumes the opponent:","options":["Plays optimally","Plays randomly","Always makes mistakes","Doesn't move"],"correct":0,"explanation":"Worst case for MAX."},
+{"type":"single","prompt":"Alpha-beta pruning returns:","options":["The same value as minimax with less work","A different, approximate value","Always a win","Only the first move"],"correct":0,"explanation":"Exact pruning."},
+{"type":"single","prompt":"In the example, tic-tac-toe with perfect play is:","options":["A draw","A win for X","A win for O","Undetermined"],"correct":0,"explanation":"Value 0."},
+{"type":"single","prompt":"Good move ordering:","options":["Lets alpha-beta prune much more","Has no effect","Makes minimax slower","Changes the result"],"correct":0,"explanation":"Strong moves first."},
+{"type":"single","prompt":"Monte Carlo tree search:","options":["Uses simulated playouts to guide tree growth","Searches every branch to the end","Needs no randomness","Only works for tic-tac-toe"],"correct":0,"explanation":"Used in AlphaGo."},
+{"type":"truefalse","prompt":"Chess programs search to the end of the game for every move.","correct":false,"explanation":"They use depth limits and evaluation."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: Bayesian networks","pass_mark":70,"questions":[
+{"type":"single","prompt":"Arrows in a Bayesian network usually point:","options":["From direct causes to effects","From effects to causes always","Randomly","From evidence to queries"],"correct":0,"explanation":"Causal structure helps."},
+{"type":"single","prompt":"Each node stores:","options":["A conditional probability table given its parents","The full joint distribution","A neural network","A rule list"],"correct":0,"explanation":"Local CPTs."},
+{"type":"single","prompt":"In the example, P(burglary | both neighbours call) was about:","options":["28%","95%","0.1%","70%"],"correct":0,"explanation":"Rare event, false alarms."},
+{"type":"single","prompt":"Learning that an earthquake occurred:","options":["Lowered the probability of burglary given the alarm","Raised it","Had no effect","Made it certain"],"correct":0,"explanation":"Explaining away."},
+{"type":"single","prompt":"Likelihood weighting:","options":["Approximates posteriors by weighted sampling","Computes exact answers only","Removes evidence","Learns structure"],"correct":0,"explanation":"Approximate inference."},
+{"type":"truefalse","prompt":"Correlations in data always reveal the correct causal arrows.","correct":false,"explanation":"Correlation isn't causation."}]}

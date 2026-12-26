@@ -358,6 +358,9 @@ def test_real_content_is_valid():
     androidcourse = contents["android-development"]
     assert len(androidcourse.lessons) == 18 and all(l.quiz for l in androidcourse.lessons) and androidcourse.capstone
     assert sum(1 for l in androidcourse.lessons if l.practice) == 6
+    aicourse = contents["artificial-intelligence-foundations"]
+    assert len(aicourse.lessons) == 18 and all(l.quiz for l in aicourse.lessons) and aicourse.capstone
+    assert sum(1 for l in aicourse.lessons if l.practice) == 6
 
 
 def test_content_validation_errors(tmp_path):

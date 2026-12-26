@@ -1,0 +1,7 @@
+{"title":"Check yourself: neural networks","pass_mark":70,"questions":[
+{"type":"single","prompt":"Without non-linear activations, a stack of layers:","options":["Collapses into a single linear function","Becomes more powerful","Can't be trained","Becomes a decision tree"],"correct":0,"explanation":"Linear compositions are linear."},
+{"type":"single","prompt":"Backpropagation computes:","options":["Gradients of the loss for all weights using the chain rule","The training data","The test accuracy","The network's architecture"],"correct":0,"explanation":"Then gradient descent updates."},
+{"type":"single","prompt":"In the example, the network outperformed logistic regression because:","options":["Hidden ReLU units allow a curved boundary","It had fewer parameters","It used rules","It saw the test set"],"correct":0,"explanation":"Non-linear boundary."},
+{"type":"single","prompt":"Transformers are based on:","options":["Attention between positions","Convolutions only","Decision trees","Logic rules"],"correct":0,"explanation":"2017 architecture."},
+{"type":"single","prompt":"Transfer learning means:","options":["Fine-tuning a pre-trained model for a new task","Copying data between servers","Training from scratch","Moving weights to a GPU"],"correct":0,"explanation":"Saves data and compute."},
+{"type":"truefalse","prompt":"Neural networks are never confidently wrong.","correct":false,"explanation":"They can be, especially on unusual inputs."}]}

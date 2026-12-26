@@ -1,0 +1,7 @@
+{"title":"Check yourself: probabilistic reasoning","pass_mark":70,"questions":[
+{"type":"single","prompt":"Bayes' rule computes:","options":["P(H | E) from P(E | H), P(H) and P(E)","P(E) only","The prior from the posterior only","Independence"],"correct":0,"explanation":"Posterior from likelihood and prior."},
+{"type":"single","prompt":"In the example, a positive test meant the disease probability was about:","options":["14%","95%","97%","50%"],"correct":0,"explanation":"Base rate of 1 in 200."},
+{"type":"single","prompt":"The base-rate fallacy is:","options":["Ignoring how common the condition is","Using too much data","Simulating results","Using Bayes' rule"],"correct":0,"explanation":"Rare events, many false positives."},
+{"type":"single","prompt":"After a second independent positive test:","options":["The probability rose sharply","It stayed the same","It fell","It became exactly 100%"],"correct":0,"explanation":"Posterior becomes the new prior."},
+{"type":"single","prompt":"Confusing P(E | H) with P(H | E) is called:","options":["The prosecutor's fallacy","Overfitting","Alpha-beta pruning","Forward chaining"],"correct":0,"explanation":"Common in courts and medicine."},
+{"type":"truefalse","prompt":"Two tests that make the same mistakes can be treated as independent evidence.","correct":false,"explanation":"Dependent errors."}]}

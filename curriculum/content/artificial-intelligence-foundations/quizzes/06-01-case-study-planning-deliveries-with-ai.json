@@ -1,0 +1,7 @@
+{"title":"Check yourself: delivery planning case study","pass_mark":70,"questions":[
+{"type":"single","prompt":"Brute-force route search is impractical because:","options":["The number of orders grows factorially","Computers can't add distances","Maps are unavailable","Routes are random"],"correct":0,"explanation":"20! orders for 20 shops."},
+{"type":"single","prompt":"In the example, 2-opt:","options":["Improved the nearest-neighbour route and reached the optimum","Made the route longer","Was slower than brute force for 20 shops","Ignored distances"],"correct":0,"explanation":"Local search."},
+{"type":"single","prompt":"Machine learning's role in the case study was:","options":["Predicting travel times used as costs by the solver","Choosing van colours","Replacing all constraints","Writing the routes by hand"],"correct":0,"explanation":"Learning plus search."},
+{"type":"single","prompt":"Delivery windows before opening are modelled as:","options":["Time-window constraints","Rewards","Heuristics","Clusters"],"correct":0,"explanation":"Constraints."},
+{"type":"single","prompt":"Drivers' local knowledge was:","options":["Added as constraints, with overrides reviewed","Ignored","Replaced by GPS","Used only for surveys"],"correct":0,"explanation":"Human expertise matters."},
+{"type":"truefalse","prompt":"One good day of results is enough to evaluate a routing system.","correct":false,"explanation":"Compare over weeks."}]}

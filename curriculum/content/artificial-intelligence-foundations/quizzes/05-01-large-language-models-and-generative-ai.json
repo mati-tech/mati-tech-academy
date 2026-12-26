@@ -1,0 +1,7 @@
+{"title":"Check yourself: LLMs","pass_mark":70,"questions":[
+{"type":"single","prompt":"LLMs are pre-trained mainly to:","options":["Predict the next token","Look up facts in a database","Follow logic rules","Play games"],"correct":0,"explanation":"Self-supervised."},
+{"type":"single","prompt":"In the example, temperature 0 produced:","options":["The most likely word each time, giving repetitive text","Random words","No output","The longest sentence"],"correct":0,"explanation":"Greedy decoding."},
+{"type":"single","prompt":"Self-attention lets a token:","options":["Gather information from other tokens weighted by relevance","Skip the rest of the text","Change the vocabulary","Store facts permanently"],"correct":0,"explanation":"Core of transformers."},
+{"type":"single","prompt":"RLHF is used to:","options":["Make models follow instructions and be helpful","Tokenise text","Speed up inference","Compress models"],"correct":0,"explanation":"Post-training."},
+{"type":"single","prompt":"Retrieval-augmented generation reduces hallucination by:","options":["Grounding answers in retrieved documents","Raising the temperature","Removing the context","Training longer"],"correct":0,"explanation":"Cite sources."},
+{"type":"truefalse","prompt":"An LLM's fluent answer is guaranteed to be factually correct.","correct":false,"explanation":"Verify outputs."}]}

@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "slug": "artificial-intelligence-foundations",
+ "title": "Artificial Intelligence Foundations",
+ "division": "artificial-intelligence",
+ "level": "beginner",
+ "summary": "Understand how AI systems work: agents, search and heuristics, games, constraint satisfaction, logic, probabilistic reasoning and Bayesian networks, machine learning, neural networks, reinforcement learning, large language models, evaluation, safety and ethics.",
+ "audience": "Students and developers who can program in Python and want a solid, hands-on understanding of the main ideas and techniques of artificial intelligence before specialising.",
+ "outcomes": [
+  "Explain what AI is and frame problems as agents in environments",
+  "Solve problems with uninformed, informed and adversarial search and constraint satisfaction",
+  "Represent knowledge and reason with logic and probability",
+  "Explain and apply machine learning, neural networks and reinforcement learning",
+  "Describe how large language models work and evaluate AI systems properly",
+  "Identify risks of AI systems and apply responsible practices"
+ ],
+ "tools": [
+  "Python 3 with NumPy and scikit-learn",
+  "Jupyter notebooks or any code editor"
+ ],
+ "tags": [
+  "artificial-intelligence",
+  "search",
+  "reasoning",
+  "machine-learning",
+  "reinforcement-learning",
+  "ethics"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python",
+  "data-structures-and-algorithms",
+  "statistics-for-data-analysis"
+ ],
+ "sources": [
+  {
+   "title": "Russell and Norvig: Artificial Intelligence, A Modern Approach (4th edition)",
+   "url": "https://aima.cs.berkeley.edu/"
+  },
+  {
+   "title": "Sutton and Barto: Reinforcement Learning, An Introduction (2nd edition)",
+   "url": "https://incompleteideas.net/book/the-book-2nd.html"
+  },
+  {
+   "title": "NIST AI Risk Management Framework",
+   "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What artificial intelligence is",
+     "objectives": [
+      "Define AI and its main approaches",
+      "Trace the history of AI",
+      "Distinguish narrow AI from general claims"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Intelligent agents and environments",
+     "objectives": [
+      "Describe agents with PEAS",
+      "Classify environments",
+      "Compare agent architectures"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Problem solving as search",
+     "objectives": [
+      "Formulate search problems",
+      "Run breadth-first and depth-first search",
+      "Compare search strategies"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Search and planning",
+   "lessons": [
+    {
+     "title": "Informed search and heuristics",
+     "objectives": [
+      "Use greedy and A* search",
+      "Design admissible heuristics",
+      "Measure search effort"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Adversarial search and games",
+     "objectives": [
+      "Apply minimax",
+      "Prune with alpha-beta",
+      "Explain Monte Carlo tree search"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Constraint satisfaction",
+     "objectives": [
+      "Model problems as CSPs",
+      "Solve with backtracking and propagation",
+      "Apply CSPs to scheduling"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Knowledge and reasoning",
+   "lessons": [
+    {
+     "title": "Logic and knowledge representation",
+     "objectives": [
+      "Represent knowledge in propositional logic",
+      "Infer with forward chaining and resolution",
+      "Describe ontologies and knowledge graphs"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Probabilistic reasoning",
+     "objectives": [
+      "Reason with probability and Bayes' rule",
+      "Avoid base-rate mistakes",
+      "Update beliefs with evidence"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Bayesian networks",
+     "objectives": [
+      "Build a Bayesian network",
+      "Compute queries by inference",
+      "Explain conditional independence"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Learning",
+   "lessons": [
+    {
+     "title": "Machine learning in a nutshell",
+     "objectives": [
+      "Distinguish supervised, unsupervised and reinforcement learning",
+      "Train and evaluate a model",
+      "Recognise overfitting"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Neural networks and deep learning",
+     "objectives": [
+      "Explain neurons, layers and backpropagation",
+      "Train a small network",
+      "Describe deep learning architectures"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Reinforcement learning",
+     "objectives": [
+      "Model problems as MDPs",
+      "Compute policies with value iteration",
+      "Learn with Q-learning"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Modern AI",
+   "lessons": [
+    {
+     "title": "Large language models and generative AI",
+     "objectives": [
+      "Explain tokens, transformers and next-token prediction",
+      "Describe training and alignment",
+      "Recognise strengths and limits"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Evaluating AI systems",
+     "objectives": [
+      "Choose metrics and baselines",
+      "Avoid leakage and overclaiming",
+      "Evaluate generative systems"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "AI safety, ethics and governance",
+     "objectives": [
+      "Identify risks of AI systems",
+      "Assess fairness",
+      "Apply governance frameworks"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: planning deliveries with AI",
+     "objectives": [
+      "Combine search, constraints and learning",
+      "Compare techniques on a real problem",
+      "Measure the results"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Choosing the right AI technique",
+     "objectives": [
+      "Match problems to techniques",
+      "Weigh data, cost and risk",
+      "Know when not to use AI"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan an AI project",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

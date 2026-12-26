@@ -1,0 +1,7 @@
+{"title":"Check yourself: safety, ethics and governance","pass_mark":70,"questions":[
+{"type":"single","prompt":"Removing a protected attribute from inputs:","options":["Doesn't guarantee fairness because proxies remain","Guarantees fairness","Is illegal","Improves accuracy always"],"correct":0,"explanation":"As with credit history in the example."},
+{"type":"single","prompt":"Equal opportunity requires:","options":["Equal true positive rates across groups","Equal approval rates","Equal group sizes","Equal scores"],"correct":0,"explanation":"Qualified people treated alike."},
+{"type":"single","prompt":"In the example, the calibration check showed:","options":["A given score meant a higher repayment rate for group B","Scores were perfectly calibrated","Group B never repays","Group A had thinner credit files"],"correct":0,"explanation":"Biased proxy."},
+{"type":"single","prompt":"The EU AI Act takes a:","options":["Risk-based approach with stricter rules for high-risk systems","Ban on all AI","Voluntary-only approach","Focus only on games"],"correct":0,"explanation":"Obligations phase in over several years."},
+{"type":"single","prompt":"NIST AI RMF's core functions are:","options":["Govern, Map, Measure, Manage","Plan, Build, Test, Ship","Collect, Clean, Train, Deploy","Detect, Respond, Recover, Report"],"correct":0,"explanation":"Lifecycle risk management."},
+{"type":"truefalse","prompt":"Different fairness metrics can conflict with each other.","correct":true,"explanation":"Trade-offs must be discussed."}]}

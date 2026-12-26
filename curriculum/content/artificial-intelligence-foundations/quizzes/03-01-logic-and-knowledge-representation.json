@@ -1,0 +1,7 @@
+{"title":"Check yourself: logic","pass_mark":70,"questions":[
+{"type":"single","prompt":"KB entails α means:","options":["α is true in every model where the KB is true","α is true in some model","α is in the KB","α is false"],"correct":0,"explanation":"Definition of entailment."},
+{"type":"single","prompt":"Forward chaining works by:","options":["Firing rules whose premises are known until nothing new follows","Starting from the question","Enumerating random models","Training on data"],"correct":0,"explanation":"Data-driven inference."},
+{"type":"single","prompt":"In the example, the supplement wasn't derived because:","options":["Nothing said the applicant has dependants","The rules were wrong","Model checking failed","The applicant was not resident"],"correct":0,"explanation":"Unknown isn't false in classical logic."},
+{"type":"single","prompt":"The closed-world assumption treats:","options":["Unknown facts as false","All facts as true","Rules as optional","Models as infinite"],"correct":0,"explanation":"Common in databases."},
+{"type":"single","prompt":"Knowledge graphs store facts as:","options":["Subject-predicate-object triples","Pixels","Neural network weights","Spreadsheet formulas only"],"correct":0,"explanation":"RDF and graph databases."},
+{"type":"truefalse","prompt":"Logical inference can explain why a conclusion follows.","correct":true,"explanation":"Rule trails."}]}
