@@ -1,0 +1,7 @@
+{"title":"Check yourself: services, actions and parameters","pass_mark":70,"questions":[
+{"type":"single","prompt":"'Navigate to the loading dock' should be implemented as:","options":["An action","A topic","A parameter","A service that blocks for minutes"],"correct":0,"explanation":"Long, with feedback and cancel."},
+{"type":"single","prompt":"In the example, cancelling the goal returned:","options":["A CANCELED status with the pose where the robot stopped","An error","Nothing","SUCCEEDED"],"correct":0,"explanation":"Clean cancellation."},
+{"type":"single","prompt":"A quick 'reset odometry' request fits:","options":["A service","An action","A topic","A launch file"],"correct":0,"explanation":"Request and response."},
+{"type":"single","prompt":"Calling a service synchronously inside a callback can:","options":["Deadlock the executor","Speed things up","Change QoS","Delete parameters"],"correct":0,"explanation":"Use async calls."},
+{"type":"single","prompt":"Robot-specific values such as wheel radius belong in:","options":["Parameter files under version control","Hard-coded constants","Topic names","Log files"],"correct":0,"explanation":"Configurable and tracked."},
+{"type":"truefalse","prompt":"ROS 2 actions are built from topics and services under the hood.","correct":true,"explanation":"Goal, cancel, result services; feedback and status topics."}]}

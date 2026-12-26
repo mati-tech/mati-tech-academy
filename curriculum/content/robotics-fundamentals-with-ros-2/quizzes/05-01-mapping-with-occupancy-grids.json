@@ -1,0 +1,7 @@
+{"title":"Check yourself: occupancy grid mapping","pass_mark":70,"questions":[
+{"type":"single","prompt":"Cells along a lidar beam before the hit are updated as:","options":["More likely free","More likely occupied","Unknown","Deleted"],"correct":0,"explanation":"The beam passed through them."},
+{"type":"single","prompt":"Log-odds are used because:","options":["Repeated observations can simply be added","They use less disk","They are integers","ROS requires them on the topic"],"correct":0,"explanation":"Additive Bayesian updates."},
+{"type":"single","prompt":"In the example, the inside of the pillar stayed:","options":["Unknown","Occupied","Free","A wall"],"correct":0,"explanation":"No beam reaches it."},
+{"type":"single","prompt":"Loop closure in SLAM:","options":["Corrects accumulated drift when a place is revisited","Closes doors","Ends mapping","Removes walls"],"correct":0,"explanation":"Pose graph constraint."},
+{"type":"single","prompt":"In ROS's OccupancyGrid, the value −1 means:","options":["Unknown","Free","Occupied","Error"],"correct":0,"explanation":"0 free, 100 occupied."},
+{"type":"truefalse","prompt":"Mapping is best done quickly with many people moving around.","correct":false,"explanation":"Drive slowly in a static scene."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: localisation and Nav2","pass_mark":70,"questions":[
+{"type":"single","prompt":"In a particle filter, particles that match the sensor reading well:","options":["Get higher weights and multiply at resampling","Are deleted","Stay the same","Move to the origin"],"correct":0,"explanation":"Weight and resample."},
+{"type":"single","prompt":"In the corridor example, why did belief split at first?","options":["Seeing a door fits several door positions","The sensor was broken","There were no doors","The robot didn't move"],"correct":0,"explanation":"Ambiguity."},
+{"type":"single","prompt":"Particle filters, unlike basic Kalman filters, can represent:","options":["Several hypotheses at once","Only one Gaussian","No uncertainty","Only velocity"],"correct":0,"explanation":"Multi-modal beliefs."},
+{"type":"single","prompt":"In Nav2, AMCL publishes the transform:","options":["map → odom","odom → base_link","base_link → laser","map → laser"],"correct":0,"explanation":"Localisation correction."},
+{"type":"single","prompt":"The kidnapped robot problem is solved by:","options":["Re-initialising or global localisation","Driving faster","Deleting the map","Ignoring it"],"correct":0,"explanation":"Particles must cover the true pose."},
+{"type":"truefalse","prompt":"Nav2 receives navigation goals through the NavigateToPose action.","correct":true,"explanation":"bt_navigator."}]}

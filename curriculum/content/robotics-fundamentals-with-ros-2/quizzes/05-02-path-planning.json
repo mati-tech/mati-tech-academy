@@ -1,0 +1,7 @@
+{"title":"Check yourself: path planning","pass_mark":70,"questions":[
+{"type":"single","prompt":"A* chooses which cell to expand next by the lowest:","options":["g + h, cost so far plus heuristic","g only","h only","Random value"],"correct":0,"explanation":"f(n) = g(n) + h(n)."},
+{"type":"single","prompt":"Dijkstra's algorithm is A* with:","options":["h = 0","h = infinity","No costs","Random h"],"correct":0,"explanation":"No heuristic."},
+{"type":"single","prompt":"Why did A* save only a few expansions over Dijkstra in the example?","options":["Walls forced a long detour, so the straight-line heuristic was a poor guide","A* is always slower","The grid was empty","The heuristic was inadmissible"],"correct":0,"explanation":"Heuristic quality matters."},
+{"type":"single","prompt":"The inflation layer in a costmap:","options":["Spreads cost around obstacles to account for robot size","Removes obstacles","Speeds up the robot","Stores the map file"],"correct":0,"explanation":"Lethal and decaying cost."},
+{"type":"single","prompt":"In Nav2, the local controller:","options":["Computes velocity commands to follow the path and avoid obstacles","Builds the map","Localises the robot","Records bags"],"correct":0,"explanation":"Controller server."},
+{"type":"truefalse","prompt":"An admissible heuristic never overestimates the remaining cost.","correct":true,"explanation":"Guarantees optimal paths."}]}

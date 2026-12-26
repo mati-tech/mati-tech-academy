@@ -1,0 +1,16 @@
+{"title":"Final quiz: Robotics Fundamentals with ROS 2","pass_mark":70,"questions":[
+{"type":"single","prompt":"Closed-loop control corrects for:","options":["Slip, noise and model errors using measurements","Nothing","Only planning errors","Only software bugs"],"correct":0,"explanation":"Lesson 1.1."},
+{"type":"single","prompt":"Double-integrating accelerometer data alone gives:","options":["Rapidly growing position error","Accurate position","Heading","Velocity only"],"correct":0,"explanation":"Lesson 1.2."},
+{"type":"single","prompt":"Chained transforms are combined by:","options":["Multiplying homogeneous matrices in order","Adding angles only","Averaging points","Ignoring rotations"],"correct":0,"explanation":"Lesson 1.3."},
+{"type":"single","prompt":"Sensor data topics in ROS 2 usually use:","options":["Best-effort QoS with small queues","Reliable QoS with huge queues","No QoS","Services instead"],"correct":0,"explanation":"Lesson 2.1."},
+{"type":"single","prompt":"A long, cancellable task with progress should be:","options":["An action","A topic","A parameter","A blocking service"],"correct":0,"explanation":"Lesson 2.2."},
+{"type":"single","prompt":"ros2 bag is used to:","options":["Record and replay messages","Compile packages","Draw maps","Tune PID"],"correct":0,"explanation":"Lesson 2.3."},
+{"type":"single","prompt":"Angular velocity of a differential drive robot is:","options":["r (ω_R − ω_L) / L","r (ω_R + ω_L) / 2","L / r","ω_R × ω_L"],"correct":0,"explanation":"Lesson 3.1."},
+{"type":"single","prompt":"Integral windup is prevented by:","options":["Stopping integration while the actuator is saturated","Increasing K_i","Removing the P term","Faster sensors"],"correct":0,"explanation":"Lesson 3.2."},
+{"type":"single","prompt":"At an arm singularity:","options":["Some gripper motions need enormous joint speeds or are impossible","IK has infinitely many perfect solutions always","The arm is fastest","Nothing changes"],"correct":0,"explanation":"Lesson 3.3."},
+{"type":"single","prompt":"The main limit of odometry is:","options":["Drift that grows without bound","Low update rate","Cost","Needing a map"],"correct":0,"explanation":"Lesson 4.1."},
+{"type":"single","prompt":"A Kalman filter's gain is large when:","options":["The measurement is precise relative to the prediction","The measurement is very noisy","There is no measurement","Q is zero"],"correct":0,"explanation":"Lesson 4.2."},
+{"type":"single","prompt":"Occupancy grid cells along a beam before the hit are updated as:","options":["Free","Occupied","Unknown","Deleted"],"correct":0,"explanation":"Lesson 5.1."},
+{"type":"single","prompt":"Costmap inflation accounts for:","options":["Robot size and safety margins","Map resolution only","Battery level","Wi-Fi strength"],"correct":0,"explanation":"Lesson 5.2."},
+{"type":"single","prompt":"AMCL localises with:","options":["A particle filter matching lidar to the map","GPS only","A PID controller","A* search"],"correct":0,"explanation":"Lesson 5.3."},
+{"type":"truefalse","prompt":"ROS 2 software alone can serve as a safety-rated stop function.","correct":false,"explanation":"Lesson 6.2: use safety-rated hardware."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: warehouse robot case study","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the simulation, the most common failure cause was:","options":["Blocked aisles","Localisation loss","Battery failure","Software crashes"],"correct":0,"explanation":"A process issue."},
+{"type":"single","prompt":"Safety functions such as protective fields should be handled by:","options":["Safety-rated hardware and a safety PLC, independent of ROS","The ROS planner only","The fleet manager","The dashboard"],"correct":0,"explanation":"Independent safety layer."},
+{"type":"single","prompt":"Why record a bag for every intervention?","options":["To analyse and fix the cause later","To fill the disk","For marketing","It's required by DDS"],"correct":0,"explanation":"Observability."},
+{"type":"single","prompt":"Precise docking at stations often uses:","options":["Fiducial markers such as AprilTags","GPS","Wi-Fi strength","Sound"],"correct":0,"explanation":"Accurate local pose."},
+{"type":"single","prompt":"Most deployment problems tend to appear:","options":["At the edges: docking, doors, layout changes, people","Only in path planning","Only in simulation","Never after the first day"],"correct":0,"explanation":"Real-world integration."},
+{"type":"truefalse","prompt":"Fixing the top operational failure cause can matter more than an algorithm upgrade.","correct":true,"explanation":"Focus on what causes interventions."}]}

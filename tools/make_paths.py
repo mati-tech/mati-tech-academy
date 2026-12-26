@@ -58,6 +58,7 @@ EXISTING = {
     "pentest": "ethical-hacking-in-authorised-labs",
     "mlops": "mlops-deploying-machine-learning",
     "nlp": "natural-language-processing",
+    "robotics": "robotics-fundamentals-with-ros-2",
 }
 
 PLANNED = {

@@ -1,0 +1,7 @@
+{"title":"Check yourself: odometry","pass_mark":70,"questions":[
+{"type":"single","prompt":"Odometry error grows because:","options":["Small errors are added up every step","Encoders are random","The map is wrong","GPS interferes"],"correct":0,"explanation":"Integration of errors."},
+{"type":"single","prompt":"In the example, a 1% wheel diameter difference caused:","options":["Metres of position error after a few laps","No error","Only heading error of 0.1°","A crash"],"correct":0,"explanation":"Systematic error compounds."},
+{"type":"single","prompt":"After calibrating the wheels, the remaining error came from:","options":["Random slip","Wheel diameters","The map","Encoder colour"],"correct":0,"explanation":"Can't be calibrated away."},
+{"type":"single","prompt":"Which error type usually dominates odometry drift?","options":["Heading errors","Height errors","Encoder ticks","Timestamp errors"],"correct":0,"explanation":"Position error grows with distance."},
+{"type":"single","prompt":"Localisation corrects drift by publishing:","options":["The map → odom transform","A new odom frame","Wheel speeds","Laser scans"],"correct":0,"explanation":"odom stays smooth, map accurate."},
+{"type":"truefalse","prompt":"Perfect calibration makes odometry accurate forever.","correct":false,"explanation":"Random errors still grow."}]}

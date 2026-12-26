@@ -2015,9 +2015,7 @@
      "course": "computer-vision"
     },
     {
-     "title": "Robotics fundamentals with ROS 2",
-     "division": "robotics-embedded-systems",
-     "note": "Coming soon.",
+     "course": "robotics-fundamentals-with-ros-2",
      "optional": true
     }
    ]
@@ -2707,9 +2705,7 @@
      "course": "embedded-systems-programming"
     },
     {
-     "title": "Robotics fundamentals with ROS 2",
-     "division": "robotics-embedded-systems",
-     "note": "Coming soon."
+     "course": "robotics-fundamentals-with-ros-2"
     },
     {
      "course": "computer-vision",

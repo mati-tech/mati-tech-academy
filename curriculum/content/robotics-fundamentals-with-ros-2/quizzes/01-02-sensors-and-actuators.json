@@ -1,0 +1,7 @@
+{"title":"Check yourself: sensors and actuators","pass_mark":70,"questions":[
+{"type":"single","prompt":"Integrating a biased gyroscope over time causes:","options":["Growing heading error (drift)","Perfect heading","Faster updates","Less noise"],"correct":0,"explanation":"Seen in the example."},
+{"type":"single","prompt":"Why is double-integrating accelerometer data a poor way to get position?","options":["Errors grow very quickly","Accelerometers measure position directly","It's too slow","It needs GPS"],"correct":0,"explanation":"Tens of metres in minutes."},
+{"type":"single","prompt":"Lidar often fails on:","options":["Glass and mirrors","Concrete walls","Wooden boxes","Painted floors"],"correct":0,"explanation":"Beams pass through or reflect."},
+{"type":"single","prompt":"GPS errors in city streets are often caused by:","options":["Multipath reflections off buildings","Rain only","Wheel slip","Lidar interference"],"correct":0,"explanation":"Urban canyons."},
+{"type":"single","prompt":"ROS 2 standard sensor messages live in:","options":["sensor_msgs","std_srvs","rclpy","nav_msgs only"],"correct":0,"explanation":"LaserScan, Imu, Image..."},
+{"type":"truefalse","prompt":"A single sensor is usually enough for reliable robot localisation.","correct":false,"explanation":"Combine complementary sensors."}]}

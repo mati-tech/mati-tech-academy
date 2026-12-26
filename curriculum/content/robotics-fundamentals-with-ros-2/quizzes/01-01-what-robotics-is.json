@@ -1,0 +1,7 @@
+{"title":"Check yourself: what robotics is","pass_mark":70,"questions":[
+{"type":"single","prompt":"The basic loop of robot behaviour is:","options":["Sense, plan, act","Compile, link, run","Train, test, deploy","Read, write, delete"],"correct":0,"explanation":"Repeated many times per second."},
+{"type":"single","prompt":"In the example, why did the open-loop robot stop short?","options":["Wheel slip lost distance it never measured","The sensor was broken","The target moved","It drove too fast"],"correct":0,"explanation":"No feedback."},
+{"type":"single","prompt":"Closed-loop control means:","options":["Measuring the result and correcting continuously","Sending a fixed command","Turning off sensors","Planning once"],"correct":0,"explanation":"Feedback."},
+{"type":"single","prompt":"The sim-to-real gap refers to:","options":["Differences between simulated and real behaviour","Network latency","Battery life","Map size"],"correct":0,"explanation":"Simulation never matches reality exactly."},
+{"type":"single","prompt":"A collaborative robot (cobot) is designed to:","options":["Work safely near people","Only weld cars","Fly","Run without software"],"correct":0,"explanation":"Force limits, monitoring."},
+{"type":"truefalse","prompt":"Robot software can be fully tested with unit tests alone.","correct":false,"explanation":"Simulation and hardware tests are needed."}]}

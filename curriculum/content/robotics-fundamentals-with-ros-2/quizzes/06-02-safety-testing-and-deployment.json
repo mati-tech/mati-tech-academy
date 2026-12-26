@@ -1,0 +1,7 @@
+{"title":"Check yourself: safety and testing","pass_mark":70,"questions":[
+{"type":"single","prompt":"Protective safety functions should be implemented in:","options":["Safety-rated hardware independent of ROS","The ROS planner only","A dashboard","The fleet manager only"],"correct":0,"explanation":"ROS isn't safety-rated."},
+{"type":"single","prompt":"Doubling speed roughly:","options":["Quadruples the braking distance","Halves it","Doesn't change it","Doubles the reaction time"],"correct":0,"explanation":"v² / 2a."},
+{"type":"single","prompt":"In the example, a heavy load required a longer field because:","options":["The robot decelerates more gently","Lidar range drops","The robot is wider","Reaction time is zero"],"correct":0,"explanation":"Lower deceleration."},
+{"type":"single","prompt":"The standard for driverless industrial trucks and AMRs is:","options":["ISO 3691-4","ISO 9001","ISO 27001","ISO 14001"],"correct":0,"explanation":"Safety of driverless trucks."},
+{"type":"single","prompt":"Fleet software updates should be rolled out:","options":["Gradually, with rollback","To all robots at once","Only manually by USB","Never"],"correct":0,"explanation":"Limit impact."},
+{"type":"truefalse","prompt":"Testing should include deliberate failure modes such as killing nodes or unplugging sensors.","correct":true,"explanation":"Verify fail-safe behaviour."}]}

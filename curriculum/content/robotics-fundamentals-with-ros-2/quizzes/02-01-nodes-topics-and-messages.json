@@ -1,0 +1,7 @@
+{"title":"Check yourself: nodes and topics","pass_mark":70,"questions":[
+{"type":"single","prompt":"In ROS 2, publishers:","options":["Send messages to a topic without knowing who listens","Call subscribers directly","Must know every subscriber","Only send once"],"correct":0,"explanation":"Decoupled publish/subscribe."},
+{"type":"single","prompt":"In the simulation, the best-effort subscriber:","options":["Lost some messages (15 of 100)","Received all messages","Received none","Got duplicates"],"correct":0,"explanation":"No retransmission."},
+{"type":"single","prompt":"A queue depth of 1 ('keep last 1') is good for:","options":["Control commands where only the latest matters","Logging every message","Maps","Large files"],"correct":0,"explanation":"Avoid stale data."},
+{"type":"single","prompt":"A reliable subscriber to a best-effort publisher typically:","options":["Receives nothing because the QoS is incompatible","Receives everything","Gets duplicates","Crashes ROS"],"correct":0,"explanation":"Check QoS with ros2 topic info --verbose."},
+{"type":"single","prompt":"Transient local durability lets:","options":["Late-joining subscribers get the last message, e.g. a map","Messages travel faster","Topics be encrypted","Nodes restart"],"correct":0,"explanation":"Useful for maps."},
+{"type":"truefalse","prompt":"geometry_msgs/Twist carries linear and angular velocity, commonly on /cmd_vel.","correct":true,"explanation":"Standard velocity command."}]}

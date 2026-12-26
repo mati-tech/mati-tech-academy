@@ -1,0 +1,7 @@
+{"title":"Check yourself: launch files and tools","pass_mark":70,"questions":[
+{"type":"single","prompt":"Launch files are used to:","options":["Start many nodes with parameters and remappings reproducibly","Compile code","Draw maps","Replace DDS"],"correct":0,"explanation":"System startup."},
+{"type":"single","prompt":"Which command shows a topic's publishers, subscribers and QoS?","options":["ros2 topic info /scan --verbose","ros2 node kill","ros2 bag delete","ros2 launch info"],"correct":0,"explanation":"Useful for QoS mismatches."},
+{"type":"single","prompt":"In the example, replaying at rate 2.0 took about:","options":["Half a second for one second of data","Two seconds","Ten seconds","No time"],"correct":0,"explanation":"Double speed."},
+{"type":"single","prompt":"When running in Gazebo, nodes should use:","options":["Simulated time via use_sim_time","Wall-clock time only","No time","GPS time"],"correct":0,"explanation":"Consistent clocks."},
+{"type":"single","prompt":"RViz is used to:","options":["Visualise TF, scans, maps and paths","Compile messages","Store bags","Manage parameters only"],"correct":0,"explanation":"3D visualisation."},
+{"type":"truefalse","prompt":"Simulation results can replace testing on real hardware.","correct":false,"explanation":"The sim-to-real gap remains."}]}

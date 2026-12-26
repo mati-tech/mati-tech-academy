@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "slug": "robotics-fundamentals-with-ros-2",
+ "title": "Robotics Fundamentals with ROS 2",
+ "division": "robotics-embedded-systems",
+ "level": "intermediate",
+ "summary": "Learn how robots sense, think and act, using ROS 2: sensors and actuators, coordinate frames, nodes, topics, services and actions, simulation, mobile robot kinematics, PID control, arm kinematics, odometry, Kalman filters, lidar, mapping, path planning, localisation and safety.",
+ "audience": "Programmers and engineering students who know Python, Linux and basic linear algebra and want to build software for real and simulated robots.",
+ "outcomes": [
+  "Explain how robots sense, plan and act",
+  "Build ROS 2 nodes that communicate through topics, services and actions",
+  "Model robot motion and control it with feedback",
+  "Estimate a robot's state from noisy sensors",
+  "Map, plan paths and localise a mobile robot",
+  "Test and deploy robot software safely"
+ ],
+ "tools": [
+  "Python 3 with NumPy",
+  "ROS 2 (a current LTS release such as Jazzy) on Ubuntu or in Docker",
+  "Gazebo and RViz for simulation",
+  "Optional: a TurtleBot or similar robot"
+ ],
+ "tags": [
+  "robotics",
+  "ros2",
+  "control",
+  "navigation",
+  "slam",
+  "kinematics"
+ ],
+ "duration_hours": [
+  35,
+  45
+ ],
+ "prerequisites": [
+  "programming-fundamentals-python",
+  "linux-fundamentals",
+  "linear-algebra-for-computing"
+ ],
+ "sources": [
+  {
+   "title": "ROS 2 documentation",
+   "url": "https://docs.ros.org/en/jazzy/index.html"
+  },
+  {
+   "title": "Lynch and Park: Modern Robotics",
+   "url": "https://hades.mech.northwestern.edu/index.php/Modern_Robotics"
+  },
+  {
+   "title": "Thrun, Burgard and Fox: Probabilistic Robotics",
+   "url": "https://mitpress.mit.edu/9780262201629/probabilistic-robotics/"
+  }
+ ],
+ "status": "outline",
+ "language": "en",
+ "modules": [
+  {
+   "title": "Foundations",
+   "lessons": [
+    {
+     "title": "What robotics is",
+     "objectives": [
+      "Describe the sense-plan-act loop",
+      "Recognise types of robots and their uses",
+      "Explain why robot software is hard"
+     ],
+     "minutes": 25
+    },
+    {
+     "title": "Sensors and actuators",
+     "objectives": [
+      "Describe common robot sensors",
+      "Explain motors and actuators",
+      "Account for noise and limits"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Coordinate frames and transforms",
+     "objectives": [
+      "Use rotation matrices and homogeneous transforms",
+      "Chain transforms between frames",
+      "Understand the ROS TF tree"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "ROS 2 basics",
+   "lessons": [
+    {
+     "title": "Nodes, topics and messages",
+     "objectives": [
+      "Explain the ROS 2 computation graph",
+      "Publish and subscribe to topics",
+      "Choose quality of service settings"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Services, actions and parameters",
+     "objectives": [
+      "Use services for requests",
+      "Use actions for long tasks",
+      "Configure nodes with parameters"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Launch files, tools and simulation",
+     "objectives": [
+      "Start systems with launch files",
+      "Inspect and record with ROS tools",
+      "Simulate robots in Gazebo"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Motion and control",
+   "lessons": [
+    {
+     "title": "Mobile robot kinematics",
+     "objectives": [
+      "Model a differential drive robot",
+      "Convert velocity commands to wheel speeds",
+      "Simulate robot motion"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Feedback control with PID",
+     "objectives": [
+      "Explain feedback control",
+      "Tune a PID controller",
+      "Handle saturation and noise"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Robot arms and inverse kinematics",
+     "objectives": [
+      "Compute forward kinematics",
+      "Solve inverse kinematics for a simple arm",
+      "Recognise workspace limits"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "State estimation and perception",
+   "lessons": [
+    {
+     "title": "Odometry and dead reckoning",
+     "objectives": [
+      "Estimate pose from wheel encoders",
+      "Explain drift",
+      "Combine odometry with other sensors"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Sensor fusion with Kalman filters",
+     "objectives": [
+      "Explain the predict-update cycle",
+      "Implement a Kalman filter",
+      "Tune noise parameters"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Perception with lidar and cameras",
+     "objectives": [
+      "Process lidar scans",
+      "Detect obstacles",
+      "Describe camera-based perception"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Navigation",
+   "lessons": [
+    {
+     "title": "Mapping with occupancy grids",
+     "objectives": [
+      "Build an occupancy grid from scans",
+      "Use probabilistic updates",
+      "Explain SLAM"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Path planning",
+     "objectives": [
+      "Plan paths with A*",
+      "Account for robot size",
+      "Compare global and local planning"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Localisation and the Nav2 stack",
+     "objectives": [
+      "Localise with a particle filter",
+      "Describe the Nav2 architecture",
+      "Configure navigation goals"
+     ],
+     "minutes": 30
+    }
+   ]
+  },
+  {
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "title": "Case study: a warehouse delivery robot",
+     "objectives": [
+      "Design a robot system end to end",
+      "Integrate perception, planning and control",
+      "Measure performance"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Safety, testing and deployment",
+     "objectives": [
+      "Apply safety principles",
+      "Test robot software in simulation and on hardware",
+      "Deploy and monitor robots"
+     ],
+     "minutes": 30
+    },
+    {
+     "title": "Final check",
+     "objectives": [
+      "Review the main ideas of the whole course",
+      "Plan a robot software project",
+      "Show the course outcomes in a final quiz"
+     ],
+     "minutes": 30
+    }
+   ]
+  }
+ ]
+}

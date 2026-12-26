@@ -1,0 +1,7 @@
+{"title":"Check yourself: mobile robot kinematics","pass_mark":70,"questions":[
+{"type":"single","prompt":"For a differential drive robot, linear velocity equals:","options":["r (ω_R + ω_L) / 2","r (ω_R − ω_L) / L","ω_R × ω_L","L / r"],"correct":0,"explanation":"Average of wheel speeds."},
+{"type":"single","prompt":"Turning on the spot means:","options":["Wheels spin at equal speeds in opposite directions","Both wheels spin forward equally","One wheel stops","Both stop"],"correct":0,"explanation":"v = 0, ω ≠ 0."},
+{"type":"single","prompt":"In the example, when a wheel would exceed its limit, both wheels were:","options":["Scaled down to keep the curvature","Clipped independently","Stopped","Reversed"],"correct":0,"explanation":"Preserves path shape."},
+{"type":"single","prompt":"A differential drive robot is non-holonomic because it:","options":["Can't move sideways","Has no wheels","Moves in 3D","Uses lidar"],"correct":0,"explanation":"Constraint on motion."},
+{"type":"single","prompt":"If odometry overestimates rotation, the configured wheel separation is probably:","options":["Too small","Too large","Perfect","Irrelevant"],"correct":0,"explanation":"ω = r Δω / L."},
+{"type":"truefalse","prompt":"diff_drive_controller in ros2_control converts velocity commands to wheel commands and publishes odometry.","correct":true,"explanation":"Configured with wheel radius and separation."}]}

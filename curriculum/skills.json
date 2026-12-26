@@ -1846,5 +1846,26 @@
   "school": "artificial-intelligence",
   "description": "Builds search, retrieval-augmented generation and LLM-based applications and evaluates them with suitable metrics and human review.",
   "evidence": "Builds and evaluates a search or RAG application."
+ },
+ {
+  "slug": "ros2-development",
+  "name": "ROS 2 development",
+  "school": "robotics-embedded-systems",
+  "description": "Builds ROS 2 systems with nodes, topics, services, actions, parameters, launch files, TF and simulation tools.",
+  "evidence": "Builds ROS 2 nodes that communicate and run in simulation."
+ },
+ {
+  "slug": "robot-motion-control",
+  "name": "Robot motion and control",
+  "school": "robotics-embedded-systems",
+  "description": "Models mobile robot and arm kinematics and controls motion with feedback controllers.",
+  "evidence": "Implements kinematics and a tuned PID controller for a robot."
+ },
+ {
+  "slug": "robot-estimation-navigation",
+  "name": "Robot state estimation and navigation",
+  "school": "robotics-embedded-systems",
+  "description": "Estimates robot state with odometry and Kalman filters, processes lidar, builds maps, plans paths and localises robots.",
+  "evidence": "Makes a simulated robot map, localise and navigate to goals."
  }
 ]

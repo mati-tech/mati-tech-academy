@@ -1,0 +1,7 @@
+{"title":"Check yourself: robot arms and IK","pass_mark":70,"questions":[
+{"type":"single","prompt":"Inverse kinematics computes:","options":["Joint angles for a desired gripper pose","The gripper pose from joint angles","Motor currents","Camera images"],"correct":0,"explanation":"Pose to joints."},
+{"type":"single","prompt":"How many IK solutions does a reachable interior target usually have for a two-link planar arm?","options":["Two (elbow up and down)","One","None","Infinitely many"],"correct":0,"explanation":"±acos."},
+{"type":"single","prompt":"For links 0.4 m and 0.3 m, the reachable distances are:","options":["0.1 m to 0.7 m","0 to 0.4 m","0.3 to 1.0 m","Any distance"],"correct":0,"explanation":"|l1 − l2| to l1 + l2."},
+{"type":"single","prompt":"At a singularity, the Jacobian determinant is:","options":["Zero","Maximal","Negative infinity","One"],"correct":0,"explanation":"Loss of mobility."},
+{"type":"single","prompt":"A good habit after solving IK is to:","options":["Check the result with forward kinematics","Ignore joint limits","Skip collision checks","Pick a random solution"],"correct":0,"explanation":"Verify."},
+{"type":"truefalse","prompt":"MoveIt 2 provides IK, collision-aware planning and trajectory execution in ROS 2.","correct":true,"explanation":"Standard manipulation stack."}]}

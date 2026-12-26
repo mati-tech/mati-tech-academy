@@ -1,0 +1,7 @@
+{"title":"Check yourself: PID control","pass_mark":70,"questions":[
+{"type":"single","prompt":"With a constant disturbance, a P-only controller typically leaves:","options":["A steady-state error","No error","Infinite oscillation always","A crash"],"correct":0,"explanation":"Needs error to produce force."},
+{"type":"single","prompt":"The integral term:","options":["Removes steady-state error","Damps oscillation","Filters noise","Limits speed"],"correct":0,"explanation":"Accumulates past error."},
+{"type":"single","prompt":"In the example, PI without anti-windup:","options":["Overshot badly","Was the best controller","Had steady-state error","Didn't move"],"correct":0,"explanation":"The integral grew during saturation."},
+{"type":"single","prompt":"The derivative term's main downside is that it:","options":["Amplifies sensor noise","Removes offset","Causes windup","Slows the loop"],"correct":0,"explanation":"Filter it."},
+{"type":"single","prompt":"Why compute the derivative on the measurement rather than the error?","options":["To avoid a spike when the setpoint jumps","To save memory","To remove offset","It's required by ROS"],"correct":0,"explanation":"Derivative kick."},
+{"type":"truefalse","prompt":"A sign error in the feedback can make the controller push the system away from the setpoint.","correct":true,"explanation":"Positive feedback."}]}

@@ -1,0 +1,7 @@
+{"title":"Check yourself: frames and transforms","pass_mark":70,"questions":[
+{"type":"single","prompt":"A homogeneous transform combines:","options":["Rotation and translation in one matrix","Two sensors","Time and space","Velocity and force"],"correct":0,"explanation":"3×3 in 2D, 4×4 in 3D."},
+{"type":"single","prompt":"In the example, forgetting the lidar's 180° mounting put the obstacle:","options":["About three metres from the truth, on the wrong side","In the same place","At the origin","Nowhere"],"correct":0,"explanation":"A classic frame bug."},
+{"type":"single","prompt":"Which frame is smooth but drifts over time?","options":["odom","map","base_link","laser"],"correct":0,"explanation":"REP 105."},
+{"type":"single","prompt":"Chains of transforms are combined by:","options":["Multiplying the matrices in order","Adding positions","Averaging angles","Ignoring rotations"],"correct":0,"explanation":"T_map_laser = T_map_odom · T_odom_base · T_base_laser."},
+{"type":"single","prompt":"In 3D, rotations are commonly stored as:","options":["Quaternions","Single angles","Integers","Strings"],"correct":0,"explanation":"No gimbal lock."},
+{"type":"truefalse","prompt":"For a moving robot, you should transform a measurement using the transform at the measurement's timestamp.","correct":true,"explanation":"tf2 interpolates over time."}]}

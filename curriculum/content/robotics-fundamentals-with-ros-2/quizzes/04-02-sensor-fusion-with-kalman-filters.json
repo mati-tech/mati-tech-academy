@@ -1,0 +1,7 @@
+{"title":"Check yourself: Kalman filters","pass_mark":70,"questions":[
+{"type":"single","prompt":"In the predict step, the state's uncertainty:","options":["Grows","Shrinks","Stays the same","Becomes zero"],"correct":0,"explanation":"P ← FPFᵀ + Q."},
+{"type":"single","prompt":"A large Kalman gain means the filter:","options":["Trusts the measurement more than the prediction","Ignores the measurement","Stops predicting","Has no uncertainty"],"correct":0,"explanation":"Precise measurement relative to prediction."},
+{"type":"single","prompt":"In the example, the Kalman filter's error was:","options":["Lower than both odometry alone and the raw fixes","Higher than odometry","Equal to the fixes","Zero"],"correct":0,"explanation":"Fusion beats each source."},
+{"type":"single","prompt":"If Q is set too small, the filter becomes:","options":["Overconfident and may ignore good measurements","Too noisy","Faster","Unbiased"],"correct":0,"explanation":"Can diverge."},
+{"type":"single","prompt":"A GPS measurement many sigmas from the prediction should usually be:","options":["Rejected as an outlier","Trusted fully","Averaged in","Used to reset the filter"],"correct":0,"explanation":"Innovation gating."},
+{"type":"truefalse","prompt":"robot_localization provides EKF and UKF nodes for fusing odometry, IMU and GPS in ROS 2.","correct":true,"explanation":"Configured in YAML."}]}
