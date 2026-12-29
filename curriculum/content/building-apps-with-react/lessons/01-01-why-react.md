@@ -67,7 +67,7 @@ function CartBadge({ count }) {
 function Header({ cartCount }) {
   return (
     <header>
-      <h1>mati-tech shop</h1>
+      <h1>AzizLabs shop</h1>
       <CartBadge count={cartCount} />
     </header>
   );
@@ -77,9 +77,9 @@ for (const n of [0, 3, 12]) console.log(`cart=${n}:`, renderToStaticMarkup(<Head
 ```
 
 ```text
-cart=0: <header><h1>mati-tech shop</h1></header>
-cart=3: <header><h1>mati-tech shop</h1><span class="badge">3</span></header>
-cart=12: <header><h1>mati-tech shop</h1><span class="badge wide">12</span></header>
+cart=0: <header><h1>AzizLabs shop</h1></header>
+cart=3: <header><h1>AzizLabs shop</h1><span class="badge">3</span></header>
+cart=12: <header><h1>AzizLabs shop</h1><span class="badge wide">12</span></header>
 ```
 
 ## Setting up a project

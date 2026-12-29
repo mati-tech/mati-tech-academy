@@ -35,10 +35,10 @@ You started by installing a server in a lab. Now you can build and run a Windows
 A school network with two sites:
 
 ```text
-corp.mati-tech.info (one forest, one domain)
+corp.azizlabs.tech (one forest, one domain)
 Sites: Kabul (10.0.0.0/24), Herat (10.0.20.0/24)
 DC01, DC02 (Kabul) and DC03 (Herat): AD DS, DNS, DHCP with failover; DC01 holds FSMO roles
-SRV01: file server (DFS namespace \\corp.mati-tech.info\Shares), FSRM quotas, shadow copies
+SRV01: file server (DFS namespace \\corp.azizlabs.tech\Shares), FSRM quotas, shadow copies
 OUs: Admin (tier 0) | Corp/Users/{Kabul,Herat} | Corp/Computers/{Laptops,Desktops} | Corp/Servers | Corp/Groups | Disabled
 GPOs: WS - Baseline, WS - LAPS, WS - Screen lock, U - Drive maps, SRV - Baseline, DC - Audit policy
 Security: tiered admin accounts, Protected Users, Windows LAPS, gMSAs for services, PingCastle quarterly

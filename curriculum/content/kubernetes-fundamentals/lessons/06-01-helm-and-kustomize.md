@@ -95,7 +95,7 @@ spec:
 # values.yaml
 replicaCount: 2
 image:
-  repository: ghcr.io/mati-tech/shop-api
+  repository: ghcr.io/azizlabs/shop-api
   tag: "1.4.0"
 autoscaling:
   enabled: false
@@ -144,7 +144,7 @@ labels:
 resources: [../../base]
 namespace: shop-prod
 images:
-  - name: ghcr.io/mati-tech/shop-api
+  - name: ghcr.io/azizlabs/shop-api
     newTag: "1.4.0"
 patches:
   - path: replicas-patch.yaml
@@ -185,7 +185,7 @@ kubectl apply -k k8s/overlays/prod           # apply
 1. Write the Helm command to install chart `bitnami/redis` version 20.6.0 as release `cache` in namespace `shop`, with values from `redis-values.yaml`.
 2. In a Kustomize overlay for staging, how do you change the image tag to `1.5.0-rc1` without editing the base?
 
-Possible answers: 1. `helm install cache bitnami/redis --version 20.6.0 -n shop -f redis-values.yaml` (after `helm repo add bitnami ...`; check the chart's current distribution method, since some vendors now publish only OCI charts). 2. In `overlays/staging/kustomization.yaml`, add `images: [{ name: ghcr.io/mati-tech/shop-api, newTag: "1.5.0-rc1" }]` (or run `kustomize edit set image`).
+Possible answers: 1. `helm install cache bitnami/redis --version 20.6.0 -n shop -f redis-values.yaml` (after `helm repo add bitnami ...`; check the chart's current distribution method, since some vendors now publish only OCI charts). 2. In `overlays/staging/kustomization.yaml`, add `images: [{ name: ghcr.io/azizlabs/shop-api, newTag: "1.5.0-rc1" }]` (or run `kustomize edit set image`).
 
 ## Summary
 

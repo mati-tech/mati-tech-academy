@@ -47,11 +47,11 @@ Docker stores credentials in a credential helper or in `~/.docker/config.json`; 
 The image name must include the registry and your namespace:
 
 ```bash
-docker tag hello-api:1.0 ghcr.io/mati-tech/hello-api:1.0
-docker push ghcr.io/mati-tech/hello-api:1.0
+docker tag hello-api:1.0 ghcr.io/azizlabs/hello-api:1.0
+docker push ghcr.io/azizlabs/hello-api:1.0
 ```
 
-For Docker Hub it's `docker tag hello-api:1.0 yourname/hello-api:1.0`. Or tag directly while building: `docker build -t ghcr.io/mati-tech/hello-api:1.0 .`.
+For Docker Hub it's `docker tag hello-api:1.0 yourname/hello-api:1.0`. Or tag directly while building: `docker build -t ghcr.io/azizlabs/hello-api:1.0 .`.
 
 A good tagging scheme gives the same image several tags:
 
@@ -79,7 +79,7 @@ Servers are usually `linux/amd64` (x86), but Apple silicon Macs and many cloud s
 ```bash
 docker buildx build \
   --platform linux/amd64,linux/arm64 \
-  -t ghcr.io/mati-tech/hello-api:1.0 \
+  -t ghcr.io/azizlabs/hello-api:1.0 \
   --push .
 ```
 
@@ -94,10 +94,10 @@ The registry stores one **manifest list**; each machine pulls the version for it
 
 ## Try it
 
-1. You've built `shop-api:dev`. Write the commands to publish it as version 2.0.0 and as the commit `9b1c2d4` on ghcr.io under the user `mati-tech`.
+1. You've built `shop-api:dev`. Write the commands to publish it as version 2.0.0 and as the commit `9b1c2d4` on ghcr.io under the user `azizlabs`.
 2. A teammate's server shows `exec format error` when starting your image. What likely happened?
 
-Possible answers: 1. `docker tag shop-api:dev ghcr.io/mati-tech/shop-api:2.0.0`, `docker tag shop-api:dev ghcr.io/mati-tech/shop-api:sha-9b1c2d4`, then `docker push` both (or `docker push --all-tags ghcr.io/mati-tech/shop-api`). 2. The image was built for another architecture (for example arm64 on a Mac) and the server is amd64; build with `--platform linux/amd64,linux/arm64`.
+Possible answers: 1. `docker tag shop-api:dev ghcr.io/azizlabs/shop-api:2.0.0`, `docker tag shop-api:dev ghcr.io/azizlabs/shop-api:sha-9b1c2d4`, then `docker push` both (or `docker push --all-tags ghcr.io/azizlabs/shop-api`). 2. The image was built for another architecture (for example arm64 on a Mac) and the server is amd64; build with `--platform linux/amd64,linux/arm64`.
 
 ## Summary
 

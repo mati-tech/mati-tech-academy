@@ -48,7 +48,7 @@ Usually the best platform is the one integrated with where your code lives, unle
 Avoid copying 300 lines of YAML into every repository.
 
 ```yaml
-# mati-tech/ci-templates/.github/workflows/python-service.yml (shared)
+# azizlabs/ci-templates/.github/workflows/python-service.yml (shared)
 on:
   workflow_call:
     inputs:
@@ -73,7 +73,7 @@ name: ci
 on: [push, pull_request]
 jobs:
   pipeline:
-    uses: mati-tech/ci-templates/.github/workflows/python-service.yml@v3
+    uses: azizlabs/ci-templates/.github/workflows/python-service.yml@v3
     with:
       image-name: shop-api
     permissions:

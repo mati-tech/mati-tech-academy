@@ -157,7 +157,7 @@ Browsers try to show broken HTML anyway, so mistakes can hide. The free **W3C Ma
   </head>
   <body>
     <h1>Anna Petrova</h1>
-    <p>I'm learning web development at <strong>mati-tech Academy</strong>.</p>
+    <p>I'm learning web development at <strong>AzizLabs Academy</strong>.</p>
 
     <h2>What I'm learning</h2>
     <ul>

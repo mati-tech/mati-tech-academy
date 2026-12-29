@@ -43,7 +43,7 @@ Supplementary diagrams: **dynamic** (a sequence of interactions for one scenario
 Text-based diagrams live in the repository, are reviewed in pull requests and stay closer to the truth. With the Structurizr DSL, one **model** produces several **views**:
 
 ```text
-workspace "mati-tech Academy" {
+workspace "AzizLabs Academy" {
   model {
     student = person "Student" "Takes courses and quizzes"
     teacher = person "Teacher" "Publishes courses, grades work"

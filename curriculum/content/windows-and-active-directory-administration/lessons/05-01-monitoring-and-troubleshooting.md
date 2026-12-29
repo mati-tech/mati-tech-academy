@@ -95,7 +95,7 @@ A monitoring system (Zabbix, PRTG, Checkmk, Prometheus with windows_exporter, or
 Get-ADUser sara.ahmadi -Properties LockedOut, Enabled, PasswordExpired, AccountExpirationDate, LastBadPasswordAttempt
 ```
 
-Then check: the computer's secure channel (`Test-ComputerSecureChannel`), time on the PC, DNS settings (`nltest /dsgetdc:corp.mati-tech.info`), and event 4625 on the DC for the failure reason (status codes such as `0xC000006A` wrong password, `0xC0000234` locked out).
+Then check: the computer's secure channel (`Test-ComputerSecureChannel`), time on the PC, DNS settings (`nltest /dsgetdc:corp.azizlabs.tech`), and event 4625 on the DC for the failure reason (status codes such as `0xC000006A` wrong password, `0xC0000234` locked out).
 
 **Replication problems** (changes made on one DC don't appear on another):
 
@@ -111,8 +111,8 @@ Usual causes: DNS problems, firewall between sites, time skew, a DC offline too 
 **DNS problems:**
 
 ```powershell
-Resolve-DnsName srv01.corp.mati-tech.info -Server 10.0.0.10
-Resolve-DnsName -Type SRV _ldap._tcp.dc._msdcs.corp.mati-tech.info
+Resolve-DnsName srv01.corp.azizlabs.tech -Server 10.0.0.10
+Resolve-DnsName -Type SRV _ldap._tcp.dc._msdcs.corp.azizlabs.tech
 Test-NetConnection dc01 -Port 389
 ```
 

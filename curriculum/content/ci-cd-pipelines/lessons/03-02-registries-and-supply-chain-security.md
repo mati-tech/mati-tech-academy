@@ -52,16 +52,16 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/mati-tech/shop-api:${{ github.sha }}
+          tags: ghcr.io/azizlabs/shop-api:${{ github.sha }}
           sbom: true                       # attach an SBOM attestation
           provenance: mode=max             # attach build provenance
       - uses: actions/attest-build-provenance@v2
         with:
-          subject-name: ghcr.io/mati-tech/shop-api
+          subject-name: ghcr.io/azizlabs/shop-api
           subject-digest: ${{ steps.build.outputs.digest }}
           push-to-registry: true
       - uses: sigstore/cosign-installer@v3
-      - run: cosign sign --yes ghcr.io/mati-tech/shop-api@${{ steps.build.outputs.digest }}
+      - run: cosign sign --yes ghcr.io/azizlabs/shop-api@${{ steps.build.outputs.digest }}
 ```
 
 Also protect **inputs**: use internal mirrors or proxies for public registries, pin dependencies with hashes, and watch for typosquats (`reqeusts` instead of `requests`).
@@ -82,11 +82,11 @@ A **Software Bill of Materials** lists every component and version in an artifac
 Signatures matter only if something checks them:
 
 ```bash
-cosign verify ghcr.io/mati-tech/shop-api@sha256:ab12... \
+cosign verify ghcr.io/azizlabs/shop-api@sha256:ab12... \
   --certificate-identity-regexp 'https://github.com/mati-tech/shop-api/.github/workflows/release.yml@refs/tags/v.*' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 
-gh attestation verify oci://ghcr.io/mati-tech/shop-api@sha256:ab12... --owner mati-tech
+gh attestation verify oci://ghcr.io/azizlabs/shop-api@sha256:ab12... --owner azizlabs
 ```
 
 In Kubernetes, admission policies (Kyverno `verifyImages`, Sigstore policy-controller) reject images that aren't signed by your release workflow.

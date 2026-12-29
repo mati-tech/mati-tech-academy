@@ -40,7 +40,7 @@ spec:
       restartPolicy: Never         # Jobs use Never or OnFailure
       containers:
         - name: migrate
-          image: ghcr.io/mati-tech/shop-api:1.4.0
+          image: ghcr.io/azizlabs/shop-api:1.4.0
           command: ["python", "-m", "shop.migrate"]
           envFrom: [{ secretRef: { name: api-secrets } }]
 ```
@@ -80,7 +80,7 @@ spec:
           restartPolicy: OnFailure
           containers:
             - name: report
-              image: ghcr.io/mati-tech/reports:2.1.0
+              image: ghcr.io/azizlabs/reports:2.1.0
               args: ["--since", "24h"]
 ```
 

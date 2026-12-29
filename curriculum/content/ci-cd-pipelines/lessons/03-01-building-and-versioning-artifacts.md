@@ -62,7 +62,7 @@ on:
       - uses: docker/metadata-action@v5
         id: meta
         with:
-          images: ghcr.io/mati-tech/shop-api
+          images: ghcr.io/azizlabs/shop-api
           tags: |
             type=sha,format=long
             type=semver,pattern={{version}}

@@ -51,7 +51,7 @@ Also export GPOs (`Backup-GPO -All`), and DHCP (`Export-DhcpServer -File C:\Back
 Turn it on once (it can't be turned off):
 
 ```powershell
-Enable-ADOptionalFeature -Identity "Recycle Bin Feature" -Scope ForestOrConfigurationSet -Target "corp.mati-tech.info"
+Enable-ADOptionalFeature -Identity "Recycle Bin Feature" -Scope ForestOrConfigurationSet -Target "corp.azizlabs.tech"
 ```
 
 Then deleted objects keep **all** their attributes and group memberships for the deleted-object lifetime (180 days by default) and can be restored online, with no DC restart:

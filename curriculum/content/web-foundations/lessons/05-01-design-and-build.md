@@ -63,7 +63,7 @@ Start with semantic HTML and no styling, and check that the page makes sense lik
     <main id="main">
       <section class="hero">
         <h1>I build accessible, responsive websites.</h1>
-        <p>Junior web developer in Moscow, learning at mati-tech Academy.</p>
+        <p>Junior web developer in Moscow, learning at AzizLabs Academy.</p>
         <a class="button" href="#projects">See my work</a>
       </section>
 

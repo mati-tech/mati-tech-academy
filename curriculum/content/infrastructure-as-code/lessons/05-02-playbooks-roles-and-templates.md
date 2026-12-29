@@ -32,7 +32,7 @@ Playbooks are where Ansible becomes infrastructure as code: a versioned file tha
   hosts: web
   become: true
   vars:
-    site_name: mati-tech Academy
+    site_name: AzizLabs Academy
     app_port: 8000
 
   tasks:
@@ -111,7 +111,7 @@ server {
 }
 ```
 
-With `site_name: mati-tech Academy`, `app_port: 8000` and `static_paths: [css, img]`, the rendered file for `web1.example.internal` begins:
+With `site_name: AzizLabs Academy`, `app_port: 8000` and `static_paths: [css, img]`, the rendered file for `web1.example.internal` begins:
 
 ```text
 # Managed by Ansible. Manual changes will be overwritten.
@@ -124,7 +124,7 @@ server {
         proxy_set_header Host $host;
     }
     location /css/ {
-        root /var/www/mati-tech-academy;
+        root /var/www/azizlabs-academy;
     }
 ```
 

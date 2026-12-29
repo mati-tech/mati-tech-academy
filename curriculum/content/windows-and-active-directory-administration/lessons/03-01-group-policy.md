@@ -53,7 +53,7 @@ A GPO linked to an OU applies to the **users and computers in that OU** (and its
 
 ```powershell
 New-GPO -Name "WS - Screen lock 10 min" |
-    New-GPLink -Target "OU=Computers,OU=Corp,DC=corp,DC=mati-tech,DC=info"
+    New-GPLink -Target "OU=Computers,OU=Corp,DC=corp,DC=azizlabs,DC=tech"
 
 Set-GPRegistryValue -Name "WS - Screen lock 10 min" `
     -Key "HKLM\Software\Microsoft\Windows\CurrentVersion\Policies\System" `

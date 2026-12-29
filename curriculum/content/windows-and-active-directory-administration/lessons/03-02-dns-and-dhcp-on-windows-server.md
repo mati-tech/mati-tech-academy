@@ -28,11 +28,11 @@ When DNS is installed with AD DS, zones are stored **in Active Directory** and r
 
 ```powershell
 Get-DnsServerZone
-Get-DnsServerResourceRecord -ZoneName "corp.mati-tech.info" -RRType A
+Get-DnsServerResourceRecord -ZoneName "corp.azizlabs.tech" -RRType A
 
-Add-DnsServerResourceRecordA -ZoneName "corp.mati-tech.info" -Name "intranet" -IPv4Address 10.0.0.20 -CreateDnsPtr
-Add-DnsServerResourceRecordCName -ZoneName "corp.mati-tech.info" -Name "files" -HostNameAlias "srv01.corp.mati-tech.info"
-Remove-DnsServerResourceRecord -ZoneName "corp.mati-tech.info" -Name "oldprinter" -RRType A
+Add-DnsServerResourceRecordA -ZoneName "corp.azizlabs.tech" -Name "intranet" -IPv4Address 10.0.0.20 -CreateDnsPtr
+Add-DnsServerResourceRecordCName -ZoneName "corp.azizlabs.tech" -Name "files" -HostNameAlias "srv01.corp.azizlabs.tech"
+Remove-DnsServerResourceRecord -ZoneName "corp.azizlabs.tech" -Name "oldprinter" -RRType A
 ```
 
 - **Forwarders** send other queries to upstream resolvers; **conditional forwarders** send queries for a specific domain (a partner's AD) to its DNS servers.
@@ -40,21 +40,21 @@ Remove-DnsServerResourceRecord -ZoneName "corp.mati-tech.info" -Name "oldprinter
 
 ```powershell
 Add-DnsServerConditionalForwarderZone -Name "partner.example.org" -MasterServers 192.0.2.53 -ReplicationScope Forest
-Set-DnsServerZoneAging -Name "corp.mati-tech.info" -Aging $true -NoRefreshInterval 7.00:00:00 -RefreshInterval 7.00:00:00
+Set-DnsServerZoneAging -Name "corp.azizlabs.tech" -Aging $true -NoRefreshInterval 7.00:00:00 -RefreshInterval 7.00:00:00
 ```
 
-**Split-brain DNS:** if your AD domain is a subdomain (`corp.mati-tech.info`), the public website `mati-tech.info` is resolved by public DNS through forwarders; no extra work needed. That's one reason to use a subdomain.
+**Split-brain DNS:** if your AD domain is a subdomain (`corp.azizlabs.tech`), the public website `azizlabs.tech` is resolved by public DNS through forwarders; no extra work needed. That's one reason to use a subdomain.
 
 ## DHCP
 
 ```powershell
 Install-WindowsFeature DHCP -IncludeManagementTools -ComputerName DC01
-Add-DhcpServerInDC -DnsName "dc01.corp.mati-tech.info" -IPAddress 10.0.0.10     # authorise in AD
+Add-DhcpServerInDC -DnsName "dc01.corp.azizlabs.tech" -IPAddress 10.0.0.10     # authorise in AD
 
 Add-DhcpServerv4Scope -ComputerName DC01 -Name "Kabul LAN" `
     -StartRange 10.0.0.100 -EndRange 10.0.0.200 -SubnetMask 255.255.255.0 -LeaseDuration 8.00:00:00
 Set-DhcpServerv4OptionValue -ComputerName DC01 -ScopeId 10.0.0.0 `
-    -Router 10.0.0.1 -DnsServer 10.0.0.10, 10.0.0.11 -DnsDomain "corp.mati-tech.info"
+    -Router 10.0.0.1 -DnsServer 10.0.0.10, 10.0.0.11 -DnsDomain "corp.azizlabs.tech"
 Add-DhcpServerv4ExclusionRange -ComputerName DC01 -ScopeId 10.0.0.0 -StartRange 10.0.0.100 -EndRange 10.0.0.109
 Add-DhcpServerv4Reservation -ComputerName DC01 -ScopeId 10.0.0.0 -IPAddress 10.0.0.150 -ClientId "00-15-5D-01-02-03" -Description "Reception printer"
 
@@ -93,7 +93,7 @@ Add-DhcpServerv4Failover -ComputerName DC01 -PartnerServer DC02 -Name "DC01-DC02
 ipconfig /all
 ipconfig /release; ipconfig /renew
 ipconfig /registerdns
-Resolve-DnsName dc01.corp.mati-tech.info
+Resolve-DnsName dc01.corp.azizlabs.tech
 Test-NetConnection srv01 -Port 445
 ```
 

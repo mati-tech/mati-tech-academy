@@ -22,7 +22,7 @@ INTRO_MD = """## Why Python?
 
 Python reads almost like English, so you can focus on **ideas** instead of punctuation.
 It runs websites, bots, data analysis and machine-learning models — the same things
-we build in the mati-tech studio.
+we build in the AzizLabs studio.
 
 In this course you will:
 
@@ -65,7 +65,7 @@ def seed_demo() -> None:
         teacher = c.one("SELECT id FROM users WHERE email = 'teacher@demo.local'")
         tid = teacher["id"] if teacher else c.insert(
             "users", email="teacher@demo.local", name="Mati (demo teacher)", role="teacher",
-            bio="Software engineer and founder of mati-tech.", password_hash=hash_password("demo-teacher-1"), created_at=t)
+            bio="Software engineer and founder of AzizLabs.", password_hash=hash_password("demo-teacher-1"), created_at=t)
         student = c.one("SELECT id FROM users WHERE email = 'student@demo.local'")
         sid_user = student["id"] if student else c.insert(
             "users", email="student@demo.local", name="Demo Student", role="student",

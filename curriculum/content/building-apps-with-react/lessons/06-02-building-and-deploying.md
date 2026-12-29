@@ -36,7 +36,7 @@ Vite exposes variables prefixed with `VITE_` to client code through `import.meta
 
 ```text
 # .env.production
-VITE_API_URL=https://api.mati-tech.example
+VITE_API_URL=https://api.azizlabs.example
 VITE_SENTRY_DSN=https://abc@o1.ingest.sentry.io/1
 
 // src/config.ts
@@ -58,7 +58,7 @@ A minimal Nginx configuration:
 ```text
 server {
   listen 443 ssl http2;
-  server_name app.mati-tech.example;
+  server_name app.azizlabs.example;
   root /var/www/app/dist;
   location /assets/ { add_header Cache-Control "public, max-age=31536000, immutable"; }
   location / { try_files $uri /index.html; add_header Cache-Control "no-cache"; }
@@ -80,7 +80,7 @@ services:
         destination: /index.html
     envVars:
       - key: VITE_API_URL
-        value: https://api.mati-tech.example
+        value: https://api.azizlabs.example
 ```
 
 SSR frameworks need a server runtime (Node container, Vercel, Netlify functions, Cloudflare Workers) instead of plain static hosting.

@@ -226,7 +226,7 @@ def main():
 
     # ---- admin manages the team ----------------------------------------------------
     if ADMIN_PW:
-        admin.call("POST", "/api/auth/login", {"email": "admin@mati-tech.info", "password": ADMIN_PW})
+        admin.call("POST", "/api/auth/login", {"email": "admin@azizlabs.tech", "password": ADMIN_PW})
         new = admin.call("POST", "/api/users", {"name": "Hired Teacher", "email": f"t{uuid.uuid4().hex[:5]}@t.local",
                                                 "password": "teacher-pass-1", "role": "teacher"})["user"]
         teacher.call("POST", f"/api/courses/{cid}/staff", {"email": new["email"], "role": "assistant"})
@@ -310,7 +310,7 @@ def main():
     anon.call("POST", "/api/paths/backend-engineer/follow", expect=401)
     if ADMIN_PW:
         boss = Client()
-        boss.call("POST", "/api/auth/login", {"email": "admin@mati-tech.info", "password": ADMIN_PW})
+        boss.call("POST", "/api/auth/login", {"email": "admin@azizlabs.tech", "password": ADMIN_PW})
         cf = anon.call("GET", "/api/paths/backend-engineer")["steps"][0]["course"]["id"]
         boss.call("PATCH", f"/api/courses/{cf}", {"status": "published", "publish_lessons": True})
         learner = Client()

@@ -53,7 +53,7 @@ spec:
     seccompProfile: { type: RuntimeDefault }
   containers:
     - name: api
-      image: ghcr.io/mati-tech/shop-api@sha256:3b4f…    # pinned by digest
+      image: ghcr.io/azizlabs/shop-api@sha256:3b4f…    # pinned by digest
       securityContext:
         allowPrivilegeEscalation: false
         readOnlyRootFilesystem: true

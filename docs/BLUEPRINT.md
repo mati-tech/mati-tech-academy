@@ -1,4 +1,4 @@
-# mati-tech Academy — Master Curriculum & Learning Platform Implementation Blueprint
+# AzizLabs Academy — Master Curriculum & Learning Platform Implementation Blueprint
 
 > **Purpose:** This document is a product specification, curriculum catalogue, architecture guide, and implementation handoff for an AI coding agent working on the existing `mati-tech/mati-tech-academy` project.
 >
@@ -1311,7 +1311,7 @@ Critical end-to-end scenarios:
 
 Use the following prompt as the instruction for an AI coding agent when it has repository access:
 
-> You are the senior engineer and curriculum-platform architect for mati-tech Academy.
+> You are the senior engineer and curriculum-platform architect for AzizLabs Academy.
 >
 > Read `README.md` and this curriculum blueprint completely. Inspect the entire codebase and deployment configuration before modifying anything. This repository already has a working foundation. Do not replace it wholesale, do not introduce a second architecture, and do not break existing course creation, roles, enrollments, lessons, quizzes, homework, grading or deployment.
 >

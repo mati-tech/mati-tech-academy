@@ -32,7 +32,7 @@ You can now build React applications from components to production: write JSX co
 
 ## Plan a complete application
 
-Before the quiz, plan a "course catalogue and learning" front end for the mati-tech Academy API:
+Before the quiz, plan a "course catalogue and learning" front end for the AzizLabs Academy API:
 
 - **Stack**: Vite + React + TypeScript + React Router (or Next.js if public pages need SEO), TanStack Query for server data, React Hook Form + Zod for forms, CSS Modules or Tailwind.
 - **Routes**: `/courses` (filters in search params), `/courses/:slug` (overview), `/courses/:slug/lessons/:lessonId` (lesson with a progress checkbox and quiz), `/me`, `/login`, `*`.

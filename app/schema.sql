@@ -1,4 +1,4 @@
--- mati-tech Academy schema. {pk} becomes the right auto-id type for SQLite or PostgreSQL.
+-- AzizLabs Academy schema. {pk} becomes the right auto-id type for SQLite or PostgreSQL.
 -- Times are ISO-8601 UTC strings; JSON is stored as text. Booleans are 0/1 integers.
 
 CREATE TABLE users (

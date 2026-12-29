@@ -1,6 +1,6 @@
 # Course content format (for authors and AI models)
 
-This guide explains exactly how to write lessons, quizzes and homework for **mati-tech Academy** so they can be imported automatically. It's written for people and for AI models (DeepSeek, ChatGPT, Claude, Gemini). The finished **Computer Fundamentals** course in `curriculum/content/computer-fundamentals/` follows it and is the reference example.
+This guide explains exactly how to write lessons, quizzes and homework for **AzizLabs Academy** so they can be imported automatically. It's written for people and for AI models (DeepSeek, ChatGPT, Claude, Gemini). The finished **Computer Fundamentals** course in `curriculum/content/computer-fundamentals/` follows it and is the reference example.
 
 Contents:
 1. How it works
@@ -286,7 +286,7 @@ Work **one lesson per message**. Long requests ("write the whole course") produc
 Paste this once at the beginning of a new chat, then paste or attach **this whole guide** and **one finished example lesson** (for example `lessons/02-02-counting-in-binary.md` with its quiz and practice files) and the **course outline JSON**:
 
 ```text
-You are writing course content for mati-tech Academy, an online school that teaches technology from scratch to complete beginners.
+You are writing course content for AzizLabs Academy, an online school that teaches technology from scratch to complete beginners.
 
 I am giving you:
 1. CONTENT_FORMAT.md, the exact file format and rules. Follow it strictly; the files are imported automatically and anything that breaks the format is rejected.

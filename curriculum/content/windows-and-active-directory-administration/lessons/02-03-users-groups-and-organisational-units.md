@@ -27,7 +27,7 @@ Most daily Windows admin work is here: new staff, leavers, password resets, "giv
 OUs exist for two reasons: **applying Group Policy** and **delegating administration**. Design for those, not to mirror the organisation chart exactly.
 
 ```text
-corp.mati-tech.info
+corp.azizlabs.tech
 ├── Admin                      (tier-0 accounts and groups, tightly controlled)
 ├── Corp
 │   ├── Users
@@ -45,8 +45,8 @@ corp.mati-tech.info
 Don't use the built-in `Users` and `Computers` containers for real objects: they're containers, not OUs, so you can't link Group Policy to them.
 
 ```powershell
-New-ADOrganizationalUnit -Name "Corp" -Path "DC=corp,DC=mati-tech,DC=info"
-New-ADOrganizationalUnit -Name "Users" -Path "OU=Corp,DC=corp,DC=mati-tech,DC=info"
+New-ADOrganizationalUnit -Name "Corp" -Path "DC=corp,DC=azizlabs,DC=tech"
+New-ADOrganizationalUnit -Name "Users" -Path "OU=Corp,DC=corp,DC=azizlabs,DC=tech"
 ```
 
 OUs are protected from accidental deletion by default; keep it that way.
@@ -56,8 +56,8 @@ OUs are protected from accidental deletion by default; keep it that way.
 ```powershell
 $password = Read-Host -AsSecureString "Initial password"
 New-ADUser -Name "Sara Ahmadi" -GivenName "Sara" -Surname "Ahmadi" `
-    -SamAccountName "sara.ahmadi" -UserPrincipalName "sara.ahmadi@mati-tech.info" `
-    -Path "OU=Kabul,OU=Users,OU=Corp,DC=corp,DC=mati-tech,DC=info" `
+    -SamAccountName "sara.ahmadi" -UserPrincipalName "sara.ahmadi@azizlabs.tech" `
+    -Path "OU=Kabul,OU=Users,OU=Corp,DC=corp,DC=azizlabs,DC=tech" `
     -Department "Teaching" -Title "Mathematics teacher" `
     -AccountPassword $password -ChangePasswordAtLogon $true -Enabled $true
 
@@ -68,13 +68,13 @@ Unlock-ADAccount sara.ahmadi
 Disable-ADAccount sara.ahmadi
 ```
 
-- **sAMAccountName** (`sara.ahmadi`, used as `CORP\sara.ahmadi`) and **UPN** (`sara.ahmadi@mati-tech.info`, like an email address; best for sign-in and cloud sync).
+- **sAMAccountName** (`sara.ahmadi`, used as `CORP\sara.ahmadi`) and **UPN** (`sara.ahmadi@azizlabs.tech`, like an email address; best for sign-in and cloud sync).
 - Use a naming standard and fill in attributes (department, title, manager): other systems and address books use them.
 
 Finding accounts with `-Filter` (fast, filtered on the DC):
 
 ```powershell
-Get-ADUser -Filter "Department -eq 'Teaching'" -SearchBase "OU=Users,OU=Corp,DC=corp,DC=mati-tech,DC=info"
+Get-ADUser -Filter "Department -eq 'Teaching'" -SearchBase "OU=Users,OU=Corp,DC=corp,DC=azizlabs,DC=tech"
 
 # enabled users who haven't signed in for 90 days
 $cutoff = (Get-Date).AddDays(-90)
@@ -105,8 +105,8 @@ sara.ahmadi ─► GG-Finance-Staff ─► DL-FinanceShare-Modify ─► Modify 
 Adding a new finance employee is then one group membership; auditing "who can change the finance share" is reading two groups.
 
 ```powershell
-New-ADGroup -Name "GG-Finance-Staff" -GroupScope Global -GroupCategory Security -Path "OU=Groups,OU=Corp,DC=corp,DC=mati-tech,DC=info"
-New-ADGroup -Name "DL-FinanceShare-Modify" -GroupScope DomainLocal -GroupCategory Security -Path "OU=Groups,OU=Corp,DC=corp,DC=mati-tech,DC=info"
+New-ADGroup -Name "GG-Finance-Staff" -GroupScope Global -GroupCategory Security -Path "OU=Groups,OU=Corp,DC=corp,DC=azizlabs,DC=tech"
+New-ADGroup -Name "DL-FinanceShare-Modify" -GroupScope DomainLocal -GroupCategory Security -Path "OU=Groups,OU=Corp,DC=corp,DC=azizlabs,DC=tech"
 Add-ADGroupMember -Identity "DL-FinanceShare-Modify" -Members "GG-Finance-Staff"
 Add-ADGroupMember -Identity "GG-Finance-Staff" -Members "sara.ahmadi"
 Get-ADGroupMember "DL-FinanceShare-Modify" -Recursive | Select-Object Name
@@ -120,8 +120,8 @@ Never grant permissions to individual users, and keep membership of powerful bui
 ## Computer accounts
 
 ```powershell
-Get-ADComputer -Filter * -SearchBase "OU=Laptops,OU=Computers,OU=Corp,DC=corp,DC=mati-tech,DC=info" -Properties OperatingSystem, LastLogonDate
-Move-ADObject -Identity "CN=CL01,CN=Computers,DC=corp,DC=mati-tech,DC=info" -TargetPath "OU=Laptops,OU=Computers,OU=Corp,DC=corp,DC=mati-tech,DC=info"
+Get-ADComputer -Filter * -SearchBase "OU=Laptops,OU=Computers,OU=Corp,DC=corp,DC=azizlabs,DC=tech" -Properties OperatingSystem, LastLogonDate
+Move-ADObject -Identity "CN=CL01,CN=Computers,DC=corp,DC=azizlabs,DC=tech" -TargetPath "OU=Laptops,OU=Computers,OU=Corp,DC=corp,DC=azizlabs,DC=tech"
 ```
 
 If a computer's secure channel with the domain breaks ("The trust relationship between this workstation and the primary domain failed"), repair it with `Test-ComputerSecureChannel -Repair -Credential CORP\helpdesk-admin` instead of rejoining.

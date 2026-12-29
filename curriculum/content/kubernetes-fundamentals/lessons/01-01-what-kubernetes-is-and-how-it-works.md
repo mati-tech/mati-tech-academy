@@ -89,7 +89,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: ghcr.io/mati-tech/shop-api:1.4.0
+          image: ghcr.io/azizlabs/shop-api:1.4.0
 ```
 
 This is the same declarative idea as infrastructure as code: the YAML lives in Git and is applied by tools.

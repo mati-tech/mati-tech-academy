@@ -8,7 +8,7 @@
      "explanation": "Avoid piping huge logs to Where-Object."},
     {"type": "single", "prompt": "What should you do first when troubleshooting?", "options": ["Reboot the server", "Define the problem precisely: who, what, since when, what changed", "Reinstall Windows", "Change several settings"], "correct": 1,
      "explanation": "Then check the obvious and read the evidence."},
-    {"type": "single", "prompt": "Which tool shows which DC a client uses?", "options": ["nltest /dsgetdc:corp.mati-tech.info", "ping", "chkdsk", "gpupdate"], "correct": 0,
+    {"type": "single", "prompt": "Which tool shows which DC a client uses?", "options": ["nltest /dsgetdc:corp.azizlabs.tech", "ping", "chkdsk", "gpupdate"], "correct": 0,
      "explanation": "It also shows the site."},
     {"type": "single", "prompt": "Why forward logs to a central system?", "options": ["Logs on a failed or compromised server can be lost or cleared", "It makes servers faster", "Windows deletes all logs daily", "It's required for DNS"], "correct": 0,
      "explanation": "WEF or a SIEM."},

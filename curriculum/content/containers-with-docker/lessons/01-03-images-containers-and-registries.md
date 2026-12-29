@@ -26,7 +26,7 @@ A full image name looks like this:
 
 ```text
 registry/namespace/repository:tag
-ghcr.io/mati-tech/shop-api:1.4.2
+ghcr.io/azizlabs/shop-api:1.4.2
 ```
 
 - **Registry:** the server that stores images. If you leave it out, Docker uses Docker Hub (`docker.io`).

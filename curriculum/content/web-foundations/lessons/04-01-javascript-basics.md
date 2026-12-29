@@ -53,7 +53,7 @@ console.log(2 + 3);
 ## Variables: let and const
 
 ```javascript
-const siteName = "mati-tech";
+const siteName = "AzizLabs";
 let visits = 0;
 visits = visits + 1;
 console.log(siteName, visits);

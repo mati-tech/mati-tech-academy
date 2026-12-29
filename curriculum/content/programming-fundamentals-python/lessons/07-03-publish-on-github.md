@@ -140,7 +140,7 @@ Run the tests with `python test_tracker.py`.
 Building this project, I practised functions, dictionaries, CSV files,
 exception handling and testing with assert.
 
-Made by Anna Petrova as the final project of the mati-tech Academy Python course.
+Made by Anna Petrova as the final project of the AzizLabs Academy Python course.
 ````
 
 Add it, commit and push:

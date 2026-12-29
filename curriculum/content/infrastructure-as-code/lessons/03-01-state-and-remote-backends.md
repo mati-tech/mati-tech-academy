@@ -37,7 +37,7 @@ A **backend** decides where state lives. Common choices:
 ```hcl
 terraform {
   backend "s3" {
-    bucket       = "mati-tech-terraform-state"
+    bucket       = "azizlabs-terraform-state"
     key          = "academy/prod/terraform.tfstate"
     region       = "eu-central-1"
     encrypt      = true

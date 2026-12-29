@@ -96,7 +96,7 @@ For multi-architecture images, add `docker/setup-qemu-action` before Buildx and 
 ```yaml
 services:
   api:
-    image: ghcr.io/mati-tech/shop-api:${API_TAG:?set API_TAG}
+    image: ghcr.io/azizlabs/shop-api:${API_TAG:?set API_TAG}
     restart: unless-stopped
     env_file: .env.production
 ```

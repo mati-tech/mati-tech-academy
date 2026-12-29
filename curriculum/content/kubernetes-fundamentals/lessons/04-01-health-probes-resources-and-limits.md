@@ -33,7 +33,7 @@ Kubernetes can only keep your app healthy if it knows **when the app is healthy*
 ```yaml
 containers:
   - name: api
-    image: ghcr.io/mati-tech/shop-api:1.4.0
+    image: ghcr.io/azizlabs/shop-api:1.4.0
     ports: [{ name: http, containerPort: 8000 }]
     startupProbe:
       httpGet: { path: /healthz, port: http }

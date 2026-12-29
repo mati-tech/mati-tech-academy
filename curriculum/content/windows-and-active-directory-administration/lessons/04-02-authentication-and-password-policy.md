@@ -36,7 +36,7 @@ Consequences:
 
 - The ticket contains the user's **group memberships**, so new groups apply after the next sign-in (or `klist purge` and a new ticket).
 - **Clocks** must be within 5 minutes.
-- Services are identified by **Service Principal Names (SPNs)** like `HTTP/intranet.corp.mati-tech.info`; duplicate or missing SPNs cause authentication failures (`setspn -Q`, `setspn -X`).
+- Services are identified by **Service Principal Names (SPNs)** like `HTTP/intranet.corp.azizlabs.tech`; duplicate or missing SPNs cause authentication failures (`setspn -Q`, `setspn -X`).
 - Kerberos needs **names**; connecting by IP address (`\\10.0.0.11\share`) usually falls back to NTLM.
 
 ```powershell
@@ -54,7 +54,7 @@ The domain-wide policy for normal accounts lives in the **Default Domain Policy*
 
 ```powershell
 Get-ADDefaultDomainPasswordPolicy
-Set-ADDefaultDomainPasswordPolicy -Identity corp.mati-tech.info `
+Set-ADDefaultDomainPasswordPolicy -Identity corp.azizlabs.tech `
     -MinPasswordLength 14 -ComplexityEnabled $true -PasswordHistoryCount 24 `
     -MaxPasswordAge 365.00:00:00 -MinPasswordAge 1.00:00:00 `
     -LockoutThreshold 10 -LockoutDuration 00:15:00 -LockoutObservationWindow 00:15:00

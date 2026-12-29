@@ -35,7 +35,7 @@ Applications, CI pipelines, containers and scripts all need credentials to call 
 
 The best secret is **no secret**. Platforms that can prove what a workload is can issue it a signed token, which the cloud exchanges for short-lived credentials:
 
-1. A GitHub Actions job requests an **OIDC token** from GitHub, signed by GitHub, with claims such as `repo:mati-tech/shop:ref:refs/heads/main`.
+1. A GitHub Actions job requests an **OIDC token** from GitHub, signed by GitHub, with claims such as `repo:azizlabs/shop:ref:refs/heads/main`.
 2. The job presents it to AWS STS (or Azure, GCP, Vault).
 3. The cloud checks the signature and that the claims match a **trust policy** (only this repository and branch may assume this role).
 4. It returns credentials valid for about an hour.

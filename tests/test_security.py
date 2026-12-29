@@ -143,7 +143,7 @@ def test_password_reset_link_is_single_use_and_logs_out_old_sessions(server):
     base, dbfile = server
     user = register(base, "reset@t.local")
     admin = Client(base)
-    admin.login("admin@mati-tech.info", ADMIN_PW)
+    admin.login("admin@azizlabs.tech", ADMIN_PW)
     uid = sql(dbfile, "SELECT id FROM users WHERE email = 'reset@t.local'")[0][0]
     link = admin.call("POST", f"/api/users/{uid}/reset-link")["link"]
     token = link.split("token=", 1)[1]
@@ -165,7 +165,7 @@ def test_turning_an_account_off_ends_its_sessions(server):
     base, dbfile = server
     user = register(base, "off@t.local")
     admin = Client(base)
-    admin.login("admin@mati-tech.info", ADMIN_PW)
+    admin.login("admin@azizlabs.tech", ADMIN_PW)
     uid = sql(dbfile, "SELECT id FROM users WHERE email = 'off@t.local'")[0][0]
     admin.call("PATCH", f"/api/users/{uid}", {"is_active": False})
     assert user.me() is None

@@ -98,7 +98,7 @@ using var http = new HttpClient
     BaseAddress = new Uri("https://api.github.com/"),
     Timeout = TimeSpan.FromSeconds(10),
 };
-http.DefaultRequestHeaders.UserAgent.ParseAdd("mati-tech-academy-demo");
+http.DefaultRequestHeaders.UserAgent.ParseAdd("azizlabs-academy-demo");
 
 async Task<Repo?> GetRepoAsync(string fullName, CancellationToken ct = default)
 {

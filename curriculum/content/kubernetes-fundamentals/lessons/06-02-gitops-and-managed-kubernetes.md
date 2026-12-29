@@ -62,7 +62,7 @@ Argo CD's UI shows each application's sync and health status and a diff between 
 A common two-repository flow:
 
 ```text
-app repo:     commit ─► CI: test, build image, scan, push ghcr.io/mati-tech/shop-api:1.5.0 (or @sha256)
+app repo:     commit ─► CI: test, build image, scan, push ghcr.io/azizlabs/shop-api:1.5.0 (or @sha256)
                                    │
                                    ▼  CI (or Renovate / Argo CD Image Updater / Flux image automation)
 deploy repo:  PR "shop-api 1.5.0 to staging" ─► merged ─► Argo CD syncs staging

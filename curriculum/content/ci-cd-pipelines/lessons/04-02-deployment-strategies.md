@@ -73,7 +73,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: ghcr.io/mati-tech/shop-api:3f9c2a1
+          image: ghcr.io/azizlabs/shop-api:3f9c2a1
 ```
 
 If the analysis fails, the rollout aborts and traffic returns to the stable version.

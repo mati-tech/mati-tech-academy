@@ -56,9 +56,9 @@ jobs:
         with: { registry: ghcr.io, username: "${{ github.actor }}", password: "${{ secrets.GITHUB_TOKEN }}" }
       - uses: docker/build-push-action@v6
         id: build
-        with: { context: ., push: true, tags: "ghcr.io/mati-tech/shop-api:${{ github.sha }}" }
+        with: { context: ., push: true, tags: "ghcr.io/azizlabs/shop-api:${{ github.sha }}" }
       - id: out
-        run: echo "image=ghcr.io/mati-tech/shop-api@${{ steps.build.outputs.digest }}" >> "$GITHUB_OUTPUT"
+        run: echo "image=ghcr.io/azizlabs/shop-api@${{ steps.build.outputs.digest }}" >> "$GITHUB_OUTPUT"
 
   deploy-staging:
     needs: build

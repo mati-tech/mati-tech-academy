@@ -74,8 +74,8 @@ Rules of thumb:
 Users shouldn't need to know which server holds a share. A **DFS namespace** gives one path that points to shares on any server:
 
 ```text
-\\corp.mati-tech.info\Shares\Finance  →  \\SRV01\Finance
-\\corp.mati-tech.info\Shares\Teaching →  \\SRV02\Teaching
+\\corp.azizlabs.tech\Shares\Finance  →  \\SRV01\Finance
+\\corp.azizlabs.tech\Shares\Teaching →  \\SRV02\Teaching
 ```
 
 When you move a share to a new server, you update the namespace target; users' paths stay the same. **DFS Replication** can keep copies of folders in sync between sites (and also replicates SYSVOL between DCs).
@@ -91,7 +91,7 @@ New-FsrmQuota -Path "D:\Shares\Home" -Size 5GB -Description "Home folder limit"
 
 ## Drive maps with Group Policy
 
-User Configuration → Preferences → Windows Settings → **Drive Maps**: action Update, location `\\corp.mati-tech.info\Shares\Finance`, letter `F:`, with item-level targeting "security group GG-Finance-Staff". Users get their drives at sign-in, no scripts needed.
+User Configuration → Preferences → Windows Settings → **Drive Maps**: action Update, location `\\corp.azizlabs.tech\Shares\Finance`, letter `F:`, with item-level targeting "security group GG-Finance-Staff". Users get their drives at sign-in, no scripts needed.
 
 ## Recovering files
 

@@ -45,11 +45,11 @@ The CI job that updates the deployment repository:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: mati-tech/shop-deploy
+          repository: azizlabs/shop-deploy
           token: ${{ secrets.DEPLOY_REPO_TOKEN }}   # fine-grained token or GitHub App with access to this repo only
       - run: |
           cd envs/staging
-          kustomize edit set image ghcr.io/mati-tech/shop-api=ghcr.io/mati-tech/shop-api:${GITHUB_SHA}
+          kustomize edit set image ghcr.io/azizlabs/shop-api=ghcr.io/azizlabs/shop-api:${GITHUB_SHA}
           git config user.name "release-bot"
           git config user.email "release-bot@users.noreply.github.com"
           git commit -am "shop-api ${GITHUB_SHA::7} to staging"

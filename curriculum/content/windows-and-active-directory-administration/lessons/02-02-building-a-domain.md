@@ -24,7 +24,7 @@ Building a domain is a one-time job in a real organisation, but every administra
 
 ## Before you start
 
-On DC01 (from lesson 1.1): a static IP (10.0.0.10), DNS pointing to itself (10.0.0.10), the final computer name, correct time zone, updates installed. Decide the domain name, for example `corp.mati-tech.info` (NetBIOS name `CORP`).
+On DC01 (from lesson 1.1): a static IP (10.0.0.10), DNS pointing to itself (10.0.0.10), the final computer name, correct time zone, updates installed. Decide the domain name, for example `corp.azizlabs.tech` (NetBIOS name `CORP`).
 
 ## Promote the first domain controller
 
@@ -32,7 +32,7 @@ On DC01 (from lesson 1.1): a static IP (10.0.0.10), DNS pointing to itself (10.0
 Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
 
 Install-ADDSForest `
-    -DomainName "corp.mati-tech.info" `
+    -DomainName "corp.azizlabs.tech" `
     -DomainNetbiosName "CORP" `
     -InstallDns `
     -ForestMode "WinThreshold" -DomainMode "WinThreshold" `
@@ -50,7 +50,7 @@ In the graphical way, Server Manager shows a flag after installing AD DS: "Promo
 ```powershell
 Get-ADDomain | Select-Object DNSRoot, NetBIOSName, DomainMode
 Get-ADDomainController | Select-Object HostName, IPv4Address, IsGlobalCatalog, Site
-Resolve-DnsName -Type SRV _ldap._tcp.dc._msdcs.corp.mati-tech.info
+Resolve-DnsName -Type SRV _ldap._tcp.dc._msdcs.corp.azizlabs.tech
 dcdiag /q                              # only shows errors; no output is good
 ```
 
@@ -67,7 +67,7 @@ The computer must use the DC as its DNS server. On CL01 (as local admin):
 
 ```powershell
 Set-DnsClientServerAddress -InterfaceAlias "Ethernet" -ServerAddresses 10.0.0.10
-Add-Computer -DomainName "corp.mati-tech.info" -Credential CORP\Administrator -Restart
+Add-Computer -DomainName "corp.azizlabs.tech" -Credential CORP\Administrator -Restart
 ```
 
 Or graphically: Settings → System → About → Domain or workgroup → Change → Domain. New computers land in the default **Computers** container; you'll move them to OUs (lesson 2.3) or pre-create the computer account in the right OU, or redirect the default with `redircmp`.
@@ -80,7 +80,7 @@ On SRV01 (or a new DC02), with DNS pointing to DC01:
 
 ```powershell
 Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
-Install-ADDSDomainController -DomainName "corp.mati-tech.info" -InstallDns `
+Install-ADDSDomainController -DomainName "corp.azizlabs.tech" -InstallDns `
     -Credential (Get-Credential CORP\Administrator) `
     -SafeModeAdministratorPassword (Read-Host -AsSecureString "DSRM password")
 ```
@@ -109,7 +109,7 @@ Create a test user on one DC and check it appears on the other within seconds.
 1. After promotion, `dcdiag` reports DNS errors and clients can't find the domain. Which two settings do you check first on the DC?
 2. Write the commands to check, from your admin workstation, that both DCs are healthy and replicating.
 
-Possible answers: 1. The DC's own DNS client settings (should point to itself/another DC, not a public resolver) and that the DNS zone `corp.mati-tech.info` and `_msdcs` records exist (restart the Netlogon service to re-register records). 2. `dcdiag /s:DC01 /q`, `dcdiag /s:DC02 /q`, `repadmin /replsummary`, and `Get-ADDomainController -Filter * | Select-Object HostName, IPv4Address, IsGlobalCatalog`.
+Possible answers: 1. The DC's own DNS client settings (should point to itself/another DC, not a public resolver) and that the DNS zone `corp.azizlabs.tech` and `_msdcs` records exist (restart the Netlogon service to re-register records). 2. `dcdiag /s:DC01 /q`, `dcdiag /s:DC02 /q`, `repadmin /replsummary`, and `Get-ADDomainController -Filter * | Select-Object HostName, IPv4Address, IsGlobalCatalog`.
 
 ## Summary
 

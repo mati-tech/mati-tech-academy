@@ -20,7 +20,7 @@ def _load_dotenv() -> None:
 
 _load_dotenv()
 
-APP_NAME = os.getenv("APP_NAME", "mati-tech Academy")
+APP_NAME = os.getenv("APP_NAME", "AzizLabs Academy")
 DATA_DIR = Path(os.getenv("DATA_DIR", ROOT / "data"))
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -67,5 +67,5 @@ def _secret() -> str:
 
 SECRET_KEY = _secret()
 
-ADMIN_EMAIL = os.getenv("ADMIN_EMAIL", "admin@mati-tech.info")
+ADMIN_EMAIL = os.getenv("ADMIN_EMAIL", "admin@azizlabs.tech")
 ADMIN_PASSWORD = os.getenv("ADMIN_PASSWORD", "")  # empty = generate one and print it on first start

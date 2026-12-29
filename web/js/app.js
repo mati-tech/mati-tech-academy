@@ -1,4 +1,4 @@
-// mati-tech Academy — app shell and router.
+// AzizLabs Academy — app shell and router.
 import { api } from "./api.js";
 import { h, icon, mount, toast } from "./ui.js";
 import * as theme from "./theme.js";
@@ -16,7 +16,7 @@ import * as admin from "./pages/admin.js";
 
 export const app = {
   me: null,
-  meta: { app_name: "mati-tech Academy", allow_signup: true, block_types: [] },
+  meta: { app_name: "AzizLabs Academy", allow_signup: true, block_types: [] },
   go(hash) { if (location.hash === hash) render(); else location.hash = hash; },
   isTeacher() { return !!this.me && (this.me.role === "teacher" || this.me.role === "admin"); },
   isAdmin() { return !!this.me && this.me.role === "admin"; },
@@ -85,7 +85,7 @@ function header() {
     h("div", { class: "topbar-in" },
       h("a", { href: "#/", class: "brand", "aria-label": `${app.meta.app_name} home` },
         h("span", { class: "brand-mark", "aria-hidden": "true" }, h("i"), h("i"), h("i")),
-        h("span", { class: "brand-name" }, "mati-tech", h("b", null, " Academy"))),
+        h("span", { class: "brand-name" }, "AzizLabs", h("b", null, " Academy"))),
       menuBtn, nav, right));
 }
 

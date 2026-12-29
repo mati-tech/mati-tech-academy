@@ -48,10 +48,10 @@ param(
 
 #Requires -Modules ActiveDirectory
 $ErrorActionPreference = 'Stop'
-$domain = 'mati-tech.info'
+$domain = 'azizlabs.tech'
 $ouBySite = @{
-    Kabul = 'OU=Kabul,OU=Users,OU=Corp,DC=corp,DC=mati-tech,DC=info'
-    Herat = 'OU=Herat,OU=Users,OU=Corp,DC=corp,DC=mati-tech,DC=info'
+    Kabul = 'OU=Kabul,OU=Users,OU=Corp,DC=corp,DC=azizlabs,DC=tech'
+    Herat = 'OU=Herat,OU=Users,OU=Corp,DC=corp,DC=azizlabs,DC=tech'
 }
 $groupsByDepartment = @{
     Teaching = @('GG-Teachers')
@@ -149,7 +149,7 @@ function Disable-StaffAccount {
             $user.MemberOf | ForEach-Object { Remove-ADGroupMember -Identity $_ -Members $user -Confirm:$false }
             Disable-ADAccount $user
             Set-ADUser $user -Description "Disabled $(Get-Date -Format yyyy-MM-dd) by $env:USERNAME"
-            Move-ADObject $user -TargetPath 'OU=Disabled,DC=corp,DC=mati-tech,DC=info'
+            Move-ADObject $user -TargetPath 'OU=Disabled,DC=corp,DC=azizlabs,DC=tech'
         }
     }
 }

@@ -22,5 +22,5 @@ services:
       - key: ALLOW_SIGNUP
         value: "true"
       - key: ADMIN_EMAIL
-        value: admin@mati-tech.info
+        value: admin@azizlabs.tech
 

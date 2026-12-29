@@ -55,7 +55,7 @@ def parse_booking_date(raw: str, today: date) -> date:
         raise ValueError("date: can't book in the past")
     return d
 
-tests = [(parse_username, "  Mati_Tech "), (parse_username, "ｍａｔｉ"), (parse_username, "admin'--"),
+tests = [(parse_username, "  Aziz_Labs "), (parse_username, "ｍａｔｉ"), (parse_username, "admin'--"),
          (parse_quantity, "3"), (parse_quantity, "-1"), (parse_quantity, "1e9"),
          (lambda r: parse_booking_date(r, date(2026, 12, 23)), "2026-12-30"),
          (lambda r: parse_booking_date(r, date(2026, 12, 23)), "2026-12-01")]
@@ -67,7 +67,7 @@ for fn, raw in tests:
 ```
 
 ```text
-'  Mati_Tech '   -> 'mati_tech'
+'  Aziz_Labs '   -> 'aziz_labs'
 'ｍａｔｉ'           -> 'mati'
 "admin'--"       -> rejected (username: 3–20 characters, a–z, 0–9 or _)
 '3'              -> 3

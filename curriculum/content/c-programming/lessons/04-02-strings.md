@@ -223,7 +223,7 @@ bool valid_username(const char *name) {
 }
 
 int main(void) {
-    const char *tests[] = {"anna_k", "7up", "ok", "mati_tech_2026", "bad name", "x_123456789012345"};
+    const char *tests[] = {"anna_k", "7up", "ok", "azizlabs_2026", "bad name", "x_123456789012345"};
     size_t n = sizeof tests / sizeof tests[0];
     for (size_t i = 0; i < n; i++) {
         printf("%-20s %s\n", tests[i], valid_username(tests[i]) ? "valid" : "invalid");
@@ -236,7 +236,7 @@ int main(void) {
 anna_k               valid
 7up                  invalid
 ok                   invalid
-mati_tech_2026       valid
+azizlabs_2026        valid
 bad name             invalid
 x_123456789012345    invalid
 ```

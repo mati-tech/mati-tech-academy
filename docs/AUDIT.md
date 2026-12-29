@@ -1,4 +1,4 @@
-# Phase 0 audit — mati-tech Academy vs. the master blueprint
+# Phase 0 audit — AzizLabs Academy vs. the master blueprint
 
 Date: 2026-11-30. Baseline commit: `c1cd234`. Baseline tests: `tests/smoke_test.py` passes on SQLite locally and on SQLite + PostgreSQL 16 in GitHub Actions, including the reconnect test.
 

@@ -1,4 +1,4 @@
-"""mati-tech Academy — application entry point.  Run:  python run.py"""
+"""AzizLabs Academy — application entry point.  Run:  python run.py"""
 from __future__ import annotations
 
 import hashlib

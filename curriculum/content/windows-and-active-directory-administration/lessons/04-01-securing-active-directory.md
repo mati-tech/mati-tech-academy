@@ -54,7 +54,7 @@ Keep **Domain Admins** and **Enterprise Admins** almost empty (2–3 named peopl
 
 ```powershell
 Add-KdsRootKey -EffectiveImmediately          # once per forest (in production, wait for replication)
-New-ADServiceAccount -Name "gmsa-webapp" -DNSHostName "gmsa-webapp.corp.mati-tech.info" `
+New-ADServiceAccount -Name "gmsa-webapp" -DNSHostName "gmsa-webapp.corp.azizlabs.tech" `
     -PrincipalsAllowedToRetrieveManagedPassword "GG-WebServers"
 # on the server: Install-ADServiceAccount gmsa-webapp; then run the service as CORP\gmsa-webapp$
 ```
@@ -65,7 +65,7 @@ If every PC has the same local Administrator password, one stolen PC compromises
 
 ```powershell
 Update-LapsADSchema                                       # once per forest
-Set-LapsADComputerSelfPermission -Identity "OU=Computers,OU=Corp,DC=corp,DC=mati-tech,DC=info"
+Set-LapsADComputerSelfPermission -Identity "OU=Computers,OU=Corp,DC=corp,DC=azizlabs,DC=tech"
 # configure with Group Policy: Computer Configuration > Administrative Templates > System > LAPS
 #   "Configure password backup directory" = Active Directory, password length, age, encryption
 Get-LapsADPassword -Identity CL01 -AsPlainText           # authorised help desk retrieves it

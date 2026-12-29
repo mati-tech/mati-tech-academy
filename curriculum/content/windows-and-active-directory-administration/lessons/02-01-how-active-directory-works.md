@@ -24,7 +24,7 @@ Without a directory, each computer has its own local accounts: 200 staff × 200 
 
 ## The logical structure
 
-- **Domain:** a boundary for administration and replication with a DNS name, such as `academy.local` or better `corp.mati-tech.info`. Contains users, groups, computers and policies.
+- **Domain:** a boundary for administration and replication with a DNS name, such as `academy.local` or better `corp.azizlabs.tech`. Contains users, groups, computers and policies.
 - **Organisational units (OUs):** folders inside a domain for organising objects, applying Group Policy and delegating administration (lesson 2.3).
 - **Tree:** domains sharing a contiguous namespace (`corp.example.org`, `kabul.corp.example.org`).
 - **Forest:** one or more trees sharing a schema, configuration and global catalog. The forest is the **security boundary**: administrators of the forest root can control every domain.
@@ -32,14 +32,14 @@ Without a directory, each computer has its own local accounts: 200 staff × 200 
 
 Most organisations need **one forest with one domain**. Add domains or forests only for strong reasons (legal separation, an acquired company during migration).
 
-**Naming:** use a subdomain of a domain you own (`ad.mati-tech.info` or `corp.example.org`), not `.local` (which conflicts with multicast DNS) or your public website name exactly.
+**Naming:** use a subdomain of a domain you own (`ad.azizlabs.tech` or `corp.example.org`), not `.local` (which conflicts with multicast DNS) or your public website name exactly.
 
 ## Objects and the schema
 
 Everything in AD is an **object** (user, group, computer, OU, printer) with **attributes** (name, email, manager, last logon). The **schema** defines which object classes and attributes exist. Each object has a **distinguished name (DN)**:
 
 ```text
-CN=Sara Ahmadi,OU=Teachers,OU=Staff,DC=corp,DC=mati-tech,DC=info
+CN=Sara Ahmadi,OU=Teachers,OU=Staff,DC=corp,DC=azizlabs,DC=tech
 ```
 
 and a unique, unchanging **SID** (security identifier) used in permissions. Renaming a user keeps the SID; deleting and re-creating gives a new one, so the new account doesn't get the old permissions.
@@ -52,7 +52,7 @@ Changes made on any DC **replicate** to the others (multi-master). Within a site
 
 ## Why DNS is essential
 
-Clients find domain controllers through DNS **SRV records** such as `_ldap._tcp.dc._msdcs.corp.mati-tech.info`. If a computer uses the wrong DNS server (for example a public resolver like 8.8.8.8), it can't find the DCs: domain join fails, sign-in is slow, Group Policy doesn't apply.
+Clients find domain controllers through DNS **SRV records** such as `_ldap._tcp.dc._msdcs.corp.azizlabs.tech`. If a computer uses the wrong DNS server (for example a public resolver like 8.8.8.8), it can't find the DCs: domain join fails, sign-in is slow, Group Policy doesn't apply.
 
 Rule: **domain members use only the domain's DNS servers** (usually the DCs). Those DNS servers forward other queries to the internet.
 

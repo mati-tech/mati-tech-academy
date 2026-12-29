@@ -44,7 +44,7 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "reports" {
-  bucket = "mati-tech-reports-2026"
+  bucket = "azizlabs-reports-2026"
 }
 ```
 
@@ -71,7 +71,7 @@ Terraform will perform the following actions:
 
   # aws_s3_bucket.reports will be created
   + resource "aws_s3_bucket" "reports" {
-      + bucket = "mati-tech-reports-2026"
+      + bucket = "azizlabs-reports-2026"
       + id     = (known after apply)
       ...
     }

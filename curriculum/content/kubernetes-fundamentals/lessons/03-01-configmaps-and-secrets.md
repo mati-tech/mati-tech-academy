@@ -45,7 +45,7 @@ Use it as environment variables or as files:
 spec:
   containers:
     - name: api
-      image: ghcr.io/mati-tech/shop-api:1.4.0
+      image: ghcr.io/azizlabs/shop-api:1.4.0
       envFrom:
         - configMapRef: { name: api-config }          # every key becomes an env variable
       env:

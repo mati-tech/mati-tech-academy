@@ -58,7 +58,7 @@ Put `display: flex` on a **container**, and its direct children become **flex it
   </head>
   <body>
     <header class="site-header">
-      <a href="/">mati-tech</a>
+      <a href="/">AzizLabs</a>
       <nav>
         <ul class="menu">
           <li><a href="/courses.html">Courses</a></li>

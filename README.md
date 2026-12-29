@@ -1,4 +1,4 @@
-# mati-tech Academy
+# AzizLabs Academy
 
 > **AI agents:** start with [`agent.md`](agent.md): the phase plan, progress, infrastructure, workflow and the work log you must update after every task.
 
@@ -167,9 +167,9 @@ Adding, ordering, duplicating and deleting already work for every type.
 The repo has a `render.yaml` Blueprint for the web service. The database is a free [Neon](https://neon.tech) PostgreSQL project (Render allows one free database per account, and Neon's free plan doesn't expire). Paste Neon's connection string as `DATABASE_URL`.
 
 1. On Render: **New → Blueprint**, pick this repo.
-2. On first start the app creates `admin@mati-tech.info` with a random password and prints it in the service's **Logs**. Log in and change it on your Profile page.
+2. On first start the app creates `admin@azizlabs.tech` with a random password and prints it in the service's **Logs**. Log in and change it on your Profile page.
 3. Wait for the deploy, then open the `.onrender.com` address.
-4. To use your domain: service **Settings → Custom Domains → education.mati-tech.info**, then add the CNAME record Render shows at your domain registrar.
+4. To use your domain: service **Settings → Custom Domains → academy.azizlabs.tech**, then add the CNAME record Render shows at your domain registrar.
 
 What the Blueprint sets up, and why:
 - `DATABASE_URL`: the Neon connection string. Render wipes a service's disk on every deploy, so SQLite would lose everything.

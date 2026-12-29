@@ -64,7 +64,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: ghcr.io/mati-tech/shop-api:2.1.0
+          image: ghcr.io/azizlabs/shop-api:2.1.0
           ports:
             - containerPort: 8000
           readinessProbe:
@@ -116,7 +116,7 @@ Docker Swarm, built into Docker, is a simpler orchestrator that uses Compose-lik
 1. In the manifest above, what would you change to run 5 copies of version 2.2.0?
 2. A three-person team runs one Flask app and one PostgreSQL database with modest traffic. Do they need Kubernetes? What would you suggest?
 
-Possible answers: 1. `replicas: 5` and `image: ghcr.io/mati-tech/shop-api:2.2.0`, then `kubectl apply -f shop-api.yaml`. 2. Probably not: a managed platform (or one server with Compose) plus a managed PostgreSQL database is simpler and cheaper; revisit when they have many services or scaling needs.
+Possible answers: 1. `replicas: 5` and `image: ghcr.io/azizlabs/shop-api:2.2.0`, then `kubectl apply -f shop-api.yaml`. 2. Probably not: a managed platform (or one server with Compose) plus a managed PostgreSQL database is simpler and cheaper; revisit when they have many services or scaling needs.
 
 ## Summary
 

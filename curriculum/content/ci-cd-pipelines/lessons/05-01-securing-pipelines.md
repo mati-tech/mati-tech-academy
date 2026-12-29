@@ -44,7 +44,7 @@ jobs:
           aws-region: eu-central-1
 ```
 
-The IAM role's trust policy allows only tokens whose subject is `repo:mati-tech/shop-api:environment:production`, so a workflow from a feature branch or another repository can't assume it. Azure, Google Cloud, Vault, PyPI and npm support the same pattern.
+The IAM role's trust policy allows only tokens whose subject is `repo:azizlabs/shop-api:environment:production`, so a workflow from a feature branch or another repository can't assume it. Azure, Google Cloud, Vault, PyPI and npm support the same pattern.
 
 ## Least privilege everywhere
 

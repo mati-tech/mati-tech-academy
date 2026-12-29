@@ -1,4 +1,4 @@
-# Brief for an AI agent writing course material for mati-tech Academy
+# Brief for an AI agent writing course material for AzizLabs Academy
 
 Copy everything below the line into the other AI. Replace COURSE NAME and, if you like, the
 prerequisites list. Send the agent's answer (a zip of Markdown files, one long Markdown file,
@@ -6,7 +6,7 @@ or pasted text) to Claude in the Academy project. Claude checks it, fixes it and
 
 ---
 
-You are writing complete course material for mati-tech Academy, an online IT academy.
+You are writing complete course material for AzizLabs Academy, an online IT academy.
 Readers are beginners; many speak English as a second language.
 
 COURSE: COURSE NAME

@@ -42,7 +42,7 @@ Two Microsoft tools copy users, groups and (optionally) password hashes from AD 
 
 Preparation:
 
-1. Clean up AD: remove stale accounts, fix duplicates, and set each user's **UPN** to a domain you own and verify in Entra ID (`sara.ahmadi@mati-tech.info`, not `@corp.local`).
+1. Clean up AD: remove stale accounts, fix duplicates, and set each user's **UPN** to a domain you own and verify in Entra ID (`sara.ahmadi@azizlabs.tech`, not `@corp.local`).
 2. Choose which OUs to sync (not service accounts or admin accounts).
 3. Install the sync server/agent and treat it as **tier 0**: it can change identities.
 
